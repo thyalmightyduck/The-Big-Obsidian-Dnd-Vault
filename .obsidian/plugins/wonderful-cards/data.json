@@ -1338,6 +1338,58 @@
         "description": "*The *base item* can be found in Vampire: The Masquerade - Bound by Blood.*\n\nRanged [[attack rolls]] made with this ammunition have advantage against any creature that doesn't have all its [[Hit Point|hit points]].\n\n***Upkeep.*** When you make an [[Attack Rolls|attack roll]] with a silver weapon or piece of ammunition, it takes a cumulative -1 penalty to [[attack rolls]]. The weapon or piece of ammunition is destroyed if the penalty reaches -5. The penalty can be removed by casting the *[[Mending]]* spell on the object or by succeeding on a DC 10 Dexterity check using *[[Smith's Tools]]* as part of a [[Short Rest]] or [[Long Rest]].\n\n***Credit:*** Book of Many Things (BMT)\n"
       },
       "sourceYaml": "name: \"Bloodseeker Bullet, Silver\"\ntype: \"Ammunition (Bullet, Silver), ⅕ lb.\"\nrarity: \"Very Rare\"\nattunement: \"False\"\nprice: \"20,000 GP\"\ntext_align: \"center\"\ndescription: |\n  *The *base item* can be found in Vampire: The Masquerade - Bound by Blood.*\n\n  Ranged [[attack rolls]] made with this ammunition have advantage against any creature that doesn't have all its [[Hit Point|hit points]].\n\n  ***Upkeep.*** When you make an [[Attack Rolls|attack roll]] with a silver weapon or piece of ammunition, it takes a cumulative -1 penalty to [[attack rolls]]. The weapon or piece of ammunition is destroyed if the penalty reaches -5. The penalty can be removed by casting the *[[Mending]]* spell on the object or by succeeding on a DC 10 Dexterity check using *[[Smith's Tools]]* as part of a [[Short Rest]] or [[Long Rest]].\n  \n  ***Credit:*** Book of Many Things (BMT)"
+    },
+    {
+      "id": "mx157niww8wjk2b",
+      "item": {
+        "name": "Bloodseeker Bullet, Wooden",
+        "type": "Ammunition (Bullet, Wooden), 1.6 oz.",
+        "rarity": "Very Rare",
+        "attunement": "True",
+        "price": "20,000 GP",
+        "text_align": "center",
+        "description": "*The *base item* can be found in Vampire: The Masquerade - Bound by Blood.*\n\nRanged attack rolls made with this ammunition have advantage against any creature that doesn't have all its hit points.\n\n***Wooden Ammunition.*** Wooden ammunition is destroyed after hitting or missing a target.\n\n***Credit:*** Book of Many Things (BMT)\n"
+      },
+      "sourceYaml": "name: \"Bloodseeker Bullet, Wooden\"\ntype: \"Ammunition (Bullet, Wooden), 1.6 oz.\"\nrarity: \"Very Rare\"\nattunement: \"True\"\nprice: \"20,000 GP\"\ntext_align: \"center\"\ndescription: |\n  *The *base item* can be found in Vampire: The Masquerade - Bound by Blood.*\n\n  Ranged attack rolls made with this ammunition have advantage against any creature that doesn't have all its hit points.\n\n  ***Wooden Ammunition.*** Wooden ammunition is destroyed after hitting or missing a target.\n  \n  ***Credit:*** Book of Many Things (BMT)"
+    },
+    {
+      "id": "mx15cu2bvenooce",
+      "item": {
+        "name": "Bloodseeker Cannonball",
+        "type": "Ammunition (Cannonball), 10 lb.",
+        "rarity": "Very Rare",
+        "attunement": "False",
+        "price": "20,000 GP",
+        "text_align": "center",
+        "description": "*The *base item* can be found in Steinhardt’s Guide to the Eldritch Hunt Player Pack.*\n\nRanged [[attack rolls]] made with this ammunition have advantage against any creature that doesn't have all its [[Hit Point|hit points]].\n\nA type of Ammunition for weapons with the Artillery property.\n\nAmmunition is required by a weapon that has the Ammunition property. A weapon's description specifies the type of ammunition used by the weapon.\n\nFirearm ammunition is destroyed upon use.\n\n***Credit:*** Book of Many Things (BMT)\n"
+      },
+      "sourceYaml": "name: \"Bloodseeker Cannonball\"\ntype: \"Ammunition (Cannonball), 10 lb.\"\nrarity: \"Very Rare\"\nattunement: \"False\"\nprice: \"20,000 GP\"\ntext_align: \"center\"\ndescription: |\n  *The *base item* can be found in Steinhardt’s Guide to the Eldritch Hunt Player Pack.*\n\n  Ranged [[attack rolls]] made with this ammunition have advantage against any creature that doesn't have all its [[Hit Point|hit points]].\n\n  A type of Ammunition for weapons with the Artillery property.\n\n  Ammunition is required by a weapon that has the Ammunition property. A weapon's description specifies the type of ammunition used by the weapon.\n\n  Firearm ammunition is destroyed upon use.\n  \n  ***Credit:*** Book of Many Things (BMT)"
+    },
+    {
+      "id": "mx15imolgyhsdys",
+      "item": {
+        "name": "Bloodseeker Dragon Shot",
+        "type": "Ammunition (Dragon Shot), 1.6 oz.",
+        "rarity": "Very Rare",
+        "attunement": "False",
+        "price": "20,000 GP",
+        "text_align": "center",
+        "description": "*The *base item* can be found in Grim Hollow: Player’s Guide (2024), page 129.*\n\nRanged [[attack rolls]] made with this ammunition have [[advantage]] against any creature that doesn't have all its [[Hit Point|hit points]].\n\n\n***Credit:*** Book of Many Things (BMT)\n"
+      },
+      "sourceYaml": "name: \"Bloodseeker Dragon Shot\"\ntype: \"Ammunition (Dragon Shot), 1.6 oz.\"\nrarity: \"Very Rare\"\nattunement: \"False\"\nprice: \"20,000 GP\"\ntext_align: \"center\"\ndescription: |\n  *The *base item* can be found in Grim Hollow: Player’s Guide (2024), page 129.*\n\n  Ranged [[attack rolls]] made with this ammunition have [[advantage]] against any creature that doesn't have all its [[Hit Point|hit points]].\n\n  \n  ***Credit:*** Book of Many Things (BMT)"
+    },
+    {
+      "id": "mx15mhnkjsc2crq",
+      "item": {
+        "name": "Bloodseeker Energy Cell",
+        "type": "Ammunition (Energy Cell), Futuristic, ½ lb.",
+        "rarity": "Very Rare",
+        "attunement": "False",
+        "price": "20,000 GP",
+        "text_align": "center",
+        "description": "Ranged [[attack rolls]] made with this ammunition have [[advantage]] against any creature that doesn't have all its [[Hit Point|hit points]].\n\n***Credit:*** Book of Many Things (BMT)\n"
+      },
+      "sourceYaml": "name: \"Bloodseeker Energy Cell\"\ntype: \"Ammunition (Energy Cell), Futuristic, ½ lb.\"\nrarity: \"Very Rare\"\nattunement: \"False\"\nprice: \"20,000 GP\"\ntext_align: \"center\"\ndescription: |\n  Ranged [[attack rolls]] made with this ammunition have [[advantage]] against any creature that doesn't have all its [[Hit Point|hit points]].\n  \n  ***Credit:*** Book of Many Things (BMT)"
     }
   ]
 }
