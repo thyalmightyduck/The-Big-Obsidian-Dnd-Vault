@@ -1390,6 +1390,19 @@
         "description": "Ranged [[attack rolls]] made with this ammunition have [[advantage]] against any creature that doesn't have all its [[Hit Point|hit points]].\n\n***Credit:*** Book of Many Things (BMT)\n"
       },
       "sourceYaml": "name: \"Bloodseeker Energy Cell\"\ntype: \"Ammunition (Energy Cell), Futuristic, ½ lb.\"\nrarity: \"Very Rare\"\nattunement: \"False\"\nprice: \"20,000 GP\"\ntext_align: \"center\"\ndescription: |\n  Ranged [[attack rolls]] made with this ammunition have [[advantage]] against any creature that doesn't have all its [[Hit Point|hit points]].\n  \n  ***Credit:*** Book of Many Things (BMT)"
+    },
+    {
+      "id": "mx15x3v2449nqkj",
+      "item": {
+        "name": "Bloodseeker Explosive Cannonball",
+        "type": "Type Here",
+        "rarity": "Very Rare",
+        "attunement": "False",
+        "price": "20,000 GP",
+        "text_align": "center",
+        "description": "*The *base item* can be found in Steinhardt’s Guide to the Eldritch Hunt Player Pack.*\n\nRanged [[attack rolls]] made with this ammunition have [[advantage]] against any creature that doesn't have all its [[Hit Point|hit points]].\n\nA creature hit by this ammunition takes the weapon's normal damage, and each creature within 10 feet of it must succeed on a Dexterity [[saving throw]] (DC 8 plus your Strength modifier and your [[Proficiency Bonus]]) or take 2d8 Fire damage. On a miss, the ammunition fails to detonate.\n\nOnce it hits a target, the ammunition is destroyed.\n\n***Credit:*** Book of Many Things (BMT)\n"
+      },
+      "sourceYaml": "name: \"Bloodseeker Explosive Cannonball\"\ntype: \"Type Here\"\nrarity: \"Very Rare\"\nattunement: \"False\"\nprice: \"20,000 GP\"\ntext_align: \"center\"\ndescription: |\n  *The *base item* can be found in Steinhardt’s Guide to the Eldritch Hunt Player Pack.*\n\n  Ranged [[attack rolls]] made with this ammunition have [[advantage]] against any creature that doesn't have all its [[Hit Point|hit points]].\n\n  A creature hit by this ammunition takes the weapon's normal damage, and each creature within 10 feet of it must succeed on a Dexterity [[saving throw]] (DC 8 plus your Strength modifier and your [[Proficiency Bonus]]) or take 2d8 Fire damage. On a miss, the ammunition fails to detonate.\n\n  Once it hits a target, the ammunition is destroyed.\n  \n  ***Credit:*** Book of Many Things (BMT)"
     }
   ]
 }
