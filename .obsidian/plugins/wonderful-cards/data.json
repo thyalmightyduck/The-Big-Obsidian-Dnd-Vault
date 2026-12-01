@@ -1481,6 +1481,19 @@
         "description": "*The *base item* can be found in The Gunslinger Class: Valda’s Spire of Secrets.*\n\nRanged [[attack rolls]] made with this ammunition have [[advantage]] against any creature that doesn't have all its [[Hit Point|hit points]].\n\nAmmunition is required by a weapon that has Ammunition. A weapon's description specifies the type of ammunition used by the weapon.\n\nFirearm ammunition is destroyed upon use.\n\n***Credit:*** Book of Many Things (BMT)\n"
       },
       "sourceYaml": "name: \"Bloodseeker Shell\"\ntype: \"Ammunition (Shell), 2.4 oz.\"\nrarity: \"Very Rare\"\nattunement: \"False\"\nprice: \"20,000 GP\"\ntext_align: \"center\"\ndescription: |\n  *The *base item* can be found in The Gunslinger Class: Valda’s Spire of Secrets.*\n\n  Ranged [[attack rolls]] made with this ammunition have [[advantage]] against any creature that doesn't have all its [[Hit Point|hit points]].\n\n  Ammunition is required by a weapon that has Ammunition. A weapon's description specifies the type of ammunition used by the weapon.\n\n  Firearm ammunition is destroyed upon use.\n  \n  ***Credit:*** Book of Many Things (BMT)"
+    },
+    {
+      "id": "mx59dgxepdo7so8",
+      "item": {
+        "name": "Bloodseeker Shot",
+        "type": "Ammunition (Shot), ⅕ lb.",
+        "rarity": "Very Rare",
+        "attunement": "False",
+        "price": "20,000 GP",
+        "text_align": "center",
+        "description": "*The *base item* can be found in The Gunslinger Class: Valda’s Spire of Secrets.*\n\nRanged [[attack rolls]] made with this ammunition have [[advantage]] against any creature that doesn't have all its [[Hit Point|hit points]].\n\nAmmunition is required by a weapon that has Ammunition. A weapon's description specifies the type of ammunition used by the weapon.\n\nFirearm ammunition is destroyed upon use.\n\n***Credit:*** Book of Many Things (BMT)\n"
+      },
+      "sourceYaml": "name: \"Bloodseeker Shot\"\ntype: \"Ammunition (Shot), ⅕ lb.\"\nrarity: \"Very Rare\"\nattunement: \"False\"\nprice: \"20,000 GP\"\ntext_align: \"center\"\ndescription: |\n  *The *base item* can be found in The Gunslinger Class: Valda’s Spire of Secrets.*\n\n  Ranged [[attack rolls]] made with this ammunition have [[advantage]] against any creature that doesn't have all its [[Hit Point|hit points]].\n\n  Ammunition is required by a weapon that has Ammunition. A weapon's description specifies the type of ammunition used by the weapon.\n\n  Firearm ammunition is destroyed upon use.\n  \n  ***Credit:*** Book of Many Things (BMT)"
     }
   ]
 }
