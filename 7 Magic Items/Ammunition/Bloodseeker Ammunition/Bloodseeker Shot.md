@@ -8,6 +8,7 @@ tags:
   - Ammunition
   - VeryRare
 ---
+# Book of Many Things (BMT)
 #### Bloodseeker Shot
 
 Ammunition (*Shot*), Very Rare, ⅕ lb.

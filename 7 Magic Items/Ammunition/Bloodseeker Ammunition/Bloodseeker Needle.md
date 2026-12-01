@@ -1,5 +1,6 @@
 ---
-Progress: In Progress
+Progress:
+  - Game Ready
 Rarity: Very Rare
 Source: Book of Many Things (BMT)
 tags:
@@ -8,14 +9,32 @@ tags:
   - Ammunition
   - VeryRare
 ---
+# Book the Many Things (BMT)
 #### Bloodseeker Needle
 
-Ammunition (*Needle*), Very Rare, 0.32 oz.
+Ammunition (*[[Needle]]*), Very Rare, 0.32 oz.
 
 ---
 
-Ranged attack rolls made with this ammunition have advantage against any creature that doesn't have all its hit points.
+Ranged [[attack rolls]] made with this ammunition have [[advantage]] against any creature that doesn't have all its [[Hit Point|hit points]].
 
-Blowgun needles are used with a weapon that has the ammunition property to make a ranged attack. Each time you attack with the weapon, you expend one piece of ammunition. Drawing the ammunition from a quiver, case, or other container is part of the attack (you need a free hand to load a one-handed weapon). At the end of the battle, you can recover half your expended ammunition by taking a minute to search the battlefield.
+Blowgun needles are used with a weapon that has the ammunition property to make a ranged attack. Each time you attack with the weapon, you expend one piece of ammunition. Drawing the ammunition from a [[quiver]], case, or other container is part of the attack (you need a free hand to load a one-handed weapon). At the end of the battle, you can recover half your expended ammunition by taking a minute to search the battlefield.
 
-Needles are typically stored in a *Pouch* (bought separately).
+Needles are typically stored in a *[[Pouch]]* (bought separately).
+
+```itemcard
+name: "Bloodseeker Needle"
+type: "Ammunition (Needle), 0.32 oz."
+rarity: "Very Rare"
+attunement: "False"
+price: "20,000 GP"
+text_align: "center"
+description: |
+  Ranged [[attack rolls]] made with this ammunition have [[advantage]] against any creature that doesn't have all its [[Hit Point|hit points]].
+
+  Blowgun needles are used with a weapon that has the ammunition property to make a ranged attack. Each time you attack with the weapon, you expend one piece of ammunition. Drawing the ammunition from a [[quiver]], case, or other container is part of the attack (you need a free hand to load a one-handed weapon). At the end of the battle, you can recover half your expended ammunition by taking a minute to search the battlefield.
+
+  Needles are typically stored in a *[[Pouch]]* (bought separately).
+  
+  ***Credit:*** Book the Many Things (BMT)
+```

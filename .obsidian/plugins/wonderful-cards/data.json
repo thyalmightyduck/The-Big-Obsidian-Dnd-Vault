@@ -1429,6 +1429,58 @@
         "description": "*The *base item* can be found in The Gunslinger Class: Valda’s Spire of Secrets.*\n\nRanged [[attack rolls]] made with this ammunition have [[advantage]] against any creature that doesn't have all its [[Hit Point|hit points]].\n\nAmmunition is required by a weapon that has Ammunition. A weapon's description specifies the type of ammunition used by the weapon.\n\nFirearm ammunition is destroyed upon use.\n\n***Credit:*** Book of Many Things (BMT)\n"
       },
       "sourceYaml": "name: \"Bloodseeker Flare\"\nsubtype: \"Ammunition (Flare), 1 lb.\"\nrarity: \"Very Rare\"\nattunement: \"False\"\nprice: \"20,000 GP\"\ntext_align: \"center\"\ndescription: |\n  *The *base item* can be found in The Gunslinger Class: Valda’s Spire of Secrets.*\n\n  Ranged [[attack rolls]] made with this ammunition have [[advantage]] against any creature that doesn't have all its [[Hit Point|hit points]].\n\n  Ammunition is required by a weapon that has Ammunition. A weapon's description specifies the type of ammunition used by the weapon.\n\n  Firearm ammunition is destroyed upon use.\n  \n  ***Credit:*** Book of Many Things (BMT)"
+    },
+    {
+      "id": "mx58ewznf26ba8j",
+      "item": {
+        "name": "Bloodseeker Needle",
+        "type": "Ammunition (Needle), 0.32 oz.",
+        "rarity": "Very Rare",
+        "attunement": "False",
+        "price": "20,000 GP",
+        "text_align": "center",
+        "description": "Ranged [[attack rolls]] made with this ammunition have [[advantage]] against any creature that doesn't have all its [[Hit Point|hit points]].\n\nBlowgun needles are used with a weapon that has the ammunition property to make a ranged attack. Each time you attack with the weapon, you expend one piece of ammunition. Drawing the ammunition from a [[quiver]], case, or other container is part of the attack (you need a free hand to load a one-handed weapon). At the end of the battle, you can recover half your expended ammunition by taking a minute to search the battlefield.\n\nNeedles are typically stored in a *[[Pouch]]* (bought separately).\n\n***Credit:*** Book the Many Things (BMT)\n"
+      },
+      "sourceYaml": "name: \"Bloodseeker Needle\"\ntype: \"Ammunition (Needle), 0.32 oz.\"\nrarity: \"Very Rare\"\nattunement: \"False\"\nprice: \"20,000 GP\"\ntext_align: \"center\"\ndescription: |\n  Ranged [[attack rolls]] made with this ammunition have [[advantage]] against any creature that doesn't have all its [[Hit Point|hit points]].\n\n  Blowgun needles are used with a weapon that has the ammunition property to make a ranged attack. Each time you attack with the weapon, you expend one piece of ammunition. Drawing the ammunition from a [[quiver]], case, or other container is part of the attack (you need a free hand to load a one-handed weapon). At the end of the battle, you can recover half your expended ammunition by taking a minute to search the battlefield.\n\n  Needles are typically stored in a *[[Pouch]]* (bought separately).\n  \n  ***Credit:*** Book the Many Things (BMT)"
+    },
+    {
+      "id": "mx58kx1p81elm9n",
+      "item": {
+        "name": "Bloodseeker Needle, Silver",
+        "type": "Ammunition (Needle, Silver), 0.32 oz.",
+        "rarity": "Very Rare",
+        "attunement": "False",
+        "price": "20,000",
+        "text_align": "center",
+        "description": "*The *base item* can be found in Vampire: The Masquerade - Bound by Blood.*\n\nRanged [[attack rolls]] made with this ammunition have advantage against any creature that doesn't have all its [[Hit Point|hit points]].\n\n***Upkeep.*** When you make an [[Attack Rolls|attack roll]] with a silver weapon or piece of ammunition, it takes a cumulative -1 penalty to [[attack rolls]]. The weapon or piece of ammunition is destroyed if the penalty reaches -5. The penalty can be removed by casting the *[[Mending]]* spell on the object or by succeeding on a DC 10 Dexterity check using *[[Smith's Tools]]* as part of a [[Short Rest]] or [[Long Rest]].\n\n***Credit:*** Book of Many Things (BMT)\n"
+      },
+      "sourceYaml": "name: \"Bloodseeker Needle, Silver\"\ntype: \"Ammunition (Needle, Silver), 0.32 oz.\"\nrarity: \"Very Rare\"\nattunement: \"False\"\nprice: \"20,000\"\ntext_align: \"center\"\ndescription: |\n  *The *base item* can be found in Vampire: The Masquerade - Bound by Blood.*\n\n  Ranged [[attack rolls]] made with this ammunition have advantage against any creature that doesn't have all its [[Hit Point|hit points]].\n\n  ***Upkeep.*** When you make an [[Attack Rolls|attack roll]] with a silver weapon or piece of ammunition, it takes a cumulative -1 penalty to [[attack rolls]]. The weapon or piece of ammunition is destroyed if the penalty reaches -5. The penalty can be removed by casting the *[[Mending]]* spell on the object or by succeeding on a DC 10 Dexterity check using *[[Smith's Tools]]* as part of a [[Short Rest]] or [[Long Rest]].\n  \n  ***Credit:*** Book of Many Things (BMT)"
+    },
+    {
+      "id": "mx58qxi7svs2i7d",
+      "item": {
+        "name": "Bloodseeker Paper Cartridge Bullet",
+        "type": "Ammunition (Paper Cartridge Bullet), 1.6 oz.",
+        "rarity": "Very Rare",
+        "attunement": "False",
+        "price": "20,000 GP",
+        "text_align": "center",
+        "description": "*The *base item* can be found in Grim Hollow: Player’s Guide (2024), page 129.*\n\nRanged [[attack rolls]] made with this ammunition have [[advantage]] against any creature that doesn't have all its [[Hit Point|hit points]].\n\n***Credit:*** Book of Many Things (BMT)\n"
+      },
+      "sourceYaml": "name: \"Bloodseeker Paper Cartridge Bullet\"\ntype: \"Ammunition (Paper Cartridge Bullet), 1.6 oz.\"\nrarity: \"Very Rare\"\nattunement: \"False\"\nprice: \"20,000 GP\"\ntext_align: \"center\"\ndescription: |\n  *The *base item* can be found in Grim Hollow: Player’s Guide (2024), page 129.*\n\n  Ranged [[attack rolls]] made with this ammunition have [[advantage]] against any creature that doesn't have all its [[Hit Point|hit points]].\n  \n  ***Credit:*** Book of Many Things (BMT)"
+    },
+    {
+      "id": "mx58z1b8nt9f65w",
+      "item": {
+        "name": "Bloodseeker Shell",
+        "type": "Ammunition (Shell), 2.4 oz.",
+        "rarity": "Very Rare",
+        "attunement": "False",
+        "price": "20,000 GP",
+        "text_align": "center",
+        "description": "*The *base item* can be found in The Gunslinger Class: Valda’s Spire of Secrets.*\n\nRanged [[attack rolls]] made with this ammunition have [[advantage]] against any creature that doesn't have all its [[Hit Point|hit points]].\n\nAmmunition is required by a weapon that has Ammunition. A weapon's description specifies the type of ammunition used by the weapon.\n\nFirearm ammunition is destroyed upon use.\n\n***Credit:*** Book of Many Things (BMT)\n"
+      },
+      "sourceYaml": "name: \"Bloodseeker Shell\"\ntype: \"Ammunition (Shell), 2.4 oz.\"\nrarity: \"Very Rare\"\nattunement: \"False\"\nprice: \"20,000 GP\"\ntext_align: \"center\"\ndescription: |\n  *The *base item* can be found in The Gunslinger Class: Valda’s Spire of Secrets.*\n\n  Ranged [[attack rolls]] made with this ammunition have [[advantage]] against any creature that doesn't have all its [[Hit Point|hit points]].\n\n  Ammunition is required by a weapon that has Ammunition. A weapon's description specifies the type of ammunition used by the weapon.\n\n  Firearm ammunition is destroyed upon use.\n  \n  ***Credit:*** Book of Many Things (BMT)"
     }
   ]
 }
