@@ -1403,6 +1403,32 @@
         "description": "*The *base item* can be found in Steinhardt’s Guide to the Eldritch Hunt Player Pack.*\n\nRanged [[attack rolls]] made with this ammunition have [[advantage]] against any creature that doesn't have all its [[Hit Point|hit points]].\n\nA creature hit by this ammunition takes the weapon's normal damage, and each creature within 10 feet of it must succeed on a Dexterity [[saving throw]] (DC 8 plus your Strength modifier and your [[Proficiency Bonus]]) or take 2d8 Fire damage. On a miss, the ammunition fails to detonate.\n\nOnce it hits a target, the ammunition is destroyed.\n\n***Credit:*** Book of Many Things (BMT)\n"
       },
       "sourceYaml": "name: \"Bloodseeker Explosive Cannonball\"\ntype: \"Type Here\"\nrarity: \"Very Rare\"\nattunement: \"False\"\nprice: \"20,000 GP\"\ntext_align: \"center\"\ndescription: |\n  *The *base item* can be found in Steinhardt’s Guide to the Eldritch Hunt Player Pack.*\n\n  Ranged [[attack rolls]] made with this ammunition have [[advantage]] against any creature that doesn't have all its [[Hit Point|hit points]].\n\n  A creature hit by this ammunition takes the weapon's normal damage, and each creature within 10 feet of it must succeed on a Dexterity [[saving throw]] (DC 8 plus your Strength modifier and your [[Proficiency Bonus]]) or take 2d8 Fire damage. On a miss, the ammunition fails to detonate.\n\n  Once it hits a target, the ammunition is destroyed.\n  \n  ***Credit:*** Book of Many Things (BMT)"
+    },
+    {
+      "id": "mx581vslxxe7lj3",
+      "item": {
+        "name": "Bloodseeker Firearm Bullet",
+        "type": "Ammunition (Firearm Bullet), ⅕ lb.",
+        "rarity": "Very Rare",
+        "attunement": "False",
+        "price": "20,000 GP",
+        "text_align": "center",
+        "description": "Ranged [[attack rolls]] made with this ammunition have [[advantage]] against any creature that doesn't have all its [[Hit Point|hit points]].\n\nFirearm Bullets are destroyed upon use in a modern firearm.\n\n***Credit:*** Book of Many Things (BMT)\n"
+      },
+      "sourceYaml": "name: \"Bloodseeker Firearm Bullet\"\ntype: \"Ammunition (Firearm Bullet), ⅕ lb.\"\nrarity: \"Very Rare\"\nattunement: \"False\"\nprice: \"20,000 GP\"\ntext_align: \"center\"\ndescription: |\n  Ranged [[attack rolls]] made with this ammunition have [[advantage]] against any creature that doesn't have all its [[Hit Point|hit points]].\n\n  Firearm Bullets are destroyed upon use in a modern firearm.\n  \n  ***Credit:*** Book of Many Things (BMT)"
+    },
+    {
+      "id": "mx586csve1aes7l",
+      "item": {
+        "name": "Bloodseeker Flare",
+        "subtype": "Ammunition (Flare), 1 lb.",
+        "rarity": "Very Rare",
+        "attunement": "False",
+        "price": "20,000 GP",
+        "text_align": "center",
+        "description": "*The *base item* can be found in The Gunslinger Class: Valda’s Spire of Secrets.*\n\nRanged [[attack rolls]] made with this ammunition have [[advantage]] against any creature that doesn't have all its [[Hit Point|hit points]].\n\nAmmunition is required by a weapon that has Ammunition. A weapon's description specifies the type of ammunition used by the weapon.\n\nFirearm ammunition is destroyed upon use.\n\n***Credit:*** Book of Many Things (BMT)\n"
+      },
+      "sourceYaml": "name: \"Bloodseeker Flare\"\nsubtype: \"Ammunition (Flare), 1 lb.\"\nrarity: \"Very Rare\"\nattunement: \"False\"\nprice: \"20,000 GP\"\ntext_align: \"center\"\ndescription: |\n  *The *base item* can be found in The Gunslinger Class: Valda’s Spire of Secrets.*\n\n  Ranged [[attack rolls]] made with this ammunition have [[advantage]] against any creature that doesn't have all its [[Hit Point|hit points]].\n\n  Ammunition is required by a weapon that has Ammunition. A weapon's description specifies the type of ammunition used by the weapon.\n\n  Firearm ammunition is destroyed upon use.\n  \n  ***Credit:*** Book of Many Things (BMT)"
     }
   ]
 }
