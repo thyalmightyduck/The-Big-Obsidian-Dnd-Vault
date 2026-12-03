@@ -1,3 +1,13 @@
+---
+tags:
+  - MagicItem
+  - Ammunition
+  - Uncommon
+  - BndD
+Progress: In Progress
+Rarity: Uncommon
+Source: D&D Beyond Drops (BndD)
+---
 #### Climber's Explosive Cannonball
 
 Ammunition (*Explosive Cannonball*), Uncommon, 12 lb.

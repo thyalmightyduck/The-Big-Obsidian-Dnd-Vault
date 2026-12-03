@@ -1,3 +1,13 @@
+---
+tags:
+  - MagicItem
+  - Ammunition
+  - Uncommon
+  - BndD
+Progress: In Progress
+Rarity: Uncommon
+Source: D&D Beyond Drops (BndD)
+---
 #### Climber's Firearm Bullet
 
 Ammunition (*Firearm Bullet*), Uncommon, ⅕ lb.

@@ -1,3 +1,13 @@
+---
+tags:
+  - MagicItem
+  - Ammunition
+  - Uncommon
+  - BndD
+Progress: In Progress
+Rarity: Uncommon
+Source: D&D Beyond Drops (BndD)
+---
 #### Climber's Dragon Shot
 
 Ammunition (*Dragon Shot*), Uncommon, 1.6 oz.

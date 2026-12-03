@@ -1,3 +1,13 @@
+---
+tags:
+  - MagicItem
+  - Ammunition
+  - Uncommon
+  - BndD
+Progress: In Progress
+Rarity: Uncommon
+Source: D&D Beyond Drops (BndD)
+---
 #### Climber's Bolt, Wooden
 
 Ammunition (*Bolt, Wooden*), Uncommon, 0.8 oz.
