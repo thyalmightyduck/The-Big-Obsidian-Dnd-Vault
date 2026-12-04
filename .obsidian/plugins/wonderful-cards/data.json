@@ -1728,6 +1728,149 @@
         "description": "*The *base item* can be found in Steinhardt’s Guide to the Eldritch Hunt Player Pack.*\n\nWhen you hit a solid surface with this piece of magic ammunition, the ammunition attaches to the surface, and a magic rope trails out from behind it. The rope remains in place for 1 hour or until you dismiss it (no [[action]] required). It can support up to 500 pounds at once, breaking if that limit is exceeded. Once the rope vanishes, the ammunition becomes nonmagical.\n\nIf you hit a creature with this ammunition, the ammunition immediately breaks on impact and deals no damage to the target.\n\nA creature hit by this ammunition takes the weapon's normal damage, and each creature within 10 feet of it must succeed on a Dexterity [[saving throw]] (DC 8 plus your Strength modifier and your [[Proficiency Bonus]]) or take 2d8 Fire damage. On a miss, the ammunition fails to detonate.\n\nOnce it hits a target, the ammunition is destroyed.\n\n***Credit:*** D&D Beyond Drops (DndD)\n"
       },
       "sourceYaml": "name: \"Climber's Explosive Cannonball\"\ntype: \"Ammunition (Explosive Cannonball), 12 lb.\"\nrarity: \"Uncommon\"\nattunement: \"False\"\nprice: \"200 GP\"\ntext_align: \"center\"\ndescription: |\n  *The *base item* can be found in Steinhardt’s Guide to the Eldritch Hunt Player Pack.*\n\n  When you hit a solid surface with this piece of magic ammunition, the ammunition attaches to the surface, and a magic rope trails out from behind it. The rope remains in place for 1 hour or until you dismiss it (no [[action]] required). It can support up to 500 pounds at once, breaking if that limit is exceeded. Once the rope vanishes, the ammunition becomes nonmagical.\n\n  If you hit a creature with this ammunition, the ammunition immediately breaks on impact and deals no damage to the target.\n\n  A creature hit by this ammunition takes the weapon's normal damage, and each creature within 10 feet of it must succeed on a Dexterity [[saving throw]] (DC 8 plus your Strength modifier and your [[Proficiency Bonus]]) or take 2d8 Fire damage. On a miss, the ammunition fails to detonate.\n\n  Once it hits a target, the ammunition is destroyed.\n  \n  ***Credit:*** D&D Beyond Drops (DndD)"
+    },
+    {
+      "id": "mx9l7ouldbbl31v",
+      "item": {
+        "name": "Climber's Firearm Bullet",
+        "type": "Ammunition (Firearm Bullet), ⅕ lb.",
+        "rarity": "Uncommon",
+        "attunement": "Flase",
+        "price": "200 GP",
+        "text_align": "center",
+        "description": "When you hit a solid surface with this piece of magic ammunition, the ammunition attaches to the surface, and a magic rope trails out from behind it. The rope remains in place for 1 hour or until you dismiss it (no [[action]] required). It can support up to 500 pounds at once, breaking if that limit is exceeded. Once the rope vanishes, the ammunition becomes nonmagical.\n\nIf you hit a creature with this ammunition, the ammunition immediately breaks on impact and deals no damage to the target.\n\nFirearm Bullets are destroyed upon use in a modern firearm.\n\n***Credit:*** D&D Beyond Drops (DndD)\n"
+      },
+      "sourceYaml": "name: \"Climber's Firearm Bullet\"\ntype: \"Ammunition (Firearm Bullet), ⅕ lb.\"\nrarity: \"Uncommon\"\nattunement: \"Flase\"\nprice: \"200 GP\"\ntext_align: \"center\"\ndescription: |\n  When you hit a solid surface with this piece of magic ammunition, the ammunition attaches to the surface, and a magic rope trails out from behind it. The rope remains in place for 1 hour or until you dismiss it (no [[action]] required). It can support up to 500 pounds at once, breaking if that limit is exceeded. Once the rope vanishes, the ammunition becomes nonmagical.\n\n  If you hit a creature with this ammunition, the ammunition immediately breaks on impact and deals no damage to the target.\n\n  Firearm Bullets are destroyed upon use in a modern firearm.\n  \n  ***Credit:*** D&D Beyond Drops (DndD)"
+    },
+    {
+      "id": "mx9lbfadkpo0ruu",
+      "item": {
+        "name": "Climber's Flare",
+        "type": "Ammunition (Flare), 1 lb.",
+        "rarity": "Uncommon",
+        "attunement": "False",
+        "price": "200 GP",
+        "text_align": "center",
+        "description": "*The *base item* can be found in The Gunslinger Class: Valda’s Spire of Secrets.*\n\nWhen you hit a solid surface with this piece of magic ammunition, the ammunition attaches to the surface, and a magic rope trails out from behind it. The rope remains in place for 1 hour or until you dismiss it (no [[action]] required). It can support up to 500 pounds at once, breaking if that limit is exceeded. Once the rope vanishes, the ammunition becomes nonmagical.\n\nIf you hit a creature with this ammunition, the ammunition immediately breaks on impact and deals no damage to the target.\n\nAmmunition is required by a weapon that has Ammunition. A weapon's description specifies the type of ammunition used by the weapon.\n\nFirearm ammunition is destroyed upon use.\n\n***Credit:*** D&D Beyond Drops (DndD)\n"
+      },
+      "sourceYaml": "name: \"Climber's Flare\"\ntype: \"Ammunition (Flare), 1 lb.\"\nrarity: \"Uncommon\"\nattunement: \"False\"\nprice: \"200 GP\"\ntext_align: \"center\"\ndescription: |\n  *The *base item* can be found in The Gunslinger Class: Valda’s Spire of Secrets.*\n\n  When you hit a solid surface with this piece of magic ammunition, the ammunition attaches to the surface, and a magic rope trails out from behind it. The rope remains in place for 1 hour or until you dismiss it (no [[action]] required). It can support up to 500 pounds at once, breaking if that limit is exceeded. Once the rope vanishes, the ammunition becomes nonmagical.\n\n  If you hit a creature with this ammunition, the ammunition immediately breaks on impact and deals no damage to the target.\n\n  Ammunition is required by a weapon that has Ammunition. A weapon's description specifies the type of ammunition used by the weapon.\n\n  Firearm ammunition is destroyed upon use.\n  \n  ***Credit:*** D&D Beyond Drops (DndD)"
+    },
+    {
+      "id": "mx9lflsnu742832",
+      "item": {
+        "name": "Climber's Needle",
+        "type": "Ammunition (Needle), 0.32 oz.",
+        "rarity": "Uncommon",
+        "attunement": "Flase",
+        "price": "200 GP",
+        "text_align": "center",
+        "description": "When you hit a solid surface with this piece of magic ammunition, the ammunition attaches to the surface, and a magic rope trails out from behind it. The rope remains in place for 1 hour or until you dismiss it (no [[action]] required). It can support up to 500 pounds at once, breaking if that limit is exceeded. Once the rope vanishes, the ammunition becomes nonmagical.\n\nIf you hit a creature with this ammunition, the ammunition immediately breaks on impact and deals no damage to the target.\n\n[[Blowgun]] needles are used with a weapon that has the ammunition property to make a ranged [[Attack Rolls|attack]]. Each time you [[Attack Rolls|attack]] with the weapon, you expend one piece of ammunition. Drawing the ammunition from a [[quiver]], case, or other container is part of the [[Attack Rolls|attack]] (you need a free hand to load a one-handed weapon). At the end of the battle, you can recover half your expended ammunition by taking a minute to [[Search Action|search]] the battlefield.\n\nNeedles are typically stored in a *[[Pouch]]* (bought separately).\n\n***Credit:*** D&D Beyond Drops (DndD)\n"
+      },
+      "sourceYaml": "name: \"Climber's Needle\"\ntype: \"Ammunition (Needle), 0.32 oz.\"\nrarity: \"Uncommon\"\nattunement: \"Flase\"\nprice: \"200 GP\"\ntext_align: \"center\"\ndescription: |\n  When you hit a solid surface with this piece of magic ammunition, the ammunition attaches to the surface, and a magic rope trails out from behind it. The rope remains in place for 1 hour or until you dismiss it (no [[action]] required). It can support up to 500 pounds at once, breaking if that limit is exceeded. Once the rope vanishes, the ammunition becomes nonmagical.\n\n  If you hit a creature with this ammunition, the ammunition immediately breaks on impact and deals no damage to the target.\n\n  [[Blowgun]] needles are used with a weapon that has the ammunition property to make a ranged [[Attack Rolls|attack]]. Each time you [[Attack Rolls|attack]] with the weapon, you expend one piece of ammunition. Drawing the ammunition from a [[quiver]], case, or other container is part of the [[Attack Rolls|attack]] (you need a free hand to load a one-handed weapon). At the end of the battle, you can recover half your expended ammunition by taking a minute to [[Search Action|search]] the battlefield.\n\n  Needles are typically stored in a *[[Pouch]]* (bought separately).\n  \n  ***Credit:*** D&D Beyond Drops (DndD)"
+    },
+    {
+      "id": "mx9lkysdx1h7exd",
+      "item": {
+        "name": "Climber's Needle, Silver",
+        "type": "Ammunition (Needle, Silver), 0.32 oz.",
+        "rarity": "Uncommon",
+        "attunement": "False",
+        "price": "200 GP",
+        "text_align": "center",
+        "description": "*The *base item* can be found in Vampire: The Masquerade - Bound by Blood.*\n\nWhen you hit a solid surface with this piece of magic ammunition, the ammunition attaches to the surface, and a magic rope trails out from behind it. The rope remains in place for 1 hour or until you dismiss it (no [[action]] required). It can support up to 500 pounds at once, breaking if that limit is exceeded. Once the rope vanishes, the ammunition becomes nonmagical.\n\nIf you hit a creature with this ammunition, the ammunition immediately breaks on impact and deals no damage to the target.\n\n***Upkeep.*** When you make an [[Attack Rolls|attack roll]] with a silver weapon or piece of ammunition, it takes a cumulative -1 penalty to [[attack rolls]]. The weapon or piece of ammunition is destroyed if the penalty reaches -5. The penalty can be removed by casting the *[[Mending]]* spell on the object or by succeeding on a DC 10 Dexterity check using *[[Smith's Tools]]* as part of a [[Short Rest]] or [[Long Rest]].\n\n***Credit:*** D&D Beyond Drops (DndD)\n"
+      },
+      "sourceYaml": "name: \"Climber's Needle, Silver\"\ntype: \"Ammunition (Needle, Silver), 0.32 oz.\"\nrarity: \"Uncommon\"\nattunement: \"False\"\nprice: \"200 GP\"\ntext_align: \"center\"\ndescription: |\n  *The *base item* can be found in Vampire: The Masquerade - Bound by Blood.*\n\n  When you hit a solid surface with this piece of magic ammunition, the ammunition attaches to the surface, and a magic rope trails out from behind it. The rope remains in place for 1 hour or until you dismiss it (no [[action]] required). It can support up to 500 pounds at once, breaking if that limit is exceeded. Once the rope vanishes, the ammunition becomes nonmagical.\n\n  If you hit a creature with this ammunition, the ammunition immediately breaks on impact and deals no damage to the target.\n\n  ***Upkeep.*** When you make an [[Attack Rolls|attack roll]] with a silver weapon or piece of ammunition, it takes a cumulative -1 penalty to [[attack rolls]]. The weapon or piece of ammunition is destroyed if the penalty reaches -5. The penalty can be removed by casting the *[[Mending]]* spell on the object or by succeeding on a DC 10 Dexterity check using *[[Smith's Tools]]* as part of a [[Short Rest]] or [[Long Rest]].\n  \n  ***Credit:*** D&D Beyond Drops (DndD)"
+    },
+    {
+      "id": "mx9lnx67fmvqnmv",
+      "item": {
+        "name": "Climber's Paper Cartridge Bullet",
+        "type": "Ammunition (Paper Cartridge Bullet), 1.6 oz.",
+        "rarity": "Uncommon",
+        "attunement": "Flase",
+        "price": "200 GP",
+        "text_align": "center",
+        "description": "*The *base item* can be found in Grim Hollow: Player’s Guide (2024), page 129.*\n\nWhen you hit a solid surface with this piece of magic ammunition, the ammunition attaches to the surface, and a magic rope trails out from behind it. The rope remains in place for 1 hour or until you dismiss it (no [[action]] required). It can support up to 500 pounds at once, breaking if that limit is exceeded. Once the rope vanishes, the ammunition becomes nonmagical.\n\nIf you hit a creature with this ammunition, the ammunition immediately breaks on impact and deals no damage to the target.\n\n***Credit:*** D&D Beyond Drops (DndD)\n"
+      },
+      "sourceYaml": "name: \"Climber's Paper Cartridge Bullet\"\ntype: \"Ammunition (Paper Cartridge Bullet), 1.6 oz.\"\nrarity: \"Uncommon\"\nattunement: \"Flase\"\nprice: \"200 GP\"\ntext_align: \"center\"\ndescription: |\n  *The *base item* can be found in Grim Hollow: Player’s Guide (2024), page 129.*\n\n  When you hit a solid surface with this piece of magic ammunition, the ammunition attaches to the surface, and a magic rope trails out from behind it. The rope remains in place for 1 hour or until you dismiss it (no [[action]] required). It can support up to 500 pounds at once, breaking if that limit is exceeded. Once the rope vanishes, the ammunition becomes nonmagical.\n\n  If you hit a creature with this ammunition, the ammunition immediately breaks on impact and deals no damage to the target.\n  \n  ***Credit:*** D&D Beyond Drops (DndD)"
+    },
+    {
+      "id": "mx9lr2yv8cxffqz",
+      "item": {
+        "name": "Climber's Shell",
+        "type": "Ammunition (Shell), 2.4 oz.",
+        "rarity": "Uncommon",
+        "attunement": "False",
+        "price": "200 GP",
+        "text_align": "center",
+        "description": "*The *base item* can be found in The Gunslinger Class: Valda’s Spire of Secrets.*\n\nWhen you hit a solid surface with this piece of magic ammunition, the ammunition attaches to the surface, and a magic rope trails out from behind it. The rope remains in place for 1 hour or until you dismiss it (no [[action]] required). It can support up to 500 pounds at once, breaking if that limit is exceeded. Once the rope vanishes, the ammunition becomes nonmagical.\n\nIf you hit a creature with this ammunition, the ammunition immediately breaks on impact and deals no damage to the target.\n\nAmmunition is required by a weapon that has Ammunition. A weapon's description specifies the type of ammunition used by the weapon.\n\nFirearm ammunition is destroyed upon use.\n\n***Credit:*** D&D Beyond Drops (DndD)\n"
+      },
+      "sourceYaml": "name: \"Climber's Shell\"\ntype: \"Ammunition (Shell), 2.4 oz.\"\nrarity: \"Uncommon\"\nattunement: \"False\"\nprice: \"200 GP\"\ntext_align: \"center\"\ndescription: |\n  *The *base item* can be found in The Gunslinger Class: Valda’s Spire of Secrets.*\n\n  When you hit a solid surface with this piece of magic ammunition, the ammunition attaches to the surface, and a magic rope trails out from behind it. The rope remains in place for 1 hour or until you dismiss it (no [[action]] required). It can support up to 500 pounds at once, breaking if that limit is exceeded. Once the rope vanishes, the ammunition becomes nonmagical.\n\n  If you hit a creature with this ammunition, the ammunition immediately breaks on impact and deals no damage to the target.\n\n  Ammunition is required by a weapon that has Ammunition. A weapon's description specifies the type of ammunition used by the weapon.\n\n  Firearm ammunition is destroyed upon use.\n  \n  ***Credit:*** D&D Beyond Drops (DndD)"
+    },
+    {
+      "id": "mx9lu579xp5aov3",
+      "item": {
+        "name": "Climber's Shot",
+        "type": "Ammunition (Shot), ⅕ lb.",
+        "rarity": "Uncommon",
+        "attunement": "False",
+        "price": "200 GP",
+        "text_align": "center",
+        "description": "*The *base item* can be found in The Gunslinger Class: Valda’s Spire of Secrets.*\n\nWhen you hit a solid surface with this piece of magic ammunition, the ammunition attaches to the surface, and a magic rope trails out from behind it. The rope remains in place for 1 hour or until you dismiss it (no [[action]] required). It can support up to 500 pounds at once, breaking if that limit is exceeded. Once the rope vanishes, the ammunition becomes nonmagical.\n\nIf you hit a creature with this ammunition, the ammunition immediately breaks on impact and deals no damage to the target.\n\nAmmunition is required by a weapon that has Ammunition. A weapon's description specifies the type of ammunition used by the weapon.\n\nFirearm ammunition is destroyed upon use.\n\n***Credit:*** D&D Beyond Drops (DndD)\n"
+      },
+      "sourceYaml": "name: \"Climber's Shot\"\ntype: \"Ammunition (Shot), ⅕ lb.\"\nrarity: \"Uncommon\"\nattunement: \"False\"\nprice: \"200 GP\"\ntext_align: \"center\"\ndescription: |\n  *The *base item* can be found in The Gunslinger Class: Valda’s Spire of Secrets.*\n\n  When you hit a solid surface with this piece of magic ammunition, the ammunition attaches to the surface, and a magic rope trails out from behind it. The rope remains in place for 1 hour or until you dismiss it (no [[action]] required). It can support up to 500 pounds at once, breaking if that limit is exceeded. Once the rope vanishes, the ammunition becomes nonmagical.\n\n  If you hit a creature with this ammunition, the ammunition immediately breaks on impact and deals no damage to the target.\n\n  Ammunition is required by a weapon that has Ammunition. A weapon's description specifies the type of ammunition used by the weapon.\n\n  Firearm ammunition is destroyed upon use.\n  \n  ***Credit:*** D&D Beyond Drops (DndD)"
+    },
+    {
+      "id": "mx9m08c14f0rh1v",
+      "item": {
+        "name": "Climber's Sling Bullet",
+        "type": "Ammunition (Sling Bullet), 1.2 oz.",
+        "rarity": "Uncommon",
+        "attunement": "False",
+        "price": "200 GP",
+        "text_align": "center",
+        "description": "When you hit a solid surface with this piece of magic ammunition, the ammunition attaches to the surface, and a magic rope trails out from behind it. The rope remains in place for 1 hour or until you dismiss it (no [[action]] required). It can support up to 500 pounds at once, breaking if that limit is exceeded. Once the rope vanishes, the ammunition becomes nonmagical.\n\nIf you hit a creature with this ammunition, the ammunition immediately breaks on impact and deals no damage to the target.\n\n[[Sling]] bullets are used with a weapon that has the ammunition property to make a ranged [[Attack Rolls|attack]]. Each time you [[Attack Rolls|attack]] with the weapon, you expend one piece of ammunition. Drawing the ammunition from a [[quiver]], case, or other container is part of the [[Attack Rolls|attack]] (you need a free hand to load a one-handed weapon). At the end of the battle, you can recover half your expended ammunition by taking a minute to [[Search Action|search]] the battlefield.\n\n[[Sling]] Bullets are typically stored in a *[[Pouch]]* (bought separately).\n\n***Credit:*** D&D Beyond Drops (DndD)\n"
+      },
+      "sourceYaml": "name: \"Climber's Sling Bullet\"\ntype: \"Ammunition (Sling Bullet), 1.2 oz.\"\nrarity: \"Uncommon\"\nattunement: \"False\"\nprice: \"200 GP\"\ntext_align: \"center\"\ndescription: |\n  When you hit a solid surface with this piece of magic ammunition, the ammunition attaches to the surface, and a magic rope trails out from behind it. The rope remains in place for 1 hour or until you dismiss it (no [[action]] required). It can support up to 500 pounds at once, breaking if that limit is exceeded. Once the rope vanishes, the ammunition becomes nonmagical.\n\n  If you hit a creature with this ammunition, the ammunition immediately breaks on impact and deals no damage to the target.\n\n  [[Sling]] bullets are used with a weapon that has the ammunition property to make a ranged [[Attack Rolls|attack]]. Each time you [[Attack Rolls|attack]] with the weapon, you expend one piece of ammunition. Drawing the ammunition from a [[quiver]], case, or other container is part of the [[Attack Rolls|attack]] (you need a free hand to load a one-handed weapon). At the end of the battle, you can recover half your expended ammunition by taking a minute to [[Search Action|search]] the battlefield.\n\n  [[Sling]] Bullets are typically stored in a *[[Pouch]]* (bought separately).\n  \n  ***Credit:*** D&D Beyond Drops (DndD)"
+    },
+    {
+      "id": "mx9mfxjalr2y2ke",
+      "item": {
+        "name": "Dispelling Ammunition",
+        "type": "Ammunition, Generic Variant",
+        "rarity": "Uncommon",
+        "attunement": "False",
+        "price": "200 GP",
+        "text_align": "center",
+        "description": "When a target takes damage from this magical piece of ammunition, any ongoing spell of level 3 or lower on the target ends. Once it deals damage to a target, the ammunition is no longer magical.\n\n***Base items.*** This item variant can be applied to the following base items:\n\n- *[[Arrow]]* (*[[Dispelling Arrow]]*)\n- *[[Arrow, Silver]]* (*[[Dispelling Arrow, Silver]]*)\n- *[[Arrow, Wooden]]* (*[[Dispelling Arrow, Wooden]]*)\n- *[[Bellows Cannister]]* (*[[Dispelling Bellows Cannister]]*)\n- *[[Bolt]]* (*[[Dispelling Bolt]]*)\n- *[[Bolt, Silver]]* (*[[Dispelling Bolt, Silver]]*)\n- *[[Bolt, Wooden]]* (*[[Dispelling Bolt, Wooden]]*)\n- *[[Bullet]]* (*[[Dispelling Bullet]]*)\n- *[[Bullet, Silver]]* (*[[Dispelling Bullet, Silver]]*)\n- *[[Bullet, Wooden]]* (*[[Dispelling Bullet, Wooden]]*)\n- *[[Cannonball]]* (*[[Dispelling Cannonball]]*)\n- *[[Dragon Shot]]* (*[[Dispelling Dragon Shot]]*)\n- *[[Energy Cell]]* (*[[Dispelling Energy Cell]]*)\n- *[[Explosive Cannonball]]* (*[[Dispelling Explosive Cannonball]]*)\n- *[[Firearm Bullet]]* (*[[Dispelling Firearm Bullet]]*)\n- *[[Flare]]* (*[[Dispelling Flare]]*)\n- *[[Needle]]* (*[[Dispelling Needle]]*)\n- *[[Needle, Silver]]* (*[[Dispelling Needle, Silver]]*)\n- *[[Paper Cartridge Bullet]]* (*[[Dispelling Paper Cartridge Bullet]]*)\n- *[[Shell]]* (*[[Dispelling Shell]]*)\n- *[[Shot]]* (*[[Dispelling Shot]]*)\n- *[[Sling Bullet]]* (*[[Dispelling Sling Bullet]]*)\n\n***Credit:*** Arcana Unleashed (AU)\n"
+      },
+      "sourceYaml": "name: \"Dispelling Ammunition\"\ntype: \"Ammunition, Generic Variant\"\nrarity: \"Uncommon\"\nattunement: \"False\"\nprice: \"200 GP\"\ntext_align: \"center\"\ndescription: |\n  When a target takes damage from this magical piece of ammunition, any ongoing spell of level 3 or lower on the target ends. Once it deals damage to a target, the ammunition is no longer magical.\n\n  ***Base items.*** This item variant can be applied to the following base items:\n\n  - *[[Arrow]]* (*[[Dispelling Arrow]]*)\n  - *[[Arrow, Silver]]* (*[[Dispelling Arrow, Silver]]*)\n  - *[[Arrow, Wooden]]* (*[[Dispelling Arrow, Wooden]]*)\n  - *[[Bellows Cannister]]* (*[[Dispelling Bellows Cannister]]*)\n  - *[[Bolt]]* (*[[Dispelling Bolt]]*)\n  - *[[Bolt, Silver]]* (*[[Dispelling Bolt, Silver]]*)\n  - *[[Bolt, Wooden]]* (*[[Dispelling Bolt, Wooden]]*)\n  - *[[Bullet]]* (*[[Dispelling Bullet]]*)\n  - *[[Bullet, Silver]]* (*[[Dispelling Bullet, Silver]]*)\n  - *[[Bullet, Wooden]]* (*[[Dispelling Bullet, Wooden]]*)\n  - *[[Cannonball]]* (*[[Dispelling Cannonball]]*)\n  - *[[Dragon Shot]]* (*[[Dispelling Dragon Shot]]*)\n  - *[[Energy Cell]]* (*[[Dispelling Energy Cell]]*)\n  - *[[Explosive Cannonball]]* (*[[Dispelling Explosive Cannonball]]*)\n  - *[[Firearm Bullet]]* (*[[Dispelling Firearm Bullet]]*)\n  - *[[Flare]]* (*[[Dispelling Flare]]*)\n  - *[[Needle]]* (*[[Dispelling Needle]]*)\n  - *[[Needle, Silver]]* (*[[Dispelling Needle, Silver]]*)\n  - *[[Paper Cartridge Bullet]]* (*[[Dispelling Paper Cartridge Bullet]]*)\n  - *[[Shell]]* (*[[Dispelling Shell]]*)\n  - *[[Shot]]* (*[[Dispelling Shot]]*)\n  - *[[Sling Bullet]]* (*[[Dispelling Sling Bullet]]*)\n  \n  ***Credit:*** Arcana Unleashed (AU)"
+    },
+    {
+      "id": "mx9mmgyky8z360k",
+      "item": {
+        "name": "Dispelling Arrow",
+        "type": "Ammunition (Arrow), 0.8 oz.",
+        "rarity": "Uncommon",
+        "attunement": "False",
+        "price": "200 GP",
+        "text_align": "center",
+        "description": "When a target takes damage from this magical piece of ammunition, any ongoing spell of level 3 or lower on the target ends. Once it deals damage to a target, the ammunition is no longer magical.\n\nArrows are used with a weapon that has the ammunition property to make a ranged [[Attack Rolls|attack]]. Each time you [[Attack Rolls|attack]] with the weapon, you expend one piece of ammunition. Drawing the ammunition from a [[quiver]], case, or other container is part of the [[Attack Rolls|attack]] (you need a free hand to load a one-handed weapon). At the end of the battle, you can recover half your expended ammunition by taking a minute to [[Search Action|search]] the battlefield.\n\nArrows are typically stored in a *[[Quiver]]* (bought separately).\n\n***Credit:*** Arcana Unleashed (AU)\n"
+      },
+      "sourceYaml": "name: \"Dispelling Arrow\"\ntype: \"Ammunition (Arrow), 0.8 oz.\"\nrarity: \"Uncommon\"\nattunement: \"False\"\nprice: \"200 GP\"\ntext_align: \"center\"\ndescription: |\n  When a target takes damage from this magical piece of ammunition, any ongoing spell of level 3 or lower on the target ends. Once it deals damage to a target, the ammunition is no longer magical.\n\n  Arrows are used with a weapon that has the ammunition property to make a ranged [[Attack Rolls|attack]]. Each time you [[Attack Rolls|attack]] with the weapon, you expend one piece of ammunition. Drawing the ammunition from a [[quiver]], case, or other container is part of the [[Attack Rolls|attack]] (you need a free hand to load a one-handed weapon). At the end of the battle, you can recover half your expended ammunition by taking a minute to [[Search Action|search]] the battlefield.\n\n  Arrows are typically stored in a *[[Quiver]]* (bought separately).\n  \n  ***Credit:*** Arcana Unleashed (AU)"
+    },
+    {
+      "id": "mx9mqg0gaxkuvdd",
+      "item": {
+        "name": "Dispelling Arrow, Silver",
+        "type": "Ammunition (Arrow, Silver), 0.8 oz.",
+        "rarity": "Uncommon",
+        "attunement": "False",
+        "price": "200 GP",
+        "text_align": "center",
+        "description": "*The *base item* can be found in Vampire: The Masquerade - Bound by Blood.*\n\nWhen a target takes damage from this magical piece of ammunition, any ongoing spell of level 3 or lower on the target ends. Once it deals damage to a target, the ammunition is no longer magical.\n\n***Upkeep.*** When you make an [[Attack Rolls|attack roll]] with a silver weapon or piece of ammunition, it takes a cumulative -1 penalty to [[attack rolls]]. The weapon or piece of ammunition is destroyed if the penalty reaches -5. The penalty can be removed by casting the *[[Mending]]* spell on the object or by succeeding on a DC 10 Dexterity check using *[[Smith's Tools]]* as part of a [[Short Rest]] or [[Long Rest]].\n\n***Credit:*** Arcana Unleashed (AU)\n"
+      },
+      "sourceYaml": "name: \"Dispelling Arrow, Silver\"\ntype: \"Ammunition (Arrow, Silver), 0.8 oz.\"\nrarity: \"Uncommon\"\nattunement: \"False\"\nprice: \"200 GP\"\ntext_align: \"center\"\ndescription: |\n  *The *base item* can be found in Vampire: The Masquerade - Bound by Blood.*\n\n  When a target takes damage from this magical piece of ammunition, any ongoing spell of level 3 or lower on the target ends. Once it deals damage to a target, the ammunition is no longer magical.\n\n  ***Upkeep.*** When you make an [[Attack Rolls|attack roll]] with a silver weapon or piece of ammunition, it takes a cumulative -1 penalty to [[attack rolls]]. The weapon or piece of ammunition is destroyed if the penalty reaches -5. The penalty can be removed by casting the *[[Mending]]* spell on the object or by succeeding on a DC 10 Dexterity check using *[[Smith's Tools]]* as part of a [[Short Rest]] or [[Long Rest]].\n  \n  ***Credit:*** Arcana Unleashed (AU)"
     }
   ]
 }
