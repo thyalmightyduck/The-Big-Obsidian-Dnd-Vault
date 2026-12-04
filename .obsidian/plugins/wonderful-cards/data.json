@@ -1585,6 +1585,149 @@
         "description": "*The *base item* can be found in Vampire: The Masquerade - Bound by Blood.*\n\nWhen you hit a solid surface with this piece of magic ammunition, the ammunition attaches to the surface, and a magic rope trails out from behind it. The rope remains in place for 1 hour or until you dismiss it (no [[action]] required). It can support up to 500 pounds at once, breaking if that limit is exceeded. Once the rope vanishes, the ammunition becomes nonmagical.\n\nIf you hit a creature with this ammunition, the ammunition immediately breaks on impact and deals no damage to the target.\n\n***Wooden Ammunition.*** Wooden ammunition is destroyed after hitting or missing a target.\n\n***Credit:*** D&D Beyond Drops (BndD)\n"
       },
       "sourceYaml": "name: \"Climber's Arrow, Wooden\"\ntype: \"Ammunition (Arrow, Wooden), 0.4 oz.\"\nrarity: \"Uncommon\"\nattunement: \"False\"\nprice: \"200 GP\"\ntext_align: \"center\"\ndescription: |\n  *The *base item* can be found in Vampire: The Masquerade - Bound by Blood.*\n\n  When you hit a solid surface with this piece of magic ammunition, the ammunition attaches to the surface, and a magic rope trails out from behind it. The rope remains in place for 1 hour or until you dismiss it (no [[action]] required). It can support up to 500 pounds at once, breaking if that limit is exceeded. Once the rope vanishes, the ammunition becomes nonmagical.\n\n  If you hit a creature with this ammunition, the ammunition immediately breaks on impact and deals no damage to the target.\n\n  ***Wooden Ammunition.*** Wooden ammunition is destroyed after hitting or missing a target.\n  \n  ***Credit:*** D&D Beyond Drops (BndD)"
+    },
+    {
+      "id": "mx9jssphxp9utux",
+      "item": {
+        "name": "Climber's Bellows Cannister",
+        "type": "Ammunition (Bellows Cannister), ⅕ lb.",
+        "rarity": "Uncommon",
+        "attunement": "False",
+        "price": "200 GP",
+        "text_align": "center",
+        "description": "*The *base item* can be found in Grim Hollow: Player’s Guide (2024), page 129.*\n\nWhen you hit a solid surface with this piece of magic ammunition, the ammunition attaches to the surface, and a magic rope trails out from behind it. The rope remains in place for 1 hour or until you dismiss it (no [[action]] required). It can support up to 500 pounds at once, breaking if that limit is exceeded. Once the rope vanishes, the ammunition becomes nonmagical.\n\nIf you hit a creature with this ammunition, the ammunition immediately breaks on impact and deals no damage to the target.\n\n***Credit:*** D&D Beyond Drops (BndD)\n"
+      },
+      "sourceYaml": "name: \"Climber's Bellows Cannister\"\ntype: \"Ammunition (Bellows Cannister), ⅕ lb.\"\nrarity: \"Uncommon\"\nattunement: \"False\"\nprice: \"200 GP\"\ntext_align: \"center\"\ndescription: |\n  *The *base item* can be found in Grim Hollow: Player’s Guide (2024), page 129.*\n\n  When you hit a solid surface with this piece of magic ammunition, the ammunition attaches to the surface, and a magic rope trails out from behind it. The rope remains in place for 1 hour or until you dismiss it (no [[action]] required). It can support up to 500 pounds at once, breaking if that limit is exceeded. Once the rope vanishes, the ammunition becomes nonmagical.\n\n  If you hit a creature with this ammunition, the ammunition immediately breaks on impact and deals no damage to the target.\n  \n  ***Credit:*** D&D Beyond Drops (BndD)"
+    },
+    {
+      "id": "mx9jxr39ov4d6b4",
+      "item": {
+        "name": "Climber's Bolt",
+        "type": "Ammunition (Bolt), 1.2 oz.",
+        "rarity": "Uncommon",
+        "attunement": "False",
+        "price": "200 GP",
+        "text_align": "center",
+        "description": "When you hit a solid surface with this piece of magic ammunition, the ammunition attaches to the surface, and a magic rope trails out from behind it. The rope remains in place for 1 hour or until you dismiss it (no [[action]] required). It can support up to 500 pounds at once, breaking if that limit is exceeded. Once the rope vanishes, the ammunition becomes nonmagical.\n\nIf you hit a creature with this ammunition, the ammunition immediately breaks on impact and deals no damage to the target.\n\nCrossbow bolts are used with a weapon that has the ammunition property to make a ranged [[Attack Rolls|attack]]. Each time you [[Attack Rolls|attack]] with the weapon, you expend one piece of ammunition. Drawing the ammunition from a [[quiver]], case, or other container is part of the attack (you need a free hand to load a one-handed weapon). At the end of the battle, you can recover half your expended ammunition by taking a minute to [[Search Action|search]] the battlefield.\n\nBolts are typically stored in a *[[Crossbow Bolt Case]]* (bought separately).\n\n***Credit:*** D&D Beyond Drops (DndD)\n"
+      },
+      "sourceYaml": "name: \"Climber's Bolt\"\ntype: \"Ammunition (Bolt), 1.2 oz.\"\nrarity: \"Uncommon\"\nattunement: \"False\"\nprice: \"200 GP\"\ntext_align: \"center\"\ndescription: |\n  When you hit a solid surface with this piece of magic ammunition, the ammunition attaches to the surface, and a magic rope trails out from behind it. The rope remains in place for 1 hour or until you dismiss it (no [[action]] required). It can support up to 500 pounds at once, breaking if that limit is exceeded. Once the rope vanishes, the ammunition becomes nonmagical.\n\n  If you hit a creature with this ammunition, the ammunition immediately breaks on impact and deals no damage to the target.\n\n  Crossbow bolts are used with a weapon that has the ammunition property to make a ranged [[Attack Rolls|attack]]. Each time you [[Attack Rolls|attack]] with the weapon, you expend one piece of ammunition. Drawing the ammunition from a [[quiver]], case, or other container is part of the attack (you need a free hand to load a one-handed weapon). At the end of the battle, you can recover half your expended ammunition by taking a minute to [[Search Action|search]] the battlefield.\n\n  Bolts are typically stored in a *[[Crossbow Bolt Case]]* (bought separately).\n  \n  ***Credit:*** D&D Beyond Drops (DndD)"
+    },
+    {
+      "id": "mx9k3b2yex6bn3g",
+      "item": {
+        "name": "Climber's Bolt, Silver",
+        "type": "Ammunition (Bolt, Silver), 1.2 oz.",
+        "rarity": "Uncommon",
+        "attunement": "False",
+        "price": "200 GP",
+        "text_align": "center",
+        "description": "*The *base item* can be found in Vampire: The Masquerade - Bound by Blood.*\n\nWhen you hit a solid surface with this piece of magic ammunition, the ammunition attaches to the surface, and a magic rope trails out from behind it. The rope remains in place for 1 hour or until you dismiss it (no [[action]] required). It can support up to 500 pounds at once, breaking if that limit is exceeded. Once the rope vanishes, the ammunition becomes nonmagical.\n\nIf you hit a creature with this ammunition, the ammunition immediately breaks on impact and deals no damage to the target.\n\n***Upkeep.*** When you make an [[Attack Rolls|attack roll]] with a silver weapon or piece of ammunition, it takes a cumulative -1 penalty to [[attack rolls]]. The weapon or piece of ammunition is destroyed if the penalty reaches -5. The penalty can be removed by casting the *[[Mending]]* spell on the object or by succeeding on a DC 10 Dexterity check using *[[Smith's Tools]]* as part of a [[Short Rest]] or [[Long Rest]].\n\n***Credit:*** D&D Beyond Drops (DndD)\n"
+      },
+      "sourceYaml": "name: \"Climber's Bolt, Silver\"\ntype: \"Ammunition (Bolt, Silver), 1.2 oz.\"\nrarity: \"Uncommon\"\nattunement: \"False\"\nprice: \"200 GP\"\ntext_align: \"center\"\ndescription: |\n  *The *base item* can be found in Vampire: The Masquerade - Bound by Blood.*\n\n  When you hit a solid surface with this piece of magic ammunition, the ammunition attaches to the surface, and a magic rope trails out from behind it. The rope remains in place for 1 hour or until you dismiss it (no [[action]] required). It can support up to 500 pounds at once, breaking if that limit is exceeded. Once the rope vanishes, the ammunition becomes nonmagical.\n\n  If you hit a creature with this ammunition, the ammunition immediately breaks on impact and deals no damage to the target.\n\n  ***Upkeep.*** When you make an [[Attack Rolls|attack roll]] with a silver weapon or piece of ammunition, it takes a cumulative -1 penalty to [[attack rolls]]. The weapon or piece of ammunition is destroyed if the penalty reaches -5. The penalty can be removed by casting the *[[Mending]]* spell on the object or by succeeding on a DC 10 Dexterity check using *[[Smith's Tools]]* as part of a [[Short Rest]] or [[Long Rest]].\n  \n  ***Credit:*** D&D Beyond Drops (DndD)"
+    },
+    {
+      "id": "mx9k6r0eb0tbiig",
+      "item": {
+        "name": "Climber's Bolt, Wooden",
+        "type": "Ammunition (Bolt, Wooden), 0.8 oz.",
+        "rarity": "Uncommon",
+        "attunement": "False",
+        "price": "200 GP",
+        "text_align": "center",
+        "description": "*The *base item* can be found in Vampire: The Masquerade - Bound by Blood.*\n\nWhen you hit a solid surface with this piece of magic ammunition, the ammunition attaches to the surface, and a magic rope trails out from behind it. The rope remains in place for 1 hour or until you dismiss it (no [[action]] required). It can support up to 500 pounds at once, breaking if that limit is exceeded. Once the rope vanishes, the ammunition becomes nonmagical.\n\nIf you hit a creature with this ammunition, the ammunition immediately breaks on impact and deals no damage to the target.\n\n***Wooden Ammunition.*** Wooden ammunition is destroyed after hitting or missing a target.\n\n***Credit:*** D&D Beyond Drops (DndD)\n"
+      },
+      "sourceYaml": "name: \"Climber's Bolt, Wooden\"\ntype: \"Ammunition (Bolt, Wooden), 0.8 oz.\"\nrarity: \"Uncommon\"\nattunement: \"False\"\nprice: \"200 GP\"\ntext_align: \"center\"\ndescription: |\n  *The *base item* can be found in Vampire: The Masquerade - Bound by Blood.*\n\n  When you hit a solid surface with this piece of magic ammunition, the ammunition attaches to the surface, and a magic rope trails out from behind it. The rope remains in place for 1 hour or until you dismiss it (no [[action]] required). It can support up to 500 pounds at once, breaking if that limit is exceeded. Once the rope vanishes, the ammunition becomes nonmagical.\n\n  If you hit a creature with this ammunition, the ammunition immediately breaks on impact and deals no damage to the target.\n\n  ***Wooden Ammunition.*** Wooden ammunition is destroyed after hitting or missing a target.\n  \n  ***Credit:*** D&D Beyond Drops (DndD)"
+    },
+    {
+      "id": "mx9k9njygdahgki",
+      "item": {
+        "name": "Climber's Bullet",
+        "type": "Ammunition (Bullet), 2.4 oz.",
+        "rarity": "Uncommon",
+        "attunement": "False",
+        "price": "200 GP",
+        "text_align": "center",
+        "description": "*The *base item* can be found in The Gunslinger Class: Valda’s Spire of Secrets.*\n\nWhen you hit a solid surface with this piece of magic ammunition, the ammunition attaches to the surface, and a magic rope trails out from behind it. The rope remains in place for 1 hour or until you dismiss it (no [[action]] required). It can support up to 500 pounds at once, breaking if that limit is exceeded. Once the rope vanishes, the ammunition becomes nonmagical.\n\nIf you hit a creature with this ammunition, the ammunition immediately breaks on impact and deals no damage to the target.\n\nAmmunition is required by a weapon that has Ammunition. A weapon's description specifies the type of ammunition used by the weapon.\n\nFirearm ammunition is destroyed upon use.\n\n***Credit:*** D&D Beyond Drops (DndD)\n"
+      },
+      "sourceYaml": "name: \"Climber's Bullet\"\ntype: \"Ammunition (Bullet), 2.4 oz.\"\nrarity: \"Uncommon\"\nattunement: \"False\"\nprice: \"200 GP\"\ntext_align: \"center\"\ndescription: |\n  *The *base item* can be found in The Gunslinger Class: Valda’s Spire of Secrets.*\n\n  When you hit a solid surface with this piece of magic ammunition, the ammunition attaches to the surface, and a magic rope trails out from behind it. The rope remains in place for 1 hour or until you dismiss it (no [[action]] required). It can support up to 500 pounds at once, breaking if that limit is exceeded. Once the rope vanishes, the ammunition becomes nonmagical.\n\n  If you hit a creature with this ammunition, the ammunition immediately breaks on impact and deals no damage to the target.\n\n  Ammunition is required by a weapon that has Ammunition. A weapon's description specifies the type of ammunition used by the weapon.\n\n  Firearm ammunition is destroyed upon use.\n  \n  ***Credit:*** D&D Beyond Drops (DndD)"
+    },
+    {
+      "id": "mx9kefbssciuemz",
+      "item": {
+        "name": "Climber's Bullet, Silver",
+        "type": "Ammunition (Bullet, Silver), ⅕ lb.",
+        "rarity": "Uncommon",
+        "attunement": "False",
+        "price": "200 GP",
+        "text_align": "center",
+        "description": "*The *base item* can be found in Vampire: The Masquerade - Bound by Blood.*\n\nWhen you hit a solid surface with this piece of magic ammunition, the ammunition attaches to the surface, and a magic rope trails out from behind it. The rope remains in place for 1 hour or until you dismiss it (no [[action]] required). It can support up to 500 pounds at once, breaking if that limit is exceeded. Once the rope vanishes, the ammunition becomes nonmagical.\n\nIf you hit a creature with this ammunition, the ammunition immediately breaks on impact and deals no damage to the target.\n\n***Upkeep.*** When you make an [[Attack Rolls|attack roll]] with a silver weapon or piece of ammunition, it takes a cumulative -1 penalty to [[attack rolls]]. The weapon or piece of ammunition is destroyed if the penalty reaches -5. The penalty can be removed by casting the *[[Mending]]* spell on the object or by succeeding on a DC 10 Dexterity check using *[[Smith's Tools]]* as part of a [[Short Rest]] or [[Long Rest]].\n\n***Credit:*** D&D Beyond Drops (DndD)\n"
+      },
+      "sourceYaml": "name: \"Climber's Bullet, Silver\"\ntype: \"Ammunition (Bullet, Silver), ⅕ lb.\"\nrarity: \"Uncommon\"\nattunement: \"False\"\nprice: \"200 GP\"\ntext_align: \"center\"\ndescription: |\n  *The *base item* can be found in Vampire: The Masquerade - Bound by Blood.*\n\n  When you hit a solid surface with this piece of magic ammunition, the ammunition attaches to the surface, and a magic rope trails out from behind it. The rope remains in place for 1 hour or until you dismiss it (no [[action]] required). It can support up to 500 pounds at once, breaking if that limit is exceeded. Once the rope vanishes, the ammunition becomes nonmagical.\n\n  If you hit a creature with this ammunition, the ammunition immediately breaks on impact and deals no damage to the target.\n\n  ***Upkeep.*** When you make an [[Attack Rolls|attack roll]] with a silver weapon or piece of ammunition, it takes a cumulative -1 penalty to [[attack rolls]]. The weapon or piece of ammunition is destroyed if the penalty reaches -5. The penalty can be removed by casting the *[[Mending]]* spell on the object or by succeeding on a DC 10 Dexterity check using *[[Smith's Tools]]* as part of a [[Short Rest]] or [[Long Rest]].\n  \n  ***Credit:*** D&D Beyond Drops (DndD)"
+    },
+    {
+      "id": "mx9khhket6q7yxn",
+      "item": {
+        "name": "Climber's Bullet, Wooden",
+        "type": "Ammunition (Bullet, Wooden), 1.6 oz.",
+        "rarity": "Uncommon",
+        "attunement": "False",
+        "price": "200 GP",
+        "text_align": "center",
+        "description": "*The *base item* can be found in Vampire: The Masquerade - Bound by Blood.*\n\nWhen you hit a solid surface with this piece of magic ammunition, the ammunition attaches to the surface, and a magic rope trails out from behind it. The rope remains in place for 1 hour or until you dismiss it (no [[action]] required). It can support up to 500 pounds at once, breaking if that limit is exceeded. Once the rope vanishes, the ammunition becomes nonmagical.\n\nIf you hit a creature with this ammunition, the ammunition immediately breaks on impact and deals no damage to the target.\n\n***Wooden Ammunition.*** Wooden ammunition is destroyed after hitting or missing a target.\n\n***Credit:*** D&D Beyond Drops (DndD)\n"
+      },
+      "sourceYaml": "name: \"Climber's Bullet, Wooden\"\ntype: \"Ammunition (Bullet, Wooden), 1.6 oz.\"\nrarity: \"Uncommon\"\nattunement: \"False\"\nprice: \"200 GP\"\ntext_align: \"center\"\ndescription: |\n  *The *base item* can be found in Vampire: The Masquerade - Bound by Blood.*\n\n  When you hit a solid surface with this piece of magic ammunition, the ammunition attaches to the surface, and a magic rope trails out from behind it. The rope remains in place for 1 hour or until you dismiss it (no [[action]] required). It can support up to 500 pounds at once, breaking if that limit is exceeded. Once the rope vanishes, the ammunition becomes nonmagical.\n\n  If you hit a creature with this ammunition, the ammunition immediately breaks on impact and deals no damage to the target.\n\n  ***Wooden Ammunition.*** Wooden ammunition is destroyed after hitting or missing a target.\n  \n  ***Credit:*** D&D Beyond Drops (DndD)"
+    },
+    {
+      "id": "mx9kksje3upn7l8",
+      "item": {
+        "name": "Climber's Cannonball",
+        "type": "Ammunition (Cannonball), 10 lb.",
+        "rarity": "Uncommon",
+        "attunement": "False",
+        "price": "200 GP",
+        "text_align": "center",
+        "description": "*The *base item* can be found in Steinhardt’s Guide to the Eldritch Hunt Player Pack.*\n\nWhen you hit a solid surface with this piece of magic ammunition, the ammunition attaches to the surface, and a magic rope trails out from behind it. The rope remains in place for 1 hour or until you dismiss it (no [[action]] required). It can support up to 500 pounds at once, breaking if that limit is exceeded. Once the rope vanishes, the ammunition becomes nonmagical.\n\nIf you hit a creature with this ammunition, the ammunition immediately breaks on impact and deals no damage to the target.\n\nA type of Ammunition for weapons with the Artillery property.\n\nAmmunition is required by a weapon that has the Ammunition property. A weapon's description specifies the type of ammunition used by the weapon.\n\nFirearm ammunition is destroyed upon use.\n\n***Credit:*** D&D Beyond Drops (DndD)\n"
+      },
+      "sourceYaml": "name: \"Climber's Cannonball\"\ntype: \"Ammunition (Cannonball), 10 lb.\"\nrarity: \"Uncommon\"\nattunement: \"False\"\nprice: \"200 GP\"\ntext_align: \"center\"\ndescription: |\n  *The *base item* can be found in Steinhardt’s Guide to the Eldritch Hunt Player Pack.*\n\n  When you hit a solid surface with this piece of magic ammunition, the ammunition attaches to the surface, and a magic rope trails out from behind it. The rope remains in place for 1 hour or until you dismiss it (no [[action]] required). It can support up to 500 pounds at once, breaking if that limit is exceeded. Once the rope vanishes, the ammunition becomes nonmagical.\n\n  If you hit a creature with this ammunition, the ammunition immediately breaks on impact and deals no damage to the target.\n\n  A type of Ammunition for weapons with the Artillery property.\n\n  Ammunition is required by a weapon that has the Ammunition property. A weapon's description specifies the type of ammunition used by the weapon.\n\n  Firearm ammunition is destroyed upon use.\n  \n  ***Credit:*** D&D Beyond Drops (DndD)"
+    },
+    {
+      "id": "mx9kneucla5a5vl",
+      "item": {
+        "name": "Climber's Dragon Shot",
+        "type": "Ammunition (Dragon Shot), 1.6 oz.",
+        "rarity": "Uncommon",
+        "attunement": "False",
+        "price": "200 GP",
+        "text_align": "center",
+        "description": "*The *base item* can be found in Grim Hollow: Player’s Guide (2024), page 129.*\n\nWhen you hit a solid surface with this piece of magic ammunition, the ammunition attaches to the surface, and a magic rope trails out from behind it. The rope remains in place for 1 hour or until you dismiss it (no [[action]] required). It can support up to 500 pounds at once, breaking if that limit is exceeded. Once the rope vanishes, the ammunition becomes nonmagical.\n\nIf you hit a creature with this ammunition, the ammunition immediately breaks on impact and deals no damage to the target.\n\n***Credit:*** D&D Beyond Drops (DndD)\n"
+      },
+      "sourceYaml": "name: \"Climber's Dragon Shot\"\ntype: \"Ammunition (Dragon Shot), 1.6 oz.\"\nrarity: \"Uncommon\"\nattunement: \"False\"\nprice: \"200 GP\"\ntext_align: \"center\"\ndescription: |\n  *The *base item* can be found in Grim Hollow: Player’s Guide (2024), page 129.*\n\n  When you hit a solid surface with this piece of magic ammunition, the ammunition attaches to the surface, and a magic rope trails out from behind it. The rope remains in place for 1 hour or until you dismiss it (no [[action]] required). It can support up to 500 pounds at once, breaking if that limit is exceeded. Once the rope vanishes, the ammunition becomes nonmagical.\n\n  If you hit a creature with this ammunition, the ammunition immediately breaks on impact and deals no damage to the target.\n  \n  ***Credit:*** D&D Beyond Drops (DndD)"
+    },
+    {
+      "id": "mx9kr6j2yy3l9pj",
+      "item": {
+        "name": "Climber's Energy Cell",
+        "type": "Ammunition (Energy Cell) Futuristic, ½ lb.",
+        "rarity": "Uncommon",
+        "attunement": "False",
+        "price": "200 GP",
+        "text_align": "center",
+        "description": "When you hit a solid surface with this piece of magic ammunition, the ammunition attaches to the surface, and a magic rope trails out from behind it. The rope remains in place for 1 hour or until you dismiss it (no [[action]] required). It can support up to 500 pounds at once, breaking if that limit is exceeded. Once the rope vanishes, the ammunition becomes nonmagical.\n\nIf you hit a creature with this ammunition, the ammunition immediately breaks on impact and deals no damage to the target.\n\n***Credit:*** D&D Beyond Drops (DndD)\n"
+      },
+      "sourceYaml": "name: \"Climber's Energy Cell\"\ntype: \"Ammunition (Energy Cell) Futuristic, ½ lb.\"\nrarity: \"Uncommon\"\nattunement: \"False\"\nprice: \"200 GP\"\ntext_align: \"center\"\ndescription: |\n  When you hit a solid surface with this piece of magic ammunition, the ammunition attaches to the surface, and a magic rope trails out from behind it. The rope remains in place for 1 hour or until you dismiss it (no [[action]] required). It can support up to 500 pounds at once, breaking if that limit is exceeded. Once the rope vanishes, the ammunition becomes nonmagical.\n\n  If you hit a creature with this ammunition, the ammunition immediately breaks on impact and deals no damage to the target.\n  \n  ***Credit:*** D&D Beyond Drops (DndD)"
+    },
+    {
+      "id": "mx9ku7oozaorwou",
+      "item": {
+        "name": "Climber's Explosive Cannonball",
+        "type": "Ammunition (Explosive Cannonball), 12 lb.",
+        "rarity": "Uncommon",
+        "attunement": "False",
+        "price": "200 GP",
+        "text_align": "center",
+        "description": "*The *base item* can be found in Steinhardt’s Guide to the Eldritch Hunt Player Pack.*\n\nWhen you hit a solid surface with this piece of magic ammunition, the ammunition attaches to the surface, and a magic rope trails out from behind it. The rope remains in place for 1 hour or until you dismiss it (no [[action]] required). It can support up to 500 pounds at once, breaking if that limit is exceeded. Once the rope vanishes, the ammunition becomes nonmagical.\n\nIf you hit a creature with this ammunition, the ammunition immediately breaks on impact and deals no damage to the target.\n\nA creature hit by this ammunition takes the weapon's normal damage, and each creature within 10 feet of it must succeed on a Dexterity [[saving throw]] (DC 8 plus your Strength modifier and your [[Proficiency Bonus]]) or take 2d8 Fire damage. On a miss, the ammunition fails to detonate.\n\nOnce it hits a target, the ammunition is destroyed.\n\n***Credit:*** D&D Beyond Drops (DndD)\n"
+      },
+      "sourceYaml": "name: \"Climber's Explosive Cannonball\"\ntype: \"Ammunition (Explosive Cannonball), 12 lb.\"\nrarity: \"Uncommon\"\nattunement: \"False\"\nprice: \"200 GP\"\ntext_align: \"center\"\ndescription: |\n  *The *base item* can be found in Steinhardt’s Guide to the Eldritch Hunt Player Pack.*\n\n  When you hit a solid surface with this piece of magic ammunition, the ammunition attaches to the surface, and a magic rope trails out from behind it. The rope remains in place for 1 hour or until you dismiss it (no [[action]] required). It can support up to 500 pounds at once, breaking if that limit is exceeded. Once the rope vanishes, the ammunition becomes nonmagical.\n\n  If you hit a creature with this ammunition, the ammunition immediately breaks on impact and deals no damage to the target.\n\n  A creature hit by this ammunition takes the weapon's normal damage, and each creature within 10 feet of it must succeed on a Dexterity [[saving throw]] (DC 8 plus your Strength modifier and your [[Proficiency Bonus]]) or take 2d8 Fire damage. On a miss, the ammunition fails to detonate.\n\n  Once it hits a target, the ammunition is destroyed.\n  \n  ***Credit:*** D&D Beyond Drops (DndD)"
     }
   ]
 }
