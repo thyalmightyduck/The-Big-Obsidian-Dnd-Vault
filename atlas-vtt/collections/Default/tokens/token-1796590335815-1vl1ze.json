@@ -1,0 +1,16 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "showRing": false,
+    "name": "image 2026 12 06 125120570",
+    "imagePath": "atlas-vtt/assets/image_2026_12_06_125120570_1796590335713_zw714h.webp",
+    "playerCharacter": true,
+    "collection": "Default",
+    "tags": [],
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/image_2026_12_06_125120570_1796590335713_zw714h-62aac3bd.webp",
+    "id": "token-1796590335815-1vl1ze",
+    "createdAt": 1796590335815,
+    "modifiedAt": 1796590335815
+  }
+}
