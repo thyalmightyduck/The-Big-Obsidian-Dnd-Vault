@@ -15,7 +15,8 @@
       "dashboard": true,
       "map": true,
       "online": true,
-      "welcome": true
+      "welcome": true,
+      "tableLog": true
     },
     "tokenImported": true
   },
@@ -83,14 +84,14 @@
     "showInitiative": true,
     "showDiceRolls": true,
     "showCommandPalette": false,
-    "showCursors": false,
+    "showCursors": true,
     "initiativeScale": 1,
     "initiativePulse": false,
     "turnBannerAtLists": false,
     "turnDim": false,
     "initiativeMaxCards": 0,
     "playersDraw": false,
-    "playersOpenDoors": false,
+    "playersOpenDoors": true,
     "sharedVision": false,
     "showGrid": true,
     "showTokenHP": true,
