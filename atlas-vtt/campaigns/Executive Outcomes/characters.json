@@ -1,0 +1,14 @@
+{
+  "format": 1,
+  "campaignId": "2b98dfe4-a0a9-4a87-a337-9cf705febb91",
+  "characters": {
+    "token-1792266772407-vopjx6": {
+      "resources": {
+        "hp": {
+          "current": 86,
+          "max": 86
+        }
+      }
+    }
+  }
+}

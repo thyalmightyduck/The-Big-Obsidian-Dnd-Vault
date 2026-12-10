@@ -122,5 +122,15 @@
     ],
     "diceSetId": "builtin:d20",
     "systemPresetId": "builtin:dnd5e"
-  }
+  },
+  "used": {
+    "scenes": {
+      "scene-1792710182147-86d9ih": {
+        "first": 1796935676137,
+        "last": 1796935676137
+      }
+    }
+  },
+  "lastScene": "scene-1792710182147-86d9ih",
+  "lastPlayed": 1796935676137
 }
