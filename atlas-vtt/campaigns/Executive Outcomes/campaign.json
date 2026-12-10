@@ -3,7 +3,7 @@
   "id": "2b98dfe4-a0a9-4a87-a337-9cf705febb91",
   "name": "Executive Outcomes",
   "createdAt": 1794023857759,
-  "worldMap": "scene-1794023935691-2tp0ta",
+  "worldMap": "scene-1796551702625-2usg1o",
   "system": {
     "gridDefaults": {
       "unitType": "feet",
@@ -128,9 +128,17 @@
       "scene-1792710182147-86d9ih": {
         "first": 1796935676137,
         "last": 1796935676137
+      },
+      "scene-1796551702625-2usg1o": {
+        "first": 1796936643401,
+        "last": 1796936752745
+      },
+      "scene-1794023935691-2tp0ta": {
+        "first": 1796936738937,
+        "last": 1796936738937
       }
     }
   },
-  "lastScene": "scene-1792710182147-86d9ih",
-  "lastPlayed": 1796935676137
+  "lastScene": "scene-1796551702625-2usg1o",
+  "lastPlayed": 1796936752745
 }
