@@ -5,9 +5,16 @@
     "bgmwlbltn74xznubsxqa": {
       "name": "Duck",
       "code": "465402",
-      "characters": [],
+      "characters": [
+        "token-1796590335815-1vl1ze"
+      ],
       "addedAt": 1796934721447
     }
   },
-  "link": "ddbbbtquyvhzgjfp4n2pigxn6q"
+  "link": "ddbbbtquyvhzgjfp4n2pigxn6q",
+  "playerTokens": {
+    "atlas-vtt/collections/Default/scenes/Region Map.atlasmap": {
+      "tok_1796590345463_r42je0w2b": true
+    }
+  }
 }
