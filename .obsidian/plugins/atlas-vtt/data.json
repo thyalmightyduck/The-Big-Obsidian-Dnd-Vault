@@ -22,7 +22,7 @@
   },
   "starterTokensAdded": true,
   "laserPointer": {
-    "color": "#ff0059",
+    "color": "#fff133",
     "size": 16
   },
   "diceDisplay": "full",
@@ -84,7 +84,7 @@
     "showInitiative": true,
     "showDiceRolls": true,
     "showCommandPalette": false,
-    "showCursors": true,
+    "showCursors": false,
     "initiativeScale": 1,
     "initiativePulse": false,
     "turnBannerAtLists": false,
