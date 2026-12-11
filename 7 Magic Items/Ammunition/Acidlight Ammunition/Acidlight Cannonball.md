@@ -8,6 +8,7 @@ tags:
   - Ammunition
   - Rare
   - TGS124
+ItemType: Ammunition
 ---
 # The Griffon’s Saddlebag, Book 1 2024 (TGS124)
 #### Acidlight Cannonball

@@ -10,13 +10,11 @@ views:
       direction: ASC
     groupOrder:
       - - Game Ready
-      - In Progress
-      - 
-      - Progress
     order:
       - file.name
       - Progress
       - Rarity
+      - ItemType
     image: note.picture
     cardSize: 140
     imageAspectRatio: 0.55

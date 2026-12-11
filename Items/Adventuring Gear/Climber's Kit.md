@@ -7,6 +7,7 @@ tags:
 Rarity: Mundane
 Progress:
   - Game Ready
+ItemType: Adventuring Gear
 ---
 ## Player’s Handbook 2024 (PHB24):
 #### Climber's Kit
