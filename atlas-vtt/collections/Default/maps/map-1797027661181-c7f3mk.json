@@ -1,0 +1,21 @@
+{
+  "id": "map-1797027661181-c7f3mk",
+  "name": "Socubba",
+  "mapFilePath": "atlas-vtt/assets/Socubba_1797027661128_54lvqf.png",
+  "tags": [],
+  "collection": "Default",
+  "createdAt": 1797027661180,
+  "modifiedAt": 1797027661180,
+  "atlasRecord": {
+    "format": 1,
+    "type": "map",
+    "name": "Socubba",
+    "mapFilePath": "atlas-vtt/assets/Socubba_1797027661128_54lvqf.png",
+    "collection": "Default",
+    "tags": [],
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Socubba_1797027661128_54lvqf-a4affd25.webp",
+    "id": "map-1797027661181-c7f3mk",
+    "createdAt": 1797027661180,
+    "modifiedAt": 1797027661180
+  }
+}
