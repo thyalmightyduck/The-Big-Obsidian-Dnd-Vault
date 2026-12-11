@@ -1,0 +1,21 @@
+{
+  "id": "map-1797024824247-hb2xx5",
+  "name": "Bulmaar",
+  "mapFilePath": "atlas-vtt/assets/Bulmaar_1797024824192_cuh5yv.png",
+  "tags": [],
+  "collection": "Default",
+  "createdAt": 1797024824247,
+  "modifiedAt": 1797024824247,
+  "atlasRecord": {
+    "format": 1,
+    "type": "map",
+    "name": "Bulmaar",
+    "mapFilePath": "atlas-vtt/assets/Bulmaar_1797024824192_cuh5yv.png",
+    "collection": "Default",
+    "tags": [],
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Bulmaar_1797024824192_cuh5yv-736cb815.webp",
+    "id": "map-1797024824247-hb2xx5",
+    "createdAt": 1797024824247,
+    "modifiedAt": 1797024824247
+  }
+}
