@@ -15,6 +15,7 @@ views:
       - Progress
       - Rarity
       - ItemType
+      - WeaponDamage
     image: note.picture
     cardSize: 140
     imageAspectRatio: 0.55

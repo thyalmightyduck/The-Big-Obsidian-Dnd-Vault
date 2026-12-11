@@ -1,5 +1,38 @@
 {
   "format": 1,
   "campaignId": "2b98dfe4-a0a9-4a87-a337-9cf705febb91",
-  "books": {}
+  "books": {
+    "token-1796590335815-1vl1ze": {
+      "items": [
+        {
+          "id": "c1324d2dfa51d022834e0e9d",
+          "name": "+3 Bullet",
+          "type": null,
+          "rarity": "Very Rare",
+          "tone": "epic",
+          "price": null,
+          "description": null,
+          "properties": [
+            {
+              "label": "Progress",
+              "value": "Game Ready"
+            },
+            {
+              "label": "WeaponDamage",
+              "value": "1d8"
+            }
+          ],
+          "at": 1797032229419
+        }
+      ],
+      "notes": [],
+      "pins": [],
+      "purse": [],
+      "slots": {
+        "hidden": [],
+        "own": []
+      },
+      "equipped": []
+    }
+  }
 }
