@@ -86,7 +86,7 @@
     "showCommandPalette": false,
     "showCursors": false,
     "initiativeScale": 1,
-    "initiativePulse": false,
+    "initiativePulse": true,
     "turnBannerAtLists": false,
     "turnDim": false,
     "initiativeMaxCards": 0,
