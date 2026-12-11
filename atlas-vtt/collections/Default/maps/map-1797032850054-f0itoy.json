@@ -1,0 +1,21 @@
+{
+  "id": "map-1797032850054-f0itoy",
+  "name": "Pinepass",
+  "mapFilePath": "atlas-vtt/assets/Pinepass_1797032850002_miweoh.png",
+  "tags": [],
+  "collection": "Default",
+  "createdAt": 1797032850054,
+  "modifiedAt": 1797032850054,
+  "atlasRecord": {
+    "format": 1,
+    "type": "map",
+    "name": "Pinepass",
+    "mapFilePath": "atlas-vtt/assets/Pinepass_1797032850002_miweoh.png",
+    "collection": "Default",
+    "tags": [],
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Pinepass_1797032850002_miweoh-8143f39f.webp",
+    "id": "map-1797032850054-f0itoy",
+    "createdAt": 1797032850054,
+    "modifiedAt": 1797032850054
+  }
+}
