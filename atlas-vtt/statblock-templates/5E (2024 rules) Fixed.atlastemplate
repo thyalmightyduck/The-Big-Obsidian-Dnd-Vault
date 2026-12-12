@@ -289,8 +289,13 @@
       "entry": {
         "extras": [
           {
-            "key": "range",
-            "label": "Range",
+            "key": "spell_atk_bonus",
+            "label": "Spell ATK Bonus",
+            "type": "dice"
+          },
+          {
+            "key": "spell_save_dc",
+            "label": "Spell Save DC",
             "type": "text"
           },
           {
@@ -299,20 +304,54 @@
             "type": "dice"
           },
           {
-            "key": "type",
-            "label": "Type",
+            "key": "effects",
+            "label": "Effects",
+            "type": "text"
+          },
+          {
+            "key": "range",
+            "label": "Range",
+            "type": "text"
+          },
+          {
+            "key": "casting_time",
+            "label": "Casting Time",
             "type": "choice",
             "options": [
               "Action",
               "Bonus Action",
               "Reaction",
-              "Ritual"
+              "Other"
             ]
           },
           {
-            "key": "requirement",
-            "label": "Requirement",
-            "type": "list"
+            "key": "ritual",
+            "label": "Ritual",
+            "type": "choice",
+            "options": [
+              "Yes"
+            ]
+          },
+          {
+            "key": "componenets",
+            "label": "Componenets",
+            "type": "choice",
+            "options": [
+              "Vocal",
+              "Semantic",
+              "Material"
+            ],
+            "several": true
+          },
+          {
+            "key": "duration",
+            "label": "Duration",
+            "type": "text"
+          },
+          {
+            "key": "school",
+            "label": "School",
+            "type": "text"
           }
         ]
       }
@@ -334,8 +373,13 @@
       "entry": {
         "extras": [
           {
-            "key": "range",
-            "label": "Range",
+            "key": "spell_atk_bonus",
+            "label": "Spell ATK Bonus",
+            "type": "dice"
+          },
+          {
+            "key": "spell_save_dc",
+            "label": "Spell Save DC",
             "type": "text"
           },
           {
@@ -344,20 +388,54 @@
             "type": "dice"
           },
           {
-            "key": "type",
-            "label": "Type",
+            "key": "effects",
+            "label": "Effects",
+            "type": "text"
+          },
+          {
+            "key": "range",
+            "label": "Range",
+            "type": "text"
+          },
+          {
+            "key": "casting_time",
+            "label": "Casting Time",
             "type": "choice",
             "options": [
               "Action",
               "Bonus Action",
               "Reaction",
-              "Ritual"
+              "Other"
             ]
           },
           {
-            "key": "requirement",
-            "label": "Requirement",
-            "type": "list"
+            "key": "ritual",
+            "label": "Ritual",
+            "type": "choice",
+            "options": [
+              "Yes"
+            ]
+          },
+          {
+            "key": "componenets",
+            "label": "Componenets",
+            "type": "choice",
+            "options": [
+              "Vocal",
+              "Semantic",
+              "Material"
+            ],
+            "several": true
+          },
+          {
+            "key": "duration",
+            "label": "Duration",
+            "type": "text"
+          },
+          {
+            "key": "school",
+            "label": "School",
+            "type": "text"
           }
         ]
       }
@@ -369,8 +447,13 @@
       "entry": {
         "extras": [
           {
-            "key": "range",
-            "label": "Range",
+            "key": "spell_atk_bonus",
+            "label": "Spell ATK Bonus",
+            "type": "dice"
+          },
+          {
+            "key": "spell_save_dc",
+            "label": "Spell Save DC",
             "type": "text"
           },
           {
@@ -379,20 +462,54 @@
             "type": "dice"
           },
           {
-            "key": "type",
-            "label": "Type",
+            "key": "effects",
+            "label": "Effects",
+            "type": "text"
+          },
+          {
+            "key": "range",
+            "label": "Range",
+            "type": "text"
+          },
+          {
+            "key": "casting_time",
+            "label": "Casting Time",
             "type": "choice",
             "options": [
               "Action",
               "Bonus Action",
               "Reaction",
-              "Ritual"
+              "Other"
             ]
           },
           {
-            "key": "requirement",
-            "label": "Requirement",
-            "type": "list"
+            "key": "ritual",
+            "label": "Ritual",
+            "type": "choice",
+            "options": [
+              "Yes"
+            ]
+          },
+          {
+            "key": "componenets",
+            "label": "Componenets",
+            "type": "choice",
+            "options": [
+              "Vocal",
+              "Semantic",
+              "Material"
+            ],
+            "several": true
+          },
+          {
+            "key": "duration",
+            "label": "Duration",
+            "type": "text"
+          },
+          {
+            "key": "school",
+            "label": "School",
+            "type": "text"
           }
         ]
       }
@@ -404,8 +521,13 @@
       "entry": {
         "extras": [
           {
-            "key": "range",
-            "label": "Range",
+            "key": "spell_atk_bonus",
+            "label": "Spell ATK Bonus",
+            "type": "dice"
+          },
+          {
+            "key": "spell_save_dc",
+            "label": "Spell Save DC",
             "type": "text"
           },
           {
@@ -414,20 +536,54 @@
             "type": "dice"
           },
           {
-            "key": "type",
-            "label": "Type",
+            "key": "effects",
+            "label": "Effects",
+            "type": "text"
+          },
+          {
+            "key": "range",
+            "label": "Range",
+            "type": "text"
+          },
+          {
+            "key": "casting_time",
+            "label": "Casting Time",
             "type": "choice",
             "options": [
               "Action",
               "Bonus Action",
               "Reaction",
-              "Ritual"
+              "Other"
             ]
           },
           {
-            "key": "requirement",
-            "label": "Requirement",
-            "type": "list"
+            "key": "ritual",
+            "label": "Ritual",
+            "type": "choice",
+            "options": [
+              "Yes"
+            ]
+          },
+          {
+            "key": "componenets",
+            "label": "Componenets",
+            "type": "choice",
+            "options": [
+              "Vocal",
+              "Semantic",
+              "Material"
+            ],
+            "several": true
+          },
+          {
+            "key": "duration",
+            "label": "Duration",
+            "type": "text"
+          },
+          {
+            "key": "school",
+            "label": "School",
+            "type": "text"
           }
         ]
       }
@@ -439,8 +595,13 @@
       "entry": {
         "extras": [
           {
-            "key": "range",
-            "label": "Range",
+            "key": "spell_atk_bonus",
+            "label": "Spell ATK Bonus",
+            "type": "dice"
+          },
+          {
+            "key": "spell_save_dc",
+            "label": "Spell Save DC",
             "type": "text"
           },
           {
@@ -449,20 +610,54 @@
             "type": "dice"
           },
           {
-            "key": "type",
-            "label": "Type",
+            "key": "effects",
+            "label": "Effects",
+            "type": "text"
+          },
+          {
+            "key": "range",
+            "label": "Range",
+            "type": "text"
+          },
+          {
+            "key": "casting_time",
+            "label": "Casting Time",
             "type": "choice",
             "options": [
               "Action",
               "Bonus Action",
               "Reaction",
-              "Ritual"
+              "Other"
             ]
           },
           {
-            "key": "requirement",
-            "label": "Requirement",
-            "type": "list"
+            "key": "ritual",
+            "label": "Ritual",
+            "type": "choice",
+            "options": [
+              "Yes"
+            ]
+          },
+          {
+            "key": "componenets",
+            "label": "Componenets",
+            "type": "choice",
+            "options": [
+              "Vocal",
+              "Semantic",
+              "Material"
+            ],
+            "several": true
+          },
+          {
+            "key": "duration",
+            "label": "Duration",
+            "type": "text"
+          },
+          {
+            "key": "school",
+            "label": "School",
+            "type": "text"
           }
         ]
       }
@@ -474,8 +669,13 @@
       "entry": {
         "extras": [
           {
-            "key": "range",
-            "label": "Range",
+            "key": "spell_atk_bonus",
+            "label": "Spell ATK Bonus",
+            "type": "dice"
+          },
+          {
+            "key": "spell_save_dc",
+            "label": "Spell Save DC",
             "type": "text"
           },
           {
@@ -484,20 +684,54 @@
             "type": "dice"
           },
           {
-            "key": "type",
-            "label": "Type",
+            "key": "effects",
+            "label": "Effects",
+            "type": "text"
+          },
+          {
+            "key": "range",
+            "label": "Range",
+            "type": "text"
+          },
+          {
+            "key": "casting_time",
+            "label": "Casting Time",
             "type": "choice",
             "options": [
               "Action",
               "Bonus Action",
               "Reaction",
-              "Ritual"
+              "Other"
             ]
           },
           {
-            "key": "requirement",
-            "label": "Requirement",
-            "type": "list"
+            "key": "ritual",
+            "label": "Ritual",
+            "type": "choice",
+            "options": [
+              "Yes"
+            ]
+          },
+          {
+            "key": "componenets",
+            "label": "Componenets",
+            "type": "choice",
+            "options": [
+              "Vocal",
+              "Semantic",
+              "Material"
+            ],
+            "several": true
+          },
+          {
+            "key": "duration",
+            "label": "Duration",
+            "type": "text"
+          },
+          {
+            "key": "school",
+            "label": "School",
+            "type": "text"
           }
         ]
       }
@@ -509,8 +743,13 @@
       "entry": {
         "extras": [
           {
-            "key": "range",
-            "label": "Range",
+            "key": "spell_atk_bonus",
+            "label": "Spell ATK Bonus",
+            "type": "dice"
+          },
+          {
+            "key": "spell_save_dc",
+            "label": "Spell Save DC",
             "type": "text"
           },
           {
@@ -519,20 +758,54 @@
             "type": "dice"
           },
           {
-            "key": "type",
-            "label": "Type",
+            "key": "effects",
+            "label": "Effects",
+            "type": "text"
+          },
+          {
+            "key": "range",
+            "label": "Range",
+            "type": "text"
+          },
+          {
+            "key": "casting_time",
+            "label": "Casting Time",
             "type": "choice",
             "options": [
               "Action",
               "Bonus Action",
               "Reaction",
-              "Ritual"
+              "Other"
             ]
           },
           {
-            "key": "requirement",
-            "label": "Requirement",
-            "type": "list"
+            "key": "ritual",
+            "label": "Ritual",
+            "type": "choice",
+            "options": [
+              "Yes"
+            ]
+          },
+          {
+            "key": "componenets",
+            "label": "Componenets",
+            "type": "choice",
+            "options": [
+              "Vocal",
+              "Semantic",
+              "Material"
+            ],
+            "several": true
+          },
+          {
+            "key": "duration",
+            "label": "Duration",
+            "type": "text"
+          },
+          {
+            "key": "school",
+            "label": "School",
+            "type": "text"
           }
         ]
       }
@@ -544,8 +817,13 @@
       "entry": {
         "extras": [
           {
-            "key": "range",
-            "label": "Range",
+            "key": "spell_atk_bonus",
+            "label": "Spell ATK Bonus",
+            "type": "dice"
+          },
+          {
+            "key": "spell_save_dc",
+            "label": "Spell Save DC",
             "type": "text"
           },
           {
@@ -554,20 +832,54 @@
             "type": "dice"
           },
           {
-            "key": "type",
-            "label": "Type",
+            "key": "effects",
+            "label": "Effects",
+            "type": "text"
+          },
+          {
+            "key": "range",
+            "label": "Range",
+            "type": "text"
+          },
+          {
+            "key": "casting_time",
+            "label": "Casting Time",
             "type": "choice",
             "options": [
               "Action",
               "Bonus Action",
               "Reaction",
-              "Ritual"
+              "Other"
             ]
           },
           {
-            "key": "requirement",
-            "label": "Requirement",
-            "type": "list"
+            "key": "ritual",
+            "label": "Ritual",
+            "type": "choice",
+            "options": [
+              "Yes"
+            ]
+          },
+          {
+            "key": "componenets",
+            "label": "Componenets",
+            "type": "choice",
+            "options": [
+              "Vocal",
+              "Semantic",
+              "Material"
+            ],
+            "several": true
+          },
+          {
+            "key": "duration",
+            "label": "Duration",
+            "type": "text"
+          },
+          {
+            "key": "school",
+            "label": "School",
+            "type": "text"
           }
         ]
       }
@@ -579,8 +891,13 @@
       "entry": {
         "extras": [
           {
-            "key": "range",
-            "label": "Range",
+            "key": "spell_atk_bonus",
+            "label": "Spell ATK Bonus",
+            "type": "dice"
+          },
+          {
+            "key": "spell_save_dc",
+            "label": "Spell Save DC",
             "type": "text"
           },
           {
@@ -589,20 +906,54 @@
             "type": "dice"
           },
           {
-            "key": "type",
-            "label": "Type",
+            "key": "effects",
+            "label": "Effects",
+            "type": "text"
+          },
+          {
+            "key": "range",
+            "label": "Range",
+            "type": "text"
+          },
+          {
+            "key": "casting_time",
+            "label": "Casting Time",
             "type": "choice",
             "options": [
               "Action",
               "Bonus Action",
               "Reaction",
-              "Ritual"
+              "Other"
             ]
           },
           {
-            "key": "requirement",
-            "label": "Requirement",
-            "type": "list"
+            "key": "ritual",
+            "label": "Ritual",
+            "type": "choice",
+            "options": [
+              "Yes"
+            ]
+          },
+          {
+            "key": "componenets",
+            "label": "Componenets",
+            "type": "choice",
+            "options": [
+              "Vocal",
+              "Semantic",
+              "Material"
+            ],
+            "several": true
+          },
+          {
+            "key": "duration",
+            "label": "Duration",
+            "type": "text"
+          },
+          {
+            "key": "school",
+            "label": "School",
+            "type": "text"
           }
         ]
       }
@@ -614,8 +965,13 @@
       "entry": {
         "extras": [
           {
-            "key": "range",
-            "label": "Range",
+            "key": "spell_atk_bonus",
+            "label": "Spell ATK Bonus",
+            "type": "dice"
+          },
+          {
+            "key": "spell_save_dc",
+            "label": "Spell Save DC",
             "type": "text"
           },
           {
@@ -624,20 +980,54 @@
             "type": "dice"
           },
           {
-            "key": "type",
-            "label": "Type",
+            "key": "effects",
+            "label": "Effects",
+            "type": "text"
+          },
+          {
+            "key": "range",
+            "label": "Range",
+            "type": "text"
+          },
+          {
+            "key": "casting_time",
+            "label": "Casting Time",
             "type": "choice",
             "options": [
               "Action",
               "Bonus Action",
               "Reaction",
-              "Ritual"
+              "Other"
             ]
           },
           {
-            "key": "requirement",
-            "label": "Requirement",
-            "type": "list"
+            "key": "ritual",
+            "label": "Ritual",
+            "type": "choice",
+            "options": [
+              "Yes"
+            ]
+          },
+          {
+            "key": "componenets",
+            "label": "Componenets",
+            "type": "choice",
+            "options": [
+              "Vocal",
+              "Semantic",
+              "Material"
+            ],
+            "several": true
+          },
+          {
+            "key": "duration",
+            "label": "Duration",
+            "type": "text"
+          },
+          {
+            "key": "school",
+            "label": "School",
+            "type": "text"
           }
         ]
       }

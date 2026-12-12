@@ -5,7 +5,7 @@ name: Morwunax Kromphujarod
 image: atlas-vtt/assets/Morwunax_Kromphujarod_1792266771707_wlmgz4.webp
 cr: Level 8
 type: Brass Dragonborn
-hp: 8d8
+hp: 64
 size: Medium
 ac: 16
 initiative: 4
@@ -47,7 +47,22 @@ actions:
     damage: 2d10 Fire
     range: 15ft Line/Cone
 traits: []
-tab_2_2: []
+tab_2_2:
+  - name: Hunter's Mark
+    damage: 1d6
+    effects: Marked
+    range: 90ft
+    casting_time: Bonus Action
+    componenets: Vocal
+    duration: Concentration, up to 1 hour
+    school: Divination
+    desc: |-
+      You magically mark one creature you can see within range as your quarry. Until the spell ends, you deal an extra 1d6 Force damage to the target whenever you hit it with an attack roll. You also have Advantage on any Wisdom (Perception or Survival) check you make to find it.
+
+      If the target drops to 0 Hit Points before this spell ends, you can take a Bonus Action to move the mark to a new creature you can see within range.
+
+      Using a Higher-Level Spell Slot. Your Concentration can last longer with a spell slot of level 3-4 (up to 8 hours) or 5+ (up to 24 hours).
+  - name: "Charm Person"
 spellcasting: []
 spell_slots:
   - name: 1st Level
