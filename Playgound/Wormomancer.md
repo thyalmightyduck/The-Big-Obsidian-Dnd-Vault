@@ -23,4 +23,20 @@ skillsaves:
   - Sleight of Hand: 2
   - Stealth: 2
   - Acrana: 6
+  - History: 3
+  - Investigation: 3
+  - Nature: 6
+  - Religion: 3
+  - Animal Handling: 4
+  - Insight: 1
+  - Medicine: 1
+  - Perception: 4
+  - Survival: 1
+  - Deception: -1
+  - Intimidation: -1
+  - Performance: -1
+  - Persuasion: -1
+damage_resistances: Poison
+spells:
+  - "[[Fire Bolt]]"
 ---
