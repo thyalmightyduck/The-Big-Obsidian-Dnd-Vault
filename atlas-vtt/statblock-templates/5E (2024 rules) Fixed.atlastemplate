@@ -237,7 +237,16 @@
     {
       "key": "spellcasting",
       "label": "Spellcasting",
-      "type": "entries"
+      "type": "entries",
+      "entry": {
+        "extras": [
+          {
+            "key": "spell_slots",
+            "label": "Spell Slots",
+            "type": "number"
+          }
+        ]
+      }
     },
     {
       "key": "field_2nd_level_spells",
