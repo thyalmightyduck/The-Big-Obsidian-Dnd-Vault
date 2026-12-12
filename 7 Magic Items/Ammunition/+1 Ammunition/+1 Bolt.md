@@ -5,6 +5,7 @@ tags:
   - Uncommon
   - DMG24
 Uncommon: Rare
+Progress: Game Ready
 ---
 # Dungeon Master’s Guide (DMG24)
 #### +1 Bolt

@@ -6,6 +6,7 @@ tags:
   - Futuristic
   - DMG24
 Rarity: Very Rare
+Progress: Game Ready
 ---
 # Dungeon Master’s Guide 2024 (DMG24)
 #### +3 Energy Cell

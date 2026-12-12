@@ -7,6 +7,7 @@ tags:
   - Rare
   - TGS124
   - Silvered
+Progress: Game Ready
 ---
 # The Griffon’s Saddlebag, Book 1 2024
 #### Acidlight Bullet, Silver

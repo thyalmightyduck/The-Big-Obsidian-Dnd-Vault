@@ -5,6 +5,7 @@ tags:
   - Silvered
   - Rare
 Rarity: Rare
+Progress: Game Ready
 ---
 # Dungeon Master’s Guide 2024 (DMG24)
 #### +2 Needle, Silver

@@ -6,6 +6,7 @@ tags:
   - MagicItem
   - Ammunition
   - VeryRare
+Progress: Game Ready
 ---
 # Book of Many Things (BMT)
 #### Bloodseeker Cannonball

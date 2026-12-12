@@ -6,6 +6,7 @@ tags:
   - VeryRare
   - DMG24
 Rarity: Very Rare
+Progress: Game Ready
 ---
 # Dungeon Master’s Guide 2024 (DMG24)
 #### Paper Cartridge Bullet of Slaying

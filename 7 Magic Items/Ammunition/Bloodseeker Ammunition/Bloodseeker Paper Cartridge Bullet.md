@@ -7,6 +7,7 @@ tags:
   - Ammunition
   - VeryRare
   - Wooden
+Progress: Game Ready
 ---
 # Book of Many Things (BMT)
 #### Bloodseeker Paper Cartridge Bullet

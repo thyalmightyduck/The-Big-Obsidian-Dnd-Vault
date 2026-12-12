@@ -7,6 +7,7 @@ tags:
   - Ammunition
   - VeryRare
   - Silvered
+Progress: Game Ready
 ---
 # Book of Many Things (BMT)
 #### Bloodseeker Arrow, Silver

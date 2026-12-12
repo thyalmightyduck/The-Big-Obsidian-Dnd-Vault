@@ -7,6 +7,7 @@ tags:
   - Rare
   - TGS124
   - Wooden
+Progress: Game Ready
 ---
 # The Griffon’s Saddlebag, Book 1 2024 (TGS124)
 #### Acidlight Bullet, Wooden

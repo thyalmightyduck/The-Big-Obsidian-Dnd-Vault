@@ -7,6 +7,7 @@ tags:
   - Silvered
 Rarity: Uncommon
 Source: D&D Beyond Drops (BndD)
+Progress: Game Ready
 ---
 # D&D Beyond Drops (DndD)
 #### Climber's Bolt, Silver

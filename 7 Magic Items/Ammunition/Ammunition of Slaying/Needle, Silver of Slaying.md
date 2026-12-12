@@ -7,6 +7,7 @@ tags:
   - DMG24
   - Silvered
 Rarity: Very Rare
+Progress: Game Ready
 ---
 # Dungeon Master’s Guide 2024
 #### Needle, Silver of Slaying

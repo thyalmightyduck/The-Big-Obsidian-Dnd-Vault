@@ -6,6 +6,7 @@ tags:
   - MagicItem
   - Ammunition
   - VeryRare
+Progress: Game Ready
 ---
 # Book the Many Things (BMT)
 #### Bloodseeker Needle

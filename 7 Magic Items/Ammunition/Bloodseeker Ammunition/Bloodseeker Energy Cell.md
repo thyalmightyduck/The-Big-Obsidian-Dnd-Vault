@@ -7,6 +7,7 @@ tags:
   - Ammunition
   - VeryRare
   - Futuristic
+Progress: Game Ready
 ---
 # Book of Many Things (BMT)
 #### Bloodseeker Energy Cell

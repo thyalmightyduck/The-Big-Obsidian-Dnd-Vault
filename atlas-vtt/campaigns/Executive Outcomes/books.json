@@ -33,6 +33,47 @@
         "own": []
       },
       "equipped": []
+    },
+    "token-1792266772407-vopjx6": {
+      "items": [
+        {
+          "id": "10cfba394514b855bad749cd",
+          "name": "Shield",
+          "type": null,
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "10 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "Progress",
+              "value": "Game Ready"
+            },
+            {
+              "label": "ItemDesc",
+              "value": "AC +2"
+            },
+            {
+              "label": "ItemWeight",
+              "value": "6 lb."
+            }
+          ],
+          "at": 1797109482511
+        }
+      ],
+      "notes": [],
+      "pins": [],
+      "purse": [],
+      "slots": {
+        "hidden": [],
+        "own": []
+      },
+      "equipped": [
+        {
+          "slot": "off-hand",
+          "item": "10cfba394514b855bad749cd"
+        }
+      ]
     }
   }
 }
