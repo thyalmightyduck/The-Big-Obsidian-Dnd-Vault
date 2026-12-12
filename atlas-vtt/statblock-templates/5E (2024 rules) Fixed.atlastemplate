@@ -1057,9 +1057,10 @@
       "choices": [
         {
           "id": "step-sg6slq",
-          "prompt": "Choose one",
+          "prompt": "All",
           "min": 2,
           "max": 2,
+          "repeat": true,
           "actions": [
             {
               "id": "act-vy0jgv",
@@ -1086,7 +1087,13 @@
                     "rows": "all"
                   },
                   "does": "full"
-                },
+                }
+              ]
+            },
+            {
+              "id": "act-b7vyx9",
+              "name": "Lose 1 Exhaustion",
+              "rules": [
                 {
                   "target": {
                     "kind": "condition",
@@ -1121,8 +1128,7 @@
                     "kind": "resource",
                     "field": "hp"
                   },
-                  "does": "amount",
-                  "formula": "1"
+                  "does": "full"
                 }
               ]
             }
