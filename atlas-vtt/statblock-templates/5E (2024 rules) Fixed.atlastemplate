@@ -227,6 +227,10 @@
         {
           "name": "1st Level",
           "max": 4
+        },
+        {
+          "name": "2nd Level",
+          "max": 3
         }
       ]
     },
@@ -277,6 +281,11 @@
     {
       "key": "field_2nd_level_spells",
       "label": "2nd Level Spells",
+      "type": "entries"
+    },
+    {
+      "key": "tab_2",
+      "label": "Tab 2",
       "type": "entries"
     }
   ],
@@ -433,10 +442,35 @@
         "field": "spell_slots"
       },
       {
-        "id": "fd20j4vt",
-        "type": "entries",
-        "field": "field_1st_level_spells",
-        "heading": "1st Level Spells"
+        "id": "7qe1vvsl",
+        "type": "tabs",
+        "heading": "1st Level Spells",
+        "blocks": [
+          {
+            "id": "ip4bne59",
+            "type": "section",
+            "heading": "1st Level",
+            "blocks": [
+              {
+                "id": "fd20j4vt",
+                "type": "entries",
+                "field": "field_1st_level_spells"
+              }
+            ]
+          },
+          {
+            "id": "xnhpb3pp",
+            "type": "section",
+            "heading": "2nd Level",
+            "blocks": [
+              {
+                "id": "uqakx94a",
+                "type": "entries",
+                "field": "tab_2"
+              }
+            ]
+          }
+        ]
       },
       {
         "id": "vt39gi6q",
