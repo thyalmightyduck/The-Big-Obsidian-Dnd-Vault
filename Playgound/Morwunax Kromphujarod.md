@@ -39,4 +39,40 @@ skillsaves:
 actions: []
 traits: []
 tab_2_2: []
+spellcasting: []
+spell_slots:
+  - name: 1st Level
+    max: 4
+    used: 0
+  - name: 2nd Level
+    max: 3
+    used: 0
+  - name: 3rd Level
+    max: 1
+    used: 0
+    templateMax: 1
+  - name: 4th Level
+    max: 1
+    used: 0
+    templateMax: 1
+  - name: 5th Level
+    max: 1
+    used: 0
+    templateMax: 1
+  - name: 6th Level
+    max: 1
+    used: 0
+    templateMax: 1
+  - name: 7th Level
+    max: 1
+    used: 0
+    templateMax: 1
+  - name: 8th Level
+    max: 1
+    used: 0
+    templateMax: 1
+  - name: 9th Level
+    max: 1
+    used: 0
+    templateMax: 1
 ---

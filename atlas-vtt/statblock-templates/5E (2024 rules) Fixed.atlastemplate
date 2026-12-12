@@ -226,11 +226,39 @@
       "counterRows": [
         {
           "name": "1st Level",
-          "max": 4
+          "max": 1
         },
         {
           "name": "2nd Level",
-          "max": 3
+          "max": 1
+        },
+        {
+          "name": "3rd Level",
+          "max": 1
+        },
+        {
+          "name": "4th Level",
+          "max": 1
+        },
+        {
+          "name": "5th Level",
+          "max": 1
+        },
+        {
+          "name": "6th Level",
+          "max": 1
+        },
+        {
+          "name": "7th Level",
+          "max": 1
+        },
+        {
+          "name": "8th Level",
+          "max": 1
+        },
+        {
+          "name": "9th Level",
+          "max": 1
         }
       ]
     },
@@ -782,15 +810,15 @@
         "addLabel": "Add action"
       },
       {
-        "id": "sxe4ioaj",
-        "type": "counters",
-        "field": "spell_slots"
-      },
-      {
         "id": "b5bonus0",
         "type": "entries",
         "field": "bonus_actions",
         "heading": "Bonus Actions"
+      },
+      {
+        "id": "sxe4ioaj",
+        "type": "counters",
+        "field": "spell_slots"
       },
       {
         "id": "t077cs8p",
