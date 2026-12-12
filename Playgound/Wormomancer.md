@@ -6,7 +6,7 @@ image: atlas-vtt/assets/Wormomancer_1792266772116_spy44u.webp
 type: Worm
 cr: Lvl 8
 hp: 86
-size: Tiny
+size: Small
 ac: 20
 initiative: 2
 speed: "25"
@@ -38,5 +38,9 @@ skillsaves:
   - Persuasion: -1
 damage_resistances: Poison
 spells:
-  - "[[Fire Bolt]]"
+  - cantrips: Firebolt 
+  - 1st Level: Alarm
+actions:
+  - name: Action
+    desc: Description
 ---
