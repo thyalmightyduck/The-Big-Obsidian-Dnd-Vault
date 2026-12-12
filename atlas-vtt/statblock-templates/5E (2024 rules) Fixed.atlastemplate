@@ -241,9 +241,44 @@
       "entry": {
         "extras": [
           {
-            "key": "spell_slots",
-            "label": "Spell Slots",
+            "key": "spellcasting_ability",
+            "label": "Spellcasting Ability",
+            "type": "choice",
+            "options": [
+              "Intelligence",
+              "Wisdom",
+              "Charisma"
+            ]
+          },
+          {
+            "key": "spellcasting_modifier",
+            "label": "Spellcasting Modifier",
             "type": "number"
+          },
+          {
+            "key": "spell_save_dc",
+            "label": "Spell Save DC",
+            "type": "number"
+          },
+          {
+            "key": "spell_attack_bonus",
+            "label": "Spell Attack Bonus",
+            "type": "number"
+          },
+          {
+            "key": "field_1st_level_spell_slots",
+            "label": "1st Level Spell Slots",
+            "type": "number"
+          },
+          {
+            "key": "range",
+            "label": "Range",
+            "type": "text"
+          },
+          {
+            "key": "damage",
+            "label": "Damage",
+            "type": "text"
           }
         ]
       }
