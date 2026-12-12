@@ -40,7 +40,7 @@
  - [[Hut Of Rictha Fishry]] 1
  - [[Kaelias School Of Arcana]] 1
  - [[Observatory Of Vamilla]] 1
- - [[Paladin's Sword Tavern]] 1
+ - [[Paladins Sword Tavern]] 1
  - [[Rendurs Shrine]] 1
  - [[The Black Sword Inn]] 1
  - Xues Troll Bridge

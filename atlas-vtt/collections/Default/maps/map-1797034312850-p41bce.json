@@ -1,0 +1,21 @@
+{
+  "id": "map-1797034312850-p41bce",
+  "name": "Freefield",
+  "mapFilePath": "atlas-vtt/assets/Freefield_1797034312687_yt9ffq.png",
+  "tags": [],
+  "collection": "Default",
+  "createdAt": 1797034312850,
+  "modifiedAt": 1797034312850,
+  "atlasRecord": {
+    "format": 1,
+    "type": "map",
+    "name": "Freefield",
+    "mapFilePath": "atlas-vtt/assets/Freefield_1797034312687_yt9ffq.png",
+    "collection": "Default",
+    "tags": [],
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Freefield_1797034312687_yt9ffq-f6306078.webp",
+    "id": "map-1797034312850-p41bce",
+    "createdAt": 1797034312850,
+    "modifiedAt": 1797034312850
+  }
+}
