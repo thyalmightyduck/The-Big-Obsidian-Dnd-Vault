@@ -75,5 +75,5 @@ spell_slots:
     max: 1
     used: 0
     templateMax: 1
-hit_dice: "63"
+hit_dice: "8d8"
 ---
