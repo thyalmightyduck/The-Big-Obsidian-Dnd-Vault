@@ -37,10 +37,9 @@ skillsaves:
   - Performance: -1
   - Persuasion: -1
 damage_resistances: Poison
-spells:
-  - cantrips: Firebolt 
-  - 1st Level: Alarm
 actions:
   - name: Action
     desc: Description
+spells:
+  - dfsfe
 ---
