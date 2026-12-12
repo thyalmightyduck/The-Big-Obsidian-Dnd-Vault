@@ -37,10 +37,8 @@ skillsaves:
   - Performance: -1
   - Persuasion: -1
 damage_resistances: Poison
-actions:
-  - name: Action
-    desc: Description
-spellsNotes: "***Spellcasting.*** Wormomancer uses Charisma as the spellcasting ability (spell save DC 13):"
+actions: []
+spellsNotes: "***Spellcasting.*** Wormomancer uses Charisma as the spellcasting ability (spell save DC 14, spell attack bonus +6):"
 spells:
   - Cantrips: "[[Fire Bolt]], [[Ray of Frost]], [[Shocking Grasp]]"
   - 1st level: "[[Alarm]], [[Armor of Agathys]], [[Burning Hands]], [[Mage Armor]], [[Shield Spell|Shield]]"
