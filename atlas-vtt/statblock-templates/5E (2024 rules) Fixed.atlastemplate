@@ -1048,5 +1048,87 @@
       11,
       8
     ]
-  }
+  },
+  "recovery": [
+    {
+      "id": "rest-qryo2h",
+      "name": "Long Rest",
+      "rules": [],
+      "choices": [
+        {
+          "id": "step-sg6slq",
+          "prompt": "Choose one",
+          "min": 2,
+          "max": 2,
+          "actions": [
+            {
+              "id": "act-vy0jgv",
+              "name": "Full HP",
+              "rules": [
+                {
+                  "target": {
+                    "kind": "resource",
+                    "field": "hp"
+                  },
+                  "does": "full"
+                }
+              ],
+              "text": "Regains all HP"
+            },
+            {
+              "id": "act-7026v3",
+              "name": "Regains Spell Slots",
+              "rules": [
+                {
+                  "target": {
+                    "kind": "counters",
+                    "field": "spell_slots",
+                    "rows": "all"
+                  },
+                  "does": "full"
+                },
+                {
+                  "target": {
+                    "kind": "condition",
+                    "id": "dnd5e-exhaustion"
+                  },
+                  "does": "step",
+                  "by": -1
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rest-mnxj52",
+      "name": "Short Rest",
+      "rules": [],
+      "choices": [
+        {
+          "id": "step-0qizgv",
+          "prompt": "Choose one",
+          "min": 1,
+          "max": 1,
+          "actions": [
+            {
+              "id": "act-tl7fhs",
+              "name": "Expend Hit Dice",
+              "rules": [
+                {
+                  "target": {
+                    "kind": "resource",
+                    "field": "hp"
+                  },
+                  "does": "amount",
+                  "formula": "1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
