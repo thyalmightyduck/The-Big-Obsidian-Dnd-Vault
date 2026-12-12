@@ -1113,34 +1113,6 @@
           ]
         }
       ]
-    },
-    {
-      "id": "rest-mnxj52",
-      "name": "Short Rest",
-      "rules": [],
-      "choices": [
-        {
-          "id": "step-0qizgv",
-          "prompt": "Choose one",
-          "min": 1,
-          "max": 1,
-          "actions": [
-            {
-              "id": "act-tl7fhs",
-              "name": "Expend Hit Dice",
-              "rules": [
-                {
-                  "target": {
-                    "kind": "resource",
-                    "field": "hp"
-                  },
-                  "does": "full"
-                }
-              ]
-            }
-          ]
-        }
-      ]
     }
   ]
 }
