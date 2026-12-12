@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Replica Tridrone
 >*Medium Construct, Lawful Neutral*

@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Warhorse
 >*Large Beast, Unaligned*

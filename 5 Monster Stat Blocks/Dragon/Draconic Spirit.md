@@ -3,7 +3,6 @@ tags:
   - Monster
   - Dragon
   - PHB24
-In Progress: In Progress
 ---
 # Draconic Spirit
 ## Player’s Handbook 2024 (PHB24):

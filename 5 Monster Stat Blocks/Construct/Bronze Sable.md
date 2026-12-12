@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Bronze Sable
 >*Medium Construct, Unaligned*

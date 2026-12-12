@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Deathpact Angel
 >*Medium Celestial, Lawful Evil*

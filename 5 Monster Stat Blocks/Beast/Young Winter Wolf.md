@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Young Winter Wolf
 >*Large Beast, Unaligned*

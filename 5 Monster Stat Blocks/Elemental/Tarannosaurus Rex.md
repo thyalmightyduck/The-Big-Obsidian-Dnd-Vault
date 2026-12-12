@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Tarannosaurus Rex
 >*Huge Elemental, Neutral*

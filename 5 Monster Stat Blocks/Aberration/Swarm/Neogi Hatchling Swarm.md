@@ -4,7 +4,6 @@ tags:
   - Aberration
   - swarm
   - BAM
-In Progress: Game Ready
 ---
 # Boo’s Astral Menagerie (BAM)
 ___

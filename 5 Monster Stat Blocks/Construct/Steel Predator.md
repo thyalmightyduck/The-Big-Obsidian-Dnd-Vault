@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Steel Predator
 >*Large Construct, Typically Lawful Neutral*

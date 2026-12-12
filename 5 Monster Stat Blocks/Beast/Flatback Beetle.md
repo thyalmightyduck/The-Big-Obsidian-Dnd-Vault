@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Flatback Beetle
 >*Huge Beast, Unaligned*

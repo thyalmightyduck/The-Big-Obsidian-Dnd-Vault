@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Inkfester
 >*Large Construct (Shapechanger), Unaligned*

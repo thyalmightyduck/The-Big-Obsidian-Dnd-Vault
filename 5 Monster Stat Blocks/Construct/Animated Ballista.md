@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Animated Ballista
 >*Large Construct, Unaligned*

@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Grimlock
 >*Medium Aberration, Neutral Evil*

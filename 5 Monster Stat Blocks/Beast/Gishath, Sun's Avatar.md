@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Gishath, Sun's Avatar
 >*Gargantuan Beast, Unaligned*

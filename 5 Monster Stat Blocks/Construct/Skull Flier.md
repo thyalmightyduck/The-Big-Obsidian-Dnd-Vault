@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Skull Flier
 >*Medium Construct, Unaligned*

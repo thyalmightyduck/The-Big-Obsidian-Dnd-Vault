@@ -3,7 +3,6 @@ tags:
   - Monster
   - Dragon
   - MM25
-In Progress: In Progress
 ---
 # Young Brass Dragon
 ## Monster Manuel 2025 (MM25):

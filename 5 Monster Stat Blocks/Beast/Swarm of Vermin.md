@@ -4,7 +4,6 @@ tags:
   - Beast
   - Summon
   - GHPG24
-In Progress: In Progress
 ---
 # Swarm of Vermin
 ## Grim Hallow: Player’s Guide 2024 (GHPG24):

@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Mukad Droner
 >*Small Aberration, Lawful Evil*

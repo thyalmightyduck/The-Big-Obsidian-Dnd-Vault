@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Grymhare
 >*Medium Aberration, Neutral Evil*

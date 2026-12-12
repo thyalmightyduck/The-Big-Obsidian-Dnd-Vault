@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Wellwyrm
 >*Large Dragon, Chaotic Evil*

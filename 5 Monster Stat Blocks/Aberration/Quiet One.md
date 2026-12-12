@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Quiet One
 >*Medium Aberration, Chaotic Evil*

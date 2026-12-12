@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Ancient Solar Dragon
 >*Gargantuan Dragon, typically Neutral*

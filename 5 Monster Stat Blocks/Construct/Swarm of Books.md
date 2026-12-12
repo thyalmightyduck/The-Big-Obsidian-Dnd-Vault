@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Swarm of Books
 >*Medium swarm of Tiny Constructs, Unaligned*

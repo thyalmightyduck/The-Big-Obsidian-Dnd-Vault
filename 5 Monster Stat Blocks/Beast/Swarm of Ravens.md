@@ -3,7 +3,6 @@ tags:
   - Monster
   - Beast
   - MM25
-In Progress: In Progress
 ---
 # Swarm Of Ravens:
 ## Monster Manuel 2025 (MM25):

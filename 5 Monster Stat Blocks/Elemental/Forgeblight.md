@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Forgeblight
 >*Large Elemental, Chaotic Evil*

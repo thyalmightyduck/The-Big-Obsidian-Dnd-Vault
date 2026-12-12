@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Gug
 >*Huge Aberration, Chaotic Evil*

@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Monolith Footman
 >*Large Construct, Neutral*

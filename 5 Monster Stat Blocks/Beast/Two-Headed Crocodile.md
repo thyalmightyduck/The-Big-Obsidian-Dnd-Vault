@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Two-Headed Crocodile
 >*Large Beast, Unaligned*

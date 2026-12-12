@@ -4,7 +4,6 @@ tags:
   - Aberration
   - BAM
   - CR4
-In Progress: Game Ready
 ---
 # Boo’s Astral Menagerie (BAM)
 ___

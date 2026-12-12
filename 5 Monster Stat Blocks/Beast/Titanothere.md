@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Titanothere
 >*Huge Beast, Unaligned*

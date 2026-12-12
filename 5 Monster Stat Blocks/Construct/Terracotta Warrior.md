@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Terracotta Warrior
 >*Medium Construct, Unaligned*

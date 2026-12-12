@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Elder Shadow Drake
 >*Large Dragon, Chaotic Evil*

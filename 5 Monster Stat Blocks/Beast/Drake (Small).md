@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Drake (Small)
 >*Medium Beast, Unaligned*

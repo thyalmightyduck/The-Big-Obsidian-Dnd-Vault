@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Flying Book
 >*Tiny Construct, Unaligned*

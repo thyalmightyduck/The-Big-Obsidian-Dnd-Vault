@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Poppet
 >*Tiny Construct, Chaotic Evil*

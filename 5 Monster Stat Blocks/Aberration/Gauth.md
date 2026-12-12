@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Gauth
 >*Medium Aberration (Beholder), Typically Lawful Evil*

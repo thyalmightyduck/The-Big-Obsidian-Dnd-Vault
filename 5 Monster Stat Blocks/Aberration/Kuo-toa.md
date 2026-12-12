@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Kuo-toa
 >*Medium Aberration, Neutral Evil*

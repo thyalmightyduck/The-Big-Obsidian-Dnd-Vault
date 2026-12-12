@@ -1,6 +1,4 @@
 ---
-In Progress:
-  - Game Ready
 tags:
   - Monster
   - Construct

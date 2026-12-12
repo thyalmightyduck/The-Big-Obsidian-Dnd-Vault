@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Hulking Whelp
 >*Small Fey (Shapechanger), Chaotic Neutral*

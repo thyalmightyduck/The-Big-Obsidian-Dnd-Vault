@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Hound of Sauron
 >*Large Beast*

@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Stone Guardian (Stone Golem)
 >*Large Construct, Unaligned*

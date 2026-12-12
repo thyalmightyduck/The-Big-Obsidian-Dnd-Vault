@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Whirling Chandelier
 >*Large Construct, Unaligned*

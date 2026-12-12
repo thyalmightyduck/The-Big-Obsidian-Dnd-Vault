@@ -3,7 +3,6 @@ tags:
   - Monster
   - Construct
   - PHB24
-In Progress: In Progress
 ---
 # Animated Object:
 ## Player’s Handbook 2024 (PHB24):

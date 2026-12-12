@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Niv-Mizzet
 >*Gargantuan Dragon, Chaotic Neutral*

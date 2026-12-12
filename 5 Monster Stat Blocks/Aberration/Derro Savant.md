@@ -4,7 +4,6 @@ tags:
   - Aberration
   - MPMM
   - CR3
-In Progress: In Progress
 ---
 # Mordenkainen Presents: Monsters of the Multiverse (MPMM)
 ___

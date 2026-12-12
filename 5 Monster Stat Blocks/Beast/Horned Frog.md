@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Horned Frog
 >*Medium Beast, Unaligned*

@@ -3,7 +3,6 @@ tags:
   - Monster
   - Elemental
   - MM25
-In Progress: In Progress
 ---
 # Djinni
 ## Monster Manual 2025 (MM25):

@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Steel Horse
 >*Large Construct, Unaligned*

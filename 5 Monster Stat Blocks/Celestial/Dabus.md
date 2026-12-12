@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Dabus
 >*Medium Celestial, typically Lawful Neutral*

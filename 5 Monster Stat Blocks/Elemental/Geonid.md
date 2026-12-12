@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Geonid
 >*Small Elemental, Neutral*

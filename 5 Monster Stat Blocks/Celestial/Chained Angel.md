@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Chained Angel
 >*Medium Celestial, Neutral Evil*

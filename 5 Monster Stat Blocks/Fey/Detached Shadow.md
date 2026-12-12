@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Detached Shadow
 >*Medium Fey, Chaotic Evil*

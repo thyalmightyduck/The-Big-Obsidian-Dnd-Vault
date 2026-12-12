@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Grick
 >*Medium Aberration, Unaligned*

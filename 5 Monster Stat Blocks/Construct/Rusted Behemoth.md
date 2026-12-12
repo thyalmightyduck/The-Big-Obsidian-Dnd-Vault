@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Rusted Behemoth
 >*Huge Construct, Neutral*

@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Deep Dreg Warrior
 >*Medium Aberration*

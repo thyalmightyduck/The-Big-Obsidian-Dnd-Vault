@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Young Crystal Dragon
 >*Large Dragon (Gem), typically Chaotic Neutral*

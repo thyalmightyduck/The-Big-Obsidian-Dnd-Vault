@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Corrupted Azalea Dragon
 >*Medium Dragon, Neutral Evil*

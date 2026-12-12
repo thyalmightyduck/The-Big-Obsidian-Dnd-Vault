@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Animated Flying Sword
 >*Small Construct, Unaligned*

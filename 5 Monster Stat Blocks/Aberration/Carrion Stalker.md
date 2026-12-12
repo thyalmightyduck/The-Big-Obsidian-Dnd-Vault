@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Carrion Stalker
 >*Tiny Aberration, Unaligned*

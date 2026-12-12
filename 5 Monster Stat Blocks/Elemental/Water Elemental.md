@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Water Elemental
 >*Large Elemental, Neutral*

@@ -3,7 +3,6 @@ tags:
   - Monster
   - Celestial
   - PHB24
-In Progress: In Progress
 ---
 # Celestial Spirit:
 ## Player’s Handbook 2024 (PHB24):

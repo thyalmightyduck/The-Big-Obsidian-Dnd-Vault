@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Magma Elemental
 >*Large Elemental, Neutral*

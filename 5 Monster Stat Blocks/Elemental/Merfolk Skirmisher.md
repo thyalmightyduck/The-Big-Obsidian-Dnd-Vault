@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Merfolk Skirmisher
 >*Medium Elemental, Neutral*

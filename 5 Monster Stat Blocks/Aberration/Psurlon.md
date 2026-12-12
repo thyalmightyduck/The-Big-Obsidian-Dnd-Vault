@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Psurlon
 >*Medium Aberration, typically Lawful Evil*

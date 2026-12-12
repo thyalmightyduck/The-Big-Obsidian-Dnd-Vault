@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Giant Walrus
 >*Huge Beast, Unaligned*

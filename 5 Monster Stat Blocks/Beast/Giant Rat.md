@@ -34,7 +34,6 @@ tags:
   - monster
   - beast
   - MM25
-In Progress: In Progress
 ---
 
 # Giant Rat:

@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Red Slaad
 >*Large Aberration, Chaotic Neutral*

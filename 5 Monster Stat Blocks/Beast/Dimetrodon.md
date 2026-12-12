@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Dimetrodon
 >*Medium Beast (Dinosaur), Unaligned*

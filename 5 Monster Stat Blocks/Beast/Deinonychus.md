@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Deinonychus
 >*Medium Beast (Dinosaur), Unaligned*

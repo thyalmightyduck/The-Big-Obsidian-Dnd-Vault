@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Giant Riding Lizard
 >*Large Beast, Unaligned*

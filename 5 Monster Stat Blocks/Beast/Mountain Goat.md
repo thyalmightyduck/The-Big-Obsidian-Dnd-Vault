@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Mountain Goat
 >*Medium Beast, Unaligned*

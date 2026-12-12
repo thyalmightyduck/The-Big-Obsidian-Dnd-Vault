@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Green Greatwyrm
 >*Gargantuan Dragon (Chromatic), typically Chaotic Evil*

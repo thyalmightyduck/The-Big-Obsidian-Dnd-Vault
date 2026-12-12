@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 # Monsters of Drakkenheim (MoDk)
 ___
 ## Gutwretch Dreg

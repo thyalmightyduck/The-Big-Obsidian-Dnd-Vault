@@ -4,8 +4,6 @@ tags:
   - Aberration
   - CRCotN
   - CR5
-In Progress:
-  - Game Ready
 ---
 # Critical Roll: Call of the Netherdeep (CRCotN)
 ___

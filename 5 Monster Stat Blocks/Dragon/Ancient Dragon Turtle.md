@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Ancient Dragon Turtle
 >*Gargantuan Dragon, typically Neutral*

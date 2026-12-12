@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Grick Ancient
 >*Large Aberration, Unaligned*

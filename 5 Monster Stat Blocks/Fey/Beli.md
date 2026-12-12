@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Beli
 >*Small Fey, Neutral Evil*

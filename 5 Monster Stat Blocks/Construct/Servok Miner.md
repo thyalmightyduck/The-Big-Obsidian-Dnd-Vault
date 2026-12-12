@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Servok Miner
 >*Large Construct (Controller), Unaligned*

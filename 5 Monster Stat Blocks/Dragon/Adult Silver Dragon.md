@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Adult Silver Dragon
 >*Huge Dragon (Metallic), Lawful Good*

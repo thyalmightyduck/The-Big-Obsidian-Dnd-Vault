@@ -47,7 +47,6 @@ tags:
   - monster
   - Homebrew
   - Aberration
-In Progress: In Progress
 ---
 
 # Inconspicuous Hamster (Hammy)

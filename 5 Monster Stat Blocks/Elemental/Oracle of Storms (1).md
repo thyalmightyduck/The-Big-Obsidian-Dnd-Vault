@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Oracle of Storms
 >*Huge Elemental (Air, Water, Artillery); Any Alignment*

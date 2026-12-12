@@ -4,7 +4,6 @@ tags:
   - Beast
   - Summon
   - TPC24
-In Progress: In Progress
 ---
 # Hound:
 ## The Pugilist Class 2024 (TPC24):

@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Lenore von Kessel
 >*Medium Aberration*

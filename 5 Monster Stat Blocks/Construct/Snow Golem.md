@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Snow Golem
 >*Medium Construct, Unaligned*

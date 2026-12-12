@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Orlassk
 >*Medium Aberration, Neutral Evil*

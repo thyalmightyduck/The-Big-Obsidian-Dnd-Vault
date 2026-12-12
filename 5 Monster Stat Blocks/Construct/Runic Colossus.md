@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Runic Colossus
 >*Gargantuan Construct, Unaligned*

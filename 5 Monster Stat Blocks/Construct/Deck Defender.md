@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Deck Defender
 >*Medium Construct, Unaligned*

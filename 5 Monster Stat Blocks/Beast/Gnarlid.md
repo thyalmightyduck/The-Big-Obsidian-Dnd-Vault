@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Gnarlid
 >*Large Beast, Unaligned*

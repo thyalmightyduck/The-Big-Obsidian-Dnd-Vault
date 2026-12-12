@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Swarm of Spiders
 >*Medium swarm of Tiny Beasts (Controller), Unaligned*

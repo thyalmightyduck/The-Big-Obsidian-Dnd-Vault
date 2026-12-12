@@ -4,7 +4,6 @@ tags:
   - Construct
   - Summon
   - SCGTD
-In Progress: In Progress
 ---
 # Corpsewrought Creature:
 ## Sebastian Crowe’s Guide to Drakkenheim (SCGTD):

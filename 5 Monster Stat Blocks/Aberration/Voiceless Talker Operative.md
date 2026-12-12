@@ -4,7 +4,6 @@ tags:
   - Aberration
   - FM
   - Summon
-In Progress: In Progress
 ---
 # Flee, Mortals! (FM)
 ___

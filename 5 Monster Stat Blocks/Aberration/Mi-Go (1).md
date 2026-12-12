@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Mi-Go
 >*Medium Aberration (Mythos), Lawful Evil*

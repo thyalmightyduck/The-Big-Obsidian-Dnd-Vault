@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Hellwasp Grub
 >*Small Beast, Unaligned*

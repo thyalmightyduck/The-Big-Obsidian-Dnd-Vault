@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Primal Striker
 >*Medium Beast, Neutral*

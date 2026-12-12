@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Swarm of Bluebees
 >*Medium swarm of Tiny Beasts, Unaligned*

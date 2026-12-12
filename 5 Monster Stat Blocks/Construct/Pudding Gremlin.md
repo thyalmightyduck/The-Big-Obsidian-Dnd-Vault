@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Pudding Gremlin
 >*Tiny Construct, Chaotic Evil*

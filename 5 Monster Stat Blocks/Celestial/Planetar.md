@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Planetar
 >*Large Celestial (Angel), Lawful Good*

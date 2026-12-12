@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Warforged Warrior
 >*Medium Construct, Any Alignment*

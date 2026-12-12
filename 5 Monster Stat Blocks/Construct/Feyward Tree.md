@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Feyward Tree
 >*Huge Construct, Unaligned*

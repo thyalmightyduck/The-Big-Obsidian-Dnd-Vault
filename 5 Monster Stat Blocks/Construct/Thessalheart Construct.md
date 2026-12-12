@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Thessalheart Construct
 >*Tiny Construct, Neutral*

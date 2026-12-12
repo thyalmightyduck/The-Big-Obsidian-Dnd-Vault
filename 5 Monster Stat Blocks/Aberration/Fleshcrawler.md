@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Fleshcrawler
 >*Medium Aberration, Chaotic Evil*

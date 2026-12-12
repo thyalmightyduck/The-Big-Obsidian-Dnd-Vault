@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Sperm Whale
 >*Gargantuan Beast, Unaligned*

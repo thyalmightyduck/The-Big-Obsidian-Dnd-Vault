@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## The White Worm
 >*Gargantuan Aberration, Chaotic Evil*

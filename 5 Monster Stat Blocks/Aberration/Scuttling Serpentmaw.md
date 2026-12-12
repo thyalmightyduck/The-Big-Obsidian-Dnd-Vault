@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Scuttling Serpentmaw
 >*Small Aberration, Unaligned*

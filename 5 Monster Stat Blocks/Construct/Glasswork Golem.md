@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Glasswork Golem
 >*Medium Construct, Unaligned*

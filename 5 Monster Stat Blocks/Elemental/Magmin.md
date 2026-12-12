@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Magmin
 >*Small Elemental, Chaotic Neutral*

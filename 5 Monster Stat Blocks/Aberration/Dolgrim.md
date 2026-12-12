@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Dolgrim
 >*Small Aberration, Chaotic Evil*

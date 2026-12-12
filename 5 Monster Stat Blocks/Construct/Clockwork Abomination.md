@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Clockwork Abomination
 >*Large Construct, Lawful Evil*

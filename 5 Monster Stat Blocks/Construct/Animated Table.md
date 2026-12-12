@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Animated Table
 >*Large Construct, Unaligned*

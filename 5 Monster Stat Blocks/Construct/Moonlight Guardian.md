@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Moonlight Guardian
 >*Medium Construct, Unaligned*

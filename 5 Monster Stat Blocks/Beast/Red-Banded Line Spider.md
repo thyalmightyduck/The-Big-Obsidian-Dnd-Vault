@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Red-Banded Line Spider
 >*Tiny Beast, Unaligned*

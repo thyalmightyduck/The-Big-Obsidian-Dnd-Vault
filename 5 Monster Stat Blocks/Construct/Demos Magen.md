@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Demos Magen
 >*Medium Construct, Unaligned*

@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Necrolisk
 >*Huge Dragon, Neutral Evil*

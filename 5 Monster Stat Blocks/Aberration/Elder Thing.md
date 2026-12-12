@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Elder Thing
 >*Large Aberration, Chaotic Evil*

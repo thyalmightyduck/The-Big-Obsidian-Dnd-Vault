@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Dau
 >*Small Fey, Chaotic Neutral*

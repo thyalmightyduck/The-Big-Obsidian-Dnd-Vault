@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Swarm of Magnetite Cutlery
 >*Large swarm of Tiny Constructs, Unaligned*

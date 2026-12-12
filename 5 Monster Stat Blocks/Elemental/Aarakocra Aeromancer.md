@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Aarakocra Aeromancer
 >*Medium Elemental, Neutral*

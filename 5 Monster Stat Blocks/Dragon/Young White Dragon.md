@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Young White Dragon
 >*Large Dragon (Chromatic), Chaotic Evil*

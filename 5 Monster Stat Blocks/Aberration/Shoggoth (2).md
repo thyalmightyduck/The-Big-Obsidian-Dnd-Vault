@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Shoggoth
 >*Huge Aberration, Chaotic Neutral*

@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Nightgaunt
 >*Large Aberration, Chaotic Evil*

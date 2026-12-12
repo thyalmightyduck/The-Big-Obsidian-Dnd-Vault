@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Ice Maiden
 >*Medium Fey, Lawful Evil*

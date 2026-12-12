@@ -3,7 +3,6 @@ tags:
   - Monster
   - Aberration
   - CM
-In Progress: In Progress
 ---
 # Candlekeep Mysteries (CM)
 ___

@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Angel of Obsession
 >*Medium Celestial, Lawful Evil*

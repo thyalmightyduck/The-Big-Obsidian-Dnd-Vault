@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Salt Golem
 >*Large Construct, Unaligned*

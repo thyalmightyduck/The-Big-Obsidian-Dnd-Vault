@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Quake Drake
 >*Large Dragon, Neutral*

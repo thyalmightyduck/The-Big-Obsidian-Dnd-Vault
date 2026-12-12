@@ -3,7 +3,6 @@ tags:
   - Monster
   - Fey
   - LFL
-In Progress: In Progress
 ---
 # Incarnation of Transience
 ## Lorwyn: First Light (LFL):

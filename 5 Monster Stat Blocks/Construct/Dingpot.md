@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Dingpot
 >*Tiny Construct, Neutral Good*

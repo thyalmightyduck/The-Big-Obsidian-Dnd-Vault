@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Dankwood Hag
 >*Medium Fey, Neutral Evil*

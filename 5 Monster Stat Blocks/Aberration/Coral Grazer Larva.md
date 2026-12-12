@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Coral Grazer Larva
 >*Medium Aberration, Unaligned*

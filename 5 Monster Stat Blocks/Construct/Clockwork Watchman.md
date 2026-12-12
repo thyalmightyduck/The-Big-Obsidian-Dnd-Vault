@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Clockwork Watchman
 >*Medium Construct, Unaligned*

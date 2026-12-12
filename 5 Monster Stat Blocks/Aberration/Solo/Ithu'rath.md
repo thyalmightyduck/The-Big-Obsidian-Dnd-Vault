@@ -5,7 +5,6 @@ tags:
   - CR16
   - Solo
   - FM
-In Progress: Game Ready
 ---
 # Fear Mortals! (FM)
 ___

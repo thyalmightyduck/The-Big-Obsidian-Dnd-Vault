@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Felidar
 >*Large Celestial, Lawful Good*

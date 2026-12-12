@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Firebird
 >*Small Celestial, Neutral Good*

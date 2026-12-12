@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Essence of Mist
 >*Medium Elemental (Air, Water, Ambusher); Any Alignment*

@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Draconic Spirit
 >*Large Dragon, Neutral*

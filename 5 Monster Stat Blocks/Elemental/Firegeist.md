@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Firegeist
 >*Small Elemental, Neutral Evil*

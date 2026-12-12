@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Glass Pegasus
 >*Large Construct, Chaotic Good*

@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Werewyvern
 >*Medium Dragon (Lycanthrope), Chaotic Evil*

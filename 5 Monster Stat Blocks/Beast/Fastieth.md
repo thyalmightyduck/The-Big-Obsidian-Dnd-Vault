@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Fastieth
 >*Medium Beast, Unaligned*

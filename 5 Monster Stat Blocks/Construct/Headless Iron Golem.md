@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Headless Iron Golem
 >*Large Construct, Unaligned*

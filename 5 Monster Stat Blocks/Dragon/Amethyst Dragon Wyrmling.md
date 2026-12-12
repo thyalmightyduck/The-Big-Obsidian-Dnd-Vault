@@ -3,7 +3,6 @@ tags:
   - Monster
   - Dragon
   - FTD
-In Progress: In Progress
 ---
 # Amethyst Dragon Wyrmling
 ## Fizban's Treasury of Dragons (FTD):

@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Sphinx of Wonder
 >*Tiny Celestial, Lawful Good*

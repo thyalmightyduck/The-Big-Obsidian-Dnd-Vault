@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Azza Gremlin
 >*Small Fey, Neutral*

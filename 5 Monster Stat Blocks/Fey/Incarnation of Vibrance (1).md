@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Incarnation of Vibrance
 >*Huge Fey, Neutral*

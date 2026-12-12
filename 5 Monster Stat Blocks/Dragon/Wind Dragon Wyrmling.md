@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Wind Dragon Wyrmling
 >*Medium Dragon, Chaotic Neutral*

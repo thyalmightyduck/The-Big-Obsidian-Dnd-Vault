@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Giant Coral Snake
 >*Large Beast, Unaligned*

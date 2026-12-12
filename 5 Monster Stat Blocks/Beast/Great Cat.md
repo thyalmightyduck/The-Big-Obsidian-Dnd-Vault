@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Great Cat
 >*Large Beast, Unaligned*

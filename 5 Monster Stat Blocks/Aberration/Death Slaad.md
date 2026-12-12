@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Death Slaad
 >*Medium Aberration, Chaotic Evil*

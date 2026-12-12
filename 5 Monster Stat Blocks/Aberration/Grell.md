@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Grell
 >*Medium Aberration, Neutral Evil*

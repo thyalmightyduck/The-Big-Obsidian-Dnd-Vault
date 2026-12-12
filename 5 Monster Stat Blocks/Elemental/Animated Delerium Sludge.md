@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Animated Delerium Sludge
 >*Large Elemental*

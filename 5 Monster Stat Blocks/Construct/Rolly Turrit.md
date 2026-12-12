@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Rolly Turrit
 >*Tiny Construct, Unaligned*

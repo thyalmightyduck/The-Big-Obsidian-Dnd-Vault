@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Goblin Warrior
 >*Small Fey (Goblinoid), Chaotic Neutral*

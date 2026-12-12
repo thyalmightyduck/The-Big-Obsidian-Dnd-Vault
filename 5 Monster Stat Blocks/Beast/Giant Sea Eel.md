@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Giant Sea Eel
 >*Large Beast, Unaligned*

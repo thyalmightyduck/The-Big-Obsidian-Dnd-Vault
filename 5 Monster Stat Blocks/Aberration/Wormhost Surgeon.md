@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Wormhost Surgeon
 >*Medium Aberration, Lawful Evil*

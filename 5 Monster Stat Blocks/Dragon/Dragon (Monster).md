@@ -1,7 +1,6 @@
 ---
 aliases:
   - Dragon
-In Progress: In Progress
 ---
 ___
 >## Dragon

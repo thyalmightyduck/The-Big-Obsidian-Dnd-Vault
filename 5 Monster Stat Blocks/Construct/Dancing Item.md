@@ -3,7 +3,6 @@ tags:
   - Monster
   - Construct
   - TCE
-In Progress: In Progress
 ---
 # Dancing Item:
 ## Tasha’s Cauldron of Everything (TCE):

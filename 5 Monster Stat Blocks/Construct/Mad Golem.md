@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Mad Golem
 >*Huge Construct, Unaligned*

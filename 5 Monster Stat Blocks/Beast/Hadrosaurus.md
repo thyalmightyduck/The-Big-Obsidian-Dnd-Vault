@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Hadrosaurus
 >*Large Beast (Dinosaur), Unaligned*

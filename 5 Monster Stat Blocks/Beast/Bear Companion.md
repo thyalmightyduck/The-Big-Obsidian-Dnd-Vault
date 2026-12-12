@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Bear Companion
 >*Large Beast (Companion), Unaligned*

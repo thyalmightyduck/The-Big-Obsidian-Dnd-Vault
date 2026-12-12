@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Scufflecup Teacup
 >*Tiny Construct, Unaligned*

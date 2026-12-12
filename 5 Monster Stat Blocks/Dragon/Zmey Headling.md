@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Zmey Headling
 >*Medium Dragon, Chaotic Evil*

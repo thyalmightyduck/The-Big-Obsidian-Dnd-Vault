@@ -38,7 +38,6 @@ image:
 tags:
   - monster
   - MoDk
-In Progress: In Progress
 ---
 
 # Pyknic Maunder

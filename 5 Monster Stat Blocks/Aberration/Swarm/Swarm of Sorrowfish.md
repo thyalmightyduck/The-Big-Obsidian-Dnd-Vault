@@ -44,7 +44,6 @@ tags:
   - Aberration
   - CRCotN
   - CR6
-In Progress: Game Ready
 ---
 
 ___

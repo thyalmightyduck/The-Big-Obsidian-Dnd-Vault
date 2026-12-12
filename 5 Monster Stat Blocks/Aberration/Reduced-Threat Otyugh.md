@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Reduced-Threat Otyugh
 >*Large Aberration, Neutral*

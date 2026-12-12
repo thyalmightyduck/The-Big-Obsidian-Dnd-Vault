@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Bloody Teddy
 >*Small Construct, Chaotic Evil*

@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Reindeer
 >*Large Beast, Unaligned*

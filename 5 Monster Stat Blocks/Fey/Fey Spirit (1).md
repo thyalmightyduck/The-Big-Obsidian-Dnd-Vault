@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Fey Spirit
 >*Small Fey, Neutral*

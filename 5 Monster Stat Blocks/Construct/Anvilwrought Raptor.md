@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Anvilwrought Raptor
 >*Tiny Construct, Unaligned*

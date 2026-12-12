@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Carvaloth
 >*Small Beast, Unaligned*

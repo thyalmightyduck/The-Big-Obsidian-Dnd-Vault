@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Kobold Dragonshield
 >*Small Dragon, Any Alignment*

@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Empyrean Brazen Bull
 >*Huge Celestial, Lawful Good*

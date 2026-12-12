@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Guard Drake
 >*Medium Dragon, Unaligned*

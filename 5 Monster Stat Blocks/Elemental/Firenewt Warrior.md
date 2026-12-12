@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Firenewt Warrior
 >*Medium Elemental, Typically Neutral*

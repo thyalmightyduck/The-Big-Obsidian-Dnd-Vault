@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Ender Dragon
 >*Gargantuan Dragon, Chaotic Evil*

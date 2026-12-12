@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Gravekeeper
 >*Large Aberration (Epic Boss)*

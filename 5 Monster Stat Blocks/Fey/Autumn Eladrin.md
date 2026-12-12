@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Autumn Eladrin
 >*Medium Fey (Elf), Typically Chaotic Neutral*

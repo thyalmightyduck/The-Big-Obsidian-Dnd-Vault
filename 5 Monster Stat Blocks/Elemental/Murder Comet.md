@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Murder Comet
 >*Medium Elemental, typically Neutral Evil*

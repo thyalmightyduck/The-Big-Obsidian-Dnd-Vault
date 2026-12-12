@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Skitterling Companion
 >*Tiny Beast (Companion), Unaligned*

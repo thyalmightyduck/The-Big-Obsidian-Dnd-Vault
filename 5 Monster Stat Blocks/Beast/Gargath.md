@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Gargath
 >*Huge Beast, Unaligned*

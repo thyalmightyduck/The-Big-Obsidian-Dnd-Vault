@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Minotaur Living Crystal Statue
 >*Large Construct, Unaligned*

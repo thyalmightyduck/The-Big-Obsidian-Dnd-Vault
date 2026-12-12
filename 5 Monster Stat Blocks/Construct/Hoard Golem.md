@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Hoard Golem
 >*Huge Construct, Unaligned*

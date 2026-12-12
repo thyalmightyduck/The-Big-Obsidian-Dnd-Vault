@@ -34,7 +34,6 @@ tags:
   - monster
   - TCE
   - beast
-In Progress: In Progress
 ---
 
 # Beast of the Sky

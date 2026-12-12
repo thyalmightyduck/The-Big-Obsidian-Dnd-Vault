@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Ancient Amonkhet Dragon
 >*Gargantuan Dragon, Chaotic Evil*

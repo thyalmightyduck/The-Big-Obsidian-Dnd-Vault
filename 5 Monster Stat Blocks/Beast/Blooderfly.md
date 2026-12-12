@@ -38,7 +38,6 @@ tags:
   - monster
   - beast
   - homebrew
-In Progress: In Progress
 ---
 
 # Blooderfly

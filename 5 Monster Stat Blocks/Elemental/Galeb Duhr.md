@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Galeb Duhr
 >*Medium Elemental, Neutral*

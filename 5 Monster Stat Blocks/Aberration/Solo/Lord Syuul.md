@@ -4,7 +4,6 @@ tags:
   - Aberration
   - FM
   - CR15
-In Progress: Game Ready
 ---
 # Flee Mortals! (FM)
 ___

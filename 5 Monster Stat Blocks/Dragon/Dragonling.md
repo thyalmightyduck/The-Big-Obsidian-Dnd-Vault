@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Dragonling
 >*Tiny Dragon (Bespoke Companion, Crafted Familiar); Lawful Good*

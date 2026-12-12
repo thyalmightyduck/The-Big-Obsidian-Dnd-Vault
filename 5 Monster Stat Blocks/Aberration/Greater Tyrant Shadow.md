@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Greater Tyrant Shadow
 >*Gargantuan Aberration, Lawful Evil*

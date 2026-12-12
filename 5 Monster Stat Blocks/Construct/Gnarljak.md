@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Gnarljak
 >*Small Construct, Unaligned*

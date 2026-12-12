@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Salamander
 >*Large Elemental, Neutral Evil*

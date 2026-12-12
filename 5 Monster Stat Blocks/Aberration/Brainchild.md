@@ -4,8 +4,6 @@ tags:
   - Aberration
   - CR7
   - Homebrew
-In Progress:
-  - Game Ready
 picture: Brainchild BGR PNG.png
 ---
 # [the_mithral_canvas](https://www.instagram.com/the_mithral_canvas) (Homebrew)

@@ -3,7 +3,6 @@ tags:
   - Monster
   - Beast
   - MM25
-In Progress: In Progress
 ---
 # Riding Horse:
 ## Monster Manuel 2025 (MM25):

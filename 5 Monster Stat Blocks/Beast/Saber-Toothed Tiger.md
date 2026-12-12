@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Saber-Toothed Tiger
 >*Large Beast, Unaligned*

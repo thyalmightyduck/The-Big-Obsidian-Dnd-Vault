@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Zendikar Golem
 >*Large Construct, Unaligned*

@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Large Drake
 >*Large Beast, Neutral Good*

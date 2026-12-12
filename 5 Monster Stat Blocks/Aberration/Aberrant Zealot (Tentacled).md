@@ -4,8 +4,6 @@ tags:
   - Aberration
   - CR8
   - PaBTSO
-In Progress:
-  - Game Ready
 ---
 # Phandelver and Below: The Shattered Obelisk (PaBTSO)
 ___

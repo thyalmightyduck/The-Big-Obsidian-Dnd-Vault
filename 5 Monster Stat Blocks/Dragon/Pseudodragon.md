@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Pseudodragon
 >*Tiny Dragon, Neutral Good*

@@ -3,7 +3,6 @@ tags:
   - Monster
   - Elemental
   - IDRotF
-In Progress: In Progress
 ---
 # Auril Third Form
 ## Icewind Dale: Rime of the Frostmaiden (IDROTF): 

@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Iron Defender
 >*Medium Construct, Neutral*

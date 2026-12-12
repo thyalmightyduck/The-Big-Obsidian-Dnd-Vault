@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Rothé
 >*Large Beast (Cattle), Unaligned*

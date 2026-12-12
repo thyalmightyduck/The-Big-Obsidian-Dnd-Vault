@@ -33,7 +33,6 @@ image:
   - - Beast of the Sea BGR PNG.png
 tags:
   - monster
-In Progress: In Progress
 ---
 
 # Beast of the Sea

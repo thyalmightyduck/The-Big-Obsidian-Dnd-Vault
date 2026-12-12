@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Air Elemental
 >*Large Elemental, Neutral*

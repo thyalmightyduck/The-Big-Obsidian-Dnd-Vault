@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Mohler
 >*Small Beast (Controller), Unaligned*

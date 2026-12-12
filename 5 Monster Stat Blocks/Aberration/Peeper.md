@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Peeper
 >*Tiny Aberration (Bespoke Companion, Crafted Familiar); Neutral Good*

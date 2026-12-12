@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Knucklehead Trout
 >*Small Beast, Unaligned*

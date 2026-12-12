@@ -16,6 +16,11 @@ views:
       - Rarity
       - ItemType
       - WeaponDamage
+      - Price
+      - ItemDesc
+      - ItemWeight
+      - Source
     image: note.picture
-    cardSize: 140
-    imageAspectRatio: 0.55
+    cardSize: 200
+    imageAspectRatio: 0.7
+    imageFit: contain

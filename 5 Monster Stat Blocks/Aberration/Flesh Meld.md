@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Flesh Meld
 >*Huge Aberration, typically Chaotic Evil*

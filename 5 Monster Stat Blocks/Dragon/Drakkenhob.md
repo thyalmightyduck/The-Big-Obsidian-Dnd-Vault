@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Drakkenhob
 >*Large Dragon, Chaotic Evil*

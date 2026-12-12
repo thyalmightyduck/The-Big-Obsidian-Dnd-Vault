@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Deep One
 >*Medium Aberration (Mythos), Lawful Evil*

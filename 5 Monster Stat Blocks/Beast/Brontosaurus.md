@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Brontosaurus
 >*Gargantuan Beast (Dinosaur), Unaligned*

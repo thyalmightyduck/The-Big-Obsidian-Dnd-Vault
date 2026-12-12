@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Mjork Sootling
 >*Tiny Elemental, Chaotic Neutral*

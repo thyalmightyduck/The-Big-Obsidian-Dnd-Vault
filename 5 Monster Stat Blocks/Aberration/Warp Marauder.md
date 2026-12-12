@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Warp Marauder
 >*Medium Aberration*

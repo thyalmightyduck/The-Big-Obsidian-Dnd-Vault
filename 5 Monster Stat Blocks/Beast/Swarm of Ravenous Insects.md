@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Swarm of Ravenous Insects
 >*Medium swarm of Tiny Beasts, Unaligned*

@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Elemental Spirit
 >*Medium Elemental, Neutral*

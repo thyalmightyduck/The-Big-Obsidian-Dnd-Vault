@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Seal
 >*Medium Beast, Unaligned*

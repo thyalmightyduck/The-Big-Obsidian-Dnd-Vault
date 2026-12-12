@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Ruin Grinder
 >*Large Construct, Unaligned*

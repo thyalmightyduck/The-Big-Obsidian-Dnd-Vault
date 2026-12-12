@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Fractal Lepidoptera
 >*Huge Elemental*

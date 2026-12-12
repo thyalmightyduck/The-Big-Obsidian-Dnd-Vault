@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Cikavak
 >*Tiny Fey, Neutral*

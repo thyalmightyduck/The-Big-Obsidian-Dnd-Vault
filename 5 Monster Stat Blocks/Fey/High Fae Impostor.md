@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## High Fae Impostor
 >*Medium Fey, Any Alignment*

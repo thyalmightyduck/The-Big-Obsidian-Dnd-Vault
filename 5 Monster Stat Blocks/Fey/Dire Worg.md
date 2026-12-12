@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Dire Worg
 >*Huge Fey, Neutral Evil*

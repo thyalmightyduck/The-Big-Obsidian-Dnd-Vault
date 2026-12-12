@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Solar
 >*Large Celestial (Angel), Lawful Good*

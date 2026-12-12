@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Shadow Mauler
 >*Large Aberration, Neutral Evil*

@@ -4,7 +4,6 @@ tags:
   - Elemental
   - PHB24
   - Summon
-In Progress: In Progress
 ---
 # Elemental Spirit
 ## Players Handbook 2024 (PHB24):

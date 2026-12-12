@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Suture Golem
 >*Large Construct, Unaligned*

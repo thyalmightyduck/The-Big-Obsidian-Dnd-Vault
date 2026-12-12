@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Couatling
 >*Tiny Celestial (Couatl, Bespoke Companion, Crafted Familiar); Lawful Good*

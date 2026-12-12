@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Bladewhirl
 >*Medium Construct, Chaotic Evil*

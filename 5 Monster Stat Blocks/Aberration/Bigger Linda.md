@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Bigger Linda
 >*Gargantuan Aberration (Epic Boss)*

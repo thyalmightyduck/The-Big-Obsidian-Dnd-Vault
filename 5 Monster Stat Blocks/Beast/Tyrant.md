@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Tyrant
 >*Huge Beast, Unaligned*

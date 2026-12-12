@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Bore Worm
 >*Gargantuan Construct, Unaligned*

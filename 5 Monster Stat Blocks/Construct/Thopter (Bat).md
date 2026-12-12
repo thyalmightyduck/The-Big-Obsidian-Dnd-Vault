@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Thopter (Bat)
 >*Tiny Construct, Unaligned*

@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Fire Kraken
 >*Gargantuan Elemental, Chaotic Neutral*

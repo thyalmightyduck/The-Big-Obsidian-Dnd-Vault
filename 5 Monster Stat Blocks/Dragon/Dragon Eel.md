@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Dragon Eel
 >*Huge Dragon, Neutral*

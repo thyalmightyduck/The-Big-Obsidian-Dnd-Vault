@@ -3,7 +3,6 @@ tags:
   - Monster
   - Construct
   - TOB123
-In Progress: In Progress
 ---
 # Ushabti Royal Guard:
 ## Tome of Beasts 1 2023 Edition (TOB123):

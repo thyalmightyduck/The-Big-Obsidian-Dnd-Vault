@@ -44,7 +44,6 @@ image:
 tags:
   - monster
 statblock: true
-In Progress: In Progress
 ---
 
 ___

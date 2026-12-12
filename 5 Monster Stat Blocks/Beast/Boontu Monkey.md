@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Boontu Monkey
 >*Medium Beast, Unaligned*

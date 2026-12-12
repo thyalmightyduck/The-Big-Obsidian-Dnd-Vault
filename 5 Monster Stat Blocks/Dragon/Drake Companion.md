@@ -4,7 +4,6 @@ tags:
   - Dragon
   - Summon
   - FTD
-In Progress: In Progress
 ---
 # Drake Companion
 ## Fizban’s Treasury of Dragons (FTD):

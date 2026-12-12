@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Vampiric Ixitxachitl Cleric
 >*Medium Aberration, Chaotic Evil*

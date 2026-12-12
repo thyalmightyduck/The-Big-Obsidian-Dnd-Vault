@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Bayou Beast
 >*Large Elemental, Unaligned*

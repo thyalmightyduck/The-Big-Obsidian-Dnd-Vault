@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Monolith Champion
 >*Large Construct, Neutral*

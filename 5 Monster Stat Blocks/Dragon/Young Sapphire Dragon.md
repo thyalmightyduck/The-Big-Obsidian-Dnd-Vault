@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Young Sapphire Dragon
 >*Large Dragon (Gem), typically Lawful Neutral*

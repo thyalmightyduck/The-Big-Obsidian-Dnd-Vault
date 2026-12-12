@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Liosalfar
 >*Large Elemental, Neutral*

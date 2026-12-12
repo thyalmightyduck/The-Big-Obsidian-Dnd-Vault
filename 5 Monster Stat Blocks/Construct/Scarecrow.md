@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Scarecrow
 >*Medium Construct, Chaotic Evil*

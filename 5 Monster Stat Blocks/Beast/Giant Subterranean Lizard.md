@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Giant Subterranean Lizard
 >*Huge Beast, Unaligned*

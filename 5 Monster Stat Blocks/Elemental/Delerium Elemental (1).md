@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Delerium Elemental
 >*Large Elemental, Unaligned*

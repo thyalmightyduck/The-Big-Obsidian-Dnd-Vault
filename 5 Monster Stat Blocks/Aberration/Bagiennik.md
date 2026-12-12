@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Bagiennik
 >*Medium Aberration, Chaotic Neutral*

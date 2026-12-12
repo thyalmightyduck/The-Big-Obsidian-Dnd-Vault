@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## The Thrasvyr
 >*Large Dragon, Neutral Evil*

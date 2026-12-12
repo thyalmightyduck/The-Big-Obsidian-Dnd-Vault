@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Old Snarite
 >*Small Aberration, Neutral Evil*

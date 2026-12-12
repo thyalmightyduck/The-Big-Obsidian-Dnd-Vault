@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Azalea Dragon
 >*Medium Dragon, Any Neutral Alignment*

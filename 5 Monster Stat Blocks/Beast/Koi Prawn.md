@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Koi Prawn
 >*Large Beast, Unaligned*

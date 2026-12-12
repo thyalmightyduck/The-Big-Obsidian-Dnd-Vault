@@ -3,7 +3,6 @@ tags:
   - Monster
   - Dragon
   - MM25
-In Progress: In Progress
 ---
 # Ancient White Dragon
 ## Monster Manual (2025):

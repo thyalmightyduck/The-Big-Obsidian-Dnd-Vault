@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Crow
 >*Tiny Beast, Unaligned*

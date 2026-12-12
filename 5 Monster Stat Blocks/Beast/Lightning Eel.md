@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Lightning Eel
 >*Medium Beast (Artillery), Unaligned*

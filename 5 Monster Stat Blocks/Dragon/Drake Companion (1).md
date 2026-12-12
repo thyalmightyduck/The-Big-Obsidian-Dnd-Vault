@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Drake Companion
 >*Small Dragon*

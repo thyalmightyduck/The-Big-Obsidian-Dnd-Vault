@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Fire Elemental Myrmidon
 >*Medium Elemental, Typically Neutral*

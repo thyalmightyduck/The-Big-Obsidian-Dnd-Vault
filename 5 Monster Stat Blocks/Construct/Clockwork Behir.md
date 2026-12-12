@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Clockwork Behir
 >*Huge Construct, Neutral Evil*

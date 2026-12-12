@@ -4,8 +4,6 @@ tags:
   - Aberration
   - HGtMH
   - CR16
-In Progress:
-  - Game Ready
 ---
 # Heliana’s Guide to Monster Hunting (HGtMH)
 ___

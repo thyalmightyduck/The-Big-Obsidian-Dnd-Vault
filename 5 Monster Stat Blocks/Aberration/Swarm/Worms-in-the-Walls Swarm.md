@@ -47,7 +47,6 @@ tags:
   - swarm
   - GHMG24
   - CR3
-In Progress: Game Ready
 ---
 
 ___

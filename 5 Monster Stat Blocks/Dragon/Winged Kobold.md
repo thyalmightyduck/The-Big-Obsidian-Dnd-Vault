@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Winged Kobold
 >*Small Dragon, Neutral*

@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Shalai
 >*Large Celestial, Lawful Good*

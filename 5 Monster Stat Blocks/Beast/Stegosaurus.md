@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Stegosaurus
 >*Huge Beast (Dinosaur), Unaligned*

@@ -29,7 +29,6 @@ atlas-type: statblock
 tags:
   - monster
   - MoDk
-In Progress: In Progress
 ---
 
 # Delerium Dreg

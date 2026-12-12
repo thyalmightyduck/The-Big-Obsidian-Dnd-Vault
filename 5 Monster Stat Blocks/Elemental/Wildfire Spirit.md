@@ -4,7 +4,6 @@ tags:
   - Elemental
   - TCE
   - Summon
-In Progress: In Progress
 ---
 # Wildfire Spirit 
 ## Tasha’s Cauldron of Everything (TCE):

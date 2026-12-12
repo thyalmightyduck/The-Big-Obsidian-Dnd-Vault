@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Corrupted Larkspur Dragon
 >*Large Dragon, Neutral Evil*

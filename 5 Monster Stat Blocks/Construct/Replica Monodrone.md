@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Replica Monodrone
 >*Medium Construct, Lawful Neutral*

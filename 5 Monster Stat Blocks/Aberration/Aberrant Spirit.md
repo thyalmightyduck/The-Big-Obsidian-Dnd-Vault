@@ -3,8 +3,6 @@ tags:
   - monster
   - TCE
   - Summon
-In Progress:
-  - Game Ready
 ---
 
 # Aberrant Spirit

@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Duskthorn Dryad
 >*Medium Fey, Chaotic Neutral*

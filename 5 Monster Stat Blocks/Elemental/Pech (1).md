@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Pech
 >*Small Elemental, typically Neutral Good*

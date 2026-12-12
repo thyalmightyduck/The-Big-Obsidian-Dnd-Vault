@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Spirit Dragon Wyrmling
 >*Medium Dragon, Neutral*

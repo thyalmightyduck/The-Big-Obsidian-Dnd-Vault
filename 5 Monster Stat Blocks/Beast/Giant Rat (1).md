@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Giant Rat
 >*Small Beast, Unaligned*

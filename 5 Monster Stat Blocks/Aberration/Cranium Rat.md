@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Cranium Rat
 >*Tiny Aberration, Unaligned*

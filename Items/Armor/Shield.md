@@ -3,11 +3,12 @@ tags:
   - Items
   - Armor
   - PHB24
-image: Shield BGR PNG.png
+picture: Shield BGR PNG.png
 Source: Player's Handbook 2024 (PHB24)
 Price: 10 GP
 ItemWeight: 6 lb.
-ArmorBonus: AC +2
+ItemDesc: AC +2
+Progress: Game Ready
 ---
 Armor (Shield)
 *10 GP, 6 lb.*

@@ -4,7 +4,6 @@ tags:
   - Construct
   - TCE
   - Summon
-In Progress: In Progress
 ---
 # Steel Defender:
 ## Tasha’s Cauldron of Everything (TCE):

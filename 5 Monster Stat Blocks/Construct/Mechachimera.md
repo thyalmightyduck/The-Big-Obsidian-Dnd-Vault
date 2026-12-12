@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Mechachimera
 >*Large Construct, Chaotic Evil*

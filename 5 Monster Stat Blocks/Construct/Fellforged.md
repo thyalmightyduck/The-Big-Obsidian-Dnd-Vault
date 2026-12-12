@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Fellforged
 >*Medium Construct, Lawful Evil*

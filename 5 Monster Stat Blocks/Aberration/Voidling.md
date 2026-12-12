@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Voidling
 >*Large Aberration, Chaotic Evil*

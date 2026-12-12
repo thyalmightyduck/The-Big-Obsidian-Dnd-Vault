@@ -1,6 +1,3 @@
----
-In Progress: In Progress
----
 ___
 >## Thopter (Vulture)
 >*Medium Construct, Unaligned*
