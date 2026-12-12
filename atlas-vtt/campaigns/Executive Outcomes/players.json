@@ -5,15 +5,15 @@
     "cezymgmwgof7uqe2jkza": {
       "name": "Duck",
       "code": "577016",
-      "characters": [
-        "token-1792266772407-vopjx6"
-      ],
+      "characters": [],
       "addedAt": 1797025247019
     },
     "t62agbxzn5vw46ss3mcq": {
       "name": "Christian",
       "code": "690695",
-      "characters": [],
+      "characters": [
+        "token-1792266772407-vopjx6"
+      ],
       "addedAt": 1797028770154
     }
   },
