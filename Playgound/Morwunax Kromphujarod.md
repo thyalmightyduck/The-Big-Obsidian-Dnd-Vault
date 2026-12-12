@@ -5,7 +5,7 @@ name: Morwunax Kromphujarod
 image: atlas-vtt/assets/Morwunax_Kromphujarod_1792266771707_wlmgz4.webp
 cr: Level 8
 type: Brass Dragonborn
-hp: 63
+hp: 8d8
 size: Medium
 ac: 16
 initiative: 4
@@ -75,4 +75,5 @@ spell_slots:
     max: 1
     used: 0
     templateMax: 1
+hit_dice: "63"
 ---
