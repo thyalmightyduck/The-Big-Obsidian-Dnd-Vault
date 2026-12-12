@@ -42,6 +42,14 @@ actions:
     desc: Description
 spellsNotes: "***Spellcasting.*** Wormomancer uses Charisma as the spellcasting ability (spell save DC 13):"
 spells:
-  - Cantrips: "[[Fire Bolt]]"
-  - 1st level: "[[Alarm]]"
+  - Cantrips: "[[Fire Bolt]], [[Ray of Frost]], [[Shocking Grasp]]"
+  - 1st level: "[[Alarm]], [[Armor of Agathys]], [[Burning Hands]], [[Mage Armor]], [[Shield Spell|Shield]]"
+  - 2nd Level: "[[Arcane Lock]], [[Phantasmal Force]]"
+  - 3rd Level: "[[Fireball]], [[Haste]], [[Leomund's Tiny Hut]], [[Stinking Cloud]]"
+  - 4th Level: "[[Fire Shield]], [[Phantasmal Killer]], [[Polymorph]], [[Vitriolic Sphere]]"
+traits:
+  - name: Abjuration Savant
+    desc: |-
+      Choose two Wizard spells from the Abjuration school, each of which must be no higher than level 2, and add them to your spellbook for free.
+      In addition, whenever you gain access to a new level of spell slots in this class, you can add one Wizard spell from the Abjuration school to your spellbook for free. The chosen spell must be of a level for which you have spell slots.
 ---
