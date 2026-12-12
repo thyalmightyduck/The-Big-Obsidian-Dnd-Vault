@@ -1066,6 +1066,32 @@
           }
         ]
       }
+    },
+    {
+      "key": "spellcasting_2",
+      "label": "Spellcasting",
+      "type": "text"
+    },
+    {
+      "key": "spellcasting_3",
+      "label": "Spellcasting",
+      "type": "number",
+      "tracks": {
+        "counts": "down"
+      }
+    },
+    {
+      "key": "spellcasting_4",
+      "label": "Spellcasting",
+      "type": "pairs"
+    },
+    {
+      "key": "spellcasting_5",
+      "label": "Spellcasting",
+      "type": "number",
+      "tracks": {
+        "counts": "down"
+      }
     }
   ],
   "header": {
@@ -1229,7 +1255,7 @@
       {
         "id": "t077cs8p",
         "type": "tabs",
-        "heading": "Spellcasting",
+        "heading": "Spells",
         "blocks": [
           {
             "id": "cvnqvpmg",
@@ -1365,6 +1391,13 @@
         "field": "legendary_actions",
         "heading": "Legendary Actions",
         "introField": "legendary_description"
+      },
+      {
+        "id": "czdbr6yo",
+        "type": "track",
+        "field": "spellcasting_5",
+        "look": "boxes",
+        "counts": "down"
       }
     ]
   },

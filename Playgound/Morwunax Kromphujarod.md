@@ -100,4 +100,5 @@ spell_slots:
     used: 1
     templateMax: 1
 hit_dice: "8d8"
+spellcasting_4: []
 ---
