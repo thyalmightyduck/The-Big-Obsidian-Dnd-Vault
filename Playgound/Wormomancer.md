@@ -42,5 +42,5 @@ actions:
     desc: Description
 spellsNotes: "***Spellcasting.*** Wormomancer uses Charisma as the spellcasting ability (spell save DC 13):"
 spells:
-  - cantrips, [[Fire Bolt]]
+  - cantrips: [[Fire Bolt]] 
 ---
