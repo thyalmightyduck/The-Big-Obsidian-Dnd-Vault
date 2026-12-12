@@ -251,29 +251,30 @@
       "entry": {
         "extras": [
           {
-            "key": "spellcasting_ability",
-            "label": "Spellcasting Ability",
+            "key": "range",
+            "label": "Range",
+            "type": "text"
+          },
+          {
+            "key": "damage",
+            "label": "Damage",
+            "type": "dice"
+          },
+          {
+            "key": "type",
+            "label": "Type",
             "type": "choice",
             "options": [
-              "Intelligence",
-              "Wisdom",
-              "Charisma"
+              "Action",
+              "Bonus Action",
+              "Reaction",
+              "Ritual"
             ]
           },
           {
-            "key": "spellcasting_modifier",
-            "label": "Spellcasting Modifier",
-            "type": "number"
-          },
-          {
-            "key": "spell_save_dc",
-            "label": "Spell Save DC",
-            "type": "number"
-          },
-          {
-            "key": "spell_attack_bonus",
-            "label": "Spell Attack Bonus",
-            "type": "number"
+            "key": "requirement",
+            "label": "Requirement",
+            "type": "list"
           }
         ]
       }
@@ -287,6 +288,356 @@
       "key": "tab_2",
       "label": "Tab 2",
       "type": "entries"
+    },
+    {
+      "key": "tab_2_2",
+      "label": "Tab 2",
+      "type": "entries",
+      "entry": {
+        "extras": [
+          {
+            "key": "range",
+            "label": "Range",
+            "type": "text"
+          },
+          {
+            "key": "damage",
+            "label": "Damage",
+            "type": "dice"
+          },
+          {
+            "key": "type",
+            "label": "Type",
+            "type": "choice",
+            "options": [
+              "Action",
+              "Bonus Action",
+              "Reaction",
+              "Ritual"
+            ]
+          },
+          {
+            "key": "requirement",
+            "label": "Requirement",
+            "type": "list"
+          }
+        ]
+      }
+    },
+    {
+      "key": "tab_3",
+      "label": "Tab 3",
+      "type": "entries",
+      "entry": {
+        "extras": [
+          {
+            "key": "range",
+            "label": "Range",
+            "type": "text"
+          },
+          {
+            "key": "damage",
+            "label": "Damage",
+            "type": "dice"
+          },
+          {
+            "key": "type",
+            "label": "Type",
+            "type": "choice",
+            "options": [
+              "Action",
+              "Bonus Action",
+              "Reaction",
+              "Ritual"
+            ]
+          },
+          {
+            "key": "requirement",
+            "label": "Requirement",
+            "type": "list"
+          }
+        ]
+      }
+    },
+    {
+      "key": "tab_4",
+      "label": "Tab 4",
+      "type": "entries",
+      "entry": {
+        "extras": [
+          {
+            "key": "range",
+            "label": "Range",
+            "type": "text"
+          },
+          {
+            "key": "damage",
+            "label": "Damage",
+            "type": "dice"
+          },
+          {
+            "key": "type",
+            "label": "Type",
+            "type": "choice",
+            "options": [
+              "Action",
+              "Bonus Action",
+              "Reaction",
+              "Ritual"
+            ]
+          },
+          {
+            "key": "requirement",
+            "label": "Requirement",
+            "type": "list"
+          }
+        ]
+      }
+    },
+    {
+      "key": "tab_5",
+      "label": "Tab 5",
+      "type": "entries",
+      "entry": {
+        "extras": [
+          {
+            "key": "range",
+            "label": "Range",
+            "type": "text"
+          },
+          {
+            "key": "damage",
+            "label": "Damage",
+            "type": "dice"
+          },
+          {
+            "key": "type",
+            "label": "Type",
+            "type": "choice",
+            "options": [
+              "Action",
+              "Bonus Action",
+              "Reaction",
+              "Ritual"
+            ]
+          },
+          {
+            "key": "requirement",
+            "label": "Requirement",
+            "type": "list"
+          }
+        ]
+      }
+    },
+    {
+      "key": "tab_6",
+      "label": "Tab 6",
+      "type": "entries",
+      "entry": {
+        "extras": [
+          {
+            "key": "range",
+            "label": "Range",
+            "type": "text"
+          },
+          {
+            "key": "damage",
+            "label": "Damage",
+            "type": "dice"
+          },
+          {
+            "key": "type",
+            "label": "Type",
+            "type": "choice",
+            "options": [
+              "Action",
+              "Bonus Action",
+              "Reaction",
+              "Ritual"
+            ]
+          },
+          {
+            "key": "requirement",
+            "label": "Requirement",
+            "type": "list"
+          }
+        ]
+      }
+    },
+    {
+      "key": "tab_7",
+      "label": "Tab 7",
+      "type": "entries",
+      "entry": {
+        "extras": [
+          {
+            "key": "range",
+            "label": "Range",
+            "type": "text"
+          },
+          {
+            "key": "damage",
+            "label": "Damage",
+            "type": "dice"
+          },
+          {
+            "key": "type",
+            "label": "Type",
+            "type": "choice",
+            "options": [
+              "Action",
+              "Bonus Action",
+              "Reaction",
+              "Ritual"
+            ]
+          },
+          {
+            "key": "requirement",
+            "label": "Requirement",
+            "type": "list"
+          }
+        ]
+      }
+    },
+    {
+      "key": "tab_8",
+      "label": "Tab 8",
+      "type": "entries",
+      "entry": {
+        "extras": [
+          {
+            "key": "range",
+            "label": "Range",
+            "type": "text"
+          },
+          {
+            "key": "damage",
+            "label": "Damage",
+            "type": "dice"
+          },
+          {
+            "key": "type",
+            "label": "Type",
+            "type": "choice",
+            "options": [
+              "Action",
+              "Bonus Action",
+              "Reaction",
+              "Ritual"
+            ]
+          },
+          {
+            "key": "requirement",
+            "label": "Requirement",
+            "type": "list"
+          }
+        ]
+      }
+    },
+    {
+      "key": "tab_9",
+      "label": "Tab 9",
+      "type": "entries",
+      "entry": {
+        "extras": [
+          {
+            "key": "range",
+            "label": "Range",
+            "type": "text"
+          },
+          {
+            "key": "damage",
+            "label": "Damage",
+            "type": "dice"
+          },
+          {
+            "key": "type",
+            "label": "Type",
+            "type": "choice",
+            "options": [
+              "Action",
+              "Bonus Action",
+              "Reaction",
+              "Ritual"
+            ]
+          },
+          {
+            "key": "requirement",
+            "label": "Requirement",
+            "type": "list"
+          }
+        ]
+      }
+    },
+    {
+      "key": "tab_10",
+      "label": "Tab 10",
+      "type": "entries",
+      "entry": {
+        "extras": [
+          {
+            "key": "range",
+            "label": "Range",
+            "type": "text"
+          },
+          {
+            "key": "damage",
+            "label": "Damage",
+            "type": "dice"
+          },
+          {
+            "key": "type",
+            "label": "Type",
+            "type": "choice",
+            "options": [
+              "Action",
+              "Bonus Action",
+              "Reaction",
+              "Ritual"
+            ]
+          },
+          {
+            "key": "requirement",
+            "label": "Requirement",
+            "type": "list"
+          }
+        ]
+      }
+    },
+    {
+      "key": "tab_11",
+      "label": "Tab 11",
+      "type": "entries",
+      "entry": {
+        "extras": [
+          {
+            "key": "range",
+            "label": "Range",
+            "type": "text"
+          },
+          {
+            "key": "damage",
+            "label": "Damage",
+            "type": "dice"
+          },
+          {
+            "key": "type",
+            "label": "Type",
+            "type": "choice",
+            "options": [
+              "Action",
+              "Bonus Action",
+              "Reaction",
+              "Ritual"
+            ]
+          },
+          {
+            "key": "requirement",
+            "label": "Requirement",
+            "type": "list"
+          }
+        ]
+      }
     }
   ],
   "header": {
@@ -431,58 +782,142 @@
         "addLabel": "Add action"
       },
       {
-        "id": "ux9a4tew",
-        "type": "entries",
-        "field": "cantrips",
-        "heading": "Cantrips"
-      },
-      {
         "id": "sxe4ioaj",
         "type": "counters",
         "field": "spell_slots"
-      },
-      {
-        "id": "7qe1vvsl",
-        "type": "tabs",
-        "heading": "1st Level Spells",
-        "blocks": [
-          {
-            "id": "ip4bne59",
-            "type": "section",
-            "heading": "1st Level",
-            "blocks": [
-              {
-                "id": "fd20j4vt",
-                "type": "entries",
-                "field": "field_1st_level_spells"
-              }
-            ]
-          },
-          {
-            "id": "xnhpb3pp",
-            "type": "section",
-            "heading": "2nd Level",
-            "blocks": [
-              {
-                "id": "uqakx94a",
-                "type": "entries",
-                "field": "tab_2"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "id": "vt39gi6q",
-        "type": "entries",
-        "field": "field_2nd_level_spells",
-        "heading": "2nd Level Spells"
       },
       {
         "id": "b5bonus0",
         "type": "entries",
         "field": "bonus_actions",
         "heading": "Bonus Actions"
+      },
+      {
+        "id": "t077cs8p",
+        "type": "tabs",
+        "heading": "Spellcasting",
+        "blocks": [
+          {
+            "id": "cvnqvpmg",
+            "type": "section",
+            "heading": "Cantrips",
+            "blocks": [
+              {
+                "id": "5hkcs8ot",
+                "type": "entries",
+                "field": "spellcasting"
+              }
+            ]
+          },
+          {
+            "id": "52ckinol",
+            "type": "section",
+            "heading": "1st Level",
+            "blocks": [
+              {
+                "id": "ozh57h19",
+                "type": "entries",
+                "field": "tab_2_2"
+              }
+            ]
+          },
+          {
+            "id": "9a9ivdpy",
+            "type": "section",
+            "heading": "2nd Level",
+            "blocks": [
+              {
+                "id": "oty00gfg",
+                "type": "entries",
+                "field": "tab_3"
+              }
+            ]
+          },
+          {
+            "id": "5rb24l3w",
+            "type": "section",
+            "heading": "3rd Level",
+            "blocks": [
+              {
+                "id": "ydn5fy3j",
+                "type": "entries",
+                "field": "tab_4"
+              }
+            ]
+          },
+          {
+            "id": "hw42fppo",
+            "type": "section",
+            "heading": "4th Level",
+            "blocks": [
+              {
+                "id": "yeocqer7",
+                "type": "entries",
+                "field": "tab_5"
+              }
+            ]
+          },
+          {
+            "id": "b0p6d3hc",
+            "type": "section",
+            "heading": "5th Level",
+            "blocks": [
+              {
+                "id": "t7q6tnjz",
+                "type": "entries",
+                "field": "tab_6"
+              }
+            ]
+          },
+          {
+            "id": "oy46gbub",
+            "type": "section",
+            "heading": "6th Level",
+            "blocks": [
+              {
+                "id": "stz4yjjn",
+                "type": "entries",
+                "field": "tab_7"
+              }
+            ]
+          },
+          {
+            "id": "ocg1gtlw",
+            "type": "section",
+            "heading": "7th Level",
+            "blocks": [
+              {
+                "id": "9zn1g8mu",
+                "type": "entries",
+                "field": "tab_8"
+              }
+            ]
+          },
+          {
+            "id": "uqkgsypt",
+            "type": "section",
+            "heading": "8th Level",
+            "blocks": [
+              {
+                "id": "cgqlt6dm",
+                "type": "entries",
+                "field": "tab_9"
+              }
+            ]
+          },
+          {
+            "id": "irusjccu",
+            "type": "section",
+            "heading": "9th Level",
+            "blocks": [
+              {
+                "id": "sdcw3rk9",
+                "type": "entries",
+                "field": "tab_10"
+              }
+            ]
+          }
+        ]
       },
       {
         "id": "b5react0",
