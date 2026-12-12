@@ -176,14 +176,24 @@
       "entry": {
         "extras": [
           {
-            "key": "range",
-            "label": "Range",
+            "key": "atk_bonus_dc",
+            "label": "ATK Bonus",
+            "type": "dice"
+          },
+          {
+            "key": "save_dc",
+            "label": "Save DC",
             "type": "text"
           },
           {
             "key": "damage",
             "label": "Damage",
             "type": "dice"
+          },
+          {
+            "key": "range",
+            "label": "Range",
+            "type": "text"
           }
         ]
       }

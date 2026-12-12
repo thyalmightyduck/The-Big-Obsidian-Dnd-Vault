@@ -36,7 +36,16 @@ skillsaves:
   - Intimidation: 3
   - Performance: 3
   - Persuasion: 6
-actions: []
+actions:
+  - name: Longbow +1
+    atk_bonus_dc: "+8"
+    damage: 1d8 Piercieng
+    range: 150/600ft
+    desc: Slow
+  - name: Breath Weapon
+    save_dc: 13 Dex
+    damage: 2d10 Fire
+    range: 15ft Line/Cone
 traits: []
 tab_2_2: []
 spellcasting: []
@@ -49,31 +58,31 @@ spell_slots:
     used: 0
   - name: 3rd Level
     max: 1
-    used: 0
+    used: 1
     templateMax: 1
   - name: 4th Level
     max: 1
-    used: 0
+    used: 1
     templateMax: 1
   - name: 5th Level
     max: 1
-    used: 0
+    used: 1
     templateMax: 1
   - name: 6th Level
     max: 1
-    used: 0
+    used: 1
     templateMax: 1
   - name: 7th Level
     max: 1
-    used: 0
+    used: 1
     templateMax: 1
   - name: 8th Level
     max: 1
-    used: 0
+    used: 1
     templateMax: 1
   - name: 9th Level
     max: 1
-    used: 0
+    used: 1
     templateMax: 1
 hit_dice: "8d8"
 ---
