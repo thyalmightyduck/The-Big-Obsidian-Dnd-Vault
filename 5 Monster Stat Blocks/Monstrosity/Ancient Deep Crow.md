@@ -1,5 +1,5 @@
 ---
-Progress: In Progress
+{}
 ---
 ___
 >## Ancient Deep Crow

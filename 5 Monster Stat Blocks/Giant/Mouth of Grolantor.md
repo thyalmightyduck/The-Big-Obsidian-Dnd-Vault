@@ -1,5 +1,5 @@
 ---
-Progress: In Progress
+{}
 ---
 ___
 >## Mouth of Grolantor

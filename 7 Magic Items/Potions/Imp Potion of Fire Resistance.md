@@ -1,7 +1,6 @@
 ---
 tags:
   - MagicItem
-Progress: Progress
 ---
 #### Imp Potion of Fire Resistance
 

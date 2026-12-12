@@ -1,5 +1,5 @@
 ---
-Progress: In Progress
+{}
 ---
 ___
 >## Montaron and the Laughing Skull

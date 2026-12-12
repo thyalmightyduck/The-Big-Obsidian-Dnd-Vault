@@ -3,7 +3,7 @@ tags:
   - Monster
   - Beast
   - Homebrew
-Progress: In Progress
+In Progress: In Progress
 ---
 # Vampster Swarm:
 ```statblock

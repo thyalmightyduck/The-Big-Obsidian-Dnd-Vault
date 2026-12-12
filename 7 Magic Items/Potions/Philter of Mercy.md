@@ -1,7 +1,6 @@
 ---
 tags:
   - MagicItem
-Progress: Progress
 ---
 #### Philter of Mercy
 

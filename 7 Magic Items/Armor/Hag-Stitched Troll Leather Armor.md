@@ -1,7 +1,6 @@
 ---
 tags:
   - MagicItem
-Progress: In Progress
 ---
 #### Hag-Stitched Troll Leather Armor
 

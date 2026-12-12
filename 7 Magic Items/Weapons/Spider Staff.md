@@ -1,7 +1,6 @@
 ---
 tags:
   - MagicItem
-Progress: In Progress
 ---
 #### Spider Staff
 

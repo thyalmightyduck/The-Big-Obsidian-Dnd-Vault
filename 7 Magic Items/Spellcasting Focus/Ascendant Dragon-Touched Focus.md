@@ -1,7 +1,6 @@
 ---
 tags:
   - MagicItem
-Progress: Progress
 ---
 #### Ascendant Dragon-Touched Focus
 

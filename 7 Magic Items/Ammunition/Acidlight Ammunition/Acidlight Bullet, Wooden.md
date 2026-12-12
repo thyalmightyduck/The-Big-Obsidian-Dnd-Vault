@@ -1,6 +1,4 @@
 ---
-Progress:
-  - Game Ready
 Rarity: Rare
 picture: Acidlight Ammunition BGR PNG.png
 tags:

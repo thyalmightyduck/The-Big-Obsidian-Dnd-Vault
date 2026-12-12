@@ -1,7 +1,6 @@
 ---
 tags:
   - MagicItem
-Progress: In Progress
 ---
 *Weapon ([[Cavalry Pick]]), Uncommon*
 **Weapon:** 1d8 Piercing, Advanced Weapon, Melee Weapon

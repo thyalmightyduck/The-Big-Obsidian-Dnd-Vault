@@ -4,8 +4,6 @@ tags:
   - Ammunition
   - GenericVariant
   - Uncommon
-Progress:
-  - Game Ready
 Rarity: Uncommon
 ---
 # Dungeon Master’s Guide 2024 (DMG24)

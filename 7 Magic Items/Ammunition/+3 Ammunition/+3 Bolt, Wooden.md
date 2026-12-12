@@ -5,7 +5,6 @@ tags:
   - VeryRare
   - DMG24
   - Ammunition
-Progress: Game Ready
 Rarity: Very Rare
 ---
 # Dungeon Master’s Guide 2024 (DMG24)

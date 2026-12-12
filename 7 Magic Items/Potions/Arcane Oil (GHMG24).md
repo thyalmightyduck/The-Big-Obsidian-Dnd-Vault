@@ -4,8 +4,6 @@ tags:
   - Potion
   - Rare
   - GHMG24
-Progress:
-  - Game Ready
 Rarity: Rare
 ---
 ### Grim Hallow: Monster Grimoire 2024 (GHMG24)

@@ -1,7 +1,6 @@
 ---
 tags:
   - MagicItem
-Progress: In Progress
 ---
 *Weapon [[Handgun]], Uncommon*
 **Weapon:** 2d4 Piercing Martial Weapon, Ranged Weapon, Firearm

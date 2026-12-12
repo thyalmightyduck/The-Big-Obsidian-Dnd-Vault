@@ -1,7 +1,6 @@
 ---
 tags:
   - MagicItem
-Progress: In Progress
 ---
 *Weapon [[Items/Weapons/Double Spear]], Uncommon*
 **Weapon:** 1d6 Piercing, Advanced Weapon, Melee Weapon

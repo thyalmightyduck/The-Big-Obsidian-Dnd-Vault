@@ -1,7 +1,6 @@
 ---
 tags:
   - MagicItem
-Progress: In Progress
 ---
 *Weapon [[Mattock]], Rare (Requires Attunement)*
 **Weapon:** 1d12 Piercing, Martial Weapon, Melee Weapon

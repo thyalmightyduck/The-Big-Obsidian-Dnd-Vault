@@ -1,5 +1,5 @@
 ---
-Progress: In Progress
+In Progress: In Progress
 ---
 ___
 >## Core Spawn Seer

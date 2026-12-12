@@ -1,5 +1,5 @@
 ---
-Progress:
+In Progress:
   - Game Ready
 aliases:
   - Swarm of Insects

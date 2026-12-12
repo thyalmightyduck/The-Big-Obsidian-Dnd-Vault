@@ -5,8 +5,6 @@ tags:
   - GenericVariant
   - VeryRare
   - BMT
-Progress:
-  - Game Ready
 Rarity: Very Rare
 ---
 # The Book of Many Things (BMT)

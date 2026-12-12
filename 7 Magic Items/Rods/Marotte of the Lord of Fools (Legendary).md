@@ -1,7 +1,6 @@
 ---
 tags:
   - MagicItem
-Progress: Progress
 ---
 #### Marotte of the Lord of Fools (Legendary)
 

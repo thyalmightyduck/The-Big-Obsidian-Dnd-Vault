@@ -5,8 +5,6 @@ tags:
   - Uncommon
   - AU
   - Wooden
-Progress:
-  - Game Ready
 Rarity: Uncommon
 Source: Arcana Unleashed (AU)
 ---

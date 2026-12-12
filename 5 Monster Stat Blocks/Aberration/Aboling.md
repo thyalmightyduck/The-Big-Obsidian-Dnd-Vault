@@ -5,7 +5,7 @@ tags:
   - CR-1
   - HGtMH
   - Summon
-Progress:
+In Progress:
   - Game Ready
 ---
 # Heliana’s Guide to Monster Hunting

@@ -5,8 +5,6 @@ tags:
   - GenericVariant
   - Common
   - MinorTier
-Progress:
-  - Game Ready
 Rarity: Common
 picture: Bird's-Eye Bolt BGR BGR PNG.png
 ---

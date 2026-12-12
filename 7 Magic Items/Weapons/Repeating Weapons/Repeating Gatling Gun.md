@@ -1,7 +1,6 @@
 ---
 tags:
   - MagicItem
-Progress: In Progress
 ---
 *Uncommon (Requires [[Attunement]])*
 **Weapon:** 2d6 Piercing Martial Weapon, Ranged Weapon, Firearm

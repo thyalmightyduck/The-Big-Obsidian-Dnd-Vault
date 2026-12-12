@@ -1,7 +1,6 @@
 ---
 tags:
   - MagicItem
-Progress: In Progress
 ---
 #### +2 Studded Leather Armor of Acid Resistance
 

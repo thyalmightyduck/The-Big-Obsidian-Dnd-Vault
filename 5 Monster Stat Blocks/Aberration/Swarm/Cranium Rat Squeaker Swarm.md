@@ -5,7 +5,7 @@ tags:
   - CR5
   - MPP
   - Monster
-Progress: Game Ready
+In Progress: Game Ready
 ---
 # Morte’s Planar Parade (MPP)
 ___

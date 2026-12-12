@@ -1,7 +1,6 @@
 ---
 tags:
   - MagicItem
-Progress: In Progress
 ---
 *Weapon [[Warhammer]], Rare (Requires Attunement)*
 **Weapon:** 1d8 Bludgeoning, Martial Weapon, Melee Weapon

@@ -1,7 +1,6 @@
 ---
 tags:
   - MagicItem
-Progress: In Progress
 ---
 **Weapon:** 2d6 Fire Simple Weapon, Ranged Weapon, Firearm
 **Properties:** Ammunition (Range 30/120ft.; Flare), Firearm, Loading, Modern Era

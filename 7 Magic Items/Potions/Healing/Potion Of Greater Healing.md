@@ -1,7 +1,6 @@
 ---
 tags:
   - MagicItem
-Progress: Progress
 ---
 > [!infobox]
 > # Potion Of Greater Healing

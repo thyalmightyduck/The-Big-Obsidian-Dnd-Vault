@@ -3,7 +3,7 @@ tags:
   - Monster
   - Elemental
   - MM25
-Progress: In Progress
+In Progress: In Progress
 ---
 # Efreeti
 ## Monster Manual 2025 (MM25):

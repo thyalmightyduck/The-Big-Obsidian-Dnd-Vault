@@ -4,7 +4,7 @@ tags:
   - Aberration
   - AitFRTHP
   - CR5
-Progress: In Progress
+In Progress: In Progress
 ---
 # Adventures in the Forgotten Realms: The Hidden Page (AitFRTHP)
 ___

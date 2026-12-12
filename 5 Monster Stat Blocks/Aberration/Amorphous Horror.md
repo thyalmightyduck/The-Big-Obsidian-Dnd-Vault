@@ -4,7 +4,7 @@ tags:
   - Aberration
   - CR5
   - GHMG24
-Progress:
+In Progress:
   - Game Ready
 ---
 # Grim Hallow: Monster Grimoire 2024 (GHMG24)

@@ -6,8 +6,6 @@ tags:
   - Legendary
   - Attunement
   - hombrew
-Progress:
-  - Game Ready
 Rarity: Legendary
 picture: Magisters Mantle BGR PNG.png
 ---

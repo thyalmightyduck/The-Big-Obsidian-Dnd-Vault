@@ -1,7 +1,6 @@
 ---
 tags:
   - MagicItem
-Progress: In Progress
 ---
 *Weapon [[War Pick]], Uncommon*
 **Weapon:** 1d8 Piercing, Martial Weapon, Melee Weapon

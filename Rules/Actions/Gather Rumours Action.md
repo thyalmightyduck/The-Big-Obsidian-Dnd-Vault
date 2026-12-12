@@ -5,8 +5,6 @@ tags:
   - Actions
   - Rules
   - TLotRR
-Progress:
-  - Book Ready
 ---
 # The Lord of the Rings Roleplaying (TLotRR)
 ## Gather Rumours

@@ -5,7 +5,7 @@ tags:
   - EpicBoss
   - CR23
   - MoDk
-Progress:
+In Progress:
   - Game Ready
 ---
 # Monsters of Drakkenheim (MoDk)

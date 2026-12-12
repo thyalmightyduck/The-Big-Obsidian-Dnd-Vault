@@ -5,8 +5,6 @@ tags:
   - Uncommon
   - BndD
   - Futuristic
-Progress:
-  - Game Ready
 Rarity: Uncommon
 Source: D&D Beyond Drops (BndD)
 ---

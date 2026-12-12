@@ -1,7 +1,6 @@
 ---
 tags:
   - MagicItem
-Progress: In Progress
 ---
 *Weapon [[Light Hammer]], Rare (Requires Attunement)*
 **Weapon:** 1d4 Bludgeoning Simple Weapon, Melee Weapon

@@ -4,8 +4,6 @@ aliases:
 tags:
   - Rules
   - Actions
-Progress:
-  - Game Ready
 ---
 ## Escape a Grapple
 

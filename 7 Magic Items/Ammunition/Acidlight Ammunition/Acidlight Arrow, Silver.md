@@ -1,6 +1,4 @@
 ---
-Progress:
-  - Game Ready
 tags:
   - MagicItem
   - Ammunition

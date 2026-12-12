@@ -4,8 +4,6 @@ tags:
   - conjuration
   - Level3
   - concentration
-Progress:
-  - Book Ready
 ---
 #### Summon Lesser Demons
 *Level 3 Conjuration*

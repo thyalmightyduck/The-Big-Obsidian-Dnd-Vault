@@ -3,8 +3,6 @@ tags:
   - BastionFacility
   - AU
   - Rules
-Progress:
-  - Game Ready
 ---
 # Arcana Unleashed (AU)
 ## Geothermal Vent

@@ -4,8 +4,6 @@ tags:
   - AdventuringGear
   - PHB24
 Rarity: Mundane
-Progress:
-  - Game Ready
 ---
 # Player’s Handbook 2024 (PHB24)
 #### Mirror

@@ -5,8 +5,6 @@ tags:
   - Rare
   - Attunement
   - Homebrew
-Progress:
-  - Game Ready
 Rarity: Rare
 picture: Hook Chain BGR PNG.png
 ---

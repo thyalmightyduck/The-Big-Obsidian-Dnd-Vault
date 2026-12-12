@@ -1,5 +1,5 @@
 ---
-Progress:
+In Progress:
   - Game Ready
 picture: Kuo-toa Whip BGR PNG.png
 tags:

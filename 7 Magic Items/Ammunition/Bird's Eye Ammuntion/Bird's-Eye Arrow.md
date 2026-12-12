@@ -4,8 +4,6 @@ tags:
   - Ammunition
   - Common
   - TGS2
-Progress:
-  - Game Ready
 picture: Bird's-Eye Bolt BGR BGR PNG.png
 Rarity: Common
 ---

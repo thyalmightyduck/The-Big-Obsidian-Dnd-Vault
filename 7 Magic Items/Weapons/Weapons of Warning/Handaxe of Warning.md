@@ -1,7 +1,6 @@
 ---
 tags:
   - MagicItem
-Progress: In Progress
 ---
 *Weapon [[Handaxe]], Uncommon (Requires Attunement)*
 **Weapon:** 1d6 Slashing Simple Weapon, Melee Weapon

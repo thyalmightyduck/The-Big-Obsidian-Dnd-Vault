@@ -12,8 +12,6 @@ range: 30 ft.
 componenets: Vocal, Semantic, Material
 aliases:
   - Wrack
-Progress:
-  - Book Ready
 ---
 #### Wrack
 *Level 2 Necromancy*

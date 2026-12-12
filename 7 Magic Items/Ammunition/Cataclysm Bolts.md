@@ -4,8 +4,6 @@ tags:
   - Ammunition
   - VeryRare
   - TDCSR
-Progress:
-  - Game Ready
 Source: Tal'Dorei Campaign Setting Reborn (TDCSR)
 Rarity: Very Rare
 ---

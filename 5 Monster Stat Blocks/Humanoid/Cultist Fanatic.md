@@ -1,6 +1,4 @@
 ---
-Progress:
-  - Game Ready
 picture: Cultist Fanatic BGR PNG.png
 tags:
   - Monster

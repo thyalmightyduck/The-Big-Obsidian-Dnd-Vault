@@ -1,7 +1,6 @@
 ---
 tags:
   - MagicItem
-Progress: Progress
 ---
 # Headmaster’s Ring
 > [!infobox]

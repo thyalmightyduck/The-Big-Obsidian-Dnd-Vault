@@ -5,7 +5,6 @@ tags:
   - GenericVariant
   - Rare
   - TGS124
-Progress: In Progress
 picture: Acidlight Ammunition BGR PNG.png
 Rarity: Rare
 ---

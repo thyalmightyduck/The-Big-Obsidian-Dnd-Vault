@@ -5,8 +5,6 @@ tags:
   - Uncommon
   - BndD
   - Silvered
-Progress:
-  - Game Ready
 Rarity: Uncommon
 Source: D&D Beyond Drops (BndD)
 ---

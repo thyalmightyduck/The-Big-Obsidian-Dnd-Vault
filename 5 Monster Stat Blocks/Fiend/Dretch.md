@@ -1,5 +1,4 @@
 ---
-Progress: In Progress
 aliases:
   - Dretches
 ---

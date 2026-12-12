@@ -5,8 +5,6 @@ tags:
   - Legendary
   - Attunement
   - Weapon
-Progress:
-  - Game Ready
 Rarity: Legendary
 picture: Memento of the Shapeless BGR PNG.png
 ---

@@ -5,7 +5,6 @@ tags:
   - VeryRare
   - Futuristic
   - DMG24
-Progress: Game Ready
 Rarity: Very Rare
 ---
 # Dungeon Master’s Guide 2024 (DMG24)

@@ -1,7 +1,6 @@
 ---
 tags:
   - MagicItem
-Progress: In Progress
 ---
 *Uncommon*
 **Weapon:** 1d6 Slashing Simple Weapon, Melee Weapon

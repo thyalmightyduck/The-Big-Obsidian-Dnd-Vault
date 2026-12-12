@@ -4,7 +4,7 @@ tags:
   - Aberration
   - CR4
   - TOB123
-Progress:
+In Progress:
   - Game Ready
 ---
 # Tome of Beasts 1 2023 Edition (ToB123)

@@ -4,7 +4,7 @@ tags:
   - Aberration
   - CR1
   - MoDk
-Progress:
+In Progress:
   - Game Ready
 ---
 # Monsters of Drakkenheim (MoDk)

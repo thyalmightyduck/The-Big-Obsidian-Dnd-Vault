@@ -9,8 +9,6 @@ tags:
   - PiercingDamage
   - Vestige
   - EGW
-Progress:
-  - Game Ready
 Rarity: Artifact
 ---
 ## Explorer’s Guide to Wildemount (EGW):

@@ -4,8 +4,6 @@ tags:
   - humanoid
   - MM25
   - CR6
-Progress:
-  - Game Ready
 picture: Mage BGR PNG.png
 ---
 ## Monster Manuel 2025 (MM25)

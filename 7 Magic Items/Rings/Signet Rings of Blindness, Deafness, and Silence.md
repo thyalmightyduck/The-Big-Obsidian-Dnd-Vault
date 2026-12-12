@@ -1,7 +1,6 @@
 ---
 tags:
   - MagicItem
-Progress: Progress
 ---
 #### Signet Rings of Blindness, Deafness, and Silence
 

@@ -7,7 +7,6 @@ tags:
   - SimpleWeapon
   - MeleeWeapon
   - TCM24
-Progress: In Progress
 picture: Shovel of Yorgrim BGR PNG.png
 ---
 # The Crooked Moon 2024 (TCM24)

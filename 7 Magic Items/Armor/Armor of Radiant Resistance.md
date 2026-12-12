@@ -5,8 +5,6 @@ tags:
   - GenericVariant
   - Rare
   - Attunement
-Progress:
-  - Game Ready
 ---
 # Dungeon Master’s Guide 2024 (DMG24)
 #### Armor of Radiant Resistance

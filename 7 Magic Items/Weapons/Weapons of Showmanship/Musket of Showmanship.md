@@ -22,8 +22,6 @@ Weapon Property:
   - Two Handed
 Mastery: Slow
 picture: Weapon of Showmanship BGR PNG.png
-Progress:
-  - Game Ready
 ---
 ### The Griffon’s Saddlebag, Book 1 2024 (TGS124)
 #### Musket of Showmanship

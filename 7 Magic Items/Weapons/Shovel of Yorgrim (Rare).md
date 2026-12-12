@@ -10,8 +10,6 @@ tags:
   - TwoHanded
   - MasteryPush
   - TCM24
-Progress:
-  - Game Ready
 picture: Shovel of Yorgrim BGR PNG.png
 Rarity: Rare
 ---

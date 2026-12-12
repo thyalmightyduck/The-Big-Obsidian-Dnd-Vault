@@ -1,5 +1,5 @@
 ---
-Progress: In Progress
+In Progress: In Progress
 ---
 # Monsters of Drakkenheim (MoDk)
 ___

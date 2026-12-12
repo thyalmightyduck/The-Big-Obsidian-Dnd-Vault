@@ -1,7 +1,6 @@
 ---
 tags:
   - MagicItem
-Progress: In Progress
 ---
 *Weapon [[Dagger]], Rare (Requires Attunement)*
 **Weapon:** 1d4 Piercing, Finesse, Light, Thrown (20/60 ft.)

@@ -1,7 +1,7 @@
 ---
 aliases:
   - Autognome
-Progress: In Progress
+In Progress: In Progress
 ---
 ___
 >## Autognome

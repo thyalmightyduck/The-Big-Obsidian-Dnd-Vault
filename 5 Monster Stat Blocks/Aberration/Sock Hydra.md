@@ -39,7 +39,7 @@ tags:
   - monster
   - hombrew
   - Aberration
-Progress: In Progress
+In Progress: In Progress
 ---
 
 # Sock Hydra

@@ -4,8 +4,6 @@ tags:
   - Ammunition
   - Rare
   - TGS124
-Progress:
-  - Game Ready
 picture: Acidlight Ammunition BGR PNG.png
 Rarity: Rare
 ---

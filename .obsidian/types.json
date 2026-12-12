@@ -4,9 +4,10 @@
     "cssclasses": "multitext",
     "tags": "tags",
     "picture": "text",
-    "Progress": "multitext",
+    "Progress": "text",
     "BastionPrerequisites": "multitext",
     "Weapon Property": "multitext",
-    "WeaponType": "multitext"
+    "WeaponType": "multitext",
+    "In Progress": "text"
   }
 }

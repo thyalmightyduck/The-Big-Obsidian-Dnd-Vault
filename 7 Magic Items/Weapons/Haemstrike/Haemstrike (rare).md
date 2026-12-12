@@ -5,8 +5,6 @@ tags:
   - MeleeWeapon
   - Rare
   - Attunement
-Progress:
-  - Game Ready
 picture: Haemstrike BGR PNG.png
 Rarity: Rare
 ---

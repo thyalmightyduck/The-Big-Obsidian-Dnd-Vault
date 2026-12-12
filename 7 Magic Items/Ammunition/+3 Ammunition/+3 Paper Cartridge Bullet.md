@@ -4,7 +4,6 @@ tags:
   - Ammunition
   - VeryRare
   - DMG24
-Progress: Game Ready
 Rarity: Very Rare
 ---
 # Dungeon Maser’s Guide 2024 (DMG24)

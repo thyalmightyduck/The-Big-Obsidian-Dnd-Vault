@@ -5,8 +5,6 @@ tags:
   - DMG24
   - ArtObject
 Rarity: Mundane
-Progress:
-  - Game Ready
 ---
 # Dungeon Master’s Guide 2024 (DMG24)
 #### Pair of engraved bone dice

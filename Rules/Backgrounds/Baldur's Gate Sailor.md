@@ -2,8 +2,6 @@
 tags:
   - backgrounds
   - BGDIA
-Progress:
-  - Book Ready
 ---
 # Baldur’s Gate: Descent into Avernus (BGDIA)
 ## Baldur's Gate Sailor

@@ -1,5 +1,5 @@
 ---
-Progress: In Progress
+In Progress: In Progress
 ---
 # Heliana’s Guide to Monster Hunting
 ___

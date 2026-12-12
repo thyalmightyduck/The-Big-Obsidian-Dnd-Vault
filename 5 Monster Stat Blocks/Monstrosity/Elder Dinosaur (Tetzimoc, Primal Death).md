@@ -1,5 +1,5 @@
 ---
-Progress: In Progress
+{}
 ---
 ___
 >## Elder Dinosaur (Tetzimoc, Primal Death)

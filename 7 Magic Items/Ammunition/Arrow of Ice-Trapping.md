@@ -4,8 +4,6 @@ tags:
   - Ammunition
   - Rare
   - NWB
-Progress:
-  - Game Ready
 Rarity: Rare
 ---
 # Northlands Worldbook (NWB)

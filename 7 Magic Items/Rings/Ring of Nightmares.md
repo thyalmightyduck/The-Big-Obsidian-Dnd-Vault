@@ -5,8 +5,6 @@ tags:
   - Rare
   - Attunement
   - GHCG24
-Progress:
-  - Game Ready
 Rarity: Rare
 ---
 # Grim Hallow: Campaign Guide 2024 (GHCG24)

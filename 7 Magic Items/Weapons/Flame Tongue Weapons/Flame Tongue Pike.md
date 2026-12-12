@@ -1,7 +1,6 @@
 ---
 tags:
   - MagicItem
-Progress: In Progress
 ---
 *Weapon [[Pike]], Rare (Requires Attunement)*
 **Weapon:** 1d10 Piercing Martial Weapon, Melee Weapon

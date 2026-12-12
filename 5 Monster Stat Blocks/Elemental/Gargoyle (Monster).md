@@ -1,7 +1,7 @@
 ---
 aliases:
   - Gargoyle
-Progress: In Progress
+In Progress: In Progress
 ---
 ___
 >## Gargoyle

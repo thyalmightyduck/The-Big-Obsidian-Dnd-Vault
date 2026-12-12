@@ -2,8 +2,6 @@
 tags:
   - backgrounds
   - VtMBB
-Progress:
-  - Book Ready
 ---
 # Vampire: The Masquerade - Bound by Blood (VtMBB)
 ## Touchstone

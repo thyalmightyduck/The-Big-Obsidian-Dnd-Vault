@@ -1,6 +1,4 @@
 ---
-Progress:
-  - Game Ready
 aliases:
   - Ice Troll
 tags:

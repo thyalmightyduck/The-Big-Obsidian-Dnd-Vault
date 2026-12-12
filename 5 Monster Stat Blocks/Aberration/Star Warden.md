@@ -62,7 +62,7 @@ tags:
   - monster
   - MoDk
   - Aberration
-Progress: In Progress
+In Progress: In Progress
 ---
 
 # Star Warden

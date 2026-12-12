@@ -7,8 +7,6 @@ tags:
   - Attunement
   - MajorTier
   - TGS2
-Progress:
-  - Game Ready
 picture: Jo'Catian Denier BGR PNG.png
 Rarity: Uncommon
 ---

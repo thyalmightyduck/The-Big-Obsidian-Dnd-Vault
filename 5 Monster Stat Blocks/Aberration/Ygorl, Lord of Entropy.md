@@ -1,5 +1,5 @@
 ---
-Progress: In Progress
+In Progress: In Progress
 ---
 ___
 >## Ygorl, Lord of Entropy

@@ -5,7 +5,6 @@ tags:
   - VeryRare
   - GenericVariant
   - DMG24
-Progress: In Progress
 Rarity: Very Rare
 picture: Ammunition of Slaying BGR PNG.png
 ---

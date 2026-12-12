@@ -1,7 +1,6 @@
 ---
 tags:
   - MagicItem
-Progress: In Progress
 ---
 *Weapon [[Brass Knuckles]], Uncommon (Requires Attunement)* 
 **Weapon:** 1d4 Bludgeoning Simple Weapon, Melee Weapon

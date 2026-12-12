@@ -4,8 +4,6 @@ tags:
   - subclass
   - monk
   - PHB24
-Progress:
-  - Book Ready
 ---
 # Warrior of Mercy Monk 
 ## Player’s Handbook 2024 (PHB24)

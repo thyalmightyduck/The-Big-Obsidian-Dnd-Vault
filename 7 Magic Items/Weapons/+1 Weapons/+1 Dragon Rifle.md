@@ -1,7 +1,6 @@
 ---
 tags:
   - MagicItem
-Progress: In Progress
 ---
 *Weapon [[Items/Weapons/Dragon Rifle]], Uncommon*
 **Weapon:** 2d6 Piercing, Advanced Weapon, Ranged Weapon

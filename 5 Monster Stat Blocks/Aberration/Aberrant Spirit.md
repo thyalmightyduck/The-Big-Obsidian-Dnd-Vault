@@ -3,7 +3,7 @@ tags:
   - monster
   - TCE
   - Summon
-Progress:
+In Progress:
   - Game Ready
 ---
 

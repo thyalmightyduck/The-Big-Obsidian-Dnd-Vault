@@ -1,7 +1,6 @@
 ---
 tags:
   - MagicItem
-Progress: Progress
 ---
 Wondrous Item, Uncommon
 12 lb.

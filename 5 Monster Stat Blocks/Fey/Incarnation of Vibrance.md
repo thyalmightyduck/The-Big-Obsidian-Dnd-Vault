@@ -3,7 +3,7 @@ tags:
   - Monster
   - Fey
   - LFL
-Progress: In Progress
+In Progress: In Progress
 ---
 # Incarnation of Vibrance
 ## Lorwyn: First Light (LFL): 

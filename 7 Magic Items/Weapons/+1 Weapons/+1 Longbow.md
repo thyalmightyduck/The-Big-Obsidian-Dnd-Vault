@@ -1,7 +1,6 @@
 ---
 tags:
   - MagicItem
-Progress: In Progress
 ---
 *Weapon [[Longbow]], Uncommon*
 **Weapon:** 1d8 Piercing Martial Weapon, Ranged Weapon

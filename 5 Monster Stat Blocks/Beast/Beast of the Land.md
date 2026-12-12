@@ -33,7 +33,7 @@ tags:
   - monster
   - TCE
   - Beast
-Progress: In Progress
+In Progress: In Progress
 ---
 
 # Beast of the Land

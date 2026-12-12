@@ -1,5 +1,5 @@
 ---
-Progress: Game Ready
+In Progress: Game Ready
 ---
 # Flee, Mortals!
 ___

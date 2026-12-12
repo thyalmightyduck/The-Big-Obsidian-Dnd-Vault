@@ -5,8 +5,6 @@ tags:
   - WondrousItem
   - VeryRare
   - Attunement
-Progress:
-  - Game Ready
 ---
 # Tasha’s Cauldron of Everything (TCE)
 #### Force Absorbing Tattoo

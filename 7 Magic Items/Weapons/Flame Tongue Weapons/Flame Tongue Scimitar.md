@@ -1,7 +1,6 @@
 ---
 tags:
   - MagicItem
-Progress: In Progress
 ---
 *Weapon [[Scimitar]], Rare (Requires Attunement)*
 **Weapon:** 1d6 Slashing Martial Weapon, Melee Weapon

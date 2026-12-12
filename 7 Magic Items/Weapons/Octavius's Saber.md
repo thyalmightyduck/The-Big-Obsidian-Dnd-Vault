@@ -9,8 +9,6 @@ tags:
   - MajorTier
   - Finesse
   - PiercingDamage
-Progress:
-  - Game Ready
 ---
 # The Griffon’s Saddlebag, Book 2 (TGS2)
 #### Octavius's Saber

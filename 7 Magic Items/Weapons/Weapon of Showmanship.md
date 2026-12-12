@@ -3,8 +3,6 @@ tags:
   - MagicItem
   - GenericVariant
   - Common
-Progress:
-  - Game Ready
 picture: Weapon of Showmanship BGR PNG.png
 ---
 # The Griffon’s Saddlebag, Book 1 2024 (TGS124)

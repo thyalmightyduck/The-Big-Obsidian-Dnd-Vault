@@ -15,8 +15,6 @@ componenets:
   - Vocal
   - Semantic
 duration: Instantaneous
-Progress:
-  - Book Ready
 picture: Find Greater Steed PNG.png
 ---
 ### Xanathar’s Guide to Everything (XGE)

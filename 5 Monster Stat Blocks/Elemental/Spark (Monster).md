@@ -1,7 +1,7 @@
 ---
 aliases:
   - Spark
-Progress: In Progress
+In Progress: In Progress
 ---
 ___
 >## Spark

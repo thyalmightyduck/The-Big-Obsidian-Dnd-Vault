@@ -1,7 +1,6 @@
 ---
 tags:
   - MagicItem
-Progress: In Progress
 picture: Scimitar of Forgotten Steps BGR PNG.png
 Rarity: Very Rare
 ---

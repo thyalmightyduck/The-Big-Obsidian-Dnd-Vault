@@ -1,7 +1,6 @@
 ---
 tags:
   - MagicItem
-Progress: In Progress
 ---
 *Weapon [[Heavy Hammer]], Uncommon*
 **Weapon:** 1d8 Bludgeoning, Martial Weapon, Melee Weapon

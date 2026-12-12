@@ -1,7 +1,6 @@
 ---
 tags:
   - MagicItem
-Progress: In Progress
 ---
 *Weapon ([[Trident]]), Common (Requires [[Attunement]] By A [[Warforged]])*
 

@@ -4,8 +4,6 @@ tags:
   - subclass
   - warlock
   - TCE
-Progress:
-  - Book Ready
 ---
 # The Genie Warlock
 ## Tasha’s Cauldron of Everything (TCE)

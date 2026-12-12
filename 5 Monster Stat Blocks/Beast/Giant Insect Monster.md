@@ -39,7 +39,7 @@ tags:
   - monster
   - beast
   - PHB24
-Progress: In Progress
+In Progress: In Progress
 ---
 
 # Giant Insect:

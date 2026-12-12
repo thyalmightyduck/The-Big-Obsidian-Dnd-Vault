@@ -1,7 +1,6 @@
 ---
 tags:
   - MagicItem
-Progress: In Progress
 ---
 #### Staff of Farryn of the Greenwood (Legendary)
 

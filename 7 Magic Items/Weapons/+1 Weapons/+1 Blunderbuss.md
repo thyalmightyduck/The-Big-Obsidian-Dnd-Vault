@@ -1,7 +1,6 @@
 ---
 tags:
   - MagicItem
-Progress: In Progress
 ---
 *Weapon ([[Blunderbuss]]), Uncommon*
 **Weapon:** 1d12 Piercing Martial Weapon, Ranged Weapon, Firearm

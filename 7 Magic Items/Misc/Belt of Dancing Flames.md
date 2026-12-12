@@ -6,8 +6,6 @@ tags:
   - Homebrew
 Rarity: Uncommon
 picture: Belt of Dancing Flames BGR PNG.png
-Progress:
-  - Game Ready
 ---
 # thefantasticepmorium (Homebrew)
 #### Belt of Dancing Flames

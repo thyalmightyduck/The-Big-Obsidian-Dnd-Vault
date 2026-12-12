@@ -3,8 +3,6 @@ tags:
   - MagicItem
   - AdventuringGear
   - WEL
-Progress:
-  - Game Ready
 ---
 # Where Evil Lives: The MCDM Book of Boss Battles (WEL)
 #### Unsigned Infernal Contract

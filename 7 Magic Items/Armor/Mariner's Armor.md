@@ -5,8 +5,6 @@ tags:
   - Uncommon
   - Armor
   - DMG24
-Progress:
-  - Game Ready
 Rarity: Uncommon
 picture: Mariner's Armor BGR PNG.png
 ---

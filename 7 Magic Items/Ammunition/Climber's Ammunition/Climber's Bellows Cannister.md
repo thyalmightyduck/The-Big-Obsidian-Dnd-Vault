@@ -4,8 +4,6 @@ tags:
   - Ammunition
   - Uncommon
   - BndD
-Progress:
-  - Game Ready
 Rarity: Uncommon
 Source: D&D Beyond Drops (BndD)
 ---

@@ -4,8 +4,6 @@ tags:
   - subclass
   - cleric
   - Homebrew
-Progress:
-  - Book Ready
 ---
 # [the_mithral_canvas](https://www.instagram.com/the_mithral_canvas) (Homebrew)
 ## Pain Domain Cleric:

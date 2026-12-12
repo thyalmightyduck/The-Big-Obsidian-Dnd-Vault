@@ -1,7 +1,6 @@
 ---
 tags:
   - MagicItem
-Progress: In Progress
 ---
 *Weapon [[Catchpole]], Rare (Requires Attunement)*
 **Weapon:** 1d6 Piercing Advanced Weapon, Melee Weapon

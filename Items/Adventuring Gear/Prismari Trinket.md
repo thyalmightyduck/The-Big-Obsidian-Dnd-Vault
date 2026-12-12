@@ -3,8 +3,6 @@ tags:
   - Items
   - AdventuringGear
   - SCC
-Progress:
-  - Game Ready
 ---
 # Strixhaven: A Curriculum of Chaos (SCC)
 #### Prismari Trinket

@@ -4,7 +4,6 @@ tags:
   - Ammunition
   - Uncommon
   - AU
-Progress: In Progress
 Rarity: Uncommon
 Source: Arcana Unleashed (AU)
 ---

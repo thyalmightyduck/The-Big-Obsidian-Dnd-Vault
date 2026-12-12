@@ -56,7 +56,7 @@ tags:
   - monster
   - Dragon
   - MoDk
-Progress: In Progress
+In Progress: In Progress
 ---
 
 # Delerium Dragon Wyrmling:

@@ -38,7 +38,7 @@ tags:
   - monster
   - PHB24
   - beast
-Progress: In Progress
+In Progress: In Progress
 ---
 
 # Bestial Spirit

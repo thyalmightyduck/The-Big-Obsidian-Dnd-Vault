@@ -21,8 +21,6 @@ WeaponType:
   - Martial
   - Melee
 Source: VtMBB
-Progress:
-  - Game Ready
 ---
 # Vampire: The Masquerade - Bound by Blood (VtMBB):
 #### Scimitar, Silver

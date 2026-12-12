@@ -1,5 +1,5 @@
 ---
-Progress: In Progress
+{}
 ---
 ## Tasha’s Crucible of Everything Else - Volume 2
 ```statblock

@@ -2,8 +2,6 @@
 tags:
   - Species
   - ERLW
-Progress:
-  - Book Ready
 picture: Shifter ERLW BGR PNG.png
 ---
 ## Eberron: Rising from the Last War (ERLW)

@@ -5,8 +5,6 @@ tags:
   - Uncommon
   - BndD
   - Wooden
-Progress:
-  - Game Ready
 Rarity: Uncommon
 Source: D&D Beyond Drops (BndD)
 ---

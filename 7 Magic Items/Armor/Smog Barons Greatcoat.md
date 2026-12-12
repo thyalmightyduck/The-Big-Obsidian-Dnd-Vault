@@ -2,7 +2,6 @@
 tags:
   - MagicItem
   - Homebrew
-Progress: In Progress
 ---
 # Smog Barons Greatcoat
 > [!infobox]

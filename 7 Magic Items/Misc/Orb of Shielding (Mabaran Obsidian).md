@@ -1,7 +1,6 @@
 ---
 tags:
   - MagicItem
-Progress: Progress
 ---
 #### Orb of Shielding (Mabaran Obsidian)
 

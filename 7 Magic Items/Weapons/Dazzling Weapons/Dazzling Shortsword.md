@@ -1,7 +1,6 @@
 ---
 tags:
   - MagicItem
-Progress: In Progress
 ---
 *Weapon [[Shortsword]], Rare (Requires Attunement)*
 **Weapon:** 1d6 Piercing Martial Weapon, Melee Weapon

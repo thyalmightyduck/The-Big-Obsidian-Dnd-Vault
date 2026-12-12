@@ -43,7 +43,7 @@ tags:
   - monster
   - Aberration
   - MM25
-Progress: In Progress
+In Progress: In Progress
 ---
 
 ___
