@@ -37,9 +37,33 @@
     "token-1792266772407-vopjx6": {
       "items": [
         {
-          "id": "10cfba394514b855bad749cd",
+          "id": "5b0dcdb44180f1c2908c388a",
+          "name": "Splint Armor",
+          "type": "Heavy Armor",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "200 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "Progress",
+              "value": "Game Ready"
+            },
+            {
+              "label": "ItemDesc",
+              "value": "AC 17. The wearer has Disadvantage on Dexterity (Stealth) checks. If the wearer has a Strength score lower than 15, their speed is reduced by 10 feet."
+            },
+            {
+              "label": "ItemWeight",
+              "value": "60 lb."
+            }
+          ],
+          "at": 1797110339207
+        },
+        {
+          "id": "4228dbe1fc4181c9ffda0a80",
           "name": "Shield",
-          "type": null,
+          "type": "Armor",
           "rarity": "Mundane",
           "tone": "common",
           "price": "10 GP",
@@ -58,22 +82,22 @@
               "value": "6 lb."
             }
           ],
-          "at": 1797109482511
+          "at": 1797110542318
         }
       ],
       "notes": [],
       "pins": [],
-      "purse": [],
+      "purse": [
+        {
+          "name": "GP",
+          "amount": 115
+        }
+      ],
       "slots": {
         "hidden": [],
         "own": []
       },
-      "equipped": [
-        {
-          "slot": "off-hand",
-          "item": "10cfba394514b855bad749cd"
-        }
-      ]
+      "equipped": []
     }
   }
 }
