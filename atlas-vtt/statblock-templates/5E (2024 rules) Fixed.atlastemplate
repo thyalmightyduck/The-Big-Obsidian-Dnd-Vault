@@ -1092,6 +1092,31 @@
       "tracks": {
         "counts": "down"
       }
+    },
+    {
+      "key": "spellcasting_6",
+      "label": "Spellcasting",
+      "type": "scores",
+      "slots": [
+        "Spellcasting Ability",
+        "Spellcasting Modifier",
+        "Spell Save DC",
+        "Spell Attack Bonus"
+      ],
+      "slotKeys": [
+        "spe"
+      ],
+      "rows": [
+        [],
+        []
+      ],
+      "addRows": false,
+      "addColumns": false
+    },
+    {
+      "key": "saving_throw_proficiencies",
+      "label": "Saving Throw Proficiencies",
+      "type": "pairs"
     }
   ],
   "header": {
@@ -1393,11 +1418,16 @@
         "introField": "legendary_description"
       },
       {
-        "id": "czdbr6yo",
-        "type": "track",
-        "field": "spellcasting_5",
-        "look": "boxes",
-        "counts": "down"
+        "id": "cm3sfpmk",
+        "type": "scores",
+        "field": "spellcasting_6",
+        "orientation": "row"
+      },
+      {
+        "id": "r4ulwuxf",
+        "type": "pairs",
+        "field": "saving_throw_proficiencies",
+        "addsToRolls": true
       }
     ]
   },

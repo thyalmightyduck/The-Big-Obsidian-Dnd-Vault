@@ -101,4 +101,6 @@ spell_slots:
     templateMax: 1
 hit_dice: "8d8"
 spellcasting_4: []
+saving_throw_proficiencies:
+  - STR: "2"
 ---
