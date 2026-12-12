@@ -222,7 +222,13 @@
     {
       "key": "spell_slots",
       "label": "Spell Slots",
-      "type": "counters"
+      "type": "counters",
+      "counterRows": [
+        {
+          "name": "1st Level",
+          "max": 4
+        }
+      ]
     },
     {
       "key": "cantrips",
@@ -264,21 +270,6 @@
             "key": "spell_attack_bonus",
             "label": "Spell Attack Bonus",
             "type": "number"
-          },
-          {
-            "key": "field_1st_level_spell_slots",
-            "label": "1st Level Spell Slots",
-            "type": "number"
-          },
-          {
-            "key": "range",
-            "label": "Range",
-            "type": "text"
-          },
-          {
-            "key": "damage",
-            "label": "Damage",
-            "type": "text"
           }
         ]
       }
@@ -431,16 +422,15 @@
         "addLabel": "Add action"
       },
       {
-        "id": "8fg882ji",
-        "type": "entries",
-        "field": "spellcasting",
-        "heading": "Spellcasting"
-      },
-      {
         "id": "ux9a4tew",
         "type": "entries",
         "field": "cantrips",
         "heading": "Cantrips"
+      },
+      {
+        "id": "sxe4ioaj",
+        "type": "counters",
+        "field": "spell_slots"
       },
       {
         "id": "fd20j4vt",
