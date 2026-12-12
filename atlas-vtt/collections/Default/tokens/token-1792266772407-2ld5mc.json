@@ -13,7 +13,8 @@
     "thumbnailPath": "atlas-vtt/assets/thumbnails/Morwunax_Kromphujarod_1792266771707_wlmgz4-e8772065.webp",
     "id": "token-1792266772407-2ld5mc",
     "createdAt": 1792266772407,
-    "modifiedAt": 1797023957623,
-    "playerCharacter": true
+    "modifiedAt": 1797110996162,
+    "playerCharacter": true,
+    "statblockPath": "Playgound/Morwunax Kromphujarod.md"
   }
 }
