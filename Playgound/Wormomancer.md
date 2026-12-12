@@ -1,0 +1,26 @@
+---
+statblock: true
+atlas-template: builtin:5e-2024-monster
+name: Wormomancer
+image: atlas-vtt/assets/Wormomancer_1792266772116_spy44u.webp
+type: Worm
+cr: Lvl 8
+hp: 86
+size: Tiny
+ac: 20
+initiative: 2
+speed: "25"
+stats:
+  - 8
+  - 14
+  - 18
+  - 17
+  - 13
+  - 8
+skillsaves:
+  - Athletics: -1
+  - Acrobatics: 5
+  - Sleight of Hand: 2
+  - Stealth: 2
+  - Acrana: 6
+---
