@@ -5,6 +5,7 @@ tags:
   - MPMM
   - CR4
 Progress: Game Ready
+image: atlas-vtt/assets/Neogi_Master_1792537949422_wg7sfb.png
 ---
 # Mordenkainen Presents: Monster of the Multiverse (MPMM)
 ___

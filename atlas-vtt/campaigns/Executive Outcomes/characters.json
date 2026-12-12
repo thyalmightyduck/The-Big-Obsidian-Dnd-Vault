@@ -17,6 +17,14 @@
           "max": 110
         }
       }
+    },
+    "token-1792537950681-urokg5": {
+      "resources": {
+        "hp": {
+          "current": 71,
+          "max": 71
+        }
+      }
     }
   }
 }

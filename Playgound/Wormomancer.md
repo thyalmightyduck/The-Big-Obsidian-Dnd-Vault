@@ -40,6 +40,5 @@ damage_resistances: Poison
 actions:
   - name: Action
     desc: Description
-spells:
-  - dfsfe
+spellsNotes: "***Spellcasting.*** Wormomancer uses Charisma as the spellcasting ability (spell save DC 13):"
 ---
