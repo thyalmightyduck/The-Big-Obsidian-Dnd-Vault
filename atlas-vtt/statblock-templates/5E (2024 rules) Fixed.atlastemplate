@@ -1117,6 +1117,16 @@
       "key": "saving_throw_proficiencies",
       "label": "Saving Throw Proficiencies",
       "type": "pairs"
+    },
+    {
+      "key": "saves_2",
+      "label": "Saves",
+      "type": "pairs"
+    },
+    {
+      "key": "saves_3",
+      "label": "Saves",
+      "type": "number"
     }
   ],
   "header": {
@@ -1128,12 +1138,6 @@
     "maxColumns": 2,
     "columnWidth": 22,
     "blocks": [
-      {
-        "id": "2awfnhnr",
-        "type": "stat",
-        "field": "hit_dice",
-        "look": "run-in"
-      },
       {
         "id": "b5line00",
         "type": "line",
@@ -1422,12 +1426,6 @@
         "type": "scores",
         "field": "spellcasting_6",
         "orientation": "row"
-      },
-      {
-        "id": "r4ulwuxf",
-        "type": "pairs",
-        "field": "saving_throw_proficiencies",
-        "addsToRolls": true
       }
     ]
   },
