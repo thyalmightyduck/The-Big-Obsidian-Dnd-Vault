@@ -1,0 +1,21 @@
+{
+  "id": "map-1797033644130-506j3z",
+  "name": "Nanaia",
+  "mapFilePath": "atlas-vtt/assets/Nanaia_1797033643982_k6ymrq.png",
+  "tags": [],
+  "collection": "Default",
+  "createdAt": 1797033644130,
+  "modifiedAt": 1797033644130,
+  "atlasRecord": {
+    "format": 1,
+    "type": "map",
+    "name": "Nanaia",
+    "mapFilePath": "atlas-vtt/assets/Nanaia_1797033643982_k6ymrq.png",
+    "collection": "Default",
+    "tags": [],
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Nanaia_1797033643982_k6ymrq-70cf0ba1.webp",
+    "id": "map-1797033644130-506j3z",
+    "createdAt": 1797033644130,
+    "modifiedAt": 1797033644130
+  }
+}
