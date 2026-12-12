@@ -172,7 +172,21 @@
     {
       "key": "actions",
       "label": "Actions",
-      "type": "entries"
+      "type": "entries",
+      "entry": {
+        "extras": [
+          {
+            "key": "range",
+            "label": "Range",
+            "type": "text"
+          },
+          {
+            "key": "damage",
+            "label": "Damage",
+            "type": "dice"
+          }
+        ]
+      }
     },
     {
       "key": "bonus_actions",
@@ -223,6 +237,11 @@
     {
       "key": "spellcasting",
       "label": "Spellcasting",
+      "type": "entries"
+    },
+    {
+      "key": "field_2nd_level_spells",
+      "label": "2nd Level Spells",
       "type": "entries"
     }
   ],
@@ -383,7 +402,13 @@
         "id": "fd20j4vt",
         "type": "entries",
         "field": "field_1st_level_spells",
-        "heading": "1st Level Spells\\"
+        "heading": "1st Level Spells"
+      },
+      {
+        "id": "vt39gi6q",
+        "type": "entries",
+        "field": "field_2nd_level_spells",
+        "heading": "2nd Level Spells"
       },
       {
         "id": "b5bonus0",
