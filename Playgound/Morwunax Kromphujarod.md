@@ -1,6 +1,6 @@
 ---
 statblock: true
-atlas-template: builtin:5e-2024-monster
+atlas-template: 5e-2024-rules-fixed-j4zhwk
 name: Morwunax Kromphujarod
 image: atlas-vtt/assets/Morwunax_Kromphujarod_1792266771707_wlmgz4.webp
 cr: Level 8
