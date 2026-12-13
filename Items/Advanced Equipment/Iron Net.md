@@ -1,3 +1,17 @@
+---
+Progress:
+Rarity:
+ItemType:
+WeaponDamage:
+Weapon Property:
+WeaponMastery:
+WeaponType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Iron Net
 
 Advanced Equipment, 150 GP, 20 lb.

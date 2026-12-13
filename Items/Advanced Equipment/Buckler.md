@@ -1,3 +1,17 @@
+---
+Progress:
+Rarity:
+ItemType:
+WeaponDamage:
+Weapon Property:
+WeaponMastery:
+WeaponType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 ## Grim Hallow Player’s Guide 2024 (GHPG24)
 #### Buckler
 

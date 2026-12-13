@@ -1,3 +1,17 @@
+---
+Progress:
+Rarity:
+ItemType:
+WeaponDamage:
+Weapon Property:
+WeaponMastery:
+WeaponType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Watcher's Candle
 
 Advanced Equipment, 250 GP, ¼ lb.

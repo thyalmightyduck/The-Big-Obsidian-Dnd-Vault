@@ -1,3 +1,17 @@
+---
+Progress:
+Rarity:
+ItemType:
+WeaponDamage:
+Weapon Property:
+WeaponMastery:
+WeaponType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Grappling Gun
 
 Advanced Equipment, 200 GP, 3 lb.

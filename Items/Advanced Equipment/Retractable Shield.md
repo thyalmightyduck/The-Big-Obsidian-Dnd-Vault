@@ -1,3 +1,17 @@
+---
+Progress:
+Rarity:
+ItemType:
+WeaponDamage:
+Weapon Property:
+WeaponMastery:
+WeaponType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Retractable Shield
 
 Advanced Equipment, 300 GP, 6 lb.
