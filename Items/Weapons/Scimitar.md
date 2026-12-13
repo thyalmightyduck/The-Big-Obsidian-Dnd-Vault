@@ -1,3 +1,26 @@
+---
+tags:
+  - Items
+  - Weapon
+  - MartialWeapon
+  - MeleeWeapon
+  - SlashingDamage
+  - MaseryNick
+Progress: Game Ready
+Rarity: Mundane
+ItemType: Weapon
+WeaponType:
+  - Martial
+  - Melee
+WeaponDamage: 1d6 Slashing
+WeaponMastery: Nick
+Weapon Property:
+  - Finesse
+  - Light
+Price: 25 GP
+ItemWeight: 3 lb.
+Source: Player's Handbook 2024 (PHB24)
+---
 #### Scimitar
 
 Weapon, Martial Weapon, Melee Weapon, 25 GP, 3 lb.

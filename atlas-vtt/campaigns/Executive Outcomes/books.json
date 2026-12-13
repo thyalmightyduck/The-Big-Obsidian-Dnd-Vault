@@ -98,6 +98,138 @@
         "own": []
       },
       "equipped": []
+    },
+    "token-1792266772407-2ld5mc": {
+      "items": [
+        {
+          "id": "78ea57dfeb98bfb79060252d",
+          "name": "Studded Leather Armor",
+          "type": "Light Armor",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "45 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "Progress",
+              "value": "Game Ready"
+            },
+            {
+              "label": "ItemDesc",
+              "value": "AC 12 + Dex"
+            },
+            {
+              "label": "ItemWeight",
+              "value": "13 lb."
+            }
+          ],
+          "at": 1797119353939
+        },
+        {
+          "id": "8670347ea34ac8e383b42a15",
+          "name": "+1 Longbow",
+          "type": "Weapon",
+          "rarity": "Uncommon",
+          "tone": "uncommon",
+          "price": "400 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "Progress",
+              "value": "Game Ready"
+            },
+            {
+              "label": "WeaponDamage",
+              "value": "1d8+1 Piercing"
+            },
+            {
+              "label": "ItemDesc",
+              "value": "You have a +1 bonus to attack and damage rolls made with this magic weapon."
+            },
+            {
+              "label": "ItemWeight",
+              "value": "2 lb."
+            }
+          ],
+          "at": 1797120017375
+        },
+        {
+          "id": "09465f892ae844fd6cd1ab44",
+          "name": "Quiver",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "1 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "Progress",
+              "value": "Game Ready"
+            },
+            {
+              "label": "ItemDesc",
+              "value": "A Quiver holds up to 20 Arrows."
+            },
+            {
+              "label": "ItemWeight",
+              "value": "1 lb."
+            }
+          ],
+          "at": 1797120299045
+        },
+        {
+          "id": "a5e3931fb75f0729039ffefb",
+          "name": "Druidic Focus",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": null,
+          "description": null,
+          "properties": [
+            {
+              "label": "Progress",
+              "value": "Game Ready"
+            },
+            {
+              "label": "ItemDesc",
+              "value": "A Druidic Focus takes a specific form and is carved, tied with ribbon, or painted to channel primal magic. A Druid or Ranger can use such an object as a Spellcasting Focus. Multiple variations of this"
+            }
+          ],
+          "at": 1797120522033
+        },
+        {
+          "id": "9b557f19ffe070bcffa64a61",
+          "name": "Scimitar",
+          "type": "Weapon",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "25 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "Progress",
+              "value": "Game Ready"
+            },
+            {
+              "label": "WeaponDamage",
+              "value": "1d6 Slashing"
+            },
+            {
+              "label": "ItemWeight",
+              "value": "3 lb."
+            }
+          ],
+          "at": 1797120885603
+        }
+      ],
+      "notes": [],
+      "pins": [],
+      "purse": [],
+      "slots": {
+        "hidden": [],
+        "own": []
+      },
+      "equipped": []
     }
   }
 }

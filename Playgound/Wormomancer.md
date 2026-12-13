@@ -1,6 +1,6 @@
 ---
 statblock: true
-atlas-template: builtin:5e-2024-monster
+atlas-template: 5e-2024-rules-fixed-j4zhwk
 name: Wormomancer
 image: atlas-vtt/assets/Wormomancer_1792266772116_spy44u.webp
 type: Worm
