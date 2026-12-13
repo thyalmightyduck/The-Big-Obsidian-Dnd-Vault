@@ -3,17 +3,14 @@ tags:
   - AdvancedEquipment
   - Poison
   - Items
-Progress:
-Rarity:
-ItemType:
-WeaponDamage:
-Weapon Property:
-WeaponMastery:
-WeaponType:
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+  - GHPG24
+Progress: Game Ready
+Rarity: Uncommon
+ItemType: Advanced Equipment
+Price: 150 GP
+ItemDesc: Named after the Arch Daemon of Fear, this poison creates an extremely powerful hallucinogenic effect that evokes a victim's worst fears. The poison is airborne, and victims need only breathe it in to suffer its effects. On the rare occasions it has been used, people in crammed rooms have jumped out of windows or even killed each other out of abject fear.
+ItemWeight: 1/4 lb.
+Source: "Grim Hallow: Player's Guide 2024 (GHPG24)"
 picture:
 ---
 ## Grim Hallow Player’s Guide 2024 (GHPG24)
