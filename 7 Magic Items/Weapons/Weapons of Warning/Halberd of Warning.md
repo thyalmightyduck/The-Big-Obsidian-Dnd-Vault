@@ -9,6 +9,10 @@ ItemDesc:
 ItemWeight:
 Source:
 picture:
+Weapon Property:
+WeaponDamage:
+WeaponMastery:
+WeaponType:
 ---
 *Weapon [[Halberd]], Uncommon (Requires Attunement)*
 **Weapon:** 1d10 Slashing, [[Martial Weapons]], [[Melee Weapons]]

@@ -9,6 +9,10 @@ ItemDesc:
 ItemWeight:
 Source:
 picture:
+Weapon Property:
+WeaponDamage:
+WeaponMastery:
+WeaponType:
 ---
 #### The Grave Blade
 

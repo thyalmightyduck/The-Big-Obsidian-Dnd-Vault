@@ -13,6 +13,10 @@ Price:
 ItemDesc:
 ItemWeight:
 Source:
+Weapon Property:
+WeaponDamage:
+WeaponMastery:
+WeaponType:
 ---
 # Heliana’s Guide to Monster Hunting (GHtMH):
 #### Haemstrike (rare)

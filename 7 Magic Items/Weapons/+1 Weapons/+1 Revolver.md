@@ -9,6 +9,10 @@ ItemDesc:
 ItemWeight:
 Source:
 picture:
+Weapon Property:
+WeaponDamage:
+WeaponMastery:
+WeaponType:
 ---
 *Weapon [[Revolver]], Uncommon*
 **Weapon:** 2d6 Piercing, Simple, Ranged, Firearm

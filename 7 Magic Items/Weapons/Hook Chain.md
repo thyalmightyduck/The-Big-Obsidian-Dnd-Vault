@@ -13,6 +13,10 @@ Price:
 ItemDesc:
 ItemWeight:
 Source:
+Weapon Property:
+WeaponDamage:
+WeaponMastery:
+WeaponType:
 ---
 # [the_mithral_canvas](https://www.instagram.com/the_mithral_canvas) (Homebrew)
 #### Hook Chain

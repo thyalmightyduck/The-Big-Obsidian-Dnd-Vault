@@ -9,6 +9,10 @@ ItemDesc:
 ItemWeight:
 Source:
 picture:
+Weapon Property:
+WeaponDamage:
+WeaponMastery:
+WeaponType:
 ---
 *Weapon [[Pike]], Uncommon*
 **Weapon:** 1d10 Piercing Martial Weapon, Melee Weapon

@@ -9,6 +9,10 @@ ItemDesc:
 ItemWeight:
 Source:
 picture:
+Weapon Property:
+WeaponDamage:
+WeaponMastery:
+WeaponType:
 ---
 *Weapon [[Greatsword]], Rare (Requires Attunement)*
 **Weapon:** 2d6 Slashing, [[Martial Weapons]], [[Melee Weapons]] 

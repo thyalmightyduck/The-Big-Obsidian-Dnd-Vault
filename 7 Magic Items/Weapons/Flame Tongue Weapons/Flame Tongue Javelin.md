@@ -9,6 +9,10 @@ ItemDesc:
 ItemWeight:
 Source:
 picture:
+Weapon Property:
+WeaponDamage:
+WeaponMastery:
+WeaponType:
 ---
 *Weapon [[Javelin]], Rare (Requires Attunement)*
 **Weapon:** 1d6 Piercing [[Simple Weapons]], [[Melee Weapons]]

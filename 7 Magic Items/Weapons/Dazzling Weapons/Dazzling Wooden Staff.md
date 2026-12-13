@@ -9,6 +9,10 @@ ItemDesc:
 ItemWeight:
 Source:
 picture:
+Weapon Property:
+WeaponDamage:
+WeaponMastery:
+WeaponType:
 ---
 *Weapon [[Wooden Staff]], Rare (Requires Attunement)*
 **Weapon:** 1d6 Bludgeoning, Simple Weapon, Spellcasting Focus

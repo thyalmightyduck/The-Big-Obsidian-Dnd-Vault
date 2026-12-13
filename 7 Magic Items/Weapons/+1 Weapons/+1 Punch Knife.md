@@ -9,6 +9,10 @@ ItemDesc:
 ItemWeight:
 Source:
 picture:
+Weapon Property:
+WeaponDamage:
+WeaponMastery:
+WeaponType:
 ---
 *Weapon [[Punch Knife]], Uncommon*
 **Weapon:** 1d4 Piercing Simple Weapon, Melee Weapon

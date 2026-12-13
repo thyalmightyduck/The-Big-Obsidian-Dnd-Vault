@@ -9,6 +9,10 @@ ItemDesc:
 ItemWeight:
 Source:
 picture:
+Weapon Property:
+WeaponDamage:
+WeaponMastery:
+WeaponType:
 ---
 *Weapon [[Scimitar]], Uncommon*
 **Weapon:** 1d6 Slashing Martial Weapon, Melee Weapon

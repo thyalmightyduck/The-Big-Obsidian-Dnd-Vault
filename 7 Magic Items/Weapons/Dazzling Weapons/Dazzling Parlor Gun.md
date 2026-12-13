@@ -9,6 +9,10 @@ ItemDesc:
 ItemWeight:
 Source:
 picture:
+Weapon Property:
+WeaponDamage:
+WeaponMastery:
+WeaponType:
 ---
 *Weapon [[Parlor Gun]], Rare (Requires Attunement)*
 **Weapon:** 2d4 Piercing Simple Weapon, Ranged Weapon, Firearm

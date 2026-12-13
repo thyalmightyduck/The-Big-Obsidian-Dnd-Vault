@@ -9,6 +9,10 @@ ItemDesc:
 ItemWeight:
 Source:
 picture:
+Weapon Property:
+WeaponDamage:
+WeaponMastery:
+WeaponType:
 ---
 *Weapon [[Sling]], Rare (Requires Attunement)*
 **Weapon:** 1d4 Bludgeoning, Simple Weapon, Ranged Weapon

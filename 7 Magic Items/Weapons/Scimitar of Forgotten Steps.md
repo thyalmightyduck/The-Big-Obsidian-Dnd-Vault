@@ -9,6 +9,10 @@ Price:
 ItemDesc:
 ItemWeight:
 Source:
+Weapon Property:
+WeaponDamage:
+WeaponMastery:
+WeaponType:
 ---
 # [acraneaffinity](https://www.instagram.com/arcaneaffinty) (Homebrew)
 #### Scimitar of Forgotten Steps:

@@ -9,6 +9,10 @@ ItemDesc:
 ItemWeight:
 Source:
 picture:
+Weapon Property:
+WeaponDamage:
+WeaponMastery:
+WeaponType:
 ---
 *Weapon [[Items/Weapons/Polearm]], Uncommon*
 **Weapon:** 1d12 Piercing, Advanced Weapon, Melee Weapon

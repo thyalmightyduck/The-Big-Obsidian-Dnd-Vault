@@ -9,6 +9,10 @@ ItemDesc:
 ItemWeight:
 Source:
 picture:
+Weapon Property:
+WeaponDamage:
+WeaponMastery:
+WeaponType:
 ---
 *Weapon [[Items/Weapons/Dragon Rifle]], Uncommon*
 **Weapon:** 2d6 Piercing, Advanced Weapon, Ranged Weapon

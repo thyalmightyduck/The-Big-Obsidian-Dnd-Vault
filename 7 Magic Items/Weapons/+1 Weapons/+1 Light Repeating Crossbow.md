@@ -9,6 +9,10 @@ ItemDesc:
 ItemWeight:
 Source:
 picture:
+Weapon Property:
+WeaponDamage:
+WeaponMastery:
+WeaponType:
 ---
 *Weapon [[Light Repeating Crossbow]], Uncommon*
 **Weapon:** 1d8 Piercing, Simple Weapon, Ranged Weapon

@@ -9,6 +9,10 @@ ItemDesc:
 ItemWeight:
 Source:
 picture:
+Weapon Property:
+WeaponDamage:
+WeaponMastery:
+WeaponType:
 ---
 *Weapon [[Light Bayonet]], Uncommon (Requires Attunement)*
 **Weapon:** 1d6 Piercing Simple Weapon, Melee Weapon

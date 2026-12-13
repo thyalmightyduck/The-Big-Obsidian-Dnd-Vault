@@ -9,6 +9,10 @@ ItemDesc:
 ItemWeight:
 Source:
 picture:
+Weapon Property:
+WeaponDamage:
+WeaponMastery:
+WeaponType:
 ---
 *Weapon [[Longsword]], Rare (Requires Attunement)*
 **Weapon:** 1d8 Slashing Martial Weapon, Melee Weapon

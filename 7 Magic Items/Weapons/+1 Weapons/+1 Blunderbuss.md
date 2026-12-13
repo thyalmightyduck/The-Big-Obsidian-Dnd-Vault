@@ -9,6 +9,10 @@ ItemDesc:
 ItemWeight:
 Source:
 picture:
+Weapon Property:
+WeaponDamage:
+WeaponMastery:
+WeaponType:
 ---
 *Weapon ([[Blunderbuss]]), Uncommon*
 **Weapon:** 1d12 Piercing Martial Weapon, Ranged Weapon, Firearm

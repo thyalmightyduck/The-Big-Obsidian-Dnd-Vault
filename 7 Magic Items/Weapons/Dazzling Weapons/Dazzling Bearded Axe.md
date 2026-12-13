@@ -9,6 +9,10 @@ ItemDesc:
 ItemWeight:
 Source:
 picture:
+Weapon Property:
+WeaponDamage:
+WeaponMastery:
+WeaponType:
 ---
 *Weapon [[Bearded Axe]], Rare (Requires Attunement)*
 **Weapon:** 1d8 Piercing Martial Weapon, Melee Weapon

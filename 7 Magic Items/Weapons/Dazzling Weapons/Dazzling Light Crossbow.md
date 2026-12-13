@@ -9,6 +9,10 @@ ItemDesc:
 ItemWeight:
 Source:
 picture:
+Weapon Property:
+WeaponDamage:
+WeaponMastery:
+WeaponType:
 ---
 *Weapon [[Light Crossbow]], Rare (Requires Attunement)*
 **Weapon:** 1d8 Piercing, Simple Weapons, Ranged Weapons

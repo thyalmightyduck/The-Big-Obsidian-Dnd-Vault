@@ -9,6 +9,10 @@ ItemDesc:
 ItemWeight:
 Source:
 picture:
+Weapon Property:
+WeaponDamage:
+WeaponMastery:
+WeaponType:
 ---
 *Weapon [[Items/Weapons/Guardian Poleaxe]], Rare (Requires Attunement)*
 **Weapon:** 1d10 Slashing Advanced Weapon, Melee Weapon

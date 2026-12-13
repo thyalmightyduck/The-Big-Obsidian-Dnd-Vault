@@ -9,6 +9,10 @@ ItemDesc:
 ItemWeight:
 Source:
 picture:
+Weapon Property:
+WeaponDamage:
+WeaponMastery:
+WeaponType:
 ---
 *Weapon [[Light Sentira Lens]], Rare (Requires Attunement)*
 **Weapon:** 1d6 Psychic, Simple Weapon, Ranged Weapon

@@ -9,6 +9,10 @@ ItemDesc:
 ItemWeight:
 Source:
 picture:
+Weapon Property:
+WeaponDamage:
+WeaponMastery:
+WeaponType:
 ---
 *Weapon [[Semiautomatic Pistol]], Uncommon (Requires Attunement)*
 **Weapon:** 2d6 Piercing, Modern, Martial Weapon, Ranged Weapon, Firearm

@@ -9,6 +9,10 @@ ItemDesc:
 ItemWeight:
 Source:
 picture:
+Weapon Property:
+WeaponDamage:
+WeaponMastery:
+WeaponType:
 ---
 *Weapon [[Morningstar]], Uncommon*
 **Weapon:** 1d8 Piercing, Martial Weapon, Melee Weapon

@@ -15,6 +15,10 @@ Price:
 ItemDesc:
 ItemWeight:
 Source:
+Weapon Property:
+WeaponDamage:
+WeaponMastery:
+WeaponType:
 ---
 # The Griffon’s Saddlebag, Book 2 (TGS2)
 #### Jo'Catian Denier

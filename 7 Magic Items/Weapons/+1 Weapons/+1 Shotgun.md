@@ -9,6 +9,10 @@ ItemDesc:
 ItemWeight:
 Source:
 picture:
+Weapon Property:
+WeaponDamage:
+WeaponMastery:
+WeaponType:
 ---
 *Weapon [[Shotgun]], Uncommon*
 **Weapon:** 2d8 Piercing, Modern, Martial Weapon, Ranged Weapon, Firearm

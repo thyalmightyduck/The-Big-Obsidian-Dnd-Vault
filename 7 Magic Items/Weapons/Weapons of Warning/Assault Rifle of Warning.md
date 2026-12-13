@@ -9,6 +9,10 @@ ItemDesc:
 ItemWeight:
 Source:
 picture:
+Weapon Property:
+WeaponDamage:
+WeaponMastery:
+WeaponType:
 ---
 *Weapon [[Assault Rifle]], Uncommon (Requires Attuniment)*
 **Weapon:** 2d6 Piercing Martial Weapon, Ranged Weapon, Firearm

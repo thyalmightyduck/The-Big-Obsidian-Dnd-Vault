@@ -15,6 +15,10 @@ ItemDesc:
 ItemWeight:
 Source:
 picture:
+Weapon Property:
+WeaponDamage:
+WeaponMastery:
+WeaponType:
 ---
 # bonus_action (Homebrew)
 #### Blindstrike Hatchet

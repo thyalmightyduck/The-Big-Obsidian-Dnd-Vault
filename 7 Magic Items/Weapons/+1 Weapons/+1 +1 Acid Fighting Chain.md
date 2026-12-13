@@ -9,6 +9,10 @@ ItemDesc:
 ItemWeight:
 Source:
 picture:
+Weapon Property:
+WeaponDamage:
+WeaponMastery:
+WeaponType:
 ---
 *Weapon ([[+1 Acid Fighting Chain]]), Uncommon*
 **Weapon:** 1d4 Bludgeoning Advanced Weapon, Melee Weapon

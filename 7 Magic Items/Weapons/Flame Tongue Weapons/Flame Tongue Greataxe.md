@@ -9,6 +9,10 @@ ItemDesc:
 ItemWeight:
 Source:
 picture:
+Weapon Property:
+WeaponDamage:
+WeaponMastery:
+WeaponType:
 ---
 *Weapon [[Greataxe]], Rare (Requires Attunement)*
 **Weapon:** 1d12 Slashing, Martial Weapon, Melee Weapon

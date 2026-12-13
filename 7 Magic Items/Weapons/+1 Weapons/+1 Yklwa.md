@@ -9,6 +9,10 @@ ItemDesc:
 ItemWeight:
 Source:
 picture:
+Weapon Property:
+WeaponDamage:
+WeaponMastery:
+WeaponType:
 ---
 *Weapon [[Yklwa]], Uncommon*
 **Weapon:** 1d8 Piercing, Simple Weapon, Melee Weapon

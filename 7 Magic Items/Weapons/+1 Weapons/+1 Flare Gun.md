@@ -9,6 +9,10 @@ ItemDesc:
 ItemWeight:
 Source:
 picture:
+Weapon Property:
+WeaponDamage:
+WeaponMastery:
+WeaponType:
 ---
 *Weapon [[Flare Gun]], Uncommon*
 **Weapon:** 2d6 Fire Simple Weapon, Ranged Weapon, Firearm

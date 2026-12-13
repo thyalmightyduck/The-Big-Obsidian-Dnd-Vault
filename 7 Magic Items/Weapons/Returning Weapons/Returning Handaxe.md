@@ -9,6 +9,10 @@ ItemDesc:
 ItemWeight:
 Source:
 picture:
+Weapon Property:
+WeaponDamage:
+WeaponMastery:
+WeaponType:
 ---
 *Uncommon*
 **Weapon:** 1d6 Slashing Simple Weapon, Melee Weapon

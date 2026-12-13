@@ -16,6 +16,10 @@ Price:
 ItemDesc:
 ItemWeight:
 Source:
+Weapon Property:
+WeaponDamage:
+WeaponMastery:
+WeaponType:
 ---
 # [rudokstraven](https://www.instagram.com/rudokstavern) (Homebrew)
 #### Scythe of Doom

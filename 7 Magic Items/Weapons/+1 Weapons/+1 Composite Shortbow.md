@@ -9,6 +9,10 @@ ItemDesc:
 ItemWeight:
 Source:
 picture:
+Weapon Property:
+WeaponDamage:
+WeaponMastery:
+WeaponType:
 ---
 Weapon ([[Items/Weapons/Composite Shortbow]]), Uncommon
 **Weapon:** 1d6 Piercing Advanced Weapon, Ranged Weapon

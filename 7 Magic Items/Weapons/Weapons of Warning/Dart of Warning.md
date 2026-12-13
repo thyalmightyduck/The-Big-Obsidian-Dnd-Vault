@@ -9,6 +9,10 @@ ItemDesc:
 ItemWeight:
 Source:
 picture:
+Weapon Property:
+WeaponDamage:
+WeaponMastery:
+WeaponType:
 ---
 *Weapons [[Dart]], Uncommon (Requires Attunement)*
 **Weapon:** 1d4 Piercing Simple Weapon, Ranged Weapon

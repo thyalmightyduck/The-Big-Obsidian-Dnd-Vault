@@ -9,6 +9,10 @@ ItemDesc:
 ItemWeight:
 Source:
 picture:
+Weapon Property:
+WeaponDamage:
+WeaponMastery:
+WeaponType:
 ---
 *Weapon [[Items/Weapons/Military Fork]], Uncommon*
 **Weapon:** 2d6 Piercing, Advanced Weapon, Melee Weapon

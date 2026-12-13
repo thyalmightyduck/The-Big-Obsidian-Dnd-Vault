@@ -9,6 +9,10 @@ ItemDesc:
 ItemWeight:
 Source:
 picture:
+Weapon Property:
+WeaponDamage:
+WeaponMastery:
+WeaponType:
 ---
 *Weapon [[Whip]], Rare (Requires Attunement)*
 **Weapon:** 1d4 Slashing Martial Weapon, Melee Weapon

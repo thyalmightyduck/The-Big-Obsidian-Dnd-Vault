@@ -9,6 +9,10 @@ ItemDesc:
 ItemWeight:
 Source:
 picture:
+Weapon Property:
+WeaponDamage:
+WeaponMastery:
+WeaponType:
 ---
 *Weapon [[Items/Weapons/Wrath Axe]], Rare (Requires Attunement)*
 **Weapon:** 2d6 Slashing, Advanced Weapon, Melee Weapon

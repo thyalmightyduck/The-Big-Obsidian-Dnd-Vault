@@ -9,6 +9,10 @@ ItemDesc:
 ItemWeight:
 Source:
 picture:
+Weapon Property:
+WeaponDamage:
+WeaponMastery:
+WeaponType:
 ---
 *Weapon [[Heavy Hammer]], Uncommon*
 **Weapon:** 1d8 Bludgeoning, Martial Weapon, Melee Weapon

@@ -9,6 +9,10 @@ ItemDesc:
 ItemWeight:
 Source:
 picture:
+Weapon Property:
+WeaponDamage:
+WeaponMastery:
+WeaponType:
 ---
 *Weapon [[Mattock]], Rare (Requires Attunement)*
 **Weapon:** 1d12 Piercing, Martial Weapon, Melee Weapon

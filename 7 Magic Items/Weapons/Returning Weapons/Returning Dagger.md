@@ -9,6 +9,10 @@ ItemDesc:
 ItemWeight:
 Source:
 picture:
+Weapon Property:
+WeaponDamage:
+WeaponMastery:
+WeaponType:
 ---
 *Uncommon*
 **Weapon:** 1d4 Piercing, Finesse, Light, Thrown (20/60 ft.)

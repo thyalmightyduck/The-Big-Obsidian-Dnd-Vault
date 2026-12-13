@@ -9,6 +9,10 @@ ItemDesc:
 ItemWeight:
 Source:
 picture:
+Weapon Property:
+WeaponDamage:
+WeaponMastery:
+WeaponType:
 ---
 *Weapon [[Items/Weapons/Repeater Slinger]], Uncommon*
 **Weapon:** 1d8 Bludgeoning, Advanced Weapon, Ranged Weapon

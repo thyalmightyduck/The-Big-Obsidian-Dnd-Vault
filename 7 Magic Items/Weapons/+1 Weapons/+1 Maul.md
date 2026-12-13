@@ -9,6 +9,10 @@ ItemDesc:
 ItemWeight:
 Source:
 picture:
+Weapon Property:
+WeaponDamage:
+WeaponMastery:
+WeaponType:
 ---
 *Weapon [[Maul]], Uncommon*
 **Weapon:** 2d6 Piercing, Martial Weapon, Melee Weapon

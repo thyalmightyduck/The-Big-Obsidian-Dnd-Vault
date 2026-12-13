@@ -9,6 +9,10 @@ ItemDesc:
 ItemWeight:
 Source:
 picture:
+Weapon Property:
+WeaponDamage:
+WeaponMastery:
+WeaponType:
 ---
 *Weapon [[Double Bladed Scimitar]], Uncommon (Requires Attunement)*
 **Weapon:** 2d4 Slashing, Martial Weapon, Melee Weapon

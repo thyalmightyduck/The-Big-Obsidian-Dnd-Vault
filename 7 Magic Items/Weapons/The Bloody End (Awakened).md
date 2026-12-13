@@ -17,6 +17,10 @@ ItemDesc:
 ItemWeight:
 Source:
 picture:
+Weapon Property:
+WeaponDamage:
+WeaponMastery:
+WeaponType:
 ---
 ## Explorer’s Guide to Wildemount (EGW):
 #### The Bloody End (Awakened)

@@ -18,6 +18,10 @@ Price:
 ItemDesc:
 ItemWeight:
 Source:
+Weapon Property:
+WeaponDamage:
+WeaponMastery:
+WeaponType:
 ---
 # The Crooked Moon 2024 (TCM24)
 #### Shovel of Yorgrim (Rare)

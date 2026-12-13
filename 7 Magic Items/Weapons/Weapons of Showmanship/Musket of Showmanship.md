@@ -28,6 +28,8 @@ Price:
 ItemDesc:
 ItemWeight:
 Source:
+WeaponDamage:
+WeaponMastery:
 ---
 ### The Griffon’s Saddlebag, Book 1 2024 (TGS124)
 #### Musket of Showmanship
