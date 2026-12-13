@@ -1,6 +1,14 @@
 ---
 tags:
   - MagicItem
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
 ---
 *Weapon ([[Items/Weapons/Composite Longbow]]), Uncommon*
 **Weapon:** 1d8 Piercing Martial Weapon, Ranged Weapon

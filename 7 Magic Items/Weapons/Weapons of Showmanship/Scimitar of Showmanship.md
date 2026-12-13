@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Scimitar of Showmanship
 
 Weapon (*Scimitar*), Common, Martial Weapon, Melee Weapon, 3 lb.

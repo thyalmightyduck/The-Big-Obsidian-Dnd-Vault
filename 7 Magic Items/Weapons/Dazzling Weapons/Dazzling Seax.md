@@ -1,6 +1,14 @@
 ---
 tags:
   - MagicItem
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
 ---
 *Weapon [[Seax]], Rare (Requires Attunement)*
 **Weapon:** 1d4 Piercing Simple Weapon, Melee Weapon

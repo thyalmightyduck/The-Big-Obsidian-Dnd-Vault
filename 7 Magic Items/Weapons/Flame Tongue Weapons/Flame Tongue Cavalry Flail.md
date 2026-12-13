@@ -1,6 +1,14 @@
 ---
 tags:
   - MagicItem
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
 ---
 *Weapon [[Cavalry Flail]], Rare (Requires Attunement)*
 **Weapon:** 1d8 Bludgeoning, Advanced Weapon, Melee Weapon

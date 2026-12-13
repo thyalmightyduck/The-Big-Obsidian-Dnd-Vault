@@ -1,6 +1,14 @@
 ---
 tags:
   - MagicItem
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
 ---
 *Weapon [[Longbow]], Rare (Requires Attunement)*
 **Weapon:** 1d8 Piercing Martial Weapon, Ranged Weapon

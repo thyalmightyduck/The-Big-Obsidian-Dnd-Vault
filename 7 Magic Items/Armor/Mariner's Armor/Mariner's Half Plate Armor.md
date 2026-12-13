@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Mariner's Half Plate Armor
 
 Medium Armor (*Half Plate Armor*), Uncommon, 40 lb.

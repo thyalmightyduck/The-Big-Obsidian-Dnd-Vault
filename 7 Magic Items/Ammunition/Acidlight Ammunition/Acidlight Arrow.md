@@ -7,6 +7,11 @@ tags:
 picture: Acidlight Ammunition BGR PNG.png
 Rarity: Rare
 Progress: Game Ready
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
 ---
 # The Griffon’s Saddlebag, Book 1 2024 (TGS124)
 #### Acidlight Arrow

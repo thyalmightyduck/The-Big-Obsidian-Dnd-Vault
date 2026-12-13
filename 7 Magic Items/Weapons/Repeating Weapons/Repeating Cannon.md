@@ -1,6 +1,14 @@
 ---
 tags:
   - MagicItem
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
 ---
 _Uncommon (Requires [[Attunement]])_
 **Weapon:** 2d8 Fire Martial Weapon, Ranged Weapon, Firearm

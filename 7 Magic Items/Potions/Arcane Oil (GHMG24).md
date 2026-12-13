@@ -5,6 +5,13 @@ tags:
   - Rare
   - GHMG24
 Rarity: Rare
+Progress:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
 ---
 ### Grim Hallow: Monster Grimoire 2024 (GHMG24)
 #### Arcane Oil

@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Warhammer of Showmanship
 
 Weapon (*Warhammer*), Common, Martial Weapon, Melee Weapon, 5 lb.

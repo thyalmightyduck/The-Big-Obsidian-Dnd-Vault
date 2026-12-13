@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Blunderbuss of Showmanship
 
 Weapon (*Blunderbuss*), Common, Simple Weapon, Ranged Weapon, Firearm, 10 lb.

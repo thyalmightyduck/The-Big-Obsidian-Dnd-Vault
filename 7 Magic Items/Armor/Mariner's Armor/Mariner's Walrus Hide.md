@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Mariner's Walrus Hide
 
 Medium Armor (*Walrus Hide*), Uncommon, 20 lb.

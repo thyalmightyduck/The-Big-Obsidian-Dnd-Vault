@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Light Repeating Crossbow of Showmanship
 
 Weapon (*Light Repeating Crossbow*), Common, Simple Weapon, Ranged Weapon, 5 lb.

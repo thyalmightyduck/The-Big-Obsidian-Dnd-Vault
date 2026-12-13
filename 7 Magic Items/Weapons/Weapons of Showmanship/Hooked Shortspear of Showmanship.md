@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Hooked Shortspear of Showmanship
 
 Weapon (*Hooked Shortspear*), Common, Martial Weapon, Melee Weapon, 2 lb.

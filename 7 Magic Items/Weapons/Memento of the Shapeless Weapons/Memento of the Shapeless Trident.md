@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Memento of the Shapeless Trident
 
 Weapon (*Trident*), Legendary (Requires Attunement), Martial Weapon, Melee Weapon, 4 lb.

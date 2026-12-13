@@ -1,6 +1,14 @@
 ---
 tags:
   - MagicItem
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
 ---
 *Weapon [[Items/Weapons/Flame Bellows]], Uncommon*
 **Weapon:** 2d6 Fire Advanced Weapon, Ranged Weapon

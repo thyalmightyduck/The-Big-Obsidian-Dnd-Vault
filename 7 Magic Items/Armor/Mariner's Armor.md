@@ -7,6 +7,12 @@ tags:
   - DMG24
 Rarity: Uncommon
 picture: Mariner's Armor BGR PNG.png
+Progress:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
 ---
 # Dungeon Master’s Guide 2024 (DMG24)
 #### Mariner's Armor

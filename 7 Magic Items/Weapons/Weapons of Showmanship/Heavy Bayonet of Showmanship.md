@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Heavy Bayonet of Showmanship
 
 Weapon (*Heavy Bayonet*), Common, Martial Weapon, Melee Weapon, 1 lb.

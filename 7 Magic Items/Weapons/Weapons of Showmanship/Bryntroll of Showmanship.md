@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Bryntroll of Showmanship
 
 Weapon (*Bryntroll*), Common, Martial Weapon, Melee Weapon, 7 lb.

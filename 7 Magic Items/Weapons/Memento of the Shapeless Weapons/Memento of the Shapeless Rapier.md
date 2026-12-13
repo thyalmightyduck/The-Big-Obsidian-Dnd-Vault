@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Memento of the Shapeless Rapier
 
 Weapon (*Rapier*), Legendary (Requires Attunement), Martial Weapon, Melee Weapon, 2 lb.

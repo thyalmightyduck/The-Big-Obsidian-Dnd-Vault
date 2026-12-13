@@ -7,6 +7,11 @@ tags:
 Rarity: Uncommon
 Source: D&D Beyond Drops (BndD)
 Progress: Game Ready
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+picture:
 ---
 # D&D Beyond Drops (DndD)
 #### Climber's Shot

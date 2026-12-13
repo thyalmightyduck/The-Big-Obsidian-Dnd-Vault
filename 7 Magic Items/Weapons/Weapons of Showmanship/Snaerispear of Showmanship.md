@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Snaerispear of Showmanship
 
 Weapon (*Snaerispear*), Common, Simple Weapon, Melee Weapon, 2 lb.

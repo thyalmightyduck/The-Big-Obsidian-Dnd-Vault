@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Mariner's Splint Armor
 
 Heavy Armor (*Splint Armor*), Uncommon, 60 lb.

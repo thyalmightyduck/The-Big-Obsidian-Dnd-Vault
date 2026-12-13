@@ -1,6 +1,14 @@
 ---
 tags:
   - MagicItem
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
 ---
 *Weapoon [[Items/Weapons/Knightly Sword]], Uncommon*
 **Weapon:** 1d8 Slashing, Advanced Weapon, Melee Weapon

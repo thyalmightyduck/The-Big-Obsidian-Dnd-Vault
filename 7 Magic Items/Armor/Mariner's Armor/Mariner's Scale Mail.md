@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Mariner's Scale Mail
 
 Medium Armor (*Scale Mail*), Uncommon, 45 lb.

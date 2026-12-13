@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Automatic Rifle of Showmanship
 
 Weapon (*Automatic Rifle*), Common, Modern, Martial Weapon, Ranged Weapon, Firearm, 8 lb.

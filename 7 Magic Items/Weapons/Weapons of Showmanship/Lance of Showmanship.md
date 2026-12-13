@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Lance of Showmanship
 
 Weapon (*Lance*), Common, Martial Weapon, Melee Weapon, 6 lb.

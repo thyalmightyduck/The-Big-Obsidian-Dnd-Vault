@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Dagger of Showmanship
 
 Weapon (*Dagger*), Common, Simple Weapon, Melee Weapon, 1 lb.

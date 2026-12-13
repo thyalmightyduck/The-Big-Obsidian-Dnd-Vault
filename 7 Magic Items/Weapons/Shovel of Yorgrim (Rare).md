@@ -12,6 +12,12 @@ tags:
   - TCM24
 picture: Shovel of Yorgrim BGR PNG.png
 Rarity: Rare
+Progress:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
 ---
 # The Crooked Moon 2024 (TCM24)
 #### Shovel of Yorgrim (Rare)

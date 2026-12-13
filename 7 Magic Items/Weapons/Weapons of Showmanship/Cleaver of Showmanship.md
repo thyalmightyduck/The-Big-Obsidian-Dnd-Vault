@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Cleaver of Showmanship
 
 Weapon (*Cleaver*), Common, Martial Weapon, Melee Weapon, 4 lb.

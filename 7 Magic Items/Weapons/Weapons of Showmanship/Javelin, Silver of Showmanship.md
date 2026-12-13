@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Javelin, Silver of Showmanship
 
 Weapon (*Javelin, Silver*), Common, Simple Weapon, Melee Weapon, 2 lb.

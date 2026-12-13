@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Heavy Crossbow (Wooden Bolts) of Showmanship
 
 Weapon (*Heavy Crossbow (Wooden Bolts)*), Common, Martial Weapon, Ranged Weapon, 18 lb.

@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Memento of the Shapeless Claymore
 
 Weapon (*Claymore*), Legendary (Requires Attunement), Advanced Weapon, Melee Weapon, 7 lb.

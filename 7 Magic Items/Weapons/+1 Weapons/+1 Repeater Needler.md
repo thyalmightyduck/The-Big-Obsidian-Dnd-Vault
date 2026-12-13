@@ -1,6 +1,14 @@
 ---
 tags:
   - MagicItem
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
 ---
 *Weapon [[Items/Weapons/Repeater Needler]], Uncommon*
 **Weapon:** 1 Piercing, Advanced Weapon, Ranged Weapon

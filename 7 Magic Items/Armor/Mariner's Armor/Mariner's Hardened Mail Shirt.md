@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Mariner's Hardened Mail Shirt
 
 Medium Armor (*Hardened Mail Shirt*), Uncommon, 40 lb.

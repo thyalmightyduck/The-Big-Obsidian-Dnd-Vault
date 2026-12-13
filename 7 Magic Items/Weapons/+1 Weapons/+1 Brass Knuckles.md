@@ -1,6 +1,14 @@
 ---
 tags:
   - MagicItem
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
 ---
 *Weapon ([[Brass Knuckles]]), Uncommon*
 **Weapon:** 1d4 Bludgeoning Simple Weapon, Melee Weapon

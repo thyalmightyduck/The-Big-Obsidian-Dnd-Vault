@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Magnum of Showmanship
 
 Weapon (*Magnum*), Common, Martial Weapon, Ranged Weapon, Firearm, 6 lb.

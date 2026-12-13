@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### War Pick, Silver of Showmanship
 
 Weapon (*War Pick, Silver*), Common, Martial Weapon, Melee Weapon, 2 lb.

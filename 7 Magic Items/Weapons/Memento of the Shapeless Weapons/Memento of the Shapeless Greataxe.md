@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Memento of the Shapeless Greataxe
 
 Weapon (*Greataxe*), Legendary (Requires Attunement), Martial Weapon, Melee Weapon, 7 lb.

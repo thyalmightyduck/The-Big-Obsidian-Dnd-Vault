@@ -8,6 +8,12 @@ tags:
   - TGS2
   - MagicItem
 Progress: Game Ready
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
 ---
 # The Griffon’s Saddlebag, Book 2 (TGS2)
 #### Magebane Poison

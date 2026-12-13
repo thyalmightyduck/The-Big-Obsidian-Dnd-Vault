@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Pike of Showmanship
 
 Weapon (*Pike*), Common, Martial Weapon, Melee Weapon, 18 lb.

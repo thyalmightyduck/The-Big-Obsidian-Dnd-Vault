@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Double-Bladed Scimitar of Showmanship
 
 Weapon (*Double-Bladed Scimitar*), Common, Martial Weapon, Melee Weapon, 6 lb.

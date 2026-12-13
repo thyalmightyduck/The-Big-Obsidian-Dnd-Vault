@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Memento of the Shapeless Greatsword, Silver
 
 Weapon (*Greatsword, Silver*), Legendary (Requires Attunement), Martial Weapon, Melee Weapon, 6 lb.

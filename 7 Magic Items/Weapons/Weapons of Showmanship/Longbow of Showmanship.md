@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Longbow of Showmanship
 
 Weapon (*Longbow*), Common, Martial Weapon, Ranged Weapon, 2 lb.

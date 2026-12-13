@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Memento of the Shapeless War Pick
 
 Weapon (*War Pick*), Legendary (Requires Attunement), Martial Weapon, Melee Weapon, 2 lb.

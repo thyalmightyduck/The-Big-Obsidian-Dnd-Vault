@@ -4,6 +4,13 @@ tags:
   - AdventuringGear
   - MagicItem
 Progress: Game Ready
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
 ---
 # Where Evil Lives: The MCDM Book of Boss Battles (WEL)
 #### Heavenkiller Chronicles

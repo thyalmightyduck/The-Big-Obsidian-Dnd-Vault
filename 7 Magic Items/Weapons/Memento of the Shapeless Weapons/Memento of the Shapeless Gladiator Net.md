@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Memento of the Shapeless Gladiator Net
 
 Weapon (*Gladiator Net*), Legendary (Requires Attunement), Advanced Weapon, Melee Weapon, 5 lb.

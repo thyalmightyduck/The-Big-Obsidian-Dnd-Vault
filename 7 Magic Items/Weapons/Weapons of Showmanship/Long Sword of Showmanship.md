@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Long Sword of Showmanship
 
 Weapon (*Long Sword*), Common, Martial Weapon, Melee Weapon, 3 lb.

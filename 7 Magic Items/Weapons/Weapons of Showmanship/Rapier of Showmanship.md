@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Rapier of Showmanship
 
 Weapon (*Rapier*), Common, Martial Weapon, Melee Weapon, 2 lb.

@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Memento of the Shapeless Scythe
 
 Weapon (*Scythe*), Legendary (Requires Attunement), Martial Weapon, Melee Weapon, 6 lb.

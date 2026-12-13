@@ -7,6 +7,12 @@ tags:
   - Weapon
 Rarity: Legendary
 picture: Memento of the Shapeless BGR PNG.png
+Progress:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
 ---
 # The Griffon’s Saddlebag, Book 1 2024 (TGS124)
 #### Memento of the Shapeless

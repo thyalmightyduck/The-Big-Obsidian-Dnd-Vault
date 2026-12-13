@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Handaxe, Silver of Showmanship
 
 Weapon (*Handaxe, Silver*), Common, Simple Weapon, Melee Weapon, 2 lb.

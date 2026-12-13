@@ -1,6 +1,14 @@
 ---
 tags:
   - MagicItem
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
 ---
 *Weapon ([[Blackpowder Rifle]]), Uncommon*
 **Weapon:** 2d6 Piercing Advanced Weapon, Ranged Weapon

@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Studded Leather Armor of Radiant Resistance
 
 Light Armor (*Studded Leather Armor*), Rare (Requires Attunement), 13 lb.

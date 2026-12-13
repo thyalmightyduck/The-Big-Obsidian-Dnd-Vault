@@ -1,6 +1,14 @@
 ---
 tags:
   - MagicItem
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
 ---
 *Weapon [[Laser Pistol]], Uncommon*
 **Weapon:** 3d6 Radiant, Futuristic, Martial Weapon, Ranged Weapon, Firearm

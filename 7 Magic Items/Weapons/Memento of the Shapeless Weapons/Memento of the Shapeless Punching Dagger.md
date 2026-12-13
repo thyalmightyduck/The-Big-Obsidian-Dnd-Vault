@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Memento of the Shapeless Punching Dagger
 
 Weapon (*Punching Dagger*), Legendary (Requires Attunement), Advanced Weapon, Melee Weapon, 1 lb.

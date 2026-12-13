@@ -3,6 +3,14 @@ tags:
   - MagicItem
   - GenericVariant
   - Uncommon
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
 ---
 *Generic Variant, Uncommon*
 - - - 

@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Greataxe of Showmanship
 
 Weapon (*Greataxe*), Common, Martial Weapon, Melee Weapon, 7 lb.

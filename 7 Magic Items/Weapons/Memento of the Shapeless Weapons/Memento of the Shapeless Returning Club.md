@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Memento of the Shapeless Returning Club
 
 Weapon (*Returning Club*), Legendary (Requires Attunement), Advanced Weapon, Melee Weapon, 2 lb.

@@ -5,6 +5,14 @@ tags:
   - WondrousItem
   - VeryRare
   - Attunement
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
 ---
 # Tasha’s Cauldron of Everything (TCE)
 #### Force Absorbing Tattoo

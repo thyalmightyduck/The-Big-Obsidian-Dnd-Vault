@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Quarterstaff of Showmanship
 
 Weapon (*Quarterstaff*), Common, Simple Weapon, Melee Weapon, 4 lb.

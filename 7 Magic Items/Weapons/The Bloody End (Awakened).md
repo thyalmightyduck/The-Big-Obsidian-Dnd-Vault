@@ -10,6 +10,13 @@ tags:
   - Vestige
   - EGW
 Rarity: Artifact
+Progress:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
 ---
 ## Explorer’s Guide to Wildemount (EGW):
 #### The Bloody End (Awakened)

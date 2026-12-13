@@ -1,6 +1,14 @@
 ---
 tags:
   - MagicItem
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
 ---
 *Weapon [[Items/Weapons/Military Fork]], Rare (Requires Attunement)*
 **Weapon:** 2d6 Piercing, Advanced Weapon, Melee Weapon

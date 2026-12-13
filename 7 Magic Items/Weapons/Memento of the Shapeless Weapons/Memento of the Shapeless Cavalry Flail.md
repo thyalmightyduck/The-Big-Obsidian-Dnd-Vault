@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Memento of the Shapeless Cavalry Flail
 
 Weapon (*Cavalry Flail*), Legendary (Requires Attunement), Advanced Weapon, Melee Weapon, 3 lb.

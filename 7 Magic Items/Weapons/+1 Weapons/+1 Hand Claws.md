@@ -1,6 +1,14 @@
 ---
 tags:
   - MagicItem
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
 ---
 *Weapon [[Hand Claws]], Uncommon*
 **Weapon:** 1d4 Slashing, Simple Weapon, Melee Weapon

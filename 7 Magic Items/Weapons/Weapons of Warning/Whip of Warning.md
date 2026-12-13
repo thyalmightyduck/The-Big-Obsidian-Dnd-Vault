@@ -1,6 +1,14 @@
 ---
 tags:
   - MagicItem
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
 ---
 *Weapon [[Whip]], Uncommon (Requires Attunement)*
 **Weapon:** 1d4 Slashing Martial Weapon, Melee Weapon

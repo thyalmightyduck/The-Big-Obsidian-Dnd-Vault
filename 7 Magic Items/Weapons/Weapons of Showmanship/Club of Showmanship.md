@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Club of Showmanship
 
 Weapon (*Club*), Common, Simple Weapon, Melee Weapon, 2 lb.

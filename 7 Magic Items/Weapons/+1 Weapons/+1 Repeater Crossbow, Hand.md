@@ -1,6 +1,14 @@
 ---
 tags:
   - MagicItem
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
 ---
 *Weapon [[Items/Weapons/Repeater Crossbow, Hand]], Uncommon*
 **Weapon:** 1d6 Piercing, Advanced Weapon, Ranged Weapon

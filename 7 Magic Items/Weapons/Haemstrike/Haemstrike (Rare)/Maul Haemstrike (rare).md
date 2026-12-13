@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Maul Haemstrike (rare)
 
 Weapon (*Maul*), Rare (Attunement Optional), Martial Weapon, Melee Weapon, 10 lb.

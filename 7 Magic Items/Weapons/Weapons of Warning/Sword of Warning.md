@@ -1,6 +1,14 @@
 ---
 tags:
   - MagicItem
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
 ---
 *Weapon [[Sword]], Uncommon (Requires Attunement)*
 **Weapon:** 1d6 Slashing, Martial Weapon, Melee Weapon

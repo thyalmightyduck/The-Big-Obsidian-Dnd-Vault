@@ -3,6 +3,12 @@ tags:
   - MagicItem
 picture: Scimitar of Forgotten Steps BGR PNG.png
 Rarity: Very Rare
+Progress:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
 ---
 # [acraneaffinity](https://www.instagram.com/arcaneaffinty) (Homebrew)
 #### Scimitar of Forgotten Steps:

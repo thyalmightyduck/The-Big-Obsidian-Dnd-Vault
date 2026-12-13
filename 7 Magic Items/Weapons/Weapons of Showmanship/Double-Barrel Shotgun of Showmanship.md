@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Double-Barrel Shotgun of Showmanship
 
 Weapon (*Double-Barrel Shotgun*), Common, Simple Weapon, Ranged Weapon, Firearm, 8 lb.

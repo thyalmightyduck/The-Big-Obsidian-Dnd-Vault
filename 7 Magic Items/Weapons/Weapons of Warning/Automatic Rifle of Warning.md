@@ -1,6 +1,14 @@
 ---
 tags:
   - MagicItem
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
 ---
 *Weapon [[Automatic Rifle]], Uncommon (Requires Attunement)*
 **Weapon:** 2d8 Piercing Modern, Martial Weapon, Ranged Weapon, Firearm

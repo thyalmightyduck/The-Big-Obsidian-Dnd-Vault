@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Hand Sentira Lens of Showmanship
 
 Weapon (*Hand Sentira Lens*), Common, Martial Weapon, Ranged Weapon, 3 lb.

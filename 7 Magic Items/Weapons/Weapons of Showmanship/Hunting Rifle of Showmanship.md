@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Hunting Rifle of Showmanship
 
 Weapon (*Hunting Rifle*), Common, Simple Weapon, Ranged Weapon, Firearm, 8 lb.

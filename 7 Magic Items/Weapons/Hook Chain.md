@@ -7,6 +7,12 @@ tags:
   - Homebrew
 Rarity: Rare
 picture: Hook Chain BGR PNG.png
+Progress:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
 ---
 # [the_mithral_canvas](https://www.instagram.com/the_mithral_canvas) (Homebrew)
 #### Hook Chain

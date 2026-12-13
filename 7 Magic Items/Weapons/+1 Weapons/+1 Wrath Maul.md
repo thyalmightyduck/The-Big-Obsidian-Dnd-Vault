@@ -1,6 +1,14 @@
 ---
 tags:
   - MagicItem
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
 ---
 *Weapon [[Items/Weapons/Wrath Maul]], Uncommon*
 **Weapon:** 2d6 Bludgeoning, Advanced Weapon, Melee Weapon

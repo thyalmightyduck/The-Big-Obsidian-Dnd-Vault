@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Shortsword, Silver of Showmanship
 
 Weapon (*Shortsword, Silver*), Common, Martial Weapon, Melee Weapon, 2 lb.

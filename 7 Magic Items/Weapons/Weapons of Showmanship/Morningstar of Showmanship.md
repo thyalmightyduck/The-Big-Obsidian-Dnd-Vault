@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Morningstar of Showmanship
 
 Weapon (*Morningstar*), Common, Martial Weapon, Melee Weapon, 4 lb.

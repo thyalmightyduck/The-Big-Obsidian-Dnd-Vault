@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Memento of the Shapeless Sickle
 
 Weapon (*Sickle*), Legendary (Requires Attunement), Simple Weapon, Melee Weapon, 2 lb.

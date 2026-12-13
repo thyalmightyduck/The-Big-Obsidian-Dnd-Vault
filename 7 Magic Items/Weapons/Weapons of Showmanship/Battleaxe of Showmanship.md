@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Battleaxe of Showmanship
 
 Weapon (*Battleaxe*), Common, Martial Weapon, Melee Weapon, 4 lb.

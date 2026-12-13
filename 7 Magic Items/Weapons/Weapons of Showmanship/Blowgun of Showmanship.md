@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Blowgun of Showmanship
 
 Weapon (*Blowgun*), Common, Martial Weapon, Ranged Weapon, 1 lb.

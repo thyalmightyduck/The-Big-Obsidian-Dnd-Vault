@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Shortsword of Showmanship
 
 Weapon (*Shortsword*), Common, Martial Weapon, Melee Weapon, 2 lb.

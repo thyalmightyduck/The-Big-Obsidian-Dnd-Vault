@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Greatclub of Showmanship
 
 Weapon (*Greatclub*), Common, Simple Weapon, Melee Weapon, 10 lb.

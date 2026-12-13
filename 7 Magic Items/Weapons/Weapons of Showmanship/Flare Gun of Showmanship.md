@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Flare Gun of Showmanship
 
 Weapon (*Flare Gun*), Common, Simple Weapon, Ranged Weapon, Firearm, 1 lb.

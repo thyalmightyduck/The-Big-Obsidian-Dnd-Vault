@@ -7,6 +7,12 @@ tags:
   - DMG24
 Rarity: Very Rare
 Progress: Game Ready
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
 ---
 # Dungeon Master’s Guide 2024 (DMG24)
 #### +3 Arrow, Wooden

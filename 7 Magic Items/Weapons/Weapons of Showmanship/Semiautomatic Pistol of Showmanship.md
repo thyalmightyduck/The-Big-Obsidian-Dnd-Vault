@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Semiautomatic Pistol of Showmanship
 
 Weapon (*Semiautomatic Pistol*), Common, Modern, Martial Weapon, Ranged Weapon, Firearm, 3 lb.

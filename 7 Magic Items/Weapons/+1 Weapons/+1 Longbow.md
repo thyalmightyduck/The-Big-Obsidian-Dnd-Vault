@@ -22,6 +22,7 @@ Weapon Property:
   - Heavy
   - Two Handed
 WeaponMastery: Slow
+picture:
 ---
 # Dungeon Master’s Guide 2024 (DMG24)
 #### +1 Longbow

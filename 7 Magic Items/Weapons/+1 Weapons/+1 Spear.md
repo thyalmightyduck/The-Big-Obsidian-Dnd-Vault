@@ -1,6 +1,14 @@
 ---
 tags:
   - MagicItem
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
 ---
 *Weapon [[Spear]], Uncommon*
 **Weapon:** 1d6 Piercing Simple Weapon, Ranged Weapon

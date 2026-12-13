@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Hide Armor of Radiant Resistance
 
 Medium Armor (*Hide Armor*), Rare (Requires Attunement), 12 lb.

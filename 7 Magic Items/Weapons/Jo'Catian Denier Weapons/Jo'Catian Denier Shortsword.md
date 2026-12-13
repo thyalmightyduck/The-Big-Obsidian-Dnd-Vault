@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Jo'Catian Denier Shortsword
 
 Weapon (*Shortsword*), Uncommon (Requires Attunement By a Creature of Neutral Alignment), Martial Weapon, Melee Weapon, Major Tier, 2 lb.

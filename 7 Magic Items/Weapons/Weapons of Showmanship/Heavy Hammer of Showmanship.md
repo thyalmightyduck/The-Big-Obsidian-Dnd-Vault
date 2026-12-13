@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Heavy Hammer of Showmanship
 
 Weapon (*Heavy Hammer*), Common, Martial Weapon, Melee Weapon, 4 lb.

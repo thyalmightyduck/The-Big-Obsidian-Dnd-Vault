@@ -1,6 +1,14 @@
 ---
 tags:
   - MagicItem
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
 ---
 *Weapon [[Steel Jaws]], Uncommon*
 **Weapon:** 2d6 Piercing, Martial Weapon, Melee Weapon

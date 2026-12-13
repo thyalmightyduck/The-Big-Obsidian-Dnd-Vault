@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Shortbow of Showmanship
 
 Weapon (*Shortbow*), Common, Simple Weapon, Ranged Weapon, 2 lb.

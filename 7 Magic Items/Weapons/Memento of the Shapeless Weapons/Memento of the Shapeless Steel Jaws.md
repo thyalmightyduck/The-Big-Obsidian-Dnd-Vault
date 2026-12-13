@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Memento of the Shapeless Steel Jaws
 
 Weapon (*Steel Jaws*), Legendary (Requires Attunement), Martial Weapon, Melee Weapon, 2 lb.

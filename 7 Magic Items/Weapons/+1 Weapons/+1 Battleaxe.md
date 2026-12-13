@@ -1,6 +1,14 @@
 ---
 tags:
   - MagicItem
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
 ---
 *Weapon ([[Battleaxe]]), Uncommon*
 **Weapon:** 1d8 Slashing Martial Weapon, Melee Weapon

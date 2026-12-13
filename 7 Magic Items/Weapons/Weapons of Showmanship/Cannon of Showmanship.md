@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Cannon of Showmanship
 
 Weapon (*Cannon*), Common, Martial Weapon, Ranged Weapon, 90 lb.

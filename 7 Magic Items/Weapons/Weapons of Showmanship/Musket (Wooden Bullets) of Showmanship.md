@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Musket (Wooden Bullets) of Showmanship
 
 Weapon (*Musket (Wooden Bullets)*), Common, Martial Weapon, Ranged Weapon, 10 lb.

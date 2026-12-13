@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Memento of the Shapeless Morningstar, Wooden
 
 Weapon (*Morningstar, Wooden*), Legendary (Requires Attunement), Martial Weapon, Melee Weapon, 3 lb.

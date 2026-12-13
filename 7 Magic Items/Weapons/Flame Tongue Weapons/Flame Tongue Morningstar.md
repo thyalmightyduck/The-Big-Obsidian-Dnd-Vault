@@ -1,6 +1,14 @@
 ---
 tags:
   - MagicItem
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
 ---
 **Weapon:** 1d8 Piercing, Martial Weapon, Melee Weapon
 15 GP, 4 lb.

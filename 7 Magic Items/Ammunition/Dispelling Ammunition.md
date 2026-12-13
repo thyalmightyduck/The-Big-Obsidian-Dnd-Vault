@@ -7,6 +7,12 @@ tags:
   - AU
 Rarity: Uncommon
 Source: Arcana Unleashed (AU)
+Progress:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+picture:
 ---
 # Arcana Unleashed (AU)
 #### Dispelling Ammunition

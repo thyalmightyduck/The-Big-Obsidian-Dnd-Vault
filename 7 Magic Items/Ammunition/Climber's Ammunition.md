@@ -7,6 +7,12 @@ tags:
   - BndD
 Rarity: Uncommon
 Source: D&D Beyond Drops (BndD)
+Progress:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+picture:
 ---
 # D&D Beyond Drops (BndD)
 #### Climber's Ammunition

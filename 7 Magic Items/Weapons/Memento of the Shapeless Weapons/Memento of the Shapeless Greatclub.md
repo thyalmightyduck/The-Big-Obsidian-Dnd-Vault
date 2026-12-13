@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Memento of the Shapeless Greatclub
 
 Weapon (*Greatclub*), Legendary (Requires Attunement), Simple Weapon, Melee Weapon, 10 lb.

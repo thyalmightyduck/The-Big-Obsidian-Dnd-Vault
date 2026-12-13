@@ -8,6 +8,13 @@ tags:
   - SlashingDamage
   - Range
 Rarity: Rare
+Progress:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
 ---
 # bonus_action (Homebrew)
 #### Blindstrike Hatchet

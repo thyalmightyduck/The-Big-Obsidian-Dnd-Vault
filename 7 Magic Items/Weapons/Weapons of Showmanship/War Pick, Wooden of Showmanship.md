@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### War Pick, Wooden of Showmanship
 
 Weapon (*War Pick, Wooden*), Common, Martial Weapon, Melee Weapon, 2 lb.

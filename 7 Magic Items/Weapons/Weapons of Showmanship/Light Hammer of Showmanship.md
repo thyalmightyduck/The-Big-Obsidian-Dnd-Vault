@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Light Hammer of Showmanship
 
 Weapon (*Light Hammer*), Common, Simple Weapon, Melee Weapon, 2 lb.

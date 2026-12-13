@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Submachine Gun of Showmanship
 
 Weapon (*Submachine Gun*), Common, Martial Weapon, Ranged Weapon, Firearm, 6 lb.

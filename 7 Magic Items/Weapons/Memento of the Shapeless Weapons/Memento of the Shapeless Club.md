@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Memento of the Shapeless Club
 
 Weapon (*Club*), Legendary (Requires Attunement), Simple Weapon, Melee Weapon, 2 lb.

@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Half Plate Armor of Radiant Resistance
 
 Medium Armor (*Half Plate Armor*), Rare (Requires Attunement), 40 lb.

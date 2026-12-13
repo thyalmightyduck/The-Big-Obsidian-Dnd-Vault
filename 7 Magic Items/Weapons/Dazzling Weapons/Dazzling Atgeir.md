@@ -1,6 +1,14 @@
 ---
 tags:
   - MagicItem
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
 ---
 *Weapon [[Atgeir]], Rare (Requires Attunement)*
 **Weapon:** 1d10 Piercing Martial Weapon, Melee Weapon

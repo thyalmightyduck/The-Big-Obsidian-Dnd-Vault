@@ -5,6 +5,13 @@ tags:
   - Rare
   - NWB
 Rarity: Rare
+Progress:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
 ---
 # Northlands Worldbook (NWB)
 #### Arrow of Ice-Trapping

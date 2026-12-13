@@ -1,6 +1,14 @@
 ---
 tags:
   - MagicItem
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
 ---
 *Weapon [[Long Sword]], Uncommon (Requires Attunement)*
 **Weapon:** 1d8 Slashing, Martial Weapon, Melee Weapon

@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Spear, Wooden of Showmanship
 
 Weapon (*Spear, Wooden*), Common, Simple Weapon, Melee Weapon, 2 lb.

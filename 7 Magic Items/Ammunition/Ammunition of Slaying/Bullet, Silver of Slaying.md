@@ -8,6 +8,11 @@ tags:
   - Silvered
 Rarity: Very Rare
 Progress: Game Ready
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
 ---
 # Dungeon Master’s Guide 2024 (DMG24)
 #### Bullet, Silver of Slaying

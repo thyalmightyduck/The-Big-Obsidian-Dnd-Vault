@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Sniper Rifle of Showmanship
 
 Weapon (*Sniper Rifle*), Common, Martial Weapon, Ranged Weapon, Firearm, 8 lb.

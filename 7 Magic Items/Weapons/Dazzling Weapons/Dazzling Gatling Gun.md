@@ -1,6 +1,14 @@
 ---
 tags:
   - MagicItem
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
 ---
 *Weapon [[Gatling Gun]], Rare (Requires Attunement)*
 **Weapon:** 2d6 Piercing Martial Weapon, Ranged Weapon, Firearm

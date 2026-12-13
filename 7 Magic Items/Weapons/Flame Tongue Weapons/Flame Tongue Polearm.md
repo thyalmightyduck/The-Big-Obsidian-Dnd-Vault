@@ -1,6 +1,14 @@
 ---
 tags:
   - MagicItem
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
 ---
 *Weapon [[Items/Weapons/Polearm]], Rare (Requires Attunement)*
 **Weapon:** 1d12 Piercing, Advanced Weapon, Melee Weapon

@@ -1,6 +1,14 @@
 ---
 tags:
   - MagicItem
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
 ---
 *Weapon [[Mattock]], Uncommon (Requires Attunement)*
 **Weapon:** 1d12 Piercing, Martial Weapon, Melee Weapon

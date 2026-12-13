@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Light Bayonet of Showmanship
 
 Weapon (*Light Bayonet*), Common, Simple Weapon, Melee Weapon, 1 lb.

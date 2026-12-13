@@ -7,6 +7,11 @@ tags:
   - Ammunition
   - VeryRare
 Progress: Game Ready
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+picture:
 ---
 # Book of Many Things (BMT)
 #### Bloodseeker Bolt, Silver

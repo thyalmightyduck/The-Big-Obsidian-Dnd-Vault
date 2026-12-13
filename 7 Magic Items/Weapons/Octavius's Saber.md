@@ -9,6 +9,14 @@ tags:
   - MajorTier
   - Finesse
   - PiercingDamage
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
 ---
 # The Griffon’s Saddlebag, Book 2 (TGS2)
 #### Octavius's Saber

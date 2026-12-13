@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Hand Tommybow (5) of Showmanship
 
 Weapon (*Hand Tommybow (5)*), Common, Martial Weapon, Ranged Weapon, 3 lb.

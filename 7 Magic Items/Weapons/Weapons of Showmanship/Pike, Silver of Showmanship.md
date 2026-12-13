@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Pike, Silver of Showmanship
 
 Weapon (*Pike, Silver*), Common, Martial Weapon, Melee Weapon, 18 lb.

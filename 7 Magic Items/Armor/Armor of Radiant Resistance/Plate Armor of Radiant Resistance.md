@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Plate Armor of Radiant Resistance
 
 Heavy Armor (*Plate Armor*), Rare (Requires Attunement), 65 lb.

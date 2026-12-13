@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Memento of the Shapeless Double Blade
 
 Weapon (*Double Blade*), Legendary (Requires Attunement), Advanced Weapon, Melee Weapon, 5 lb.

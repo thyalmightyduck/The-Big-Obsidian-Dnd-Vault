@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Memento of the Shapeless Chakram
 
 Weapon (*Chakram*), Legendary (Requires Attunement), Advanced Weapon, Melee Weapon, 1 lb.

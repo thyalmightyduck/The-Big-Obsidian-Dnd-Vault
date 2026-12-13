@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Maul of Showmanship
 
 Weapon (*Maul*), Common, Martial Weapon, Melee Weapon, 10 lb.

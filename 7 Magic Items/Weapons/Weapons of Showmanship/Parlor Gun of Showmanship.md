@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Parlor Gun of Showmanship
 
 Weapon (*Parlor Gun*), Common, Simple Weapon, Ranged Weapon, Firearm, 1 lb.

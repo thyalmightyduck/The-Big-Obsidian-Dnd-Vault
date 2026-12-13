@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Light Crossbow of Showmanship
 
 Weapon (*Light Crossbow*), Common, Simple Weapon, Ranged Weapon, 5 lb.

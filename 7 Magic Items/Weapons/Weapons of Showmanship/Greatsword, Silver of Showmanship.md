@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Greatsword, Silver of Showmanship
 
 Weapon (*Greatsword, Silver*), Common, Martial Weapon, Melee Weapon, 6 lb.

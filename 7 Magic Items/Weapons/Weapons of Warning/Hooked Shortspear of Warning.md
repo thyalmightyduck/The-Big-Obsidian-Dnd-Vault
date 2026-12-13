@@ -1,6 +1,14 @@
 ---
 tags:
   - MagicItem
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
 ---
 *Weapon [[Hooked Shortspear]], Uncommon (Requires Attunement)*
 **Weapon:** 1d4 Piercing, Martial Weapon, Melee Weapon

@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Light Tommybow (5) of Showmanship
 
 Weapon (*Light Tommybow (5)*), Common, Simple Weapon, Ranged Weapon, 5 lb.

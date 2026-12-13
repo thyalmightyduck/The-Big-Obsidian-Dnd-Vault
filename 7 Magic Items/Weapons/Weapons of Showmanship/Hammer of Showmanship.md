@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Hammer of Showmanship
 
 Weapon (*Hammer*), Common, Simple Weapon, Melee Weapon, 3 lb.

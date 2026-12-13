@@ -8,6 +8,13 @@ tags:
   - MeleeWeapon
   - TCM24
 picture: Shovel of Yorgrim BGR PNG.png
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
 ---
 # The Crooked Moon 2024 (TCM24)
 #### Shovel of Yorgrim

@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Dart, Wooden of Showmanship
 
 Weapon (*Dart, Wooden*), Common, Simple Weapon, Ranged Weapon, ¼ lb.

@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Pistol (Wooden Bullets) of Showmanship
 
 Weapon (*Pistol (Wooden Bullets)*), Common, Martial Weapon, Ranged Weapon, 3 lb.

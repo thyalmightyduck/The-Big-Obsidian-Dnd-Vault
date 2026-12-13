@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Laser Rifle of Showmanship
 
 Weapon (*Laser Rifle*), Common, Futuristic, Martial Weapon, Ranged Weapon, Firearm, 7 lb.

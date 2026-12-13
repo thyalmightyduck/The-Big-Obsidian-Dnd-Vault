@@ -2,6 +2,14 @@
 tags:
   - MagicItem
   - DMG24
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
 ---
 [[Medium Armor]] ([[Chain Shirt]]), Rare
 20 lb.

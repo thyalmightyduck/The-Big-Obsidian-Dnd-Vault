@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Gatling Gun of Showmanship
 
 Weapon (*Gatling Gun*), Common, Martial Weapon, Ranged Weapon, Firearm, 125 lb.

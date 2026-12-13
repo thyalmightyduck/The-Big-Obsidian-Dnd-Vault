@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Scale Mail of Radiant Resistance
 
 Medium Armor (*Scale Mail*), Rare (Requires Attunement), 45 lb.

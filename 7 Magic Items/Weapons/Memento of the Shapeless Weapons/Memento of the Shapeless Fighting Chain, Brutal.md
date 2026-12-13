@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Memento of the Shapeless Fighting Chain, Brutal
 
 Weapon (*Fighting Chain, Brutal*), Legendary (Requires Attunement), Advanced Weapon, Melee Weapon, 6 lb.

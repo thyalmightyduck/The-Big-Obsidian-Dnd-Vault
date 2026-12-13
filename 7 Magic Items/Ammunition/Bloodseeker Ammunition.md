@@ -6,6 +6,13 @@ tags:
   - VeryRare
   - BMT
 Rarity: Very Rare
+Progress:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
 ---
 # The Book of Many Things (BMT)
 #### Bloodseeker Ammunition

@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Handgun of Showmanship
 
 Weapon (*Handgun*), Common, Simple Weapon, Ranged Weapon, Firearm, 3 lb.

@@ -5,6 +5,13 @@ tags:
   - GenericVariant
   - Rare
 Rarity: Rare
+Progress:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
 ---
 # Dungeon Master’s Guide 2024 (DMG24)
 #### +2 Ammunition

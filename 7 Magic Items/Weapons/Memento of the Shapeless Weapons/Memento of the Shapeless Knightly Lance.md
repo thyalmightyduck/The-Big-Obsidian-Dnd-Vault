@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Memento of the Shapeless Knightly Lance
 
 Weapon (*Knightly Lance*), Legendary (Requires Attunement), Advanced Weapon, Melee Weapon, 6 lb.

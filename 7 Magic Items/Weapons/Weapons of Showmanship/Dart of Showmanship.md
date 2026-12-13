@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Dart of Showmanship
 
 Weapon (*Dart*), Common, Simple Weapon, Ranged Weapon, ¼ lb.

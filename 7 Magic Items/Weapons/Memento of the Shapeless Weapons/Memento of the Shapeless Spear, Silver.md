@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Memento of the Shapeless Spear, Silver
 
 Weapon (*Spear, Silver*), Legendary (Requires Attunement), Simple Weapon, Melee Weapon, 3 lb.

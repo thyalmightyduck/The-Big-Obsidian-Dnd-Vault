@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### War Pick of Showmanship
 
 Weapon (*War Pick*), Common, Martial Weapon, Melee Weapon, 2 lb.

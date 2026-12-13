@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Dart, Silver of Showmanship
 
 Weapon (*Dart, Silver*), Common, Simple Weapon, Ranged Weapon, ¼ lb.

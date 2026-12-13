@@ -8,6 +8,11 @@ tags:
   - Wooden
 Rarity: Very Rare
 Progress: Game Ready
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
 ---
 # Dungeon Master’s Guide (DMG24)
 #### Arrow, Wooden of Slaying

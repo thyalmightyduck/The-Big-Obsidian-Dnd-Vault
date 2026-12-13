@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Hoopak of Showmanship
 
 Weapon (*Hoopak*), Common, Martial Weapon, Melee Weapon, 2 lb.

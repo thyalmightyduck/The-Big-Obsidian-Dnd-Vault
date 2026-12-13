@@ -6,6 +6,13 @@ tags:
   - VeryRare
   - DMG24
 Rarity: Very Rare
+Progress:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
 ---
 # Dungeon Master’s Guild 2024 (DMG24)
 #### +3 Ammunition

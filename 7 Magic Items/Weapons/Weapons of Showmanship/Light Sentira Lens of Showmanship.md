@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Light Sentira Lens of Showmanship
 
 Weapon (*Light Sentira Lens*), Common, Simple Weapon, Ranged Weapon, 5 lb.

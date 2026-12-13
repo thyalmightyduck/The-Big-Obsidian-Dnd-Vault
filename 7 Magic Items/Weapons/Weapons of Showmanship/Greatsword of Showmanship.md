@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Greatsword of Showmanship
 
 Weapon (*Greatsword*), Common, Martial Weapon, Melee Weapon, 6 lb.

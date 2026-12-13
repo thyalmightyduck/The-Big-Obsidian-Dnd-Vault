@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Memento of the Shapeless Javelin, Silver
 
 Weapon (*Javelin, Silver*), Legendary (Requires Attunement), Simple Weapon, Melee Weapon, 2 lb.

@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Scythe of Showmanship
 
 Weapon (*Scythe*), Common, Martial Weapon, Melee Weapon, 6 lb.

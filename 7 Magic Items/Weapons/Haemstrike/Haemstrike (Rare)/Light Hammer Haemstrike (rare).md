@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Light Hammer Haemstrike (rare)
 
 Weapon (*Light Hammer*), Rare (Attunement Optional), Simple Weapon, Melee Weapon, 2 lb.

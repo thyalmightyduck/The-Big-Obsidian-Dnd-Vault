@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Shotgun of Showmanship
 
 Weapon (*Shotgun*), Common, Modern, Martial Weapon, Ranged Weapon, Firearm, 7 lb.

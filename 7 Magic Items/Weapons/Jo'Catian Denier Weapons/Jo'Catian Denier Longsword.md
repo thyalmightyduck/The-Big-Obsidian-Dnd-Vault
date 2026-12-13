@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Jo'Catian Denier Longsword
 
 Weapon (*Longsword*), Uncommon (Requires Attunement By a Creature of Neutral Alignment), Martial Weapon, Melee Weapon, Major Tier, 3 lb.

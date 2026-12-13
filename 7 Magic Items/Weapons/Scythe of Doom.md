@@ -10,6 +10,12 @@ tags:
   - Homebrew
 Rarity: Very Rare
 picture: Scythe of Doom BGR PNG.png
+Progress:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
 ---
 # [rudokstraven](https://www.instagram.com/rudokstavern) (Homebrew)
 #### Scythe of Doom

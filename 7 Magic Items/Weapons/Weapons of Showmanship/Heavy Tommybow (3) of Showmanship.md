@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Heavy Tommybow (3) of Showmanship
 
 Weapon (*Heavy Tommybow (3)*), Common, Martial Weapon, Ranged Weapon, 18 lb.

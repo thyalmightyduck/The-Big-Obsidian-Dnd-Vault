@@ -5,6 +5,12 @@ tags:
   - MagicItem
   - AdventuringGear
 Progress: Game Ready
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
 ---
 # Where Evil Lies: The MCDM Book of Boss Battles (WEL) 
 #### Dragon Compass

@@ -6,6 +6,12 @@ tags:
   - AU
 Rarity: Uncommon
 Source: Arcana Unleashed (AU)
+Progress:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+picture:
 ---
 #### Dispelling Dragon Shot
 

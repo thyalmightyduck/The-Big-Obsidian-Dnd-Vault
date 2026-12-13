@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Trident of Showmanship
 
 Weapon (*Trident*), Common, Martial Weapon, Melee Weapon, 4 lb.

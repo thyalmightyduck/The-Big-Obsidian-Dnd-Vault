@@ -1,6 +1,14 @@
 ---
 tags:
   - MagicItem
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
 ---
 *Weapon [[Blowgun]], Rare (Requires Attunement)*
 **Weapon:** 1 Piercing Martial Weapon, Ranged Weapon

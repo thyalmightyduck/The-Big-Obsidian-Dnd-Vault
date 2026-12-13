@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Wooden Staff of Showmanship
 
 Weapon (*Wooden Staff*), Spellcasting Focus, Common, Simple Weapon, 4 lb.

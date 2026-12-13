@@ -8,6 +8,11 @@ tags:
   - VeryRare
   - Silvered
 Progress: Game Ready
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+picture:
 ---
 # Book of Many Things (BMT)
 #### Bloodseeker Needle, Silver

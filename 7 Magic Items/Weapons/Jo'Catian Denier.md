@@ -9,6 +9,12 @@ tags:
   - TGS2
 picture: Jo'Catian Denier BGR PNG.png
 Rarity: Uncommon
+Progress:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
 ---
 # The Griffon’s Saddlebag, Book 2 (TGS2)
 #### Jo'Catian Denier

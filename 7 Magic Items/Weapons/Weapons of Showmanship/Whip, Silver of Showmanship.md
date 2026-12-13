@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Whip, Silver of Showmanship
 
 Weapon (*Whip, Silver*), Common, Martial Weapon, Melee Weapon, 3 lb.

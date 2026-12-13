@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Memento of the Shapeless Pike, Wooden
 
 Weapon (*Pike, Wooden*), Legendary (Requires Attunement), Martial Weapon, Melee Weapon, 16 lb.

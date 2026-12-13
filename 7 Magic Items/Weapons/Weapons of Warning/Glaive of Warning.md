@@ -1,6 +1,14 @@
 ---
 tags:
   - MagicItem
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
 ---
 *Weapon [[Glaive]], Uncommon (Requires Attunement)*
 **Weapon:** 1d10 Slashing Martial Weapon, Melee Weapon

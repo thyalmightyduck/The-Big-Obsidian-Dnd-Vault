@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Chain Mail of Radiant Resistance
 
 Heavy Armor (*Chain Mail*), Rare (Requires Attunement), 55 lb.

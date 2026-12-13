@@ -4,6 +4,13 @@ tags:
   - GenericVariant
   - Common
 picture: Weapon of Showmanship BGR PNG.png
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
 ---
 # The Griffon’s Saddlebag, Book 1 2024 (TGS124)
 #### Weapon of Showmanship

@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Steel Jaws of Showmanship
 
 Weapon (*Steel Jaws*), Common, Martial Weapon, Melee Weapon, 2 lb.

@@ -8,6 +8,10 @@ tags:
   - TGS124
 ItemType: Ammunition
 Progress: Game Ready
+Price:
+ItemDesc:
+ItemWeight:
+Source:
 ---
 # The Griffon’s Saddlebag, Book 1 2024 (TGS124)
 #### Acidlight Cannonball

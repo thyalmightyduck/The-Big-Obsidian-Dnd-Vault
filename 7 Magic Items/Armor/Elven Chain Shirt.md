@@ -2,6 +2,14 @@
 tags:
   - MagicItem
   - DMG24
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
 ---
 [[Heavy Armor]] ([[Chain Mail]]), Rare
 55 lb.

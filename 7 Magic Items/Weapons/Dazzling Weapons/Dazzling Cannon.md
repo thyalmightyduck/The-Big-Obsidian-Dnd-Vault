@@ -1,6 +1,14 @@
 ---
 tags:
   - MagicItem
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
 ---
 *Weapon [[Cannon]], Rare (Requires Attunement)*
 **Weapon:** 2d8 Fire Martial Weapon, Ranged Weapon, Firearm

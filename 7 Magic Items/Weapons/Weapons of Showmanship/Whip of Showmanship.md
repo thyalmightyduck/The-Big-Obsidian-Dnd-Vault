@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Whip of Showmanship
 
 Weapon (*Whip*), Common, Martial Weapon, Melee Weapon, 3 lb.

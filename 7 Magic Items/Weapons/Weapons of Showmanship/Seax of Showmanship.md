@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Seax of Showmanship
 
 Weapon (*Seax*), Common, Simple Weapon, Melee Weapon, 2 lb.

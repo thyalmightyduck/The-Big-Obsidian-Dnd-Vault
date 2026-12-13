@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Flintlock of Showmanship
 
 Weapon (*Flintlock*), Common, Simple Weapon, Ranged Weapon, Firearm, 3 lb.

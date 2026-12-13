@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Flail of Showmanship
 
 Weapon (*Flail*), Common, Martial Weapon, Melee Weapon, 2 lb.

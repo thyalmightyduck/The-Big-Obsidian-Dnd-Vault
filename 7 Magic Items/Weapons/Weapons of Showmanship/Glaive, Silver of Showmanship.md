@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Glaive, Silver of Showmanship
 
 Weapon (*Glaive, Silver*), Common, Martial Weapon, Melee Weapon, 6 lb.

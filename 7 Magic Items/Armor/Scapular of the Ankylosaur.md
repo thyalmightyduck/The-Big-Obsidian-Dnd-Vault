@@ -2,6 +2,14 @@
 tags:
   - MagicItem
   - Homebrew
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
 ---
 # Scapular of the Ankylosaur 
 ___  

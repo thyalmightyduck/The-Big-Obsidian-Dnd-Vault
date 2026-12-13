@@ -8,6 +8,12 @@ tags:
   - hombrew
 Rarity: Legendary
 picture: Magisters Mantle BGR PNG.png
+Progress:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
 ---
 # [the_talmanah_project](https://www.instagram.com/the_talmanah_project) & [gigio.pedroni](https://www.instagram.com/gigio.pedroni)
 #### Magister’s Mantle

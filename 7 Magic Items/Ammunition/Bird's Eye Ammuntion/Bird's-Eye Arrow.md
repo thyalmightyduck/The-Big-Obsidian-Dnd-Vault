@@ -7,6 +7,11 @@ tags:
 picture: Bird's-Eye Bolt BGR BGR PNG.png
 Rarity: Common
 Progress: Game Ready
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
 ---
 # The Griffon’s Saddlebag, Book 2 (TGS2)
 #### Bird's-Eye Arrow

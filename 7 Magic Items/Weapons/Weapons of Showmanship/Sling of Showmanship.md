@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Sling of Showmanship
 
 Weapon (*Sling*), Common, Simple Weapon, Ranged Weapon

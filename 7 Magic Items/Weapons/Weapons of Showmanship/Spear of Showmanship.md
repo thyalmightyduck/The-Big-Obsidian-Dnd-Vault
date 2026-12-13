@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Spear of Showmanship
 
 Weapon (*Spear*), Common, Simple Weapon, Melee Weapon, 3 lb.

@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Handaxe of Showmanship
 
 Weapon (*Handaxe*), Common, Simple Weapon, Melee Weapon, 2 lb.

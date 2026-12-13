@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Memento of the Shapeless Wrath Axe
 
 Weapon (*Wrath Axe*), Legendary (Requires Attunement), Advanced Weapon, Melee Weapon, 12 lb.

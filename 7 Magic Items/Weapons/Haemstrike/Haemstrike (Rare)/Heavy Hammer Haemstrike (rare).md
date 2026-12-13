@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Heavy Hammer Haemstrike (rare)
 
 Weapon (*Heavy Hammer*), Rare (Attunement Optional), Martial Weapon, Melee Weapon, 4 lb.

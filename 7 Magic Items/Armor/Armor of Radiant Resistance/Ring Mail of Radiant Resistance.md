@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Ring Mail of Radiant Resistance
 
 Heavy Armor (*Ring Mail*), Rare (Requires Attunement), 40 lb.

@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Memento of the Shapeless Double Spear
 
 Weapon (*Double Spear*), Legendary (Requires Attunement), Advanced Weapon, Melee Weapon, 4 lb.

@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Hammer Haemstrike (rare)
 
 Weapon (*Hammer*), Rare (Attunement Optional), Simple Weapon, Melee Weapon, 3 lb.

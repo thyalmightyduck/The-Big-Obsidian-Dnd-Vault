@@ -5,6 +5,13 @@ tags:
   - Uncommon
   - DMG24
 Progress: Game Ready
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
 ---
 # Dungeon Master’s Guide 2024 (DMG24)
 #### +1 Firearm Bullet

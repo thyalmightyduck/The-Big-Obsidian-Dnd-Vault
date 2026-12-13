@@ -6,6 +6,13 @@ tags:
   - Attunement
   - GHCG24
 Rarity: Rare
+Progress:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
 ---
 # Grim Hallow: Campaign Guide 2024 (GHCG24)
 #### Ring of Nightmares

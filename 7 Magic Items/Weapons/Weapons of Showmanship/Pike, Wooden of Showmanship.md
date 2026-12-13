@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Pike, Wooden of Showmanship
 
 Weapon (*Pike, Wooden*), Common, Martial Weapon, Melee Weapon, 16 lb.

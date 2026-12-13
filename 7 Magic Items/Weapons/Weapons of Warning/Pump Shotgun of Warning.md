@@ -1,6 +1,14 @@
 ---
 tags:
   - MagicItem
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
 ---
 **Weapon:** 2d8 Piercing Martial Weapon, Ranged Weapon, Firearm 
 **Properties:** Ammunition (Range 20/60ft.; Shell), Firearm, Heavy, Modern Era, Recoil, Reload, Two-Handed

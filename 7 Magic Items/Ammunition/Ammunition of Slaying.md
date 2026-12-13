@@ -7,6 +7,12 @@ tags:
   - DMG24
 Rarity: Very Rare
 picture: Ammunition of Slaying BGR PNG.png
+Progress:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
 ---
 # Dungeon Master’s Guide 2024 (DMG24)
 #### Ammunition of Slaying

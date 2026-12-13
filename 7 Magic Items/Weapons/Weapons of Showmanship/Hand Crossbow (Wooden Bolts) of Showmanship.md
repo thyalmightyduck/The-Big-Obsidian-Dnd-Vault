@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Hand Crossbow (Wooden Bolts) of Showmanship
 
 Weapon (*Hand Crossbow (Wooden Bolts)*), Common, Martial Weapon, Ranged Weapon, 3 lb.

@@ -7,6 +7,12 @@ tags:
   - Silvered
 Rarity: Uncommon
 Source: Arcana Unleashed (AU)
+Progress:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+picture:
 ---
 # Arcana Unleashed (AU)
 #### Dispelling Arrow, Silver

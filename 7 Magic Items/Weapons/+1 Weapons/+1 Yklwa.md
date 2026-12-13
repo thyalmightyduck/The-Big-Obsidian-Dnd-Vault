@@ -1,6 +1,14 @@
 ---
 tags:
   - MagicItem
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
 ---
 *Weapon [[Yklwa]], Uncommon*
 **Weapon:** 1d8 Piercing, Simple Weapon, Melee Weapon

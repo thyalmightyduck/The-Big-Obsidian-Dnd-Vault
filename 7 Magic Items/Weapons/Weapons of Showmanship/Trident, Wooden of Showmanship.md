@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Trident, Wooden of Showmanship
 
 Weapon (*Trident, Wooden*), Common, Martial Weapon, Melee Weapon, 3 lb.

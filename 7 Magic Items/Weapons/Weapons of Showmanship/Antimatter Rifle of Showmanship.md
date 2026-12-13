@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Antimatter Rifle of Showmanship
 
 Weapon (*Antimatter Rifle*), Common, Futuristic, Martial Weapon, Ranged Weapon, Firearm, 10 lb.

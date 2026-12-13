@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Atgeir of Showmanship
 
 Weapon (*Atgeir*), Common, Martial Weapon, Melee Weapon, 7 lb.

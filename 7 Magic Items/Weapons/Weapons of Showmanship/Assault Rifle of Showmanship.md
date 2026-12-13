@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Assault Rifle of Showmanship
 
 Weapon (*Assault Rifle*), Common, Martial Weapon, Ranged Weapon, Firearm, 7 lb.

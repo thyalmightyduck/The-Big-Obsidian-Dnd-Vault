@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Trident, Silver of Showmanship
 
 Weapon (*Trident, Silver*), Common, Martial Weapon, Melee Weapon, 4 lb.

@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Breidox of Showmanship
 
 Weapon (*Breidox*), Common, Martial Weapon, Melee Weapon, 11 lb.

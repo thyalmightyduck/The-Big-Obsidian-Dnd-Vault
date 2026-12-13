@@ -1,6 +1,14 @@
 ---
 tags:
   - MagicItem
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
 ---
 *Weapon [[Warhammer]], Uncommon*
 **Weapon:** 1d8 Bludgeoning, Martial Weapon, Melee Weapon

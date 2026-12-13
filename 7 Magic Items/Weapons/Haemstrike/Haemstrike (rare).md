@@ -7,6 +7,12 @@ tags:
   - Attunement
 picture: Haemstrike BGR PNG.png
 Rarity: Rare
+Progress:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
 ---
 # Heliana’s Guide to Monster Hunting (GHtMH):
 #### Haemstrike (rare)

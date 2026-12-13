@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Memento of the Shapeless Guardian Poleaxe
 
 Weapon (*Guardian Poleaxe*), Legendary (Requires Attunement), Advanced Weapon, Melee Weapon, 9 lb.

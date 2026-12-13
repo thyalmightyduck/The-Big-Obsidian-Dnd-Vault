@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Heavy Crossbow of Showmanship
 
 Weapon (*Heavy Crossbow*), Common, Martial Weapon, Ranged Weapon, 18 lb.

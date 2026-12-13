@@ -6,6 +6,12 @@ tags:
   - TDCSR
 Source: Tal'Dorei Campaign Setting Reborn (TDCSR)
 Rarity: Very Rare
+Progress:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+picture:
 ---
 # Tal’Dorei Campaign Setting Reborn (TDCSR)
 #### Cataclysm Bolts

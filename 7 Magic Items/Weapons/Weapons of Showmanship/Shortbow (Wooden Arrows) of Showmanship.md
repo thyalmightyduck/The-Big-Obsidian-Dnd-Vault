@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Shortbow (Wooden Arrows) of Showmanship
 
 Weapon (*Shortbow (Wooden Arrows)*), Common, Simple Weapon, Ranged Weapon, 2 lb.

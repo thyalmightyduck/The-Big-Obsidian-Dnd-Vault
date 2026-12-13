@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Padded Armor of Radiant Resistance
 
 Light Armor (*Padded Armor*), Rare (Requires Attunement), 8 lb.

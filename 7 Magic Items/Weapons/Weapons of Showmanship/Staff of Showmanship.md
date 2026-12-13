@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Staff of Showmanship
 
 Staff, Weapon (*Staff*), Common, Simple Weapon, Melee Weapon, 2 lb.

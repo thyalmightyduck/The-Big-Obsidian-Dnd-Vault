@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Memento of the Shapeless Javelin, Wooden
 
 Weapon (*Javelin, Wooden*), Legendary (Requires Attunement), Simple Weapon, Melee Weapon, 1 lb.

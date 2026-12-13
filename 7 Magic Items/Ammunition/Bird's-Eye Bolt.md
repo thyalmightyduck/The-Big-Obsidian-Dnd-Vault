@@ -7,6 +7,12 @@ tags:
   - MinorTier
 Rarity: Common
 picture: Bird's-Eye Bolt BGR BGR PNG.png
+Progress:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
 ---
 # The Griffon’s Saddlebag, Book 2
 #### Bird's-Eye Bolt

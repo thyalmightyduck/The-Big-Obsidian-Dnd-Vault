@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Longbow (Wooden Arrows) of Showmanship
 
 Weapon (*Longbow (Wooden Arrows)*), Common, Martial Weapon, Ranged Weapon, 2 lb.

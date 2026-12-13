@@ -6,6 +6,12 @@ tags:
   - Attunement
 Rarity: Rare
 picture: Peripheral Hide BGR PNG.png
+Progress:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
 ---
 # [the_mithral_canval](https://www.instagram.com/the_mithral_canvas) (Homebrew)
 #### Peripheral Hide

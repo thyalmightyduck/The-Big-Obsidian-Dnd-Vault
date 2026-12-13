@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Light Crossbow (Wooden Bolts) of Showmanship
 
 Weapon (*Light Crossbow (Wooden Bolts)*), Common, Simple Weapon, Ranged Weapon, 5 lb.

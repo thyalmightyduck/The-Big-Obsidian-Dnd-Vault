@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Brass Knuckles of Showmanship
 
 Weapon (*Brass Knuckles*), Common, Simple Weapon, Melee Weapon, 1 lb.

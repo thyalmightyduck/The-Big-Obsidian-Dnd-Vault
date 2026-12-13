@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Sickle, Silver of Showmanship
 
 Weapon (*Sickle, Silver*), Common, Simple Weapon, Melee Weapon, 2 lb.

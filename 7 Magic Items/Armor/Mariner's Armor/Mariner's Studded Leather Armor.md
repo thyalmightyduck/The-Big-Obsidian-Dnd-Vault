@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Mariner's Studded Leather Armor
 
 Light Armor (*Studded Leather Armor*), Uncommon, 13 lb.

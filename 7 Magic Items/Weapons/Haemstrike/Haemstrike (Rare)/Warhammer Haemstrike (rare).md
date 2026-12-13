@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Warhammer Haemstrike (rare)
 
 Weapon (*Warhammer*), Rare (Attunement Optional), Martial Weapon, Melee Weapon, 2 lb.

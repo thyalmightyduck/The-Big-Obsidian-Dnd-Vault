@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Bearded Axe of Showmanship
 
 Weapon (*Bearded Axe*), Common, Martial Weapon, Melee Weapon, 6 lb.

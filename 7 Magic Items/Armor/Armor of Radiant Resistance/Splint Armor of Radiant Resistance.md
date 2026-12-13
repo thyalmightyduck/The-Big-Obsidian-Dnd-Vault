@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Splint Armor of Radiant Resistance
 
 Heavy Armor (*Splint Armor*), Rare (Requires Attunement), 60 lb.

@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Memento of the Shapeless Military Fork
 
 Weapon (*Military Fork*), Legendary (Requires Attunement), Advanced Weapon, Melee Weapon, 8 lb.

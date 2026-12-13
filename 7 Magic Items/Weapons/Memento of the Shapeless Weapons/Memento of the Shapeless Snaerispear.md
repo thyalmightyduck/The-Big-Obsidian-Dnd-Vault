@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Memento of the Shapeless Snaerispear
 
 Weapon (*Snaerispear*), Legendary (Requires Attunement), Simple Weapon, Melee Weapon, 2 lb.

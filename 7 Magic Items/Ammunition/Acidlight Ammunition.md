@@ -7,6 +7,12 @@ tags:
   - TGS124
 picture: Acidlight Ammunition BGR PNG.png
 Rarity: Rare
+Progress:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
 ---
 # The Griffon’s Saddlebag, Book 1 2024 (TGS124)
 #### Acidlight Ammunition

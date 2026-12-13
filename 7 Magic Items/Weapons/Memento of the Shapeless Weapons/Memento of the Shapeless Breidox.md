@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Memento of the Shapeless Breidox
 
 Weapon (*Breidox*), Legendary (Requires Attunement), Martial Weapon, Melee Weapon, 11 lb.

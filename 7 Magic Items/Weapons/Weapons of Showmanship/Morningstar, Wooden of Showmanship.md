@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Morningstar, Wooden of Showmanship
 
 Weapon (*Morningstar, Wooden*), Common, Martial Weapon, Melee Weapon, 3 lb.

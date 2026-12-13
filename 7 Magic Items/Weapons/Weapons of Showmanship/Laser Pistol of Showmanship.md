@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Laser Pistol of Showmanship
 
 Weapon (*Laser Pistol*), Common, Futuristic, Martial Weapon, Ranged Weapon, Firearm, 2 lb.

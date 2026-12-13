@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Memento of the Shapeless Elite Rapier
 
 Weapon (*Elite Rapier*), Legendary (Requires Attunement), Advanced Weapon, Melee Weapon, 2 lb.
