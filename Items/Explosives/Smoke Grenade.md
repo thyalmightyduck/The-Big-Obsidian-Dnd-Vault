@@ -1,3 +1,16 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+WeaponDamage:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Smoke Grenade
 
 Explosive, 50 GP, 2 lb.

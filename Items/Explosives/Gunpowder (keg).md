@@ -1,3 +1,16 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+WeaponDamage:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Gunpowder (keg)
 
 Explosive, 250 GP, 20 lb.

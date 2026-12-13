@@ -1,3 +1,16 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+WeaponDamage:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Concussion Grenade
 
 Explosive

@@ -1,3 +1,16 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+WeaponDamage:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Dynamite Stick
 
 Explosive, Modern, 1 lb.
