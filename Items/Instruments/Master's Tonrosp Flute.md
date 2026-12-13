@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Master's Tonrosp Flute
 
 Instrument (*Flute*), 5,000 GP, 1 lb.
