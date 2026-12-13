@@ -248,4 +248,17 @@ tab_4:
       The atmosphere inside the Emanation is comfortable and dry, regardless of the weather outside. Until the spell ends, you can command the interior to have Dim Light or Darkness (no action required). The Emanation is opaque from the outside and of any color you choose, but it's transparent from the inside.
 
       The spell ends early if you leave the Emanation or if you cast it again.
+  - name: Stinking Cloud
+    spell_save_dc: Con 14
+    effects: Heavily Obscured & Poisoned
+    range: 90 ft.
+    casting_time: Action
+    componenets: Vocal, Semantic, Material
+    material_com: a rotten egg
+    duration: Concentration, up to 1 minute
+    school: Conjuration
+    desc: |-
+      You create a 20-foot-radius Sphere of yellow, nauseating gas centered on a point within range. The cloud is Heavily Obscured. The cloud lingers in the air for the duration or until a strong wind (such as the one created by Gust of Wind) disperses it.
+
+      Each creature that starts its turn in the Sphere must succeed on a Constitution saving throw or have the Poisoned condition until the end of the current turn. While Poisoned in this way, the creature can't take an action or a Bonus Action.
 ---
