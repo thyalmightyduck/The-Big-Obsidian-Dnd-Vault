@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Paper Cartridge Bullet, Desecrated
 
 Ammunition, 50 GP, 1.6 oz.

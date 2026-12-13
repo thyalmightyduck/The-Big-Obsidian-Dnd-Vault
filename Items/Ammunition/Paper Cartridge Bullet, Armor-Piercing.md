@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Paper Cartridge Bullet, Armor-Piercing
 
 Ammunition, 50 GP, 1.6 oz.
