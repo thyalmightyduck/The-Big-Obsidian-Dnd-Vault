@@ -129,4 +129,17 @@ tab_2_2:
       Audible Alarm. The alarm produces the sound of a handbell for 10 seconds within 60 feet of the warded area.
 
       Mental Alarm. You are alerted by a mental ping if you are within 1 mile of the warded area. This ping awakens you if you're asleep.
+  - name: Armor of Aathys
+    damage: 5 Cold
+    effects: 5 Temp HP
+    range: Self
+    casting_time: Bonus Action
+    componenets: Vocal, Semantic, Material
+    material_com: A shard of blue glass
+    duration: 1 hour
+    school: Abjuration
+    desc: |-
+      Protective magical frost surrounds you. You gain 5 Temporary Hit Points. If a creature hits you with a melee attack roll before the spell ends, the creature takes 5 Cold damage. The spell ends early if you have no Temporary Hit Points.
+
+      Using a Higher-Level Spell Slot. The Temporary Hit Points and the Cold damage both increase by 5 for each spell slot level above 1.
 ---
