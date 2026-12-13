@@ -1,3 +1,18 @@
+---
+tags:
+  - 
+Progress:
+ItemType:
+WeaponDamage:
+Weapon Property:
+WeaponMastery:
+WeaponType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Punch Knife
 
 Weapon, Simple Weapon, Melee Weapon, 2 GP, 3 lb.

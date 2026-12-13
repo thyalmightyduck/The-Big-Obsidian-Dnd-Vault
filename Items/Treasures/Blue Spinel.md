@@ -1,3 +1,14 @@
+---
+tags:
+  - 
+Progress:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Blue Spinel
 
 Treasure (Gemstone), 500 GP

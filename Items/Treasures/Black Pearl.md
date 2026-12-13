@@ -1,3 +1,14 @@
+---
+tags:
+  - 
+Progress:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Black Pearl
 
 Treasure (Gemstone), 500 GP

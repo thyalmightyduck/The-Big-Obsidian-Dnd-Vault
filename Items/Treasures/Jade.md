@@ -1,3 +1,14 @@
+---
+tags:
+  - 
+Progress:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Jade
 
 Treasure (Gemstone), 100 GP

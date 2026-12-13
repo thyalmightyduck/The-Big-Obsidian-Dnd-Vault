@@ -1,3 +1,18 @@
+---
+tags:
+  - 
+Progress:
+ItemType:
+WeaponDamage:
+Weapon Property:
+WeaponMastery:
+WeaponType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Pump Shotgun
 
 Weapon, Martial Weapon, Ranged Weapon, Firearm, 550 GP, 7 lb.

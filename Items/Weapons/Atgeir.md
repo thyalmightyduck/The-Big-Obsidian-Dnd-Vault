@@ -1,3 +1,18 @@
+---
+tags:
+  - 
+Progress:
+ItemType:
+WeaponDamage:
+Weapon Property:
+WeaponMastery:
+WeaponType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Atgeir
 
 Weapon, Martial Weapon, Melee Weapon, 25 GP, 7 lb.

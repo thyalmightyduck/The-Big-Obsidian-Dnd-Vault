@@ -1,3 +1,18 @@
+---
+tags:
+  - 
+Progress:
+ItemType:
+WeaponDamage:
+Weapon Property:
+WeaponMastery:
+WeaponType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 **Weapon:** 2d4 Piercing Advanced Weapon, Ranged Weapon
 **Properties:** Ammunition (Range 20/80 ft.; Paper Cartridge Bullet), Blackpowder, Light, Loading
 200 GP, 4 lb.

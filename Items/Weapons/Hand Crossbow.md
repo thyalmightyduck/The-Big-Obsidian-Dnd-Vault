@@ -1,3 +1,18 @@
+---
+tags:
+  - 
+Progress:
+ItemType:
+WeaponDamage:
+Weapon Property:
+WeaponMastery:
+WeaponType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Hand Crossbow
 
 Weapon, Martial Weapon, Ranged Weapon, 75 GP, 3 lb.

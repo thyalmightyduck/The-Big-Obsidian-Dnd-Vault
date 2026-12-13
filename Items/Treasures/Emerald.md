@@ -1,3 +1,14 @@
+---
+tags:
+  - 
+Progress:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Emerald
 
 Treasure (Gemstone), 1,000 GP

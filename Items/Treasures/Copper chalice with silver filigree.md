@@ -1,3 +1,14 @@
+---
+tags:
+  - 
+Progress:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Copper chalice with silver filigree
 
 Treasure (Art Object), 25 GP

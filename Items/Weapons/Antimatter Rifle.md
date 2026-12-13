@@ -1,3 +1,18 @@
+---
+tags:
+  - 
+Progress:
+ItemType:
+WeaponDamage:
+Weapon Property:
+WeaponMastery:
+WeaponType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Antimatter Rifle
 
 Weapon, Futuristic, Martial Weapon, Ranged Weapon, Firearm, 10 lb.

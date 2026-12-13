@@ -1,3 +1,14 @@
+---
+tags:
+  - 
+Progress:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Handheld mirror set in a painted wooden frame
 
 Treasure (Art Object), 25 GP

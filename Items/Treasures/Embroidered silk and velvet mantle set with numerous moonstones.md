@@ -1,3 +1,14 @@
+---
+tags:
+  - 
+Progress:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Embroidered silk and velvet mantle set with numerous moonstones
 
 Treasure (Art Object), 2,500 GP

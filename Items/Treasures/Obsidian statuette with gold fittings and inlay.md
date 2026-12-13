@@ -1,3 +1,14 @@
+---
+tags:
+  - 
+Progress:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Obsidian statuette with gold fittings and inlay
 
 Treasure (Art Object), 750 GP

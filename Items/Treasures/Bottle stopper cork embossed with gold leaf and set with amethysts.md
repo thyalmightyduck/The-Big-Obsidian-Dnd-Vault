@@ -1,3 +1,14 @@
+---
+tags:
+  - 
+Progress:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Bottle stopper cork embossed with gold leaf and set with amethysts
 
 Treasure (Art Object), 750 GP

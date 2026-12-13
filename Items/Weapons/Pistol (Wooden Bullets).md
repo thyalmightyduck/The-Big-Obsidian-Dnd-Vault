@@ -1,3 +1,18 @@
+---
+tags:
+  - 
+Progress:
+ItemType:
+WeaponDamage:
+Weapon Property:
+WeaponMastery:
+WeaponType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Pistol (Wooden Bullets)
 
 Weapon, Martial Weapon, Ranged Weapon, 250 GP, 3 lb.

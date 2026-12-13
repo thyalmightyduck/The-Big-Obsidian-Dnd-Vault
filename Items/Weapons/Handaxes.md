@@ -1,3 +1,18 @@
+---
+tags:
+  - 
+Progress:
+ItemType:
+WeaponDamage:
+Weapon Property:
+WeaponMastery:
+WeaponType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 **Weapon:** 1d6 Slashing Simple Weapon, Melee Weapon
 **Properties:** Light, Thrown (20/60 ft.)
 5 GP 2lbs

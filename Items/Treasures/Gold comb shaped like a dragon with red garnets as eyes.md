@@ -1,3 +1,14 @@
+---
+tags:
+  - 
+Progress:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Gold comb shaped like a dragon with red garnets as eyes
 
 Treasure (Art Object), 750 GP

@@ -1,3 +1,18 @@
+---
+tags:
+  - 
+Progress:
+ItemType:
+WeaponDamage:
+Weapon Property:
+WeaponMastery:
+WeaponType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Master of Ceremonies' Whip
 
 Weapon (*Whip*) (Requires Attunement), Martial Weapon, Melee Weapon, 2 GP, 3 lb.

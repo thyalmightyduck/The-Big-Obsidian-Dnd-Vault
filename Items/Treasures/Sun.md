@@ -1,5 +1,14 @@
 ---
 Rarity: Rare
+tags:
+  - 
+Progress:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
 ---
 #### Sun
 

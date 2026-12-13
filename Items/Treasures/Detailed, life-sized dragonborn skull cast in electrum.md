@@ -1,3 +1,14 @@
+---
+tags:
+  - 
+Progress:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Detailed, life-sized dragonborn skull cast in electrum
 
 Treasure (Art Object), 750 GP

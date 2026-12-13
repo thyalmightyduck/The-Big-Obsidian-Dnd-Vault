@@ -1,3 +1,14 @@
+---
+tags:
+  - 
+Progress:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Carved wooden harp with ivory inlay and zircon gems
 
 Treasure (Art Object), 750 GP

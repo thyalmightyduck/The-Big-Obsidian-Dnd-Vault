@@ -1,3 +1,18 @@
+---
+tags:
+  - 
+Progress:
+ItemType:
+WeaponDamage:
+Weapon Property:
+WeaponMastery:
+WeaponType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Staff
 
 Staff, Weapon, Spellcasting Focus, Simple Weapon, Melee Weapon, 5 GP, 4 lb.

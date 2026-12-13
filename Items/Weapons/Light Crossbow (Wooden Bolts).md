@@ -1,3 +1,18 @@
+---
+tags:
+  - 
+Progress:
+ItemType:
+WeaponDamage:
+Weapon Property:
+WeaponMastery:
+WeaponType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Light Crossbow (Wooden Bolts)
 
 Weapon, Simple Weapon, Ranged Weapon, 25 GP, 5 lb.

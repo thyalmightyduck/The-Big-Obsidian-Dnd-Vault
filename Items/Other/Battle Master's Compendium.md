@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Battle Master's Compendium
 
 Written by **Bloodlord Varrox**, Battle Master's Compendium is a military treatise. Each of its thirteen chapters covers a different skill related to military strategy and tactics. The book's detailed analysis covers military units, weapons, strategy, rank, discipline, and much more.

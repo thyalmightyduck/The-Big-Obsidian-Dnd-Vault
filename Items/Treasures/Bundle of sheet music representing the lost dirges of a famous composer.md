@@ -1,3 +1,14 @@
+---
+tags:
+  - 
+Progress:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Bundle of sheet music representing the lost dirges of a famous composer
 
 Treasure (Art Object), 750 GP

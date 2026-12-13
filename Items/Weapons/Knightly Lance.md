@@ -1,3 +1,18 @@
+---
+tags:
+  - 
+Progress:
+ItemType:
+WeaponDamage:
+Weapon Property:
+WeaponMastery:
+WeaponType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 **Weapon:** 2d6 Piercing, Advanced Weapon, Melee Weapon
 **Properties:** Momentum (2d10), Reach, Two‑Handed
 500 GP, 6 lb.

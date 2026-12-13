@@ -1,3 +1,18 @@
+---
+tags:
+  - 
+Progress:
+ItemType:
+WeaponDamage:
+Weapon Property:
+WeaponMastery:
+WeaponType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 **Weapon:** 1d10 Slashing Advanced Weapon, Melee Weapon
 **Properties:** Damage (Piercing), Hafted, Heavy, Reach, Two‑Handed
 750 GP, 9 lb.

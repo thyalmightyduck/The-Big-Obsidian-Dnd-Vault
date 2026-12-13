@@ -16,6 +16,9 @@ ItemDesc: |-
   - *Wooden staff*
   - *Yew wand*
 Source: Player's Handbook 2024 (PHB24)
+Price:
+ItemWeight:
+picture:
 ---
 #### Druidic Focus
 

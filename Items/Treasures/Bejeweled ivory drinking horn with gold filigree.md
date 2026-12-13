@@ -1,3 +1,14 @@
+---
+tags:
+  - 
+Progress:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Bejeweled ivory drinking horn with gold filigree
 
 Treasure (Art Object), 7,500 GP

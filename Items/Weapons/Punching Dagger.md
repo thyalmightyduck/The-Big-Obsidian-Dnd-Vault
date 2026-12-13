@@ -7,6 +7,17 @@ tags:
   - Finesse
   - Light
   - MasteryDefending
+Progress:
+ItemType:
+WeaponDamage:
+Weapon Property:
+WeaponMastery:
+WeaponType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
 ---
 **Weapon:** 1d4 Piercing, Advanced Weapon, Melee Weapon
 **Properties:** Armor-Piercing, Finesse, Light

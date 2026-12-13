@@ -1,3 +1,18 @@
+---
+tags:
+  - 
+Progress:
+ItemType:
+WeaponDamage:
+Weapon Property:
+WeaponMastery:
+WeaponType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Double-Barrel Shotgun
 
 Weapon, Simple Weapon, Ranged Weapon, Firearm, 175 GP, 8 lb.

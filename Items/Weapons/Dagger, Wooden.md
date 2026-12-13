@@ -1,3 +1,18 @@
+---
+tags:
+  - 
+Progress:
+ItemType:
+WeaponDamage:
+Weapon Property:
+WeaponMastery:
+WeaponType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Dagger, Wooden
 
 Weapon, Simple Weapon, Melee Weapon, 1 GP, 5 SP, ½ lb.

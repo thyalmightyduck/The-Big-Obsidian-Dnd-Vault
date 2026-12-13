@@ -1,3 +1,18 @@
+---
+tags:
+  - 
+Progress:
+ItemType:
+WeaponDamage:
+Weapon Property:
+WeaponMastery:
+WeaponType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 **Weapon:** 1d4 Bludgeoning Advanced Weapon, Melee Weapon
 **Properties:** Alt. 1d6, Double, Finesse, Reach, Two‑Handed
 500 GP, 3 lb.

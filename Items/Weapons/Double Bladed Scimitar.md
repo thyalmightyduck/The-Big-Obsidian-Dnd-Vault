@@ -1,3 +1,18 @@
+---
+tags:
+  - 
+Progress:
+ItemType:
+WeaponDamage:
+Weapon Property:
+WeaponMastery:
+WeaponType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 **Weapon:** 2d4 Slashing, Martial Weapon, Melee Weapon
 **Properties:** Two‑handed, special
 100 GP, 6 lb.

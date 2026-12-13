@@ -1,3 +1,18 @@
+---
+tags:
+  - 
+Progress:
+ItemType:
+WeaponDamage:
+Weapon Property:
+WeaponMastery:
+WeaponType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Catchpole
 
 Weapon, Advanced Weapon, [[Melee Weapons|Melee Weapon]], 500 GP, 5 lb.

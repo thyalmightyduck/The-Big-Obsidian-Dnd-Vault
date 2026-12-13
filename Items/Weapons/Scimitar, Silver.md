@@ -21,6 +21,13 @@ WeaponType:
   - Martial
   - Melee
 Source: VtMBB
+Progress:
+ItemType:
+WeaponDamage:
+WeaponMastery:
+ItemDesc:
+ItemWeight:
+picture:
 ---
 # Vampire: The Masquerade - Bound by Blood (VtMBB):
 #### Scimitar, Silver

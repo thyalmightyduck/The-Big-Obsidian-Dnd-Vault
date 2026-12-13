@@ -1,3 +1,14 @@
+---
+tags:
+  - 
+Progress:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Fine robe with dinosaur feathers and silver embroidery (Sun Empire)
 
 Treasure (Art Object), 250 GP

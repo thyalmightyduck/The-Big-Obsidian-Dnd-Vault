@@ -1,3 +1,14 @@
+---
+tags:
+  - 
+Progress:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Platinum (pp)
 
 Treasure (Coinage), 10 GP, 0.32 oz.

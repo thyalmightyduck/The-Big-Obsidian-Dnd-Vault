@@ -1,6 +1,19 @@
 ---
 aliases:
   - Spears
+tags:
+  - 
+Progress:
+ItemType:
+WeaponDamage:
+Weapon Property:
+WeaponMastery:
+WeaponType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
 ---
 #### Spear
 Weapon, [[Simple Weapons|Simple Weapon]], [[Melee Weapons|Melee Weapon]], 1 GP, 3 lb.

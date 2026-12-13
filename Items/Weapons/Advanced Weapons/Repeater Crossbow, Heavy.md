@@ -1,3 +1,18 @@
+---
+tags:
+  - 
+Progress:
+ItemType:
+WeaponDamage:
+Weapon Property:
+WeaponMastery:
+WeaponType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Repeater Crossbow, Heavy
 
 Weapon, Advanced Weapon, Ranged Weapon, 1,000 GP, 20 lb.

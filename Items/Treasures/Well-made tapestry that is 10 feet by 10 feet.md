@@ -1,3 +1,14 @@
+---
+tags:
+  - 
+Progress:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Well-made tapestry that is 10 feet by 10 feet
 
 Treasure (Art Object), 250 GP

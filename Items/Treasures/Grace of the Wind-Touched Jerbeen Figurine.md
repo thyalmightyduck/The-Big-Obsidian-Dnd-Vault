@@ -1,3 +1,14 @@
+---
+tags:
+  - 
+Progress:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Grace of the Wind-Touched Jerbeen Figurine
 
 Treasure (Art Object), 50 GP

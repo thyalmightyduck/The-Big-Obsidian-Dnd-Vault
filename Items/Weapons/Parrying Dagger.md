@@ -1,3 +1,18 @@
+---
+tags:
+  - 
+Progress:
+ItemType:
+WeaponDamage:
+Weapon Property:
+WeaponMastery:
+WeaponType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 **Weapon:** 1d4 Piercing, Advanced Weapon, Melee Weapon
 **Properties:** Finesse, Light, Thrown (20/60 ft.)
 350 GP, 1 lb.

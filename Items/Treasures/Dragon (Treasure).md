@@ -1,6 +1,15 @@
 ---
 aliases:
   - Dragon
+tags:
+  - 
+Progress:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
 ---
 #### Dragon
 

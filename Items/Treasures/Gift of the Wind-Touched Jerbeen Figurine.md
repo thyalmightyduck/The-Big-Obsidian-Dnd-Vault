@@ -1,3 +1,14 @@
+---
+tags:
+  - 
+Progress:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Gift of the Wind-Touched Jerbeen Figurine
 
 Treasure (Art Object), 10 GP
