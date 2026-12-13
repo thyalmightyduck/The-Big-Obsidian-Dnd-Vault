@@ -261,4 +261,35 @@ tab_4:
       You create a 20-foot-radius Sphere of yellow, nauseating gas centered on a point within range. The cloud is Heavily Obscured. The cloud lingers in the air for the duration or until a strong wind (such as the one created by Gust of Wind) disperses it.
 
       Each creature that starts its turn in the Sphere must succeed on a Constitution saving throw or have the Poisoned condition until the end of the current turn. While Poisoned in this way, the creature can't take an action or a Bonus Action.
+tab_5:
+  - name: Fire Shield
+    damage: 2d8
+    effects: Resistance
+    range: Self
+    casting_time: Action
+    componenets: Vocal, Semantic, Material
+    material_com: a bit of phosphorus or a firefly
+    duration: 10 minutes
+    school: Evocation
+    desc: |-
+      Wispy flames wreathe your body for the duration, shedding Bright Light in a 10-foot radius and Dim Light for an additional 10 feet.
+
+      The flames provide you with a warm shield or a chill shield, as you choose. The warm shield grants you Resistance to Cold damage, and the chill shield grants you Resistance to Fire damage.
+
+      In addition, whenever a creature within 5 feet of you hits you with a melee attack roll, the shield erupts with flame. The attacker takes 2d8 Fire damage from a warm shield or 2d8 Cold damage from a chill shield.
+  - name: Phantasmal Killer
+    spell_save_dc: Wis 14
+    damage: 4d10
+    effects: Dis on ability checks & attk
+    range: 120 ft.
+    casting_time: Action
+    componenets: Vocal, Semantic
+    duration: Concentration, up to 1 minute
+    school: illusion
+    desc: |-
+      You tap into the nightmares of a creature you can see within range and create an illusion of its deepest fears, visible only to that creature. The target makes a Wisdom saving throw. On a failed save, the target takes 4d10 Psychic damage and has Disadvantage on ability checks and attack rolls for the duration. On a successful save, the target takes half as much damage, and the spell ends.
+
+      For the duration, the target makes a Wisdom saving throw at the end of each of its turns. On a failed save, it takes the Psychic damage again. On a successful save, the spell ends.
+
+      Using a Higher-Level Spell Slot. The damage increases by 1d10 for each spell slot level above 4.
 ---
