@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### White Ghost Orchid Seed
 
 Adventuring Gear

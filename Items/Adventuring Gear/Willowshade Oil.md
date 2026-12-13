@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Willowshade Oil
 
 Adventuring Gear, 30 GP

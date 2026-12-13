@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Wyvern Poison
 
 Adventuring Gear, Poison (Injury), 1,200 GP

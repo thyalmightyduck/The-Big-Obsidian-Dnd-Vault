@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Yserthrax's Corruption Poison Recipe
 
 Adventuring Gear, Poison (Injury)

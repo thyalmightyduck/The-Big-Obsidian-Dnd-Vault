@@ -6,6 +6,12 @@ tags:
   - PHB24
 Rarity: Mundane
 ItemType: Adventuring Gear
+Progress:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
 ---
 ## Player’s Handbook 2024 (PHB24):
 #### Climber's Kit

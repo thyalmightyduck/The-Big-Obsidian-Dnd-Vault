@@ -1,3 +1,15 @@
+---
+tags:
+  - 
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+---
 #### Burnt Othur Fumes
 
 Adventuring Gear, Poison (Inhaled), 500 GP

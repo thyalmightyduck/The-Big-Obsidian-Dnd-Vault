@@ -11,6 +11,7 @@ tags:
   - AdventuringGear
   - PHB24
   - Mundane
+picture:
 ---
 #### Quiver
 

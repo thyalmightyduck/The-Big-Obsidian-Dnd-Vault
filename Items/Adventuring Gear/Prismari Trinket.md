@@ -3,6 +3,14 @@ tags:
   - Items
   - AdventuringGear
   - SCC
+Progress:
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
 ---
 # Strixhaven: A Curriculum of Chaos (SCC)
 #### Prismari Trinket

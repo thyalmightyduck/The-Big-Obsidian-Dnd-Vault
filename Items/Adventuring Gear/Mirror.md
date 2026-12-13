@@ -4,6 +4,13 @@ tags:
   - AdventuringGear
   - PHB24
 Rarity: Mundane
+Progress:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
 ---
 # Player’s Handbook 2024 (PHB24)
 #### Mirror
