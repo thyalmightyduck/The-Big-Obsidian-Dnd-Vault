@@ -9,6 +9,8 @@ ItemDesc:
 ItemWeight: 60 lb.
 Source: Player's Handbook 2024 (PHB24)
 picture: Splint Armor BGR PNG.png
+tags:
+  - 
 ---
 #### Splint Armor
 

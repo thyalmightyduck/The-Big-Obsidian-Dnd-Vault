@@ -11,6 +11,7 @@ tags:
   - Armor
   - PHB24
   - LightArmor
+picture:
 ---
 # Player’s Handbook 2024 (PHB24)
 #### Studded Leather Armor
