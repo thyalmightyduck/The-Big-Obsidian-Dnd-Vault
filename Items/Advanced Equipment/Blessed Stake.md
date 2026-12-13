@@ -1,16 +1,17 @@
 ---
 tags:
-Progress:
-Rarity:
-ItemType:
-WeaponDamage:
-Weapon Property:
-WeaponMastery:
-WeaponType:
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+  - Items
+  - AdvancedEquipment
+  - GHPG24
+  - Mundane
+Progress: Game Ready
+Rarity: Mundane
+ItemType: Advanced Equipment
+WeaponDamage: 1d4 Piercing
+Price: 250 GP
+ItemDesc: A Blessed Stake is a necessary tool in the arsenal of vampire hunters everywhere. This wooden spike, roughly a foot in length, has been blessed by a servant of an Arch Seraph in a special ceremony.
+ItemWeight: 1.6 oz.
+Source: "Grim Hallow: Player's Guide 2024 (GHPG24)"
 picture:
 ---
 ## Grim Hallow Player’s Guide 2024 (GHPG24)
