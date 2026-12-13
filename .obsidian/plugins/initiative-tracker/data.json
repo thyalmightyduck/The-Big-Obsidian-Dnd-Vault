@@ -94,8 +94,8 @@
   "unconsciousId": "Unconscious",
   "version": [
     13,
-    0,
-    21
+    1,
+    1
   ],
   "canUseDiceRoll": false,
   "preferStatblockLink": false,
@@ -158,6 +158,7 @@
   "condense": false,
   "clamp": true,
   "autoStatus": true,
+  "autoRemoveUnconscious": false,
   "beginnerTips": true,
   "displayDifficulty": true,
   "encounters": {
@@ -211,6 +212,10 @@
   "diplayPlayerHPValues": true,
   "rollHP": true,
   "descending": true,
+  "dragEnabled": false,
+  "showBaseColorColumn": true,
+  "showPlayerViewColours": true,
+  "recentBaseColours": [],
   "builder": {
     "showParty": false,
     "showXP": false,
