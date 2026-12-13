@@ -11,6 +11,8 @@ ItemDesc:
 ItemWeight:
 Source:
 picture:
+tags:
+  - 
 ---
 #### Seeing Glass
 

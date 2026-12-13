@@ -11,6 +11,8 @@ ItemDesc:
 ItemWeight:
 Source:
 picture:
+tags:
+  - 
 ---
 ## Grim Hallow Player’s Guide 2024 (GHPG24)
 #### Buckler
