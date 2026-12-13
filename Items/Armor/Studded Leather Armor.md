@@ -6,7 +6,6 @@ Price: 45 GP
 ItemDesc: AC 12 + Dex
 ItemWeight: 13 lb.
 Source: Player's Handbook 2024 (PHB24)
-image: Studded Leather Armor BGR PNG.png
 tags:
   - Items
   - Armor

@@ -5,7 +5,6 @@ tags:
   - Uncommon
   - Wooden
   - DMG24
-Uncommon: Rare
 Progress: Game Ready
 ---
 # Dungeon Master’s Guide 2024 (DMG24)

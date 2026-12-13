@@ -10,7 +10,6 @@ ItemWeight: 6 lb.
 ItemDesc: AC +2
 Progress: Game Ready
 Rarity: Mundane
-image: Shield BGR PNG.png
 ItemType: Armor
 ---
 Armor (Shield)

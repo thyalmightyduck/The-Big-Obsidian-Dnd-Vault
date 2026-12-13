@@ -1,6 +1,3 @@
----
-{}
----
 **Weapon:** 1d8 Piercing, Advanced Weapon, Melee Weapon
 **Properties:** Finesse
 500 GP, 2 lb.
