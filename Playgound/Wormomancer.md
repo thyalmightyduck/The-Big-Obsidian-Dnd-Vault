@@ -185,4 +185,38 @@ tab_3:
     school: Abjuration
     desc: You touch a closed door, window, gate, container, or hatch and magically lock it for the duration. This lock can't be unlocked by any nonmagical means. You and any creatures you designate when you cast the spell can open and close the object despite the lock. You can also set a password that, when spoken within 5 feet of the object, unlocks it for 1 minute.
   - name: Phantasmal Force
+    spell_save_dc: Int 14
+    damage: 2d8
+    effects: Mind Fuck
+    range: 60 ft.
+    casting_time: Concentration, up to 1 minute
+    componenets: Vocal, Semantic, Material
+    material_com: a bit of fleece
+    duration: Concentration, up to 1 minute
+    school: Illusion
+    desc: |-
+      You attempt to craft an illusion in the mind of a creature you can see within range. The target makes an Intelligence saving throw. On a failed save, you create a phantasmal object, creature, or other phenomenon that is no larger than a 10-foot Cube and that is perceivable only to the target for the duration. The phantasm includes sound, temperature, and other stimuli.
+
+      The target can take a Study action to examine the phantasm with an Intelligence (Investigation) check against your spell save DC. If the check succeeds, the target realizes that the phantasm is an illusion, and the spell ends.
+
+      While affected by the spell, the target treats the phantasm as if it were real and rationalizes any illogical outcomes from interacting with it. For example, if the target steps through a phantasmal bridge and survives the fall, it believes the bridge exists and something else caused it to fall.
+
+      An affected target can even take damage from the illusion if the phantasm represents a dangerous creature or hazard. On each of your turns, such a phantasm can deal 2d8 Psychic damage to the target if it is in the phantasm's area or within 5 feet of the phantasm. The target perceives the damage as a type appropriate to the illusion.
+tab_4:
+  - name: Fireball
+    spell_save_dc: Dex 14
+    damage: 8d6 Fire
+    effects: flammable objects burn
+    range: 150 ft.
+    casting_time: Action
+    componenets: Vocal, Semantic, Material
+    material_com: a ball of bat guano and sulfur
+    duration: Instantaneous
+    school: Evocation
+    desc: |-
+      A bright streak flashes from you to a point you choose within range and then blossoms with a low roar into a fiery explosion. Each creature in a 20-foot-radius Sphere centered on that point makes a Dexterity saving throw, taking 8d6 Fire damage on a failed save or half as much damage on a successful one.
+
+      Flammable objects in the area that aren't being worn or carried start burning.
+
+      Using a Higher-Level Spell Slot. The damage increases by 1d6 for each spell slot level above 3.
 ---
