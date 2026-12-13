@@ -292,4 +292,33 @@ tab_5:
       For the duration, the target makes a Wisdom saving throw at the end of each of its turns. On a failed save, it takes the Psychic damage again. On a successful save, the spell ends.
 
       Using a Higher-Level Spell Slot. The damage increases by 1d10 for each spell slot level above 4.
+  - name: Polymorph
+    spell_save_dc: Wis 14
+    range: 60 ft.
+    casting_time: Action
+    componenets: Vocal, Semantic, Material
+    material_com: a caterpillar cacoon
+    duration: Concentration, up to 1 hour
+    school: Transmutation
+    desc: |-
+      You attempt to transform a creature that you can see within range into a Beast. The target must succeed on a Wisdom saving throw or shape-shift into Beast form for the duration. That form can be any Beast you choose that has a Challenge Rating equal to or less than the target's (or the target's level if it doesn't have a Challenge Rating). The target's game statistics are replaced by the stat block of the chosen Beast, but the target retains its alignment, personality, creature type, Hit Points, and Hit Point Dice.
+
+      The target gains a number of Temporary Hit Points equal to the Hit Points of the Beast form. These Temporary Hit Points vanish if any remain when the spell ends. The spell ends early on the target if it has no Temporary Hit Points left.
+
+      The target is limited in the actions it can perform by the anatomy of its new form, and it can't speak or cast spells.
+
+      The target's gear melds into the new form. The creature can't use or otherwise benefit from any of that equipment.
+  - name: Vitriolic Sphere
+    spell_save_dc: Dex 14
+    damage: 10d4 Acid
+    range: 150 ft.
+    casting_time: Action
+    componenets: Vocal, Semantic, Material
+    material_com: a drop of bile
+    duration: Instantaneous
+    school: Evocation
+    desc: |-
+      You point at a location within range, and a glowing, 1-foot-diameter ball of acid streaks there and explodes in a 20-foot-radius Sphere. Each creature in that area makes a Dexterity saving throw. On a failed save, a creature takes 10d4 Acid damage and another 5d4 Acid damage at the end of its next turn. On a successful save, a creature takes half the initial damage only.
+
+      Using a Higher-Level Spell Slot. The initial damage increases by 2d4 for each spell slot level above 4.
 ---
