@@ -316,13 +316,7 @@
           {
             "key": "casting_time",
             "label": "Casting Time",
-            "type": "choice",
-            "options": [
-              "Action",
-              "Bonus Action",
-              "Reaction",
-              "1 minute"
-            ]
+            "type": "text"
           },
           {
             "key": "ritual",
@@ -405,13 +399,7 @@
           {
             "key": "casting_time",
             "label": "Casting Time",
-            "type": "choice",
-            "options": [
-              "Action",
-              "Bonus Action",
-              "Reaction",
-              "1 minute"
-            ]
+            "type": "text"
           },
           {
             "key": "ritual",
@@ -484,13 +472,7 @@
           {
             "key": "casting_time",
             "label": "Casting Time",
-            "type": "choice",
-            "options": [
-              "Action",
-              "Bonus Action",
-              "Reaction",
-              "1 minute"
-            ]
+            "type": "text"
           },
           {
             "key": "ritual",
@@ -563,13 +545,7 @@
           {
             "key": "casting_time",
             "label": "Casting Time",
-            "type": "choice",
-            "options": [
-              "Action",
-              "Bonus Action",
-              "Reaction",
-              "1 minute"
-            ]
+            "type": "text"
           },
           {
             "key": "ritual",
@@ -642,13 +618,7 @@
           {
             "key": "casting_time",
             "label": "Casting Time",
-            "type": "choice",
-            "options": [
-              "Action",
-              "Bonus Action",
-              "Reaction",
-              "1 minute"
-            ]
+            "type": "text"
           },
           {
             "key": "ritual",
@@ -721,13 +691,7 @@
           {
             "key": "casting_time",
             "label": "Casting Time",
-            "type": "choice",
-            "options": [
-              "Action",
-              "Bonus Action",
-              "Reaction",
-              "1 minute"
-            ]
+            "type": "text"
           },
           {
             "key": "ritual",
@@ -800,13 +764,7 @@
           {
             "key": "casting_time",
             "label": "Casting Time",
-            "type": "choice",
-            "options": [
-              "Action",
-              "Bonus Action",
-              "Reaction",
-              "1 minute"
-            ]
+            "type": "text"
           },
           {
             "key": "ritual",
@@ -879,13 +837,7 @@
           {
             "key": "casting_time",
             "label": "Casting Time",
-            "type": "choice",
-            "options": [
-              "Action",
-              "Bonus Action",
-              "Reaction",
-              "1 minute"
-            ]
+            "type": "text"
           },
           {
             "key": "ritual",
@@ -958,13 +910,7 @@
           {
             "key": "casting_time",
             "label": "Casting Time",
-            "type": "choice",
-            "options": [
-              "Action",
-              "Bonus Action",
-              "Reaction",
-              "1 minute"
-            ]
+            "type": "text"
           },
           {
             "key": "ritual",
@@ -1037,13 +983,7 @@
           {
             "key": "casting_time",
             "label": "Casting Time",
-            "type": "choice",
-            "options": [
-              "Action",
-              "Bonus Action",
-              "Reaction",
-              "1 minute"
-            ]
+            "type": "text"
           },
           {
             "key": "ritual",

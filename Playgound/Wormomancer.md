@@ -142,4 +142,47 @@ tab_2_2:
       Protective magical frost surrounds you. You gain 5 Temporary Hit Points. If a creature hits you with a melee attack roll before the spell ends, the creature takes 5 Cold damage. The spell ends early if you have no Temporary Hit Points.
 
       Using a Higher-Level Spell Slot. The Temporary Hit Points and the Cold damage both increase by 5 for each spell slot level above 1.
+  - name: Burning Hands
+    spell_save_dc: Dex 14
+    damage: 3d6 Fire
+    effects: Non carried item burning
+    range: Self
+    casting_time: Action
+    componenets: Vocal, Semantic
+    duration: Instantaneous
+    school: Evocation
+    desc: |-
+      A thin sheet of flames shoots forth from you. Each creature in a 15-foot Cone makes a Dexterity saving throw, taking 3d6 Fire damage on a failed save or half as much damage on a successful one.
+
+      Flammable objects in the Cone that aren't being worn or carried start burning.
+
+      Using a Higher-Level Spell Slot. The damage increases by 1d6 for each spell slot level above 1.
+  - name: Mage Armor
+    effects: AC 13+Dex
+    range: Touch
+    casting_time: Action
+    componenets: Vocal, Semantic, Material
+    material_com: a piece of cured leather
+    duration: 8 hours
+    school: Abjuration
+    desc: You touch a willing creature who isn't wearing armor. Until the spell ends, the target's base AC becomes 13 plus its Dexterity modifier. The spell ends early if the target dons armor.
+  - name: Shield
+    effects: +5 AC
+    desc: An imperceptible barrier of magical force protects you. Until the start of your next turn, you have a +5 bonus to AC, including against the triggering attack, and you take no damage from Magic Missile.
+    casting_time: Reaction, which you take when you are hit by an attack roll or targeted by the Magic Missile spell
+    range: Self
+    componenets: Vocal, Semantic
+    duration: 1 round
+    school: Abjuration
+tab_3:
+  - name: Arcane Lock
+    effects: its a lock but magic
+    range: Touch
+    casting_time: Action
+    componenets: Vocal, Semantic, Material
+    material_com: old dust worth 25+ GP, which the spell consumes
+    duration: Until Dispelled
+    school: Abjuration
+    desc: You touch a closed door, window, gate, container, or hatch and magically lock it for the duration. This lock can't be unlocked by any nonmagical means. You and any creatures you designate when you cast the spell can open and close the object despite the lock. You can also set a password that, when spoken within 5 feet of the object, unlocks it for 1 minute.
+  - name: Phantasmal Force
 ---
