@@ -321,7 +321,7 @@
               "Action",
               "Bonus Action",
               "Reaction",
-              "Other"
+              "1 minute"
             ]
           },
           {
@@ -342,6 +342,11 @@
               "Material"
             ],
             "several": true
+          },
+          {
+            "key": "material_com",
+            "label": "Material Componenets",
+            "type": "text"
           },
           {
             "key": "duration",
@@ -405,7 +410,7 @@
               "Action",
               "Bonus Action",
               "Reaction",
-              "Other"
+              "1 minute"
             ]
           },
           {
@@ -426,6 +431,11 @@
               "Material"
             ],
             "several": true
+          },
+          {
+            "key": "material_com",
+            "label": "Material Componenets",
+            "type": "text"
           },
           {
             "key": "duration",
@@ -479,7 +489,7 @@
               "Action",
               "Bonus Action",
               "Reaction",
-              "Other"
+              "1 minute"
             ]
           },
           {
@@ -500,6 +510,11 @@
               "Material"
             ],
             "several": true
+          },
+          {
+            "key": "material_com",
+            "label": "Material Componenets",
+            "type": "text"
           },
           {
             "key": "duration",
@@ -553,7 +568,7 @@
               "Action",
               "Bonus Action",
               "Reaction",
-              "Other"
+              "1 minute"
             ]
           },
           {
@@ -574,6 +589,11 @@
               "Material"
             ],
             "several": true
+          },
+          {
+            "key": "material_com",
+            "label": "Material Componenets",
+            "type": "text"
           },
           {
             "key": "duration",
@@ -627,7 +647,7 @@
               "Action",
               "Bonus Action",
               "Reaction",
-              "Other"
+              "1 minute"
             ]
           },
           {
@@ -648,6 +668,11 @@
               "Material"
             ],
             "several": true
+          },
+          {
+            "key": "material_com",
+            "label": "Material Componenets",
+            "type": "text"
           },
           {
             "key": "duration",
@@ -701,7 +726,7 @@
               "Action",
               "Bonus Action",
               "Reaction",
-              "Other"
+              "1 minute"
             ]
           },
           {
@@ -722,6 +747,11 @@
               "Material"
             ],
             "several": true
+          },
+          {
+            "key": "material_com",
+            "label": "Material Componenets",
+            "type": "text"
           },
           {
             "key": "duration",
@@ -775,7 +805,7 @@
               "Action",
               "Bonus Action",
               "Reaction",
-              "Other"
+              "1 minute"
             ]
           },
           {
@@ -796,6 +826,11 @@
               "Material"
             ],
             "several": true
+          },
+          {
+            "key": "material_com",
+            "label": "Material Componenets",
+            "type": "text"
           },
           {
             "key": "duration",
@@ -849,7 +884,7 @@
               "Action",
               "Bonus Action",
               "Reaction",
-              "Other"
+              "1 minute"
             ]
           },
           {
@@ -870,6 +905,11 @@
               "Material"
             ],
             "several": true
+          },
+          {
+            "key": "material_com",
+            "label": "Material Componenets",
+            "type": "text"
           },
           {
             "key": "duration",
@@ -923,7 +963,7 @@
               "Action",
               "Bonus Action",
               "Reaction",
-              "Other"
+              "1 minute"
             ]
           },
           {
@@ -944,6 +984,11 @@
               "Material"
             ],
             "several": true
+          },
+          {
+            "key": "material_com",
+            "label": "Material Componenets",
+            "type": "text"
           },
           {
             "key": "duration",
@@ -997,7 +1042,7 @@
               "Action",
               "Bonus Action",
               "Reaction",
-              "Other"
+              "1 minute"
             ]
           },
           {
@@ -1018,6 +1063,11 @@
               "Material"
             ],
             "several": true
+          },
+          {
+            "key": "material_com",
+            "label": "Material Componenets",
+            "type": "text"
           },
           {
             "key": "duration",

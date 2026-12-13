@@ -70,4 +70,63 @@ traits:
     desc: Whenever you make an Intelligence (History) check related to the origin of stonework, you are considered proficient in the History skill and add double your proficiency bonus to the check, instead of your normal proficiency bonus.
   - name: Darkvision
     desc: You have darkvision out to a range of 60ft and can see in dim light up to 90ft
+spellcasting_6:
+  - [Intelligence, 3, 14, 6]
+  - []
+spellcasting:
+  - name: Fire Bolt
+    spell_atk_bonus: "+6"
+    damage: 2d10 Fire
+    effects: Burn stuff not being held
+    range: 120 ft.
+    casting_time: Action
+    componenets: Vocal, Semantic
+    duration: Instantaneous
+    school: Evocation
+    desc: |-
+      You hurl a mote of fire at a creature or an object within range. Make a ranged spell attack against the target. On a hit, the target takes 1d10 Fire damage. A flammable object hit by this spell starts burning if it isn't being worn or carried.
+
+      Cantrip Upgrade. The damage increases by 1d10 when you reach levels 5 (2d10), 11 (3d10), and 17 (4d10).
+  - name: Ray of Frost
+    spell_atk_bonus: "+6"
+    damage: 2d8 Cold
+    effects: Speed reduced by 10 till start of my next turn
+    range: 60 ft.
+    casting_time: Action
+    componenets: Vocal, Semantic
+    duration: Instantaneous
+    school: Evocation
+    desc: |-
+      A frigid beam of blue-white light streaks toward a creature within range. Make a ranged spell attack against the target. On a hit, it takes 1d8 Cold damage, and its Speed is reduced by 10 feet until the start of your next turn.
+
+      Cantrip Upgrade. The damage increases by 1d8 when you reach levels 5 (2d8), 11 (3d8), and 17 (4d8).
+  - name: Shocking Grasp
+    spell_atk_bonus: "+6"
+    damage: 2d8 Lightning
+    effects: cant make opportunity attacks
+    range: Touch
+    casting_time: Action
+    componenets: Vocal, Semantic
+    duration: Instantaneous
+    school: Evocation
+    desc: |-
+      Lightning springs from you to a creature that you try to touch. Make a melee spell attack against the target. On a hit, the target takes 1d8 Lightning damage, and it can't make Opportunity Attacks until the start of its next turn.
+
+      Cantrip Upgrade. The damage increases by 1d8 when you reach levels 5 (2d8), 11 (3d8), and 17 (4d8).
+tab_2_2:
+  - name: Alarm
+    effects: Audible Alarm or Mental Alarm
+    range: 30 ft.
+    casting_time: 1 minute
+    ritual: "Yes"
+    componenets: Vocal, Semantic, Material
+    material_com: a bell and silver wire
+    duration: 8 hours
+    school: Abjuration
+    desc: |-
+      You set an alarm against intrusion. Choose a door, a window, or an area within range that is no larger than a 20-foot Cube. Until the spell ends, an alarm alerts you whenever a creature touches or enters the warded area. When you cast the spell, you can designate creatures that won't set off the alarm. You also choose whether the alarm is audible or mental:
+
+      Audible Alarm. The alarm produces the sound of a handbell for 10 seconds within 60 feet of the warded area.
+
+      Mental Alarm. You are alerted by a mental ping if you are within 1 mile of the warded area. This ping awakens you if you're asleep.
 ---

@@ -1,0 +1,16 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "showRing": true,
+    "name": "Player 1",
+    "imagePath": "atlas-vtt/assets/Player_1_1797129966841_g0pv0m.webp",
+    "playerCharacter": true,
+    "collection": "Default",
+    "tags": [],
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Player_1_1797129966841_g0pv0m-eccbe4f1.webp",
+    "id": "token-1797129967189-kiyumt",
+    "createdAt": 1797129967189,
+    "modifiedAt": 1797129967189
+  }
+}
