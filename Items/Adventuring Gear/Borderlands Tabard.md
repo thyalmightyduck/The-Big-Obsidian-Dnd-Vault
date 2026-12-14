@@ -1,13 +1,15 @@
 ---
 tags:
-  - 
-Progress:
+  - Items
+  - AdventuringGear
+  - HotB
+Progress: Game Ready
 Rarity: Mundane
 ItemType: Adventuring Gear
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+Price: "~"
+ItemDesc: While you're wearing this tabard, NPCs in the Keep on the Borderlands are initially Friendly toward you.
+ItemWeight: "~"
+Source: Heroes of the Borderlands
 picture:
 ---
 #### Borderlands Tabard

@@ -1,13 +1,15 @@
 ---
 tags:
-  - 
-Progress:
+  - Items
+  - AdventuringGear
+  - PHB24
+Progress: Game Ready
 Rarity: Mundane
 ItemType: Adventuring Gear
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+Price: 1 GP
+ItemDesc: A *Block and Tackle* allows you to hoist up to four times the weight you can normally lift.
+ItemWeight: 5 lb.
+Source: Player's Handbook 2024 (PHB24)
 picture:
 ---
 #### Block and Tackle

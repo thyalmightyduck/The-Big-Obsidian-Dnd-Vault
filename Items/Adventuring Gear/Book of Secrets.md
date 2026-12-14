@@ -1,13 +1,15 @@
 ---
 tags:
-  - 
-Progress:
+  - Items
+  - AdventuringGear
+  - WEL
+Progress: Game Ready
 Rarity: Mundane
 ItemType: Adventuring Gear
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+Price: "~"
+ItemDesc: "This book contains Xorannox's collection of dirty secrets about other people: intrigues between nobles, unfaithful leaders, infernal contracts between devils and clergy of good-aligned temples, and similar misdeeds."
+ItemWeight: "~"
+Source: "Where Evil Lives: The MCDM Book of Boss Battles (WEL)"
 picture:
 ---
 #### Book of Secrets
