@@ -1,14 +1,16 @@
 ---
 tags:
-  - 
-Progress:
-Rarity:
-ItemType:
-Price:
-ItemDesc:
-ItemWeight:
-Source:
-picture:
+  - Items
+  - AdventuringGear
+  - PHB24
+Progress: Game Ready
+Rarity: Mundane
+ItemType: Adventuring Gear
+Price: 50 GP
+ItemDesc: Dex Save DC 8 + Dex Mod Prof. 20ft. 1d4 Fire damage and start burning
+ItemWeight: 1 lb.
+Source: Player's Handbook 2024 (PHB24)
+WeaponDamage: 1d4 Fire
 ---
 #### Alchemist's Fire
 

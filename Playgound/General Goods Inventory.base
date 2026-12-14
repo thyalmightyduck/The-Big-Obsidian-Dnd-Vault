@@ -1,5 +1,5 @@
 views:
-  - type: atlas-loot
+  - type: cards
     name: View
     filters:
       or:
@@ -14,3 +14,11 @@ views:
         - file.folder.startsWith("Items/Tack and Harnesses")
         - file.folder.startsWith("Items/Tools")
         - file.folder.startsWith("Items/Trade Goods")
+    groupBy:
+      property: Progress
+      direction: ASC
+    groupOrder:
+      - Game Ready
+    order:
+      - file.name
+    image: note.picture

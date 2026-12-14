@@ -12,7 +12,6 @@ views:
       - - Game Ready
     order:
       - file.name
-      - Progress
       - Rarity
       - ItemType
       - WeaponDamage

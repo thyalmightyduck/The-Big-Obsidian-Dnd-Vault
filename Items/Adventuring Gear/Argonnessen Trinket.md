@@ -1,13 +1,15 @@
 ---
 tags:
-  - 
-Progress:
-Rarity:
-ItemType:
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+  - Items
+  - AdventuringGear
+  - ERLW
+Progress: Game Ready
+Rarity: Mundane
+ItemType: Adventuring Gear
+Price: "~"
+ItemDesc: Trinkets from Argonnessen
+ItemWeight: "~"
+Source: "Eberron: Rising from the Last War"
 picture:
 ---
 #### Argonnessen Trinket

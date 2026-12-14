@@ -1,13 +1,15 @@
 ---
 tags:
-  - 
-Progress:
-Rarity:
-ItemType:
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+  - Items
+  - AdventuringGear
+  - PHB24
+Progress: Game Ready
+Rarity: Mundane
+ItemType: Adventuring Gear
+Price: 2 GP
+ItemDesc: A Backpack holds up to 30 pounds within 1 cubic foot. It can also serve as a saddlebag.
+ItemWeight: 5 lb.
+Source: Player's Handbook 2024 (PHB24)
 picture:
 ---
 #### Backpack
