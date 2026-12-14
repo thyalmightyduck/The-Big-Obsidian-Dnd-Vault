@@ -1,14 +1,14 @@
 ---
 tags:
-  - 
-Progress:
-Rarity:
-ItemType:
-Price:
-ItemDesc:
-ItemWeight:
-Source:
-picture:
+  - Items
+  - AdventuringGear
+  - PHB14
+Progress: Game Ready
+Rarity: Mundane
+ItemType: Adventuring Gear
+Price: 2 GP
+ItemWeight: 2 lb.
+Source: Player's Handbook 2014 (PHB14)
 ---
 #### Abacus
 

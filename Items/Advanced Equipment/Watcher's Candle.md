@@ -1,18 +1,15 @@
 ---
-Progress:
-Rarity:
-ItemType:
-WeaponDamage:
-Weapon Property:
-WeaponMastery:
-WeaponType:
-Price:
-ItemDesc:
-ItemWeight:
-Source:
-picture:
+Progress: Game Ready
+Rarity: Mundane
+ItemType: Advanced Equipment
+Price: 250 GP
+ItemDesc: When a Celestial, Fey, Fiend, or Undead comes within 120 feet of the candle, its wick ignites and burns with a purple flame. Once the candle has ignited, it burns for one hour, and it cannot be used again.
+ItemWeight: 1/4 lb.
+Source: "Grim Hallow: Player's Guide 2024 (GHPG24)"
 tags:
-  - 
+  - Items
+  - AdvancedEquipment
+  - GHPG24
 ---
 #### Watcher's Candle
 

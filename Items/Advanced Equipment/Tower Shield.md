@@ -1,18 +1,15 @@
 ---
-Progress:
-Rarity:
-ItemType:
-WeaponDamage:
-Weapon Property:
-WeaponMastery:
-WeaponType:
-Price:
-ItemDesc:
-ItemWeight:
-Source:
-picture:
+Progress: Game Ready
+Rarity: Mundane
+ItemType: Advanced Equipment
+Price: 200 GP
+ItemDesc: This large shield provides more protection than a typical shield. While wielding a Tower Shield, you gain +3 to Armor Class. If you use an action to set the Tower Shield, you have Three-Quarters Cover until the start of your next turn. Additionally, your Speed becomes 0 and cannot be increased during that time.
+ItemWeight: 50 lb.
+Source: "Grim Hallow: Player's Guide 2024 (GHPG24)"
 tags:
-  - 
+  - Items
+  - AdvancedEquipment
+  - GHPG24
 ---
 #### Tower Shield
 
