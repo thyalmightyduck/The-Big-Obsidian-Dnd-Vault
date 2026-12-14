@@ -1,3 +1,6 @@
+---
+Rarity: Mundane
+---
 #### Ox
 
 Trade Good, 15 GP

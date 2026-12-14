@@ -1,3 +1,6 @@
+---
+Rarity: Mundane
+---
 #### Imported Fruits
 
 Trade Good, 3 GP, 1 lb.

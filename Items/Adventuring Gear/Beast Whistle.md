@@ -1,13 +1,15 @@
 ---
 tags:
-  - 
-Progress:
-Rarity:
-ItemType:
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+  - Items
+  - AdventuringGear
+  - HWT
+Progress: Game Ready
+Rarity: Mundane
+ItemType: Adventuring Gear
+Price: 20 GP
+ItemDesc: When you blow this whistle, any beast within 100 feet of you that hears it can discern its distance from and direction to you.
+ItemWeight: "~"
+Source: Humblewood Tales
 picture:
 ---
 #### Beast Whistle

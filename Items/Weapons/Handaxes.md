@@ -12,6 +12,7 @@ ItemDesc:
 ItemWeight:
 Source:
 picture:
+Rarity: Mundane
 ---
 **Weapon:** 1d6 Slashing Simple Weapon, Melee Weapon
 **Properties:** Light, Thrown (20/60 ft.)

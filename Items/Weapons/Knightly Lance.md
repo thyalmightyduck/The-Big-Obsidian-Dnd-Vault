@@ -12,6 +12,7 @@ ItemDesc:
 ItemWeight:
 Source:
 picture:
+Rarity: Mundane
 ---
 **Weapon:** 2d6 Piercing, Advanced Weapon, Melee Weapon
 **Properties:** Momentum (2d10), Reach, Two‑Handed

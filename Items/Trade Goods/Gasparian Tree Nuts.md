@@ -1,3 +1,6 @@
+---
+Rarity: Mundane
+---
 #### Gasparian Tree Nuts
 
 Trade Good, 2 GP, 1 lb.

@@ -1,3 +1,6 @@
+---
+Rarity: Mundane
+---
 #### Linen (1 sq. yd.)
 
 Trade Good, 5 GP

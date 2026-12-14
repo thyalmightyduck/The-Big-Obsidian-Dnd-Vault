@@ -8,6 +8,7 @@ ItemDesc:
 ItemWeight:
 Source:
 picture:
+Rarity: Mundane
 ---
 #### Embroidered glove set with jewel chips
 

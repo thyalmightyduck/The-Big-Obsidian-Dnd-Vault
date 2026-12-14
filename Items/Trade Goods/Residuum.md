@@ -1,3 +1,6 @@
+---
+Rarity: Mundane
+---
 #### Residuum
 
 Trade Good, 500 GP, 1 lb.

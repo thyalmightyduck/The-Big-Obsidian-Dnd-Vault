@@ -8,6 +8,7 @@ ItemDesc:
 ItemWeight:
 Source:
 picture:
+Rarity: Mundane
 ---
 #### Gold pendant with black onyx (Legion of Dusk)
 

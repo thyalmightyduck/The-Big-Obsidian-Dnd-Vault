@@ -5,7 +5,7 @@ tags:
   - ERLW
 Progress: Game Ready
 Rarity: Mundane
-ItemType: Advanced Equipment
+ItemType: Adventuring Gear
 Price: "~"
 ItemDesc: Trinkets from Aerenal
 ItemWeight: "~"

@@ -8,6 +8,7 @@ ItemDesc:
 ItemWeight:
 Source:
 picture:
+Rarity: Mundane
 ---
 #### Gold jewelry box with platinum filigree
 

@@ -8,6 +8,7 @@ ItemDesc:
 ItemWeight:
 Source:
 picture:
+Rarity: Mundane
 ---
 #### Gold 5-Zino Coin
 

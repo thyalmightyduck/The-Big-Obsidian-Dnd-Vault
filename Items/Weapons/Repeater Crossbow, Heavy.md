@@ -12,6 +12,7 @@ ItemDesc:
 ItemWeight:
 Source:
 picture:
+Rarity: Mundane
 ---
 **Weapon:** 1d10 Piercing, Advanced Weapon, Ranged Weapon
 **Properties:** Ammunition (Range 100/400 ft.; [[Bolt (Ammunition)]]), Heavy, Magazine (9), Repeater, Two‑Handed

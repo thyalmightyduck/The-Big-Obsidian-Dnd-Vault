@@ -1,3 +1,6 @@
+---
+Rarity: Mundane
+---
 #### Dustbloom Spices
 
 Trade Good, 5 GP, 1 lb.

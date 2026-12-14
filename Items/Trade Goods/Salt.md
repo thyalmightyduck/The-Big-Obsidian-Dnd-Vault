@@ -1,3 +1,6 @@
+---
+Rarity: Mundane
+---
 #### Salt
 
 Trade Good, 5 CP, 1 lb.

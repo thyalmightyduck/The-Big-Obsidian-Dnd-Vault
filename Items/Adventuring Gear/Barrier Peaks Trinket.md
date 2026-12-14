@@ -1,13 +1,15 @@
 ---
 tags:
-  - 
-Progress:
-Rarity:
-ItemType:
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+  - AdventuringGear
+  - Items
+  - LLK
+Progress: Game Ready
+Rarity: Mundane
+ItemType: Adventuring Gear
+Price: "~"
+ItemDesc: At any point while the characters are searching through unusual equipment or detritus in the Monastery of the Distressed Body or the city of Daoine Gloine, roll on the following table to determine what they find. Each character finds one Barrier Peaks trinket over the course of the adventure.
+ItemWeight: "~"
+Source: Lost Taboratory of Kwalish
 picture:
 ---
 #### Barrier Peaks Trinket

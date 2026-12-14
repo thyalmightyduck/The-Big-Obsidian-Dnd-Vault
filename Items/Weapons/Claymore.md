@@ -12,6 +12,7 @@ ItemDesc:
 ItemWeight:
 Source:
 picture:
+Rarity: Mundane
 ---
 **Weapon:** 1d8 Piercing Advanced Weapon, Melee Weapon
 **Properties:** Heavy, Two‑Handed

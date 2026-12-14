@@ -1,3 +1,6 @@
+---
+Rarity: Mundane
+---
 #### Goat
 
 Trade Good, 1 GP

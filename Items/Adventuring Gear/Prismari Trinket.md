@@ -4,8 +4,8 @@ tags:
   - AdventuringGear
   - SCC
 Progress:
-Rarity:
-ItemType:
+Rarity: Mundane
+ItemType: Adventuring Gear
 Price:
 ItemDesc:
 ItemWeight:

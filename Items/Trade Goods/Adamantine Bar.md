@@ -1,3 +1,6 @@
+---
+Rarity: Mundane
+---
 #### Adamantine Bar
 
 Trade Good, 1,000 GP, 10 lb.

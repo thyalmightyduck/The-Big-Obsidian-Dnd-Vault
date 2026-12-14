@@ -6,7 +6,7 @@ tags:
   - PHB24
 Rarity: Mundane
 Progress:
-ItemType:
+ItemType: Adventuring Gear
 Price:
 ItemDesc:
 ItemWeight:

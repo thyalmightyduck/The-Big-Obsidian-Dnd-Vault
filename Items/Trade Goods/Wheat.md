@@ -1,3 +1,6 @@
+---
+Rarity: Mundane
+---
 #### Wheat
 
 Trade Good, 1 CP, 1 lb.

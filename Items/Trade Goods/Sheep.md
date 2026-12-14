@@ -1,3 +1,6 @@
+---
+Rarity: Mundane
+---
 #### Sheep
 
 Trade Good, 2 GP

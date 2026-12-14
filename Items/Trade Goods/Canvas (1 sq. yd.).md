@@ -1,3 +1,6 @@
+---
+Rarity: Mundane
+---
 #### Canvas (1 sq. yd.)
 
 Trade Good, 1 SP

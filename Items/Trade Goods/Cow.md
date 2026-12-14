@@ -1,3 +1,6 @@
+---
+Rarity: Mundane
+---
 #### Cow
 
 Trade Good, 10 GP

@@ -1,0 +1,7 @@
+{
+  "alterProp": "overwrite",
+  "recursive": true,
+  "delimiter": ",",
+  "defaultPropPath": "",
+  "autocomplete": true
+}

@@ -12,6 +12,7 @@ ItemDesc:
 ItemWeight:
 Source:
 picture:
+Rarity: Mundane
 ---
 **Weapon:** 1d8 Slashing, Advanced Weapon, Melee Weapon
 **Properties:** Versatile (1d10)

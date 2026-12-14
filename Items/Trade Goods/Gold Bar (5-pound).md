@@ -1,3 +1,6 @@
+---
+Rarity: Mundane
+---
 #### Gold Bar (5-pound)
 
 Trade Bar, 250 GP, 5 lb.

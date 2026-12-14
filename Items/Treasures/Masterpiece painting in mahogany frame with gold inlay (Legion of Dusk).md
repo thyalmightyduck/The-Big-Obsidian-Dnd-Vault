@@ -8,6 +8,7 @@ ItemDesc:
 ItemWeight:
 Source:
 picture:
+Rarity: Mundane
 ---
 #### Masterpiece painting in mahogany frame with gold inlay (Legion of Dusk)
 

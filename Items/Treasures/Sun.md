@@ -1,5 +1,5 @@
 ---
-Rarity: Rare
+Rarity: Mundane
 tags:
   - 
 Progress:

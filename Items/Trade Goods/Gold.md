@@ -1,3 +1,6 @@
+---
+Rarity: Mundane
+---
 #### Gold
 
 Trade Good, 50 GP, 1 lb.

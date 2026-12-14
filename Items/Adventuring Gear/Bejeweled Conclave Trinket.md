@@ -1,13 +1,15 @@
 ---
 tags:
-  - 
-Progress:
-Rarity:
-ItemType:
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+  - Items
+  - AdventuringGear
+  - AU
+Progress: Game Ready
+Rarity: Mundane
+ItemType: Adventuring Gear
+Price: "~"
+ItemDesc: Bejeweled Conclave Trinkets
+ItemWeight: "~"
+Source: Arcana Unleashed (AU)
 picture:
 ---
 #### Bejeweled Conclave Trinket

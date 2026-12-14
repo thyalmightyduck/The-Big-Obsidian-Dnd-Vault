@@ -1,3 +1,6 @@
+---
+Rarity: Mundane
+---
 #### Saffron
 
 Trade Good, 15 GP, 1 lb.

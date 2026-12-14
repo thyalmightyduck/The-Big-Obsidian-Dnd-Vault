@@ -1,3 +1,6 @@
+---
+Rarity: Mundane
+---
 #### Silver Bar (2-pound)
 
 Trade Bar, 10 GP, 2 lb.

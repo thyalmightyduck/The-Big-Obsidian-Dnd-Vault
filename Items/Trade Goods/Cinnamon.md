@@ -1,3 +1,6 @@
+---
+Rarity: Mundane
+---
 #### Cinnamon
 
 Trade Good, 2 GP, 1 lb.

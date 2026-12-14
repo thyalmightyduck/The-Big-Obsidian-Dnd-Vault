@@ -2,7 +2,7 @@
 tags:
   - 
 Progress:
-Rarity:
+Rarity: Mundane
 ItemType:
 WeaponDamage:
 Price:

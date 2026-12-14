@@ -14,5 +14,6 @@ ItemDesc:
 ItemWeight:
 Source:
 picture:
+Rarity: Mundane
 ---
 this will be a list of simple weapons

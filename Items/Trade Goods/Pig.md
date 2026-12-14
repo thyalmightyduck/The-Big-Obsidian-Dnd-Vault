@@ -1,3 +1,6 @@
+---
+Rarity: Mundane
+---
 #### Pig
 
 Trade Good, 3 GP

@@ -1,3 +1,6 @@
+---
+Rarity: Mundane
+---
 #### Cloves
 
 Trade Good, 3 GP, 1 lb.

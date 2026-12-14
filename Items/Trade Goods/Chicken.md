@@ -1,3 +1,6 @@
+---
+Rarity: Mundane
+---
 #### Chicken
 
 Trade Good, 2 CP

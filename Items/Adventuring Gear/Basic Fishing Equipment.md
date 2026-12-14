@@ -1,13 +1,15 @@
 ---
 tags:
-  - 
-Progress:
-Rarity:
-ItemType:
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+  - Items
+  - AdventuringGear
+  - AAG
+Progress: Game Ready
+Rarity: Mundane
+ItemType: Adventuring Gear
+Price: 1 SP
+ItemDesc: Basic Fishing Equipment includes a pole, a line, a hook, and either a lure or some bait.
+ItemWeight: "~"
+Source: Astral Adventurer's Guide (AAG)
 picture:
 ---
 #### Basic Fishing Equipment

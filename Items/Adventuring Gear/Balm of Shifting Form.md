@@ -1,13 +1,15 @@
 ---
 tags:
-  - 
-Progress:
-Rarity:
-ItemType:
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+  - AdventuringGear
+  - Items
+  - WEL
+Progress: Game Ready
+Rarity: Mundane
+ItemType: Adventuring Gear
+Price: "~"
+ItemDesc: A creature using the balm adds double their proficiency bonus to any ability checks they make to create a visual disguise, and they have advantage on those checks. The effects of the balm last until the creature finishes a long rest.
+ItemWeight: "~"
+Source: "Where Evil Lives: The MCDM Book of Boss Battles (WEL)"
 picture:
 ---
 #### Balm of Shifting Form

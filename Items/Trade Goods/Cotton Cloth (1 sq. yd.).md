@@ -1,3 +1,6 @@
+---
+Rarity: Mundane
+---
 #### Cotton Cloth (1 sq. yd.)
 
 Trade Good, 5 SP

@@ -1,3 +1,6 @@
+---
+Rarity: Mundane
+---
 #### Flour
 
 Trade Good, 2 CP, 2 lb.

@@ -1,3 +1,6 @@
+---
+Rarity: Mundane
+---
 #### Whitestone
 
 Trade Good

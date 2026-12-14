@@ -1,3 +1,6 @@
+---
+Rarity: Mundane
+---
 #### Iron
 
 Trade Good, 1 SP, 1 lb.

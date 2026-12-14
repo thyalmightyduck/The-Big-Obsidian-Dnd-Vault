@@ -1,3 +1,6 @@
+---
+Rarity: Mundane
+---
 #### Copper
 
 Trade Good, 5 SP, 1 lb.

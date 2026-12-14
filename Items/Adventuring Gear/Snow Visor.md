@@ -2,8 +2,8 @@
 tags:
   - 
 Progress:
-Rarity:
-ItemType:
+Rarity: Mundane
+ItemType: Adventuring Gear
 Price:
 ItemDesc:
 ItemWeight:

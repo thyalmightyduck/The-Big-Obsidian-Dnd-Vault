@@ -1,16 +1,21 @@
 ---
 tags:
-  - 
-Progress:
-Rarity:
-ItemType:
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+  - Items
+  - AdventuringGear
+  - PHB24
+Progress: Game Ready
+Rarity: Mundane
+ItemType: Adventuring Gear
+Price: 4 SP
+ItemDesc: A Basket holds up to 40 pounds within 2 cubic feet.
+ItemWeight: 2 lb.
+Source: Player's Handbook 2024 (PHB24)
 picture:
 ---
-_Adventuring Gear_
-_4 SP, 2 lb._
-- - - 
+#### Basket
+
+Adventuring Gear, 4 SP, 2 lb.
+
+---
+
 A Basket holds up to 40 pounds within 2 cubic feet.

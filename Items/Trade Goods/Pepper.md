@@ -1,3 +1,6 @@
+---
+Rarity: Mundane
+---
 #### Pepper
 
 Trade Good, 2 GP, 1 lb.

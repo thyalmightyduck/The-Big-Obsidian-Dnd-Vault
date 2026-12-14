@@ -1,3 +1,6 @@
+---
+Rarity: Mundane
+---
 *Delerium*
 *5,000 GP, 20 lb.*
 - - - 

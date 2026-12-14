@@ -11,6 +11,7 @@ ItemDesc:
 ItemWeight:
 Source:
 picture:
+Rarity: Mundane
 ---
 # Dungeon Master’s Guide 2024 (DMG24)
 #### Jet
