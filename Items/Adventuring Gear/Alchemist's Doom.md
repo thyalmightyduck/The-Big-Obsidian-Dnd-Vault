@@ -1,14 +1,14 @@
 ---
 tags:
-  - 
-Progress:
-Rarity:
-ItemType:
-Price:
-ItemDesc:
-ItemWeight:
-Source:
-picture:
+  - Items
+  - AdventuringGear
+  - SCC
+Progress: Game Ready
+Rarity: Mundane
+ItemType: Adventuring Gear
+ItemDesc: As and action throw 20ft. On hit 2d6 fire damage on start of each of its turns. Can end dmg taking an action to make DC 10 Dex check
+ItemWeight: 1 lb.
+Source: "Strixhaven: A Curriculum of Chaos"
 ---
 #### Alchemist's Doom
 

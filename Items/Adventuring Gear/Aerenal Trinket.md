@@ -1,14 +1,15 @@
 ---
 tags:
-  - 
-Progress:
-Rarity:
-ItemType:
-Price:
-ItemDesc:
-ItemWeight:
-Source:
-picture:
+  - Items
+  - AdventuringGear
+  - ERLW
+Progress: Game Ready
+Rarity: Mundane
+ItemType: Advanced Equipment
+Price: "~"
+ItemDesc: Trinkets from Aerenal
+ItemWeight: "~"
+Source: "Eberron: Rising from the Last War"
 ---
 #### Aerenal Trinket
 
