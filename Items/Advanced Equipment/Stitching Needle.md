@@ -1,18 +1,15 @@
 ---
-Progress:
-Rarity:
-ItemType:
-WeaponDamage:
-Weapon Property:
-WeaponMastery:
-WeaponType:
-Price:
-ItemDesc:
-ItemWeight:
-Source:
-picture:
+Progress: Game Ready
+Rarity: Mundane
+ItemType: Advanced Equipment
+Price: 250 GP
+ItemDesc: If a creature's mouth is sewn shut with a Stitching Needle, it loses the ability to speak and cast spells with verbal components. The creature gains the ability to communicate with Telepathy out to a range of 60 feet.
+ItemWeight: 0.8 oz.
+Source: "Grim Hallow: Player's Guide 2024 (GHPG24)"
 tags:
-  - 
+  - Items
+  - AdvancedEquipment
+  - GHPG24
 ---
 #### Stitching Needle
 

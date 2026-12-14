@@ -1,18 +1,15 @@
 ---
-Progress:
-Rarity:
-ItemType:
-WeaponDamage:
-Weapon Property:
-WeaponMastery:
-WeaponType:
-Price:
-ItemDesc:
-ItemWeight:
-Source:
-picture:
+Progress: Game Ready
+Rarity: Mundane
+ItemType: Advanced Equipment
+Price: 50 GP
+ItemDesc: As a Utilize action, you can throw this smoky glass vial to a space up to 30 feet away. When the vial breaks, the concoction creates a 10-foot-radius Sphere of smoke. The area is Heavily Obscured. The smoke lasts for 1d4 + 2 rounds, or half as long in a windy area.
+ItemWeight: 3 lb.
+Source: "Grim Hallow: Player's Guide 2024 (GHPG24)"
 tags:
-  - 
+  - Items
+  - AdvancedEquipment
+  - GHPG24
 ---
 #### Smoke Bomb
 
