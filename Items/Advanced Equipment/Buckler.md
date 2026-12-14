@@ -1,18 +1,23 @@
 ---
-Progress:
-Rarity:
-ItemType:
-WeaponDamage:
+Progress: Game Ready
+Rarity: Mundane
+ItemType: Advanced Equipment
+WeaponDamage: 1d4 Bludgeoning
 Weapon Property:
-WeaponMastery:
+  - Light
 WeaponType:
-Price:
-ItemDesc:
-ItemWeight:
-Source:
-picture:
+  - Martial
+Price: 20 GP
+ItemDesc: This small shield is worn on the forearm. While worn, it gives you +1 to AC, and it can be used as a Martial Melee weapon with Light that deals 1d4 Bludgeoning damage.
+ItemWeight: 4 lb.
+Source: "Grim Hallow: Player's Guide 2024 (GHPG24)"
 tags:
-  - 
+  - Items
+  - AdvancedEquipment
+  - Shield
+  - MartialWeapon
+  - LightProperty
+  - GHPG24
 ---
 ## Grim Hallow Player’s Guide 2024 (GHPG24)
 #### Buckler

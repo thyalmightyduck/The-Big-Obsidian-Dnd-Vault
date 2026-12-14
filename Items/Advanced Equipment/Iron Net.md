@@ -1,18 +1,19 @@
 ---
-Progress:
-Rarity:
-ItemType:
-WeaponDamage:
-Weapon Property:
-WeaponMastery:
-WeaponType:
-Price:
-ItemDesc:
-ItemWeight:
-Source:
-picture:
+Progress: Game Ready
+Rarity: Mundane
+ItemType: Advanced Equipment
+Price: 150 GP
+ItemDesc: "The Iron Net's range is 10 feet.\r
+
+  The DC of the Strength (Athletics) check to escape is 15.\r
+
+  The Iron Net has AC 13 and 15 HP."
+ItemWeight: 20 lb.
+Source: "Grim Hallow: Player's Guide 2024 (GHPG24)"
 tags:
-  - 
+  - Items
+  - AdvancedEquipment
+  - GHPG24
 ---
 #### Iron Net
 

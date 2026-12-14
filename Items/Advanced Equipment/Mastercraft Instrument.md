@@ -1,18 +1,15 @@
 ---
-Progress:
-Rarity:
-ItemType:
-WeaponDamage:
-Weapon Property:
-WeaponMastery:
-WeaponType:
-Price:
-ItemDesc:
-ItemWeight:
-Source:
-picture:
+Progress: Game Ready
+Rarity: Mundane
+ItemType: Advanced Equipment
+Price: 250 GP
+ItemDesc: If you are proficient in the instrument and have a Proficiency Bonus of at least +4, all Charisma (Performance) checks made using a Mastercraft Instrument have Advantage.
+ItemWeight: "~"
+Source: "Grim Hallow: Player's Guide 2024 (GHPG24)"
 tags:
-  - 
+  - Items
+  - AdvancedEquipment
+  - GHPG24
 ---
 #### Mastercraft Instrument
 

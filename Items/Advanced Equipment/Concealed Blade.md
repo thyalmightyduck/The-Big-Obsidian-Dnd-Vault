@@ -1,18 +1,25 @@
 ---
-Progress:
-Rarity:
-ItemType:
-WeaponDamage:
+Progress: Game Ready
+Rarity: Mundane
+ItemType: Advanced Equipment
+WeaponDamage: 1d4 Piercing
 Weapon Property:
-WeaponMastery:
+  - Finesse
+  - Light
+  - Thrown
+  - Ammunition
+WeaponMastery: Nick
 WeaponType:
-Price:
-ItemDesc:
-ItemWeight:
-Source:
-picture:
+  - Simple
+  - Melee
+Price: 50 GP
+ItemDesc: A Concealed Blade is a Dagger built into a mechanism hidden within a bracer or gauntlet. When you roll Initiative, you can make a Dexterity (Deception) check opposed by others' Wisdom (Perception) checks. You have Advantage on the first attack made in the first round of combat against any enemy who failed their check.
+ItemWeight: 2 lb.
+Source: "Grim Hallow: Player's Guide 2024 (GHPG24)"
 tags:
-  - 
+  - Items
+  - AdvancedEquipment
+  - GHPG24
 ---
 #### Concealed Blade
 

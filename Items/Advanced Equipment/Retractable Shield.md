@@ -1,18 +1,15 @@
 ---
-Progress:
-Rarity:
-ItemType:
-WeaponDamage:
-Weapon Property:
-WeaponMastery:
-WeaponType:
-Price:
-ItemDesc:
-ItemWeight:
-Source:
-picture:
+Progress: Game Ready
+Rarity: Mundane
+ItemType: Advanced Equipment
+Price: 300 GP
+ItemDesc: As a Reaction to an attack hitting you, you can extend the shield, giving you a bonus to your Armor Class equal to your Proficiency Bonus against that attack. If this changes the attack from a hit into a miss, you may make one melee attack with a weapon or an Unarmed Strike against the provoking creature if they are within reach. The shield remains extended until the start of your next turn.
+ItemWeight: 6 lb.
+Source: "Grim Hallow: Player's Guide 2024 (GHPG24)"
 tags:
-  - 
+  - Items
+  - AdvancedEquipment
+  - GHPG24
 ---
 #### Retractable Shield
 

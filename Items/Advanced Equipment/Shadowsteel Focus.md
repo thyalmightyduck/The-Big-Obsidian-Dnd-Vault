@@ -1,18 +1,14 @@
 ---
-Progress:
-Rarity:
-ItemType:
-WeaponDamage:
-Weapon Property:
-WeaponMastery:
-WeaponType:
-Price:
-ItemDesc:
-ItemWeight:
-Source:
-picture:
+Progress: Game Ready
+Rarity: Mundane
+ItemType: Advanced Equipment
+Price: 500 GP
+ItemDesc: Shadowsteel Focus is a Spellcasting Focus that contains some amount of Shadowsteel. Any Spellcasting Focus can be made as a Shadowsteel Focus.
+Source: "Grim Hallow: Player's Guide 2024 (GHPG24)"
 tags:
-  - 
+  - Items
+  - AdvancedEquipment
+  - GHPG24
 ---
 #### Shadowsteel Focus
 

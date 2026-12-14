@@ -1,18 +1,14 @@
 ---
-Progress:
-Rarity:
-ItemType:
-WeaponDamage:
-Weapon Property:
-WeaponMastery:
-WeaponType:
-Price:
-ItemDesc:
-ItemWeight:
-Source:
-picture:
+Progress: In Progress
+Rarity: Mundane
+ItemType: Advanced Equipment
+ItemDesc: If a blow would cause a Grievous Wound, roll a d20. On an 11 or higher, the blow does not deliver a Grievous Wound.
+ItemWeight: "~"
+Source: "Grim Hallow: Player's Guide 2024 (GHPG24)"
 tags:
-  - 
+  - Items
+  - AdvancedEquipment
+  - Armor
 ---
 #### Hunter's Armor
 

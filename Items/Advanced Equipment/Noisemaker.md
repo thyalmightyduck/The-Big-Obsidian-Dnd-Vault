@@ -1,18 +1,15 @@
 ---
-Progress:
-Rarity:
-ItemType:
-WeaponDamage:
-Weapon Property:
-WeaponMastery:
-WeaponType:
-Price:
-ItemDesc:
-ItemWeight:
-Source:
-picture:
+Progress: Game Ready
+Rarity: Mundane
+ItemType: Advanced Equipment
+Price: 50 GP
+ItemDesc: As a Utilize action, you can throw the Noisemaker into a space within 60 feet. When it lands, it makes a loud noise of some kind, depending on the whims of the creator This noise can be heard up to half a mile away.
+ItemWeight: 5 lb.
+Source: "Grim Hallow: Player's Guide 2024 (GHPG24)"
 tags:
-  - 
+  - Items
+  - AdvancedEquipment
+  - GHPG24
 ---
 #### Noisemaker
 

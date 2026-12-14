@@ -1,18 +1,16 @@
 ---
-Progress:
-Rarity:
-ItemType:
-WeaponDamage:
-Weapon Property:
-WeaponMastery:
-WeaponType:
-Price:
-ItemDesc:
-ItemWeight:
-Source:
-picture:
+Progress: Game Ready
+Rarity: Mundane
+ItemType: Advanced Equipment
+WeaponDamage: 2d6 Slashing & 4d6 Fire
+Price: 100 GP
+ItemDesc: You can throw a Fire Bomb by using an Attack action. Target one space you can see within 20 feet. A creature in this space must make on a DC 15 Dexterity saving throw. On a failed save, a creature in that space takes 2d6 Slashing damage and 4d6 Fire damage and starts Burning. Creatures adjacent to the attacked space take half that damage and are not Burning.
+ItemWeight: 1/2 lb.
+Source: "Grim Hallow: Player's Guide 2024 (GHPG24)"
 tags:
-  - 
+  - Items
+  - AdvancedEquipment
+  - GHPG24
 ---
 #### Fire Bomb
 
