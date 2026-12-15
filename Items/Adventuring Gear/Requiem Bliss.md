@@ -1,10 +1,12 @@
 ---
 tags:
-  - 
-Progress:
+  - Items
+  - AdventuringGear
+  - BoET
+Progress: Game Ready
 Rarity: Mundane
 ItemType: Adventuring Gear
-Price:
+Price: "~"
 ItemDesc:
 ItemWeight:
 Source:

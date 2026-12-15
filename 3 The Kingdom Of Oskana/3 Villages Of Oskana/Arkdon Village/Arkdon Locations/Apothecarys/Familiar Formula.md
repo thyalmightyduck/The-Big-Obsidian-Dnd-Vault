@@ -18,7 +18,7 @@ PlotHook: Saw a massive footprint in the woods
 - Potion of [[Invisibility]] _(5,000 gp)_ x2
 - [[Ink]] (1 ounce bottle) _(10 gp)_  x2
 - [[Oil]] (flask) _(1 sp)_
-- [[Poisoners Kit]] _(50 gp)_  
+- [[Poisoner's Kit 1]] _(50 gp)_  
 - Poison, Basic (vial) _(100 gp)_  
 - [[Potion of Greater Healing]] _(100 gp)_
 - [[Healers Kit]] _(5 gp)_  

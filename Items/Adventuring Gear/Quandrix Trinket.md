@@ -1,13 +1,15 @@
 ---
 tags:
-  - 
-Progress:
+  - Items
+  - AdventuringGear
+  - SCC
+Progress: Game Ready
 Rarity: Mundane
 ItemType: Adventuring Gear
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+Price: "~"
+ItemDesc: When you make your character, you may roll once on the Quandrix Trinkets table, instead of on the *Trinkets table* in the *Player's Handbook*, for your starting trinket.
+ItemWeight: "~"
+Source: "Strixhaven: A Curriculum of Chaos"
 picture:
 ---
 #### Quandrix Trinket

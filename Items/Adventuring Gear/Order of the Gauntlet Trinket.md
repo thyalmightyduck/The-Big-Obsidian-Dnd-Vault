@@ -1,13 +1,15 @@
 ---
 tags:
-  - 
-Progress:
+  - Items
+  - AdventuringGear
+  - FRHoF
+Progress: Game Ready
 Rarity: Mundane
 ItemType: Adventuring Gear
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+Price: "~"
+ItemDesc: Order of the Gauntlet Trinkets
+ItemWeight: "~"
+Source: "Forgotten Realms: Heroes of Faerûn (FRHoF)"
 picture:
 ---
 #### Order of the Gauntlet Trinket

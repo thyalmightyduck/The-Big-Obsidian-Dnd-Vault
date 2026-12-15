@@ -91,7 +91,7 @@ You're adept at ambushing a target, granting you the following benefits.
 **Surprising Strikes:** During the first round of each combat, you have [[Advantage]] on attack rolls against any creature that hasn't taken a turn. If your Sneak Attack hits any target during that round, the target takes extra damage of the weapon's type equal to your Rogue level.
 
 ### Level 3: Assassin's Tools
-You gain a [[Disguise Kit]] and a [[Poisoners Kit]], and you have proficiency with them.
+You gain a [[Disguise Kit]] and a [[Poisoner's Kit 1]], and you have proficiency with them.
 
 ## Level 3: Steady Aim
 As a [[Bonus Action]], you give yourself [[Advantage]] on your next attack roll on the current turn. You can use this feature only if you haven't moved during this turn, and after you use it, your [[Speed]] is 0 until the end of the current turn.
@@ -106,7 +106,7 @@ If a Cunning Strike effect requires a [[saving throw]], the DC equals 8 plus you
 
 Poison (Cost: 1d6). You add a toxin to your strike, forcing the target to make a Constitution [[saving throw]]. On a failed save, the target has the [[Poisoned]] condition for 1 minute. At the end of each of its turns, the [[Poisoned]] target repeats the save, ending the effect on itself on a success.
 
-To use this effect, you must have a [[Poisoners Kit]] on your person.
+To use this effect, you must have a [[Poisoner's Kit 1]] on your person.
 
 Trip (Cost: 1d6). If the target is Large or smaller, it must succeed on a Dexterity [[saving throw]] or have the [[Prone]] condition.
 

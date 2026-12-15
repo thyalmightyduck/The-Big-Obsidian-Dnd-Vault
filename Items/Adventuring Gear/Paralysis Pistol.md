@@ -1,14 +1,17 @@
 ---
 tags:
-  - 
-Progress:
+  - Items
+  - AdventuringGear
+  - QftIS
+  - Futuristic
+Progress: Game Ready
 Rarity: Mundane
 ItemType: Adventuring Gear
-Price:
-ItemDesc:
-ItemWeight:
-Source:
-picture:
+Price: "~"
+ItemDesc: As an action while holding this pistol, you can expend 1 of its charges to fire a ray of crackling energy at a creature you can see within 60 feet of yourself. The target must succeed on a DC 15 Constitution saving throw or have the paralyzed condition for 1 minute. At the end of each of the target's turns, it can repeat the saving throw, ending the effect on itself on a success.
+ItemWeight: "~"
+Source: Quests from the Infinite Staircase (QftIS)
+picture: Antigravity Belt BGR PNG.png
 ---
 #### Paralysis Pistol
 

@@ -1,13 +1,15 @@
 ---
 tags:
-  - 
-Progress:
+  - Items
+  - AdventuringGear
+  - PHB24
+Progress: Game Ready
 Rarity: Mundane
 ItemType: Adventuring Gear
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+Price: 2 SP
+ItemDesc: One sheet of Paper can hold about 250 handwritten words.
+ItemWeight: "~"
+Source: Player's Handbook 2024 (PHB24)
 picture:
 ---
 #### Paper

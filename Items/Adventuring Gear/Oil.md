@@ -1,13 +1,15 @@
 ---
 tags:
-  - 
-Progress:
+  - Items
+  - AdventuringGear
+  - PHB24
+Progress: Game Ready
 Rarity: Mundane
 ItemType: Adventuring Gear
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+Price: 1 SP
+ItemDesc: You can douse a creature, object, or space with Oil or use it as fuel, as detailed below.
+ItemWeight: 1 lb.
+Source: Player's Handbook 2024 (PHB24)
 picture:
 ---
 #### Oil

@@ -1,13 +1,15 @@
 ---
 tags:
-  - 
-Progress:
+  - Items
+  - AdventuringGear
+  - PHB14
+Progress: Game Ready
 Rarity: Mundane
 ItemType: Adventuring Gear
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+Price: 2 CP
+ItemDesc: A pitcher holds 1 gallon of liquid.
+ItemWeight: 4 lb.
+Source: Player's Handbook 2014 (PHB14)
 picture:
 ---
 #### Pitcher

@@ -1,13 +1,15 @@
 ---
 tags:
-  - 
-Progress:
+  - Items
+  - AdventuringGear
+  - PHB24
+Progress: Game Ready
 Rarity: Mundane
 ItemType: Adventuring Gear
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+Price: 5 SP
+ItemDesc: A Pouch holds up to 6 pounds within one-fifth of a cubic foot.
+ItemWeight: 1 lb.
+Source: Player's Handbook 2024 (PHB24)
 picture:
 ---
 #### Pouch

@@ -1,13 +1,15 @@
 ---
 tags:
-  - 
-Progress:
+  - Items
+  - AdventuringGear
+  - TLotRR
+Progress: Game Ready
 Rarity: Mundane
 ItemType: Adventuring Gear
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+Price: 1 SP
+ItemDesc: "Cram is a biscuitish cake that keeps good indefinitely, made by the Bardings for long journeys. Albeit certainly not entertaining (and in fact, mostly a chewing exercise), it is doubtlessly sustaining and very nutritious: one pound of cram counts as two pounds of food."
+ItemWeight: 1 lb.
+Source: The Lord of the Rings Roleplaying (TLotRR)
 picture:
 ---
 #### Rations, Cram

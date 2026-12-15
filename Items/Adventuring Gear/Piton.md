@@ -1,13 +1,15 @@
 ---
 tags:
-  - 
-Progress:
+  - Items
+  - AdventuringGear
+  - PHB14
+Progress: Game Ready
 Rarity: Mundane
 ItemType: Adventuring Gear
-Price:
+Price: 5 CP
 ItemDesc:
-ItemWeight:
-Source:
+ItemWeight: 1/4 lb.
+Source: Player's Handbook 2014 (PHB14)
 picture:
 ---
 #### Piton

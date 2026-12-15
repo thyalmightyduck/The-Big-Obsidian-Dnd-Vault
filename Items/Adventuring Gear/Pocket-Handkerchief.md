@@ -1,13 +1,15 @@
 ---
 tags:
-  - 
-Progress:
+  - Items
+  - AdventuringGear
+  - TLotRR
+Progress: Game Ready
 Rarity: Mundane
 ItemType: Adventuring Gear
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+Price: 1 CP
+ItemDesc: A handkerchief is typically a hemmed square of thin fabric which can be carried in the pocket.
+ItemWeight: "~"
+Source: The Lord of the Rings Roleplaying (TLotRR)
 picture:
 ---
 #### Pocket-Handkerchief
