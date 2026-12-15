@@ -1,13 +1,16 @@
 ---
 tags:
-  - 
-Progress:
+  - Items
+  - AdventuringGear
+  - Poison
+  - WEL
+Progress: Game Ready
 Rarity: Mundane
 ItemType: Adventuring Gear
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+Price: "~"
+ItemDesc: This one-page recipe is written in Undercommon on a piece of bloodstained vellum. If you are proficient with *alchemist's supplies* or a *poisoner's kit*, you can make a dose of this poison with raw materials worth 750 gp and 1 hour of uninterrupted work.
+ItemWeight: "~"
+Source: "Where Evil Lives: The MCDM Book of Boss Battles (WEL)"
 picture:
 ---
 #### Yserthrax's Corruption Poison Recipe

@@ -1,13 +1,15 @@
 ---
 tags:
-  - 
-Progress:
+  - Items
+  - AdventuringGear
+  - PHB24
+Progress: Game Ready
 Rarity: Mundane
 ItemType: Adventuring Gear
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+Price: 2 GP
+ItemDesc: Traveler's Clothes are resilient garments designed for travel in various environments.
+ItemWeight: 4 lb.
+Source: Player's Handbook 2024 (PHB24)
 picture:
 ---
 #### Traveler's Clothes

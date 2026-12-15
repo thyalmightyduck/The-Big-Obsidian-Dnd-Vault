@@ -1,14 +1,18 @@
 ---
 tags:
-  - 
-Progress:
+  - Items
+  - AdventuringGear
+  - PHB24
+Progress: Game Ready
 Rarity: Mundane
 ItemType: Adventuring Gear
-Price:
-ItemDesc:
-ItemWeight:
-Source:
-picture:
+Price: "~"
+ItemDesc: When you make your character, you can roll once on the Trinkets table to gain a Tiny trinket, a simple item lightly touched by mystery. The DM might also use this table. It can help stock a room in a dungeon or fill a creature's pockets.
+ItemWeight: "~"
+Source: Player's Handbook 2024 (PHB24)
+picture: Trinket PHB24 BGR PNG.png
+aliases:
+  - Trinket
 ---
 #### Trinket
 

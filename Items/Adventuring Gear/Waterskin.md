@@ -1,13 +1,15 @@
 ---
 tags:
-  - 
-Progress:
+  - Items
+  - AdventuringGear
+  - PHB24
+Progress: Game Ready
 Rarity: Mundane
 ItemType: Adventuring Gear
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+Price: 2 SP
+ItemDesc: A Waterskin holds up to 4 pints. If you don't drink sufficient water, you risk dehydration.
+ItemWeight: 5 lb. (full)
+Source: Player's Handbook 2024 (PHB24)
 picture:
 ---
 #### Waterskin

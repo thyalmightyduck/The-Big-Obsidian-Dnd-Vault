@@ -1,14 +1,18 @@
 ---
 tags:
-  - 
-Progress:
+  - Items
+  - AdventuringGear
+  - CoS
+Progress: Game Ready
 Rarity: Mundane
 ItemType: Adventuring Gear
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+Price: "~"
+ItemDesc: When you make your character, you can roll once on the Trinkets table to gain a trinket, a simple item lightly touched by mystery. The DM might also use this table. It can help stock a room in a dungeon or fill a creatures pockets.
+ItemWeight: "~"
+Source: Curse of Strahd (CoS)
 picture:
+aliases:
+  - Trinket
 ---
 #### Trinket
 

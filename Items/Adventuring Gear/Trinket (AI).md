@@ -1,14 +1,18 @@
 ---
 tags:
-  - 
-Progress:
+  - Items
+  - AdventuringGear
+  - AI
+Progress: Game Ready
 Rarity: Mundane
 ItemType: Adventuring Gear
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+Price: "~"
+ItemDesc: Worried that you're going to pull out your dead sprite inside a clear glass bottle at a company function only to discover that three other people in the franchise have one as well? Then consider rolling on the Acquisitions Incorporated Trinkets table instead of the *table in chapter 5 of the Player's Handbook*, to gain a unique trinket at character creation with a bit of Acq Inc flair.
+ItemWeight: "~"
+Source: Acquisitions Incorporated (AI)
 picture:
+aliases:
+  - Trinket
 ---
 #### Trinket
 
