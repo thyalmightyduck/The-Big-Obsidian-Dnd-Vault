@@ -1,13 +1,15 @@
 ---
 tags:
-  - 
-Progress:
+  - Items
+  - AdventuringGear
+  - AU
+Progress: Game Ready
 Rarity: Mundane
 ItemType: Adventuring Gear
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+Price: "~"
+ItemDesc: Sheltering Hands Trinkets
+ItemWeight: "~"
+Source: Arcana Unleashed (AU)
 picture:
 ---
 #### Sheltering Hands Trinket

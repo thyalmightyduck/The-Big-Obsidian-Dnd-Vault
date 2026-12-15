@@ -1,14 +1,17 @@
 ---
 tags:
-  - 
-Progress:
+  - Items
+  - AdventuringGear
+  - Futuristic
+  - QftIS
+Progress: Game Ready
 Rarity: Mundane
 ItemType: Adventuring Gear
-Price:
-ItemDesc:
-ItemWeight:
-Source:
-picture:
+Price: "~"
+ItemDesc: This small handheld device features a glass pane with a glowing display that responds to your touch.
+ItemWeight: "~"
+Source: Quests from the Infinite Staircase (QftIS)
+picture: Antigravity Belt BGR PNG.png
 ---
 #### Robot Controller
 

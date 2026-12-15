@@ -1,13 +1,15 @@
 ---
 tags:
-  - 
-Progress:
+  - Items
+  - AdventuringGear
+  - AU
+Progress: Game Ready
 Rarity: Mundane
 ItemType: Adventuring Gear
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+Price: "~"
+ItemDesc: Seers of Sea and Sky Trinkets
+ItemWeight: "~"
+Source: Arcana Unleashed (AU)
 picture:
 ---
 #### Seers of Sea and Sky Trinket

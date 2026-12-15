@@ -1,13 +1,15 @@
 ---
 tags:
-  - 
-Progress:
+  - Items
+  - AdventuringGear
+  - PHB24
+Progress: Game Ready
 Rarity: Mundane
 ItemType: Adventuring Gear
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+Price: 2 GP
+ItemDesc: Working for 1 hour, you can use a Shovel to dig a hole that is 5 feet on each side in soil or similar material.
+ItemWeight: 5 lb.
+Source: Player's Handbook 2024 (PHB24)
 picture:
 ---
 #### Shovel

@@ -1,13 +1,16 @@
 ---
 tags:
-  - 
-Progress:
+  - Items
+  - AdventuringGear
+  - BoET
+  - Drug
+Progress: Game Ready
 Rarity: Mundane
 ItemType: Adventuring Gear
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+Price: "~"
+ItemDesc: When you smoke requiem clay, you summon the spirit of a single deceased person that you personally knew in life. The spirit's image is visible, and its voice can be heard in whispers, but it cannot touch you. You can ask the spirit up to five questions, as the *speak with dead* spell. The spirit knows only what it knew in life, including the languages it knew. Answers are usually brief, cryptic, or repetitive, and the spirit is under no compulsion to offer a truthful answer if you are hostile to it or if it recognizes you as an enemy. The spirit can't learn new information, doesn't comprehend anything that has happened since it died, and can't speculate about future events.
+ItemWeight: "~"
+Source: Book of Ebon Tides (BoET)
 picture:
 ---
 #### Requiem Clay

@@ -3,13 +3,14 @@ tags:
   - Items
   - AdventuringGear
   - BoET
+  - Drug
 Progress: Game Ready
 Rarity: Mundane
 ItemType: Adventuring Gear
 Price: "~"
-ItemDesc:
-ItemWeight:
-Source:
+ItemDesc: "When you smoke requiem bliss, you experience feelings of euphoria. You summon the spirit of a single deceased person whose name you know. The spirit takes on the physical characteristics it had in life and might touch you, though it cannot harm you. You can ask the spirit questions as the *speak with dead* spell with the following exceptions: you can ask up to ten questions, and the spirit cannot lie to you. In addition, you are simultaneously granted the benefit of the *contact other plane* spell (without taking psychic damage or going insane) as the summoned spirit consults with others and relates information about a single question that would otherwise be unknown to it."
+ItemWeight: "~"
+Source: Book of Ebon Tides (BoET)
 picture:
 ---
 #### Requiem Bliss

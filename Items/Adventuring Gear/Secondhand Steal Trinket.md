@@ -1,13 +1,15 @@
 ---
 tags:
-  - 
-Progress:
+  - Items
+  - AdventuringGear
+  - BMT
+Progress: Game Ready
 Rarity: Mundane
 ItemType: Adventuring Gear
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+Price: "~"
+ItemDesc: Secondhand Steals
+ItemWeight: "~"
+Source: The Book of Many Things (BMT)
 picture:
 ---
 #### Secondhand Steal Trinket

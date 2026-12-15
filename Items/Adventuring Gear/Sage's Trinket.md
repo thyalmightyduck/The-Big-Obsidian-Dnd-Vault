@@ -1,13 +1,15 @@
 ---
 tags:
-  - 
-Progress:
+  - Items
+  - AdventuringGear
+  - HWT
+Progress: Game Ready
 Rarity: Mundane
 ItemType: Adventuring Gear
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+Price: "~"
+ItemDesc: Sage's Trinkets Table
+ItemWeight: "~"
+Source: Humblewood Tales (HWT)
 picture:
 ---
 #### Sage's Trinket
