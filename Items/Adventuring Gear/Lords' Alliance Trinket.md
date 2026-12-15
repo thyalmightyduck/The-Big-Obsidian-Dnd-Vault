@@ -1,13 +1,15 @@
 ---
 tags:
-  - 
-Progress:
+  - Items
+  - AdventuringGear
+  - FRHoF
+Progress: Game Ready
 Rarity: Mundane
 ItemType: Adventuring Gear
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+Price: "~"
+ItemDesc: Lords' Alliance Trinkets
+ItemWeight: "~"
+Source: "Forgotten Realms: Heroes of Faerûn (FRHoF)"
 picture:
 ---
 #### Lords' Alliance Trinket

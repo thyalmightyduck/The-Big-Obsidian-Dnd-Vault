@@ -1,13 +1,15 @@
 ---
 tags:
-  - 
-Progress:
+  - Items
+  - AdventuringGear
+  - VtMBB
+Progress: Game Ready
 Rarity: Mundane
 ItemType: Adventuring Gear
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+Price: 10 GP
+ItemDesc: hese layered leather patches are worn under clothing or armor. The vest fits over the upper chest and back, protecting several internal organs from puncture, particularly the heart. While wearing a leather undervest, you gain the following benefits.
+ItemWeight: "~"
+Source: "Vampire: The Masquerade - Bound by Blood (VtMBB)"
 picture:
 ---
 #### Leather Undervest
