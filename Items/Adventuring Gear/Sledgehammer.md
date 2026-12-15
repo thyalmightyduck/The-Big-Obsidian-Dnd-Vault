@@ -1,13 +1,15 @@
 ---
 tags:
-  - 
-Progress:
+  - Items
+  - AdventuringGear
+  - PHB14
+Progress: Game Ready
 Rarity: Mundane
 ItemType: Adventuring Gear
-Price:
+Price: 2 GP
 ItemDesc:
-ItemWeight:
-Source:
+ItemWeight: 10 lb.
+Source: Player's Handbook 2014 (PHB14)
 picture:
 ---
 #### Sledgehammer

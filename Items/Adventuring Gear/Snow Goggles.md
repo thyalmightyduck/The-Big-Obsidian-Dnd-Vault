@@ -1,13 +1,15 @@
 ---
 tags:
-  - 
-Progress:
+  - Items
+  - AdventuringGear
+  - NWB
+Progress: Game Ready
 Rarity: Mundane
 ItemType: Adventuring Gear
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+Price: 500 GP
+ItemDesc: These thick glasses are set with lenses of smoky glass, preventing snow blindness.
+ItemWeight: "~"
+Source: Northlands Worldbook (NWB)
 picture:
 ---
 #### Snow Goggles
