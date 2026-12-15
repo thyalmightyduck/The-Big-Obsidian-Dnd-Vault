@@ -1,13 +1,15 @@
 ---
 tags:
-  - 
-Progress:
+  - Items
+  - AdventuringGear
+  - ERLW
+Progress: Game Ready
 Rarity: Mundane
 ItemType: Adventuring Gear
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+Price: "~"
+ItemDesc: Mournland Trinkets
+ItemWeight: "~"
+Source: "Eberron: Rising from the Last War"
 picture:
 ---
 #### Mournland Trinket

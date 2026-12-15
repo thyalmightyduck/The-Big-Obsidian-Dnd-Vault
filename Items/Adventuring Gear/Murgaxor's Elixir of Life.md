@@ -1,13 +1,14 @@
 ---
 tags:
-  - 
-Progress:
+  - Items
+  - AdventuringGear
+Progress: Game Ready
 Rarity: Mundane
 ItemType: Adventuring Gear
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+Price: "~"
+ItemDesc: Whoever drinks this concoction gains advantage on death saving throws for 24 hours.
+ItemWeight: "~"
+Source: "Strixhaven: A Curriculum of Chaos"
 picture:
 ---
 #### Murgaxor's Elixir of Life

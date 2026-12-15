@@ -4,12 +4,12 @@ tags:
   - AdventuringGear
   - PHB24
 Rarity: Mundane
-Progress:
+Progress: Game Ready
 ItemType: Adventuring Gear
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+Price: 5 GP
+ItemDesc: A handheld steel Mirror is useful for personal cosmetics but also for peeking around corners and reflecting light as a signal.
+ItemWeight: 1/2 lb.
+Source: Player's Handbook 2024 (PHB24)
 picture:
 ---
 # Player’s Handbook 2024 (PHB24)

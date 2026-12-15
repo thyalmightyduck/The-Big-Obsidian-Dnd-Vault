@@ -3,7 +3,7 @@ tags:
   - 
 Progress:
 Rarity: Mundane
-ItemType: Adventuring Gear
+ItemType: Weapon
 Price:
 ItemDesc:
 ItemWeight:

@@ -1,13 +1,15 @@
 ---
 tags:
-  - 
-Progress:
+  - Items
+  - AdventuringGear
+  - PHB24
+Progress: Game Ready
 Rarity: Mundane
 ItemType: Adventuring Gear
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+Price: 1 GP
+ItemDesc: A *Map or Scroll Case* holds up to 10 sheets of paper or 5 sheets of parchment.
+ItemWeight: 1 lb.
+Source: Player's Handbook 2024 (PHB24)
 picture:
 ---
 #### Map or Scroll Case
