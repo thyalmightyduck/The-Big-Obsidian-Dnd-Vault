@@ -1,13 +1,15 @@
 ---
 tags:
-  - 
-Progress:
+  - Items
+  - AdventuringGear
+  - PHB24
+Progress: Game Ready
 Rarity: Mundane
 ItemType: Adventuring Gear
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+Price: 5 CP
+ItemDesc: A Bucket holds up to half a cubic foot of contents.
+ItemWeight: 2 lb.
+Source: Player's Handbook 2024 (PHB24)
 picture:
 ---
 #### Bucket
