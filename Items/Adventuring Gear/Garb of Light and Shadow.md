@@ -1,13 +1,15 @@
 ---
 tags:
-  - 
-Progress:
+  - Items
+  - AdventuringGear
+  - FRHoF
+Progress: Game Ready
 Rarity: Mundane
 ItemType: Adventuring Gear
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+Price: 50 GP
+ItemDesc: This garb appeals to Fey from one Domain of Delight, such as the Gloaming Court or the Summer Court. While wearing the garb, you have Advantage on ability checks to influence Fey associated with that Domain of Delight.
+ItemWeight: 6 lb.
+Source: "Forgotten Realms: Heroes of Faerûn (FRHoF)"
 picture:
 ---
 #### Garb of Light and Shadow

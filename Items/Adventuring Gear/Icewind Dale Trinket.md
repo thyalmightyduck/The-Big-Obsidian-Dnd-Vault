@@ -1,14 +1,16 @@
 ---
 tags:
-  - 
-Progress:
+  - Items
+  - AdventuringGear
+  - IDRotF
+Progress: Game Ready
 Rarity: Mundane
 ItemType: Adventuring Gear
-Price:
+Price: "~"
 ItemDesc:
-ItemWeight:
-Source:
-picture:
+ItemWeight: "~"
+Source: "Icewind Dale: Rime of the Frostmaiden (IDRotF)"
+picture: Icewind Dale Trinket BGR PNG.png
 ---
 #### Icewind Dale Trinket
 

@@ -1,13 +1,15 @@
 ---
 tags:
-  - 
-Progress:
+  - Items
+  - AdventuringGear
+  - PHB24
+Progress: Game Ready
 Rarity: Mundane
 ItemType: Adventuring Gear
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+Price: 2 CP
+ItemDesc: Using *Ink*, an Ink Pen is used to write or draw.
+ItemWeight: "~"
+Source: Player's Handbook 2024 (PHB24)
 picture:
 ---
 #### Ink Pen

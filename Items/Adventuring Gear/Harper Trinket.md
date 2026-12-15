@@ -1,13 +1,15 @@
 ---
 tags:
-  - 
-Progress:
+  - Items
+  - AdventuringGear
+  - FRHoF
+Progress: Game Ready
 Rarity: Mundane
 ItemType: Adventuring Gear
-Price:
+Price: "~"
 ItemDesc:
-ItemWeight:
-Source:
+ItemWeight: "~"
+Source: "Forgotten Realms: Heroes of Faerûn (FRHoF)"
 picture:
 ---
 #### Harper Trinket

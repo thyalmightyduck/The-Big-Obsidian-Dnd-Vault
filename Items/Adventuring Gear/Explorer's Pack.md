@@ -1,13 +1,15 @@
 ---
 tags:
-  - 
-Progress:
+  - Items
+  - AdventuringGear
+  - PHB24
+Progress: Game Ready
 Rarity: Mundane
 ItemType: Adventuring Gear
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+Price: 10 GP
+ItemDesc: "An Explorer's Pack contains the following items: *Backpack*, *Bedroll*, 2 flasks of *Oil*, 10 days of *Rations*, *Rope*, *Tinderbox*, 10 *Torches*, and *Waterskin*."
+ItemWeight: 55 lb.
+Source: Player's Handbook 2024 (PHB24)
 picture:
 ---
 #### Explorer's Pack

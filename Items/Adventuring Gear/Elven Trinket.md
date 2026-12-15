@@ -1,13 +1,15 @@
 ---
 tags:
-  - 
-Progress:
+  - Items
+  - AdventuringGear
+  - MTF
+Progress: Game Ready
 Rarity: Mundane
 ItemType: Adventuring Gear
-Price:
+Price: "~"
 ItemDesc:
-ItemWeight:
-Source:
+ItemWeight: "~"
+Source: Mordenkainen's Tome of Foes (MTF)
 picture:
 ---
 #### Elven Trinket

@@ -1,16 +1,21 @@
 ---
 tags:
-  - 
-Progress:
+  - Items
+  - AdventuringGear
+  - PHB24
+Progress: Game Ready
 Rarity: Mundane
 ItemType: Adventuring Gear
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+Price: 2 CP
+ItemDesc: A Flask holds up to 1 pint.
+ItemWeight: 1 lb.
+Source: Player's Handbook 2024 (PHB24)
 picture:
 ---
-_Adventuring Gear_
-_2 CP, 1 lb._
-- - - 
+#### Flask
+
+Adventuring Gear, 2 CP, 1 lb.
+
+---
+
 A Flask holds up to 1 pint.

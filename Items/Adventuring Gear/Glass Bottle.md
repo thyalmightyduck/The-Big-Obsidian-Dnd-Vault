@@ -1,16 +1,21 @@
 ---
 tags:
-  - 
-Progress:
+  - Items
+  - AdventuringGear
+  - PHB24
+Progress: Game Ready
 Rarity: Mundane
 ItemType: Adventuring Gear
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+Price: 2 GP
+ItemDesc: A Glass Bottle holds up to 1½ pints.
+ItemWeight: 2 lb.
+Source: Player's Handbook 2024 (PHB24)
 picture:
 ---
-_Adventuring Gear_
-_2 GP, 2 lb._
-- - -
+#### Glass Bottle
+
+Adventuring Gear, 2 GP, 2 lb.
+
+---
+
 A Glass Bottle holds up to 1½ pints.

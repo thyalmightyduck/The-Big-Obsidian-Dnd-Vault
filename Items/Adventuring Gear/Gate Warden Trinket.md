@@ -1,13 +1,15 @@
 ---
 tags:
-  - 
-Progress:
+  - Items
+  - AdventuringGear
+  - SatO
+Progress: Game Ready
 Rarity: Mundane
 ItemType: Adventuring Gear
-Price:
+Price: "~"
 ItemDesc:
-ItemWeight:
-Source:
+ItemWeight: "~"
+Source: Sigil and the Outlands (SatO)
 picture:
 ---
 #### Gate Warden Trinket

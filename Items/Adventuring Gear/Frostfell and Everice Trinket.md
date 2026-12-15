@@ -1,13 +1,15 @@
 ---
 tags:
-  - 
-Progress:
+  - Items
+  - AdventuringGear
+  - ERLW
+Progress: Game Ready
 Rarity: Mundane
 ItemType: Adventuring Gear
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+Price: "~"
+ItemDesc: Trinkets from the Frostfell and Everice
+ItemWeight: "~"
+Source: "Eberron: Rising from the Last War"
 picture:
 ---
 #### Frostfell and Everice Trinket
