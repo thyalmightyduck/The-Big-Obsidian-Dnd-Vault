@@ -1,13 +1,15 @@
 ---
 tags:
-  - 
-Progress:
+  - Items
+  - AdventuringGear
+  - AU
+Progress: Game Ready
 Rarity: Mundane
 ItemType: Adventuring Gear
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+Price: "~"
+ItemDesc: Covenant of the Grave Trinkets
+ItemWeight: "~"
+Source: Arcana Unleashed (AU)
 picture:
 ---
 #### Covenant of the Grave Trinket

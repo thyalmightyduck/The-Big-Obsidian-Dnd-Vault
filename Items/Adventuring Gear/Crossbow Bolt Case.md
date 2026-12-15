@@ -1,16 +1,21 @@
 ---
 tags:
-  - 
-Progress:
+  - Items
+  - AdventuringGear
+  - PHB24
+Progress: Game Ready
 Rarity: Mundane
 ItemType: Adventuring Gear
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+Price: 1 GP
+ItemDesc: A *Crossbow Bolt Case* holds up to 20 Bolts.
+ItemWeight: 1 lb.
+Source: Player's Handbook 2024 (PHB24)
 picture:
 ---
-*Adventuring Gear*
-1 GP, 1 lbs
+#### Crossbow Bolt Case
 
-A Crossbow Bolt Case holds up to 20 Bolts.
+Adventuring Gear, 1 GP, 1 lb.
+
+---
+
+A *Crossbow Bolt Case* holds up to 20 Bolts.

@@ -1,13 +1,15 @@
 ---
 tags:
-  - 
-Progress:
+  - Items
+  - AdventuringGear
+  - PHB24
+Progress: Game Ready
 Rarity: Mundane
 ItemType: Adventuring Gear
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+Price: 5 GP
+ItemDesc: While wearing a Costume, you have Advantage on any ability check you make to impersonate the person or type of person it represents.
+ItemWeight: 4 lb.
+Source: Player's Handbook 2024 (PHB24)
 picture:
 ---
 #### Costume
