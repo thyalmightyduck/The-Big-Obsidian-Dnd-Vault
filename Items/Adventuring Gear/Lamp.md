@@ -1,14 +1,16 @@
 ---
 tags:
-  - 
-Progress:
+  - Items
+  - AdventuringGear
+  - PHB24
+Progress: Game Ready
 Rarity: Mundane
 ItemType: Adventuring Gear
-Price:
-ItemDesc:
-ItemWeight:
-Source:
-picture:
+Price: 5 SP
+ItemDesc: A Lamp burns *Oil* as fuel to cast Bright Light in a 15-foot radius and Dim Light for an additional 30 feet.
+ItemWeight: 1 lb.
+Source: Player's Handbook 2024 (PHB24)
+picture: Lamp BGR PNG.png
 ---
 #### Lamp
 

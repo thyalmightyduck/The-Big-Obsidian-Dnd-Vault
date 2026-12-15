@@ -8,7 +8,7 @@ Price:
 ItemDesc:
 ItemWeight:
 Source:
-picture:
+picture: Lantern BGR PNG.png
 ---
 *Adventuring Gear*
 5 SP, 1 lb.

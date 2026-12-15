@@ -1,13 +1,15 @@
 ---
 tags:
-  - 
-Progress:
+  - Items
+  - AdventuringGear
+  - ERLW
+Progress: Game Ready
 Rarity: Mundane
 ItemType: Adventuring Gear
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+Price: "~"
+ItemDesc: Trinkets from Khyber
+ItemWeight: "~"
+Source: "Eberron: Rising from the Last War"
 picture:
 ---
 #### Khyber Trinket
