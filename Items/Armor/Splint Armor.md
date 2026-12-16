@@ -1,7 +1,7 @@
 ---
 Progress: Game Ready
 Rarity: Mundane
-ItemType: Heavy Armor
+ItemType: Armor
 Price: 200 GP
 ItemDesc:
   - AC 17. The wearer has Disadvantage on Dexterity (Stealth) checks.  If the wearer has a Strength score lower than 15
@@ -10,7 +10,8 @@ ItemWeight: 60 lb.
 Source: Player's Handbook 2024 (PHB24)
 picture: Splint Armor BGR PNG.png
 tags:
-  - 
+  - Item
+  - Armor
 ---
 #### Splint Armor
 

@@ -1,16 +1,14 @@
 ---
 Progress: Game Ready
 Rarity: Mundane
-ItemType: Light Armor
+ItemType: Armor
 Price: 45 GP
 ItemDesc: AC 12 + Dex
 ItemWeight: 13 lb.
 Source: Player's Handbook 2024 (PHB24)
 tags:
-  - Items
+  - Item
   - Armor
-  - PHB24
-  - LightArmor
 picture:
 ---
 # Player’s Handbook 2024 (PHB24)

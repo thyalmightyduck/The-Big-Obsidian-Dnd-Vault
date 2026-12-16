@@ -1,9 +1,10 @@
 ---
 tags:
-  - 
+  - Item
+  - Armor
 Progress:
 Rarity: Mundane
-ItemType:
+ItemType: Armor
 Price:
 ItemDesc:
 ItemWeight:

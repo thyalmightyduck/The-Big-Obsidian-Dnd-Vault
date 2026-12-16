@@ -1,8 +1,7 @@
 ---
 tags:
-  - Items
+  - Item
   - Armor
-  - PHB24
 picture: Shield BGR PNG.png
 Source: Player's Handbook 2024 (PHB24)
 Price: 10 GP

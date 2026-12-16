@@ -220,6 +220,30 @@
             }
           ],
           "at": 1797456601876
+        },
+        {
+          "id": "e56fa51b3181500783e9a7e6",
+          "name": "+1 Longbow",
+          "type": "Weapon",
+          "rarity": "Uncommon",
+          "tone": "uncommon",
+          "price": "400 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "WeaponDamage",
+              "value": "1d8+1 Piercing"
+            },
+            {
+              "label": "ItemDesc",
+              "value": "You have a +1 bonus to attack and damage rolls made with this magic weapon."
+            },
+            {
+              "label": "ItemWeight",
+              "value": "2 lb."
+            }
+          ],
+          "at": 1797457226203
         }
       ],
       "notes": [],
@@ -229,7 +253,12 @@
         "hidden": [],
         "own": []
       },
-      "equipped": []
+      "equipped": [
+        {
+          "slot": "main-hand",
+          "item": "e56fa51b3181500783e9a7e6"
+        }
+      ]
     }
   }
 }
