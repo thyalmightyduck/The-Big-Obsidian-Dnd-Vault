@@ -2,13 +2,14 @@
 tags:
   - Items
   - Ammunition
-Progress:
+  - GHPG24
+Progress: Game Ready
 Rarity: Mundane
 ItemType: Ammunition
-Price:
+Price: 1.5 SP
 ItemDesc:
-ItemWeight:
-Source:
+ItemWeight: 1.6 oz.
+Source: "Grim Hallow: Player's Guide 2024 (GHPG24)"
 picture:
 ---
 #### Paper Cartridge Bullet

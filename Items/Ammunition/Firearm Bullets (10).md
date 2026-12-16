@@ -2,13 +2,14 @@
 tags:
   - Items
   - Ammunition
-Progress:
+  - PHB24
+Progress: Game Ready
 Rarity: Mundane
 ItemType: Ammunition
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+Price: 3 GP
+ItemDesc: Firearm Bullets are destroyed upon use in a modern firearm.
+ItemWeight: 2 lb.
+Source: Player's Handbook 2024 (PHB24)
 picture:
 ---
 #### Firearm Bullets (10)

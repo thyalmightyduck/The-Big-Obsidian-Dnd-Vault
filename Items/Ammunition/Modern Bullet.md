@@ -2,13 +2,15 @@
 tags:
   - Items
   - Ammunition
-Progress:
+  - DMG14
+  - Modern
+Progress: Game Ready
 Rarity: Mundane
 ItemType: Ammunition
-Price:
+Price: "~"
 ItemDesc:
-ItemWeight:
-Source:
+ItemWeight: 1.6 oz.
+Source: Dungeon Master's Guide 2014 (DMG14)
 picture:
 ---
 #### Modern Bullet

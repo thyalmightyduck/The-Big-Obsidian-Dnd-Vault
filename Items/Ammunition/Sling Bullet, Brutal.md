@@ -2,13 +2,14 @@
 tags:
   - Items
   - Ammunition
-Progress:
+  - GHPG24
+Progress: Game Ready
 Rarity: Mundane
 ItemType: Ammunition
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+Price: 20 GP
+ItemDesc: Designed to open wide wounds, such as with a broad-bladed arrowhead, Brutal ammunition works like a Brutal Melee weapon.
+ItemWeight: 1.6 oz.
+Source: "Grim Hallow: Player's Guide 2024 (GHPG24)"
 picture:
 ---
 #### Sling Bullet, Brutal
