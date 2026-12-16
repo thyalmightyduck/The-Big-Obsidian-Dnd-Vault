@@ -2,38 +2,6 @@
   "format": 1,
   "campaignId": "2b98dfe4-a0a9-4a87-a337-9cf705febb91",
   "books": {
-    "token-1796590335815-1vl1ze": {
-      "items": [
-        {
-          "id": "c1324d2dfa51d022834e0e9d",
-          "name": "+3 Bullet",
-          "type": null,
-          "rarity": "Very Rare",
-          "tone": "epic",
-          "price": null,
-          "description": null,
-          "properties": [
-            {
-              "label": "Progress",
-              "value": "Game Ready"
-            },
-            {
-              "label": "WeaponDamage",
-              "value": "1d8"
-            }
-          ],
-          "at": 1797032229419
-        }
-      ],
-      "notes": [],
-      "pins": [],
-      "purse": [],
-      "slots": {
-        "hidden": [],
-        "own": []
-      },
-      "equipped": []
-    },
     "token-1792266772407-vopjx6": {
       "items": [
         {
@@ -220,6 +188,38 @@
             }
           ],
           "at": 1797120885603
+        }
+      ],
+      "notes": [],
+      "pins": [],
+      "purse": [],
+      "slots": {
+        "hidden": [],
+        "own": []
+      },
+      "equipped": []
+    },
+    "token-1796590335815-1vl1ze": {
+      "items": [
+        {
+          "id": "cb2a3fc1a570b8758b34f0f3",
+          "name": "Theki Root",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "3 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "This thick marsh root tastes bitter but is thought to aid digestive health. When you use an action to consume a dose, you gain advantage on saving throws against the effects of poisonous or toxic subs"
+            },
+            {
+              "label": "ItemWeight",
+              "value": "~"
+            }
+          ],
+          "at": 1797456601876
         }
       ],
       "notes": [],
