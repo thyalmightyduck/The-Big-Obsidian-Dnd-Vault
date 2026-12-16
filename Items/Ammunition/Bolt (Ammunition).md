@@ -2,7 +2,8 @@
 aliases:
   - Bolt
 tags:
-  - 
+  - Items
+  - Ammunition
 Progress:
 Rarity: Mundane
 ItemType:

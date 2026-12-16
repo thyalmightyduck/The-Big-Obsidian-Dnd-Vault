@@ -2,7 +2,8 @@
 aliases:
   - Flare
 tags:
-  - 
+  - Items
+  - Ammunition
 Progress:
 Rarity: Mundane
 ItemType:
