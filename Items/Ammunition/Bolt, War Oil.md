@@ -2,13 +2,14 @@
 tags:
   - Items
   - Ammunition
-Progress:
+  - GHPG24
+Progress: Game Ready
 Rarity: Mundane
 ItemType: Ammunition
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+Price: 75 GP
+ItemDesc: ar Oil.*** A target hit by a piece of Alchemical Ammunition packed with War Oil takes damage as normal for the ammunition, then becomes coated in War Oil for up to 1 minute. Alternatively, you can target a point, such as the ground or a wall, and on an attack roll against AC 10, cause the War Oil to spill out of the ammunition, creating a circular patch of the viscous substance with a 10-foot radius.
+ItemWeight: 1/5 lb.
+Source: "Grim Hallow: Player's Guide 2024 (GHPG24)"
 picture:
 ---
 #### Bolt, War Oil

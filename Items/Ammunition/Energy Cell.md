@@ -2,13 +2,15 @@
 tags:
   - Items
   - Ammunition
-Progress:
+  - DMG24
+  - Futuristic
+Progress: Game Ready
 Rarity: Mundane
 ItemType: Ammunition
-Price:
+Price: "~"
 ItemDesc:
-ItemWeight:
-Source:
+ItemWeight: 1/2 lb.
+Source: Dungeon Master's Guide 2024 (DMG24)
 picture:
 ---
 #### Energy Cell

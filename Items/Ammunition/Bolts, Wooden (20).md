@@ -2,13 +2,14 @@
 tags:
   - Items
   - Ammunition
-Progress:
+  - VtMBB
+Progress: Game Ready
 Rarity: Mundane
 ItemType: Ammunition
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+Price: 1 GP
+ItemDesc: "***Wooden Ammunition.*** Wooden ammunition is destroyed after hitting or missing a target."
+ItemWeight: 1 lb.
+Source: "Vampire: The Masquerade - Bound by Blood (VtMBB)"
 picture:
 ---
 #### Bolts, Wooden (20)
