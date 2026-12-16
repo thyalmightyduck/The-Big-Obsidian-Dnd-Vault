@@ -6,7 +6,7 @@ tags:
   - Ammunition
 Progress:
 Rarity: Mundane
-ItemType:
+ItemType: Ammunition
 Price:
 ItemDesc:
 ItemWeight:

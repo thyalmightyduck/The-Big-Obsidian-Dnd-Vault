@@ -2,13 +2,14 @@
 tags:
   - Items
   - Ammunition
-Progress:
+  - GHPG24
+Progress: Game Ready
 Rarity: Mundane
-ItemType:
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+ItemType: Ammunition
+Price: 1 SP
+ItemDesc: Ammunition with the Whistling property creates a high-pitched sound after firing. This sound is audible out to 300 feet from the ammo as it flies. Whistling ammo isn't heavier, but it catches the air with intricate baffles to create its sound, so its maximum range is half normal. Whistling ammo deals Bludgeoning damage.
+ItemWeight: 0.8 oz.
+Source: "Grim Hallow: Player's Guide 2024 (GHPG24)"
 picture:
 ---
 #### Arrow, Whistling

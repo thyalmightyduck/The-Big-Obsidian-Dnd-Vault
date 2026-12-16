@@ -2,13 +2,14 @@
 tags:
   - Items
   - Ammunition
-Progress:
+  - GHPG24
+Progress: Game Ready
 Rarity: Mundane
-ItemType:
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+ItemType: Ammunition
+Price: 75 GP
+ItemDesc: "***Alchemist's Fire.*** When one of these pieces of Alchemical Ammunition hits, it deals the ammunition's normal damage, then applies the effect of the listed item to the target. No saving throw is allowed against this effect."
+ItemWeight: 1/5 lb.
+Source: "Grim Hallow: Player's Guide 2024 (GHPG24)"
 picture:
 ---
 #### Bolt, Alchemist's Fire

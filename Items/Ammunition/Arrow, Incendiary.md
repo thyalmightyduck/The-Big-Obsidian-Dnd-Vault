@@ -2,13 +2,14 @@
 tags:
   - Items
   - Ammunition
-Progress:
+  - GHPG24
+Progress: Game Ready
 Rarity: Mundane
-ItemType:
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+ItemType: Ammunition
+Price: 20 GP
+ItemDesc: When you hit with Incendiary ammunition, the target takes an additional 1d4 Fire damage.
+ItemWeight: 0.8 oz.
+Source: "Grim Hallow: Player's Guide 2024 (GHPG24)"
 picture:
 ---
 #### Arrow, Incendiary

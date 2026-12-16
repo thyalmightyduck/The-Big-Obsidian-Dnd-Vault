@@ -2,13 +2,14 @@
 tags:
   - Items
   - Ammunition
-Progress:
+  - GHPG24
+Progress: Game Ready
 Rarity: Mundane
-ItemType:
-Price:
+ItemType: Ammunition
+Price: 2 SP
 ItemDesc:
-ItemWeight:
-Source:
+ItemWeight: 1/5 lb.
+Source: "Grim Hallow: Player's Guide 2024 (GHPG24)"
 picture:
 ---
 #### Bellows Cannister

@@ -2,13 +2,16 @@
 tags:
   - Items
   - Ammunition
-Progress:
+  - GenericVariant
+  - XGE
+  - MinorTier
+Progress: Game Ready
 Rarity: Mundane
-ItemType:
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+ItemType: Ammunition
+Price: "~"
+ItemDesc: Ammunition made of or coated with adamantine is unusually effective when used to break objects. Whenever a piece of adamantine ammunition hits an object, the hit is a critical hit.
+ItemWeight: "~"
+Source: Xanathar's Guide to Everything (XGE)
 picture:
 ---
 #### Adamantine Ammunition
