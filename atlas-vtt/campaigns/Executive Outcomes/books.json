@@ -244,6 +244,22 @@
             }
           ],
           "at": 1797457226203
+        },
+        {
+          "id": "6771f8e2b4722a3c60b66842",
+          "name": "Breastplate",
+          "type": "Medium Armor",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "400 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemWeight",
+              "value": "20 lb."
+            }
+          ],
+          "at": 1797459258655
         }
       ],
       "notes": [],
