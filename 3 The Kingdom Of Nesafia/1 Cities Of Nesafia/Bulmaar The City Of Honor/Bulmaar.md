@@ -8,7 +8,7 @@
 ## Magic Shops
 - [[4 The Wise Sphinx Magic Shop]]
 ## Inns
-- [[5 Steady Stag Inn]]
+- [[Steady Stag Inn]]
 
 
 ```leaflet  

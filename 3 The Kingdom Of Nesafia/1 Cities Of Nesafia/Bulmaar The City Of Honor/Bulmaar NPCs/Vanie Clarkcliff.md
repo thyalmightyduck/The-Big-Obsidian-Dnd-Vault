@@ -1,4 +1,4 @@
-Owns [[5 Steady Stag Inn]]
+Owns [[Steady Stag Inn]]
 
 Resides: [[Bulmaar]]
 

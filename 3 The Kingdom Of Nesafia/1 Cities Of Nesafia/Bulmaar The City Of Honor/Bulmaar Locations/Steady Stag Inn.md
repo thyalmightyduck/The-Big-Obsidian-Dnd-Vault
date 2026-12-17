@@ -6,3 +6,4 @@ Located In: [[Bulmaar]]
 	- Single Bed 3sp
 	- Double Bed 5sp
 	- Couples Bed 4sp
+
