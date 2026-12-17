@@ -2,23 +2,17 @@
 **Age:** 
 **Species:** 
 **Height:** 
+**Voice:**
 ### Personality
 
 ### History
 
 ### Motivation
 
-### Ideals
-
-### Flaws
-
-### Bonds
-
-### Occupation
-
-### Voice
-
-### Stats
+**Ideals:** 
+**Flaws:** 
+**Bonds:** 
+**Occupation:** 
 
 | STR | DEX | CON | INT | WIS | CHA |
 | --- | --- | --- | --- | --- | --- |
