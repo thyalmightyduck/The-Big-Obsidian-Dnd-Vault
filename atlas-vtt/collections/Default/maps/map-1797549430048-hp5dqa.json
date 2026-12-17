@@ -1,0 +1,21 @@
+{
+  "id": "map-1797549430048-hp5dqa",
+  "name": "Tavern Floor 2 14x12 150 DPI",
+  "mapFilePath": "atlas-vtt/assets/Tavern_Floor_2_14x12_150_DPI_1797549429933_lhoy0b.jpg",
+  "tags": [],
+  "collection": "Default",
+  "createdAt": 1797549430048,
+  "modifiedAt": 1797549430048,
+  "atlasRecord": {
+    "format": 1,
+    "type": "map",
+    "name": "Tavern Floor 2 14x12 150 DPI",
+    "mapFilePath": "atlas-vtt/assets/Tavern_Floor_2_14x12_150_DPI_1797549429933_lhoy0b.jpg",
+    "collection": "Default",
+    "tags": [],
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Tavern_Floor_2_14x12_150_DPI_1797549429933_lhoy0b-513917b3.webp",
+    "id": "map-1797549430048-hp5dqa",
+    "createdAt": 1797549430048,
+    "modifiedAt": 1797549430048
+  }
+}
