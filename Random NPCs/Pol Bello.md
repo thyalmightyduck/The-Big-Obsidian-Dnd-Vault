@@ -1,5 +1,6 @@
 ### Description:
-
+**Age:**
+**Height:**
 ### Personality
 
 ### History
