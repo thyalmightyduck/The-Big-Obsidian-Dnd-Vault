@@ -1,0 +1,21 @@
+{
+  "id": "map-1797549671526-d86tb4",
+  "name": "Forge 9x7 72 DPI",
+  "mapFilePath": "atlas-vtt/assets/Forge_9x7_72_DPI_1797549671422_se0ui4.jpg",
+  "tags": [],
+  "collection": "Default",
+  "createdAt": 1797549671526,
+  "modifiedAt": 1797549671526,
+  "atlasRecord": {
+    "format": 1,
+    "type": "map",
+    "name": "Forge 9x7 72 DPI",
+    "mapFilePath": "atlas-vtt/assets/Forge_9x7_72_DPI_1797549671422_se0ui4.jpg",
+    "collection": "Default",
+    "tags": [],
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Forge_9x7_72_DPI_1797549671422_se0ui4-ead7398d.webp",
+    "id": "map-1797549671526-d86tb4",
+    "createdAt": 1797549671526,
+    "modifiedAt": 1797549671526
+  }
+}

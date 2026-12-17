@@ -17,7 +17,11 @@ The inn is a grand stone-walled building, with a red tile roof and a tiled mosai
 4. Boiled Eggs and Soft Cheese, Tankard of Bitter (10 cp)
 5. Roasted Capon and Artichoke, Glass of Cider (1 sp)
 ### Patron
+#### Patron 1
 
+#### Patron 2
+
+#### Patron 3
 ### Rumors
 1. The ravens of the Timber Lodge have gained sentience and speech
 2. The ghosts of a party of adventurers wanders the Old Fair.
