@@ -1,3 +1,6 @@
+filters:
+  and:
+    - file.path.startsWith("Random NPCs")
 views:
   - type: table
     name: View
