@@ -2,14 +2,16 @@
 tags:
   - Item
   - Armor
-Progress:
+  - HeavyArmor
+  - PHB24
+Progress: Game Ready
 Rarity: Mundane
-ItemType: Armor
-Price:
-ItemDesc:
-ItemWeight:
-Source:
-picture:
+ItemType: Heavy Armor
+Price: 30 GP
+ItemDesc: AC 14. The wearer has Disadvantage on Dexterity (Stealth) checks.
+ItemWeight: 40 lb.
+Source: Player's Handbook 2024 (PHB24)
+picture: Ring Mail BGR PNG.png
 ---
 #### Ring Mail
 

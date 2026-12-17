@@ -2,13 +2,15 @@
 tags:
   - Item
   - Armor
-Progress:
+  - LightArmor
+  - TLotRR
+Progress: Game Ready
 Rarity: Mundane
-ItemType: Armor
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+ItemType: Light Armor
+Price: 1 GP
+ItemDesc: AC 11 + Dex (max 4). A lightweight garment of hardened leather, providing some protection to its wearer while allowing for great freedom of movement.
+ItemWeight: 8 lb.
+Source: The Lord of the Rings Roleplaying (TLotRR)
 picture:
 ---
 #### Leather Shirt

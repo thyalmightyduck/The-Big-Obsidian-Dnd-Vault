@@ -1,9 +1,10 @@
 ---
 tags:
-  - 
+  - Item
+  - ArtisanTool
 Progress:
 Rarity: Mundane
-ItemType:
+ItemType: Artisan's Tools
 Price:
 ItemDesc:
 ItemWeight:

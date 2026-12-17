@@ -2,13 +2,16 @@
 tags:
   - Item
   - Armor
-Progress:
+  - HeavyArmor
+  - Futuristic
+  - QftIS
+Progress: Game Ready
 Rarity: Mundane
-ItemType: Armor
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+ItemType: Heavy Armor
+Price: "~"
+ItemDesc: This suit of technologically advanced plate armor includes an under-suit that can fully seal, a helmet with a full face mask and crystal lenses in the eyeholes, and a set of gauntlets. The armor is powered by an *energy cell* stored in a compartment on the thigh plate. Placing a full *energy cell* in the armor gives the armor 24 charges. A suit of powered armor functions as a suit of normal plate armor, even when it has 0 charges remaining.
+ItemWeight: "~"
+Source: Quests from the Infinite Staircase (QftIS)
 picture:
 ---
 #### Powered Armor

@@ -2,14 +2,16 @@
 tags:
   - Item
   - Armor
-Progress:
+  - MediumArmor
+  - PHB24
+Progress: Game Ready
 Rarity: Mundane
-ItemType: Armor
-Price:
-ItemDesc:
-ItemWeight:
-Source:
-picture:
+ItemType: Medium Armor
+Price: 750 GP
+ItemDesc: AC 15 + Dex (max 2). The wearer has Disadvantage on Dexterity (Stealth) checks.
+ItemWeight: 40 lb.
+Source: Player's Handbook 2024 (PHB24)
+picture: Half Plate Armor BGR PNG.png
 ---
 #### Half Plate Armor
 

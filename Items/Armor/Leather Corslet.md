@@ -2,13 +2,15 @@
 tags:
   - Item
   - Armor
-Progress:
+  - LightArmor
+  - TLotRR
+Progress: Game Ready
 Rarity: Mundane
-ItemType: Armor
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+ItemType: Light Armor
+Price: 4.5 GP
+ItemDesc: AC 12 + Dex (max 3). A close-fitting shirt of hardened leather with long sleeves.
+ItemWeight: 10 lb.
+Source: The Lord of the Rings Roleplaying (TLotRR)
 picture:
 ---
 #### Leather Corslet

@@ -10,6 +10,8 @@ ItemDesc: AC +2
 Progress: Game Ready
 Rarity: Mundane
 ItemType: Armor
+aliases:
+  - Shields
 ---
 Armor (Shield)
 *10 GP, 6 lb.*

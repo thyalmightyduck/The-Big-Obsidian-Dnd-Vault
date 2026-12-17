@@ -11,4 +11,14 @@ ItemWeight:
 Source:
 picture:
 ---
-this will be a list of medium armor
+- [[Breastplate]]
+- [[Chain Shirt]]
+- [[Epachrach Scale Mail]]
+- [[Half Plate Armor]]
+- [[Hardened Mail Shirt]]
+- [[Hide Armor]]
+- [[Scale Armour]]
+- [[Scale Mail]]
+- [[Spiked Armor]]
+- [[Survival Mantle]]
+- [[Walrus Hide]]

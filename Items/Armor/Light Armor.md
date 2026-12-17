@@ -11,4 +11,7 @@ ItemWeight:
 Source:
 picture:
 ---
-there will be a list of light armor here
+- [[Leather Armor]]
+- [[Leather Corslet]]
+- [[Padded Armor]]
+- [[Studded Leather Armor]]

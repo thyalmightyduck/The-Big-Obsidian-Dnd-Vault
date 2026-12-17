@@ -2,14 +2,16 @@
 tags:
   - Item
   - Armor
-Progress:
+  - MediumArmor
+  - PHB24
+Progress: Game Ready
 Rarity: Mundane
-ItemType: Armor
-Price:
-ItemDesc:
-ItemWeight:
-Source:
-picture:
+ItemType: Medium Armor
+Price: 50 GP
+ItemDesc: AC 13 + Dex (max 2)
+ItemWeight: 20 lb.
+Source: Player's Handbook 2024 (PHB24)
+picture: Chain Shirt BGR PNG.png
 ---
 #### Chain Shirt
 
