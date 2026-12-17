@@ -17,3 +17,14 @@
 ### Occupation
 
 ### Voice
+
+### Stats
+
+| STR | DEX | CON | INT | WIS | CHA |
+| --- | --- | --- | --- | --- | --- |
+|     |     |     |     |     |     |
+**Skills:**
+**Senses:**
+**Languages:** 
+**Attacks:**
+**Possessions:**
