@@ -1,15 +1,18 @@
 ---
 tags:
-  - 
-Progress:
+  - Items
+  - GamingSet
+  - TLotRR
+Progress: Game Ready
 Rarity: Mundane
-ItemType:
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+ItemType: Gaming Set
+Price: 2 CP
+ItemDesc: "***Gaming Set.*** If you are proficient with a gaming set, you can add your proficiency bonus to ability checks you make to play a game with that set. Each type of gaming set requires a separate proficiency."
+ItemWeight: 4 lb.
+Source: The Lord of the Rings Roleplaying (TLotRR)
 picture:
 Store:
+  - General Store
 ---
 #### Quoits
 

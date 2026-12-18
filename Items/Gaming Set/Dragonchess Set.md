@@ -1,15 +1,22 @@
 ---
 tags:
-  - 
-Progress:
+  - Items
+  - GamingSet
+  - PHB24
+Progress: Game Ready
 Rarity: Mundane
-ItemType:
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+ItemType: Gaming Set
+Price: 1 GP
+ItemDesc: |-
+  - **Ability:** Wisdom
+  - **Utilize:** Discern whether someone is cheating (DC 10), or win the game (DC 20)
+
+  ***Tool (Gaming Set).*** If you have proficiency with a tool, add your Proficiency Bonus to any ability check you make that uses the tool. If you have proficiency in a skill that's used with that check, you have Advantage on the check too.
+ItemWeight: "~"
+Source: Player's Handbook 2024 (PHB24)
 picture:
 Store:
+  - General Store
 ---
 #### Dragonchess Set
 

@@ -1,13 +1,15 @@
 ---
 tags:
-  - 
-Progress:
+  - Item
+  - Instruments
+  - SCAG
+Progress: Game Ready
 Rarity: Mundane
-ItemType:
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+ItemType: Instruments
+Price: "~"
+ItemDesc: A double-headed skin drum fitted with handles along its side.
+ItemWeight: "~"
+Source: Sword Coast Adventurer's Guide (SCAG)
 picture:
 Store:
 ---

@@ -10,5 +10,5 @@ Multiple variations of this item exist, as listed below:
 - [[Lute]]
 - [[Lyre]]
 - [[Pan Flute]]
-- [[Shawm]]
+- [[Shawm (PHB24)]]
 - [[Viol]]

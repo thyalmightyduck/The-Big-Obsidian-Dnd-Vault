@@ -1,15 +1,18 @@
 ---
 tags:
-  - 
-Progress:
+  - Item
+  - Instruments
+  - SCAG
+Progress: Game Ready
 Rarity: Mundane
-ItemType:
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+ItemType: Instruments
+Price: "~"
+ItemDesc: Pan pipes or satyr pipes, also known as the shalm, these are sacred to **Lliira** and popular with wood elf and wild elf bards.
+ItemWeight: "~"
+Source: Sword Coast Adventurer's Guide (SCAG)
 picture:
 Store:
+  - General Store
 ---
 #### Birdpipes
 

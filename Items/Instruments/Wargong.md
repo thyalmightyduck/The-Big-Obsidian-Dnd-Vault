@@ -1,13 +1,15 @@
 ---
 tags:
-  - 
-Progress:
+  - Item
+  - Instruments
+  - SCAG
+Progress: Game Ready
 Rarity: Mundane
-ItemType:
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+ItemType: Instruments
+Price: "~"
+ItemDesc: A metal gong, traditionally made from a shield, particularly the shield of an enemy. Both goblins and dwarves make and play wargongs, their sound echoing through tunnels in the Underdark.
+ItemWeight: "~"
+Source: Sword Coast Adventurer's Guide (SCAG)
 picture:
 Store:
 ---

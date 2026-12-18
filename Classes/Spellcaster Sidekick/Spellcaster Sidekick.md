@@ -72,7 +72,7 @@ The sidekick uses its spellcasting ability whenever a spell refers to that abili
 
 **Spell attack modifier** = spellcasting ability modifier + Proficiency Bonus
 
-Spellcasting Focus. The sidekick can use a focus for its spells depending on the choice you made on the Spellcasting table. A Mage can use an arcane focus, a Healer can use a holy symbol, and a Prodigy can use an arcane focus or a [[musical instrument]].
+Spellcasting Focus. The sidekick can use a focus for its spells depending on the choice you made on the Spellcasting table. A Mage can use an arcane focus, a Healer can use a holy symbol, and a Prodigy can use an arcane focus or a [[Musical Instrument]].
 
 ## Level 4: Ability Score Improvement
 _4th-level Spellcaster feature_

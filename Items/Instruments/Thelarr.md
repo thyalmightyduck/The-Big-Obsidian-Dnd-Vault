@@ -1,13 +1,15 @@
 ---
 tags:
-  - 
-Progress:
+  - Item
+  - Instruments
+  - SCAG
+Progress: Game Ready
 Rarity: Mundane
-ItemType:
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+ItemType: Instruments
+Price: "~"
+ItemDesc: Also known as a whistlecane, a simple and easy-to-make wind instrument cut from a reed. They are so simple, in fact, that skilled bards frequently make and give them away to children—to the parents' delight or regret.
+ItemWeight: "~"
+Source: Sword Coast Adventurer's Guide (SCAG)
 picture:
 Store:
 ---

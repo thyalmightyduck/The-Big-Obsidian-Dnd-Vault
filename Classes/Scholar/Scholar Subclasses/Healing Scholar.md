@@ -28,7 +28,7 @@ tags:
 
 **Weapon Proficiencies:** [[Simple Weapons]]
 
-**Tool Proficiencies:** Two tools of your choice among [[Calligrapher's Supplies]], [[Cartographer's Tools]], [[Herbalism Kit]], a [[musical instrument]], [[navigator's tools]], or [[Pipes]].
+**Tool Proficiencies:** Two tools of your choice among [[Calligrapher's Supplies]], [[Cartographer's Tools]], [[Herbalism Kit]], a [[Musical Instrument]], [[navigator's tools]], or [[Pipes]].
 
 **Armor Training:** [[Light Armor]]
 

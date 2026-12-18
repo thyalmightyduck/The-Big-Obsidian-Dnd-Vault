@@ -49,7 +49,7 @@
 > | Armor | [[Light Armor]], [[Medium Armor]], [[Shield]] |
 > | Weapon | [[Simple Weapons]], [[Martial Weapons]] |
 > | Language | [[Common]] |
-> | [[Musical Instrument]] | [[Shawm]] |
+> | [[Musical Instrument]] | [[Shawm (PHB24)]] |
 >  ##### Defenses And Conditions
   > | Stat | Type |
 > | ---- | ---- |
@@ -261,7 +261,7 @@ reactions:
 # Backstory: Outlander (2014)
 ## Outlander
 **Skill Proficiencies:** [[Athletics]], [[Survival]]
-**Tool Proficiencies:** One Type Of [[Musical Instrument]] ([[Shawm]])
+**Tool Proficiencies:** One Type Of [[Musical Instrument]] ([[Shawm (PHB24)]])
 **Languages:** One Of Your Choice (Undercommon)
 **Equipment:** A [[Staff]], A [[Hunting Trap]], A Trophy From An Animal You Killed, A Set Of [[Traveler’s Clothes]], And A Belt [[Pouch]]
 ### Feature: Wanderer

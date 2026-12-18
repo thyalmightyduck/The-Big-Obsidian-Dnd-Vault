@@ -38,7 +38,7 @@ Cultural Virtues. Bree-hobbits pick their cultural virtues from the following l
 - [[Strange as News from Bree]]
 - [[The Art of Smoking]]
 - [[Tough as Old Tree-Roots]]
-**Skill in Language and Song:** You have proficiency with the tools of your choice: [[Calligrapher's Supplies]], [[Cartographer's Tools]], or a [[musical instrument]].
+**Skill in Language and Song:** You have proficiency with the tools of your choice: [[Calligrapher's Supplies]], [[Cartographer's Tools]], or a [[Musical Instrument]].
 ## Info
 There are many families of Hobbits spread among the villages of the Bree-land, especially in Staddle. These Bree-hobbits are of course closely related to their neighbours in the Shire–indeed, to most Big Folk, it is impossible to tell the difference (unless one makes the mistake of asking one of the Hobbits, in which case get comfortable—you are in for a long talk about family trees, obscure legal issues, and exceedingly minute cultural differences).
 

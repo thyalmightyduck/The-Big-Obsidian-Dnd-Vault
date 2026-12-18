@@ -1,13 +1,15 @@
 ---
 tags:
-  - 
-Progress:
+  - Item
+  - Instruments
+  - SCAG
+Progress: Game Ready
 Rarity: Mundane
-ItemType:
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+ItemType: Instruments
+Price: "~"
+ItemDesc: Short, curved horns like a cornucopia. Played with valves, glaur sound like trumpets, while those without valves, known as gloon, have a more mournful sound.
+ItemWeight: "~"
+Source: Sword Coast Adventurer's Guide (SCAG)
 picture:
 Store:
 ---

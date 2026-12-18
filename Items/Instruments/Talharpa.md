@@ -1,15 +1,18 @@
 ---
 tags:
-  - 
-Progress:
+  - Item
+  - Instruments
+  - NWB
+Progress: Game Ready
 Rarity: Mundane
-ItemType:
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+ItemType: Instruments
+Price: 30 GP
+ItemDesc: A musical instrument with two to four strings similar to a lyre and played with a bow.
+ItemWeight: 1 lb.
+Source: Northlands Worldbook (NWB)
 picture:
 Store:
+  - General Store
 ---
 #### Talharpa
 

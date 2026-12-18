@@ -1,15 +1,16 @@
 ---
 tags:
-  - 
+  - Items
+  - Mount
 Progress:
 Rarity: Mundane
-ItemType:
+ItemType: Mount
 Price:
 ItemDesc:
 ItemWeight:
 Source:
 picture:
-Store:
+Store: Stable
 ---
 #### Moorbounder
 

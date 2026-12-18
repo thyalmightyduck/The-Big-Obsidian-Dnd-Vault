@@ -38,4 +38,4 @@ Backgrounds. Players choosing a background receive a brief personal history, tw
 - [[Tookish Blood]]
 - [[Witty Gentlehobbit]]
 
-Skill in Language and Song. You have proficiency with the tools of your choice: [[Calligrapher's Supplies]], [[Cartographer's Tools]], or a [[musical instrument]].
+Skill in Language and Song. You have proficiency with the tools of your choice: [[Calligrapher's Supplies]], [[Cartographer's Tools]], or a [[Musical Instrument]].

@@ -1,15 +1,19 @@
 ---
 tags:
-  - 
+  - Items
+  - Mount
 Progress:
 Rarity: Mundane
-ItemType:
+ItemType: Mount
 Price:
 ItemDesc:
 ItemWeight:
 Source:
 picture:
-Store:
+Store: Stable
+aliases:
+  - Axe Beak Mount
+  - Axe Beak
 ---
 #### Axe Beak
 

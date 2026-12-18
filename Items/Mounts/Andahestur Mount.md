@@ -1,15 +1,17 @@
 ---
 tags:
-  - 
-Progress:
+  - Items
+  - Mount
+  - NWB
+Progress: Game Ready
 Rarity: Mundane
-ItemType:
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+ItemType: Mount
+Price: "~"
+ItemDesc: "Speed: 60, Carrying Capacity: 390 lb."
+ItemWeight: "~"
+Source: Northlands Worldbook (NWB)
 picture:
-Store:
+Store: Stable
 ---
 #### Andahestur Mount
 
