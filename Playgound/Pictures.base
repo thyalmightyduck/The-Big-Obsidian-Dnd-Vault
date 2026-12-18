@@ -5,3 +5,4 @@ views:
       and:
         - file.path.startsWith("Pictures")
     image: file.file
+    imageFit: contain
