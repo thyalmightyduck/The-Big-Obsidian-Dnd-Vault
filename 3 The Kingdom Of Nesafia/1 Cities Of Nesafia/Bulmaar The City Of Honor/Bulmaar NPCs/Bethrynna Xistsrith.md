@@ -23,3 +23,5 @@ A deep hatred of goblins; and she is greedy
 **Languages:** Elven
 **Attacks:** +2 / 1d4+0, Ranged +2 / 1d4+0, Grapple +0
 **Possessions:** 20 pp. 1 Masterwork Common Ranged Weapon.
+
+![[Bethrynna Xistsrith.png]]

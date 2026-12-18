@@ -19,6 +19,7 @@ The inn is a grand stone-walled building, with a red tile roof and a tiled mosai
 ### Patron
 #### Patron 1
 [[Bethrynna Xistsrith]]
+![[Bethrynna Xistsrith.png]]
 #### Patron 2
 
 #### Patron 3
