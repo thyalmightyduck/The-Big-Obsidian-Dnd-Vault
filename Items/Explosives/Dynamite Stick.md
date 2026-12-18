@@ -1,14 +1,20 @@
 ---
 tags:
-  - 
-Progress:
+  - Items
+  - Explosives
+  - Modern
+  - DMG24
+Progress: Game Ready
 Rarity: Mundane
-ItemType:
-WeaponDamage:
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+ItemType: Explosives
+WeaponDamage: 3d6 Force
+Price: "~"
+ItemDesc: |-
+  An an action, you can light a Dynamite Stick and throw it at a point up to 60 feet away, where it explodes. Each creature in a 5-foot-radius Sphere centered on that point makes a DC 12 Dexterity saving throw, taking 3d6 Force damage on a failed save or half as much damage on a successful one.
+
+  It takes 1 minute to bind two or more Dynamite Sticks together so they explode at the same time. Each stick after the first increases the damage by 1d6 (to a maximum of 10d6) and the effect's radius by 5 feet (to a maximum of 20 feet).
+ItemWeight: 1 lb.
+Source: Dungeon Master's Guide 2024 (DMG24)
 picture:
 Store:
 ---

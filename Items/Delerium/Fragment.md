@@ -3,15 +3,16 @@ tags:
   - Items
   - Delerium
   - MoDk
-Progress:
+Progress: Game Ready
 Rarity: Mundane
-ItemType:
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+ItemType: Delerium
+Price: 100 GP
+ItemDesc: Delerium is a magical mineral left behind by the meteor that landed in Drakkenheim. It appears in geode clusters of translucent, sharp-edged crystals which reflect octarine light. The eldritch stones softly hum in dissonant tones, and glow brightly at night or when exposed to magic. Deposits are found throughout Drakkenheim, often fused into stone streets and buildings like crystalline moss.
+ItemWeight: 1/2 lb.
+Source: Monsters of Drakkenheim (MoDk)
 picture:
 Store:
+  - Magic Shop
 ---
 #### Fragment
 

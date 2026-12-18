@@ -1,15 +1,18 @@
 ---
 tags:
-  - 
-Progress:
+  - Items
+  - FoodDrink
+  - PHB24
+Progress: Game Ready
 Rarity: Mundane
-ItemType:
-Price:
+ItemType: Food & Drink
+Price: 1 SP
 ItemDesc:
-ItemWeight:
-Source:
+ItemWeight: "~"
+Source: Player's Handbook 2024 (PHB24)
 picture:
 Store:
+  - Inns & Taverns
 ---
 #### Cheese (wedge)
 

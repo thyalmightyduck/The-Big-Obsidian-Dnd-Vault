@@ -1,15 +1,19 @@
 ---
 tags:
-  - 
-Progress:
+  - Items
+  - FoodDrink
+  - PHB24
+Progress: Game Ready
 Rarity: Mundane
-ItemType:
-Price:
+ItemType: Food & Drink
+Price: 10 GP
 ItemDesc:
-ItemWeight:
-Source:
+ItemWeight: "~"
+Source: Player's Handbook 2024 (PHB24)
 picture:
 Store:
+  - General Store
+  - Inns & Taverns
 ---
 #### Fine Wine (bottle)
 

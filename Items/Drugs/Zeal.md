@@ -1,12 +1,15 @@
 ---
 tags:
-  - 
-Progress:
-ItemType:
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+  - Items
+  - Drug
+  - TDCSR
+  - IllegalDrug
+Progress: Game Ready
+ItemType: Drug
+Price: 150 GP
+ItemDesc: After slathering *zeal* across your exposed skin as an action, you must make a DC 12 Constitution saving throw. On a failure, you become paralyzed for 1d4 rounds as your muscles lock up. On a success, your weapon attacks deal an additional 1d6 damage for the next minute. After this effect ends, you gain one level of exhaustion.
+ItemWeight: "~"
+Source: Tal'Dorei Campaign Setting Reborn (TDCSR)
 picture:
 Rarity: Mundane
 Store:

@@ -1,15 +1,18 @@
 ---
 tags:
-  - 
-Progress:
+  - Items
+  - FoodDrink
+  - TLotRR
+Progress: Game Ready
 Rarity: Mundane
-ItemType:
-Price:
+ItemType: Food & Drink
+Price: 3 SP
 ItemDesc:
-ItemWeight:
-Source:
+ItemWeight: "~"
+Source: The Lord of the Rings Roleplaying (TLotRR)
 picture:
 Store:
+  - Inns & Taverns
 ---
 #### Pipe-weed, Longbottom Leaf (10 uses)
 

@@ -1,15 +1,18 @@
 ---
 tags:
-  - 
-Progress:
+  - Items
+  - FoodDrink
+  - TLotRR
+Progress: Game Ready
 Rarity: Mundane
-ItemType:
-Price:
+ItemType: Food & Drink
+Price: 1 CP
 ItemDesc:
-ItemWeight:
-Source:
+ItemWeight: "~"
+Source: The Lord of the Rings Roleplaying (TLotRR)
 picture:
 Store:
+  - Inns & Taverns
 ---
 #### Ale or Mead, cup
 

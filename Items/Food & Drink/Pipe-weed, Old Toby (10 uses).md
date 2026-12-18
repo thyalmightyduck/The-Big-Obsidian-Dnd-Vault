@@ -1,15 +1,18 @@
 ---
 tags:
-  - 
-Progress:
+  - Items
+  - FoodDrink
+  - TLotRR
+Progress: Game Ready
 Rarity: Mundane
-ItemType:
-Price:
+ItemType: Food & Drink
+Price: 2 SP
 ItemDesc:
-ItemWeight:
-Source:
+ItemWeight: "~"
+Source: The Lord of the Rings Roleplaying (TLotRR)
 picture:
 Store:
+  - Inns & Taverns
 ---
 #### Pipe-weed, Old Toby (10 uses)
 

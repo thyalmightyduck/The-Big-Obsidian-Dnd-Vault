@@ -1,12 +1,15 @@
 ---
 tags:
-  - 
-Progress:
-ItemType:
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+  - Items
+  - Drug
+  - TDCSR
+  - IllegalDrug
+Progress: Game Ready
+ItemType: Drug
+Price: 100 GP
+ItemDesc: After drinking *oloore tea* as an action, you must succeed on a DC 19 Constitution saving throw or experience vivid hallucinations for 1d4 hours. During this time, you have disadvantage on attack rolls and ability checks. If you fail the saving throw by 10 or more, your hallucinations become horrific visions and you gain a level of exhaustion. On a success, you gain preternatural clarity, allowing you to cast the *scrying* spell once within the next 1d4 hours.
+ItemWeight: "~"
+Source: Tal'Dorei Campaign Setting Reborn (TDCSR)
 picture:
 Rarity: Mundane
 Store:

@@ -1,15 +1,18 @@
 ---
 tags:
-  - 
-Progress:
+  - Items
+  - FoodDrink
+  - ToA
+Progress: Game Ready
 Rarity: Mundane
-ItemType: Adventuring Gear
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+ItemType: Food & Drink
+Price: 5 GP
+ItemDesc: These berries are dark brown and bitter. A full-grown sinda berry bush has 4d6 berries growing on it. A bush plucked of all its berries grows new berries in 1d4 months. Picked berries lose their freshness and efficacy after 24 hours.
+ItemWeight: "~"
+Source: Tomb of Annihilation (ToA)
 picture:
 Store:
+  - Inns & Taverns
 ---
 #### Sinda berries (10)
 
