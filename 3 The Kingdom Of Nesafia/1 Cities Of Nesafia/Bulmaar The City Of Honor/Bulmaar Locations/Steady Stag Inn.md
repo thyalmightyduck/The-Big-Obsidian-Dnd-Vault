@@ -4,8 +4,8 @@ Located In: [[Bulmaar]]
 
 ### Room Prices:
 - Single Bed 3sp
-- Double Bed 5sp
-- Couples Bed 4sp
+- Couples Bed 5sp
+- Shared Room 2sp
 
 ### Description
 The inn is a grand stone-walled building, with a red tile roof and a tiled mosaic floor. A collection of magical weapons hangs over the hearth. Accommodations consist of several large rooms with beds and woolen mattresses.
@@ -18,7 +18,7 @@ The inn is a grand stone-walled building, with a red tile roof and a tiled mosai
 5. Roasted Capon and Artichoke, Glass of Cider (1 sp)
 ### Patron
 #### Patron 1
-
+[[Bethrynna Xistsrith]]
 #### Patron 2
 
 #### Patron 3
