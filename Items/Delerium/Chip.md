@@ -1,8 +1,8 @@
 ---
 tags:
-  - MoDk
-  - Delerium
   - Items
+  - Delerium
+  - MoDk
 Progress: Game Ready
 Rarity: Mundane
 ItemType: Delerium
@@ -15,6 +15,7 @@ ItemWeight: 1/4 lb.
 Source: Monsters of Drakkenheim (MoDk)
 picture:
 Store:
+  - Magic Shop
 ---
 #### Chip
 

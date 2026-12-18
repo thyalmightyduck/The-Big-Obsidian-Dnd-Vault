@@ -1,6 +1,6 @@
 ---
 tags:
-  - Item
+  - Items
   - Armor
 Progress:
 Rarity: Mundane

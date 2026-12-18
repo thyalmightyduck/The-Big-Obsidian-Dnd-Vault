@@ -1,6 +1,6 @@
 ---
 tags:
-  - Item
+  - Items
   - Armor
   - NWB
   - HeavyArmor

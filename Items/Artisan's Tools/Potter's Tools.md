@@ -1,6 +1,6 @@
 ---
 tags:
-  - Item
+  - Items
   - ArtisanTool
   - PHB24
 Progress: Game Ready

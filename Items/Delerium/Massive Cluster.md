@@ -1,6 +1,8 @@
 ---
 tags:
-  - 
+  - Items
+  - Delerium
+  - MoDk
 Progress:
 Rarity: Mundane
 ItemType:

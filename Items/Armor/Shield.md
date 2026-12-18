@@ -1,6 +1,6 @@
 ---
 tags:
-  - Item
+  - Items
   - Armor
 picture: Shield BGR PNG.png
 Source: Player's Handbook 2024 (PHB24)
