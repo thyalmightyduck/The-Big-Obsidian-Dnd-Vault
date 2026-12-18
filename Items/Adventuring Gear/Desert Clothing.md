@@ -11,6 +11,8 @@ ItemDesc: When you are wearing Desert Clothing and not wearing Medium or Heavy a
 ItemWeight: 4 lb.
 Source: "Forgotten Realms: Heroes of Faerûn (FRHoF)"
 picture: Desert Clothing BGR PNG.png
+Store:
+  - General Store
 ---
 #### Desert Clothing
 

@@ -11,6 +11,7 @@ ItemDesc: Covenant of the Grave Trinkets
 ItemWeight: "~"
 Source: Arcana Unleashed (AU)
 picture:
+Store:
 ---
 #### Covenant of the Grave Trinket
 

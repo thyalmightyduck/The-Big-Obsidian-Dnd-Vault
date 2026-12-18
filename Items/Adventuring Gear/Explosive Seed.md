@@ -11,6 +11,7 @@ ItemDesc: This acorn-sized sphere of brass contains a small amount of blasting p
 ItemWeight: "~"
 Source: Explorer's Guide to Wildemount (EGW)
 picture:
+Store:
 ---
 #### Explosive Seed
 

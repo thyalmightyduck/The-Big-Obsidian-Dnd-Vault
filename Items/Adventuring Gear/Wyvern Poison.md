@@ -12,6 +12,8 @@ ItemDesc: A creature subjected to Wyvern Poison makes a DC 14 Constitution savin
 ItemWeight: "~"
 Source: Dungeon Master's Guide 2024 (DMG24)
 picture:
+Store:
+  - Herbalist
 ---
 #### Wyvern Poison
 

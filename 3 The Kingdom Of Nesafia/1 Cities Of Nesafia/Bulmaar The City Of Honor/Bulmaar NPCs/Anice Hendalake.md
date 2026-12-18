@@ -1,4 +1,4 @@
-Owns: [[3 Fruitful Harvest Apothecary]]
+Owns: [[Fruitful Harvest Apothecary]]
 
 Resides In: [[Bulmaar]]
 

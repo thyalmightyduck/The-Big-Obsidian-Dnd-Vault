@@ -11,6 +11,8 @@ ItemDesc: These handy books contain detailed information on a single large city 
 ItemWeight: 2 lb.
 Source: Humblewood Tales (HWT)
 picture:
+Store:
+  - General Store
 ---
 #### Traveler's Guide
 

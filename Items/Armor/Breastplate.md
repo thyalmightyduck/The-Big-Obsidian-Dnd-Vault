@@ -12,6 +12,8 @@ ItemDesc: AC 14 + Dex (max 2)
 ItemWeight: 20 lb.
 Source: Player's Handbook 2024 (PHB24)
 picture: Breastplate BGR PNG.png
+Store:
+  - Blacksmith
 ---
 #### Breastplate
 

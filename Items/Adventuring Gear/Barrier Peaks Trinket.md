@@ -11,6 +11,7 @@ ItemDesc: At any point while the characters are searching through unusual equipm
 ItemWeight: "~"
 Source: Lost Taboratory of Kwalish
 picture:
+Store:
 ---
 #### Barrier Peaks Trinket
 

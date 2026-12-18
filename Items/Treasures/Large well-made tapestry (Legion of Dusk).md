@@ -9,6 +9,7 @@ ItemWeight:
 Source:
 picture:
 Rarity: Mundane
+Store:
 ---
 #### Large well-made tapestry (Legion of Dusk)
 

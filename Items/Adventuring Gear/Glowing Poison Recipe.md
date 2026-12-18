@@ -11,6 +11,7 @@ ItemDesc: A creature subjected to this poison must succeed on a Constitution sav
 ItemWeight: "~"
 Source: "Where Evil Lives: The MCDM Book of Boss Battles (WEL)"
 picture:
+Store:
 ---
 #### Glowing Poison Recipe
 

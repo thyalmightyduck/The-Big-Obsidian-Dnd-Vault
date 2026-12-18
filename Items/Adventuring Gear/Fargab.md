@@ -11,6 +11,7 @@ ItemDesc: These backpack-sized devices are created in pairs, with matching numbe
 ItemWeight: "~"
 Source: "Dragonlance: Shadow of the Dragon Queen (DSotDQ)"
 picture:
+Store:
 ---
 #### Fargab
 

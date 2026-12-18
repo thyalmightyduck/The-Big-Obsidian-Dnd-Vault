@@ -13,6 +13,7 @@ ItemWeight:
 Source:
 picture:
 Rarity: Mundane
+Store:
 ---
 **Weapon:** 1d12 Piercing, Advanced Weapon, Melee Weapon
 **Properties:** Hafted, Heavy, Reach, Two‑Handed

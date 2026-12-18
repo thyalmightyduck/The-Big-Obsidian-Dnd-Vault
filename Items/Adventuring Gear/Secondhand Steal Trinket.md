@@ -11,6 +11,7 @@ ItemDesc: Secondhand Steals
 ItemWeight: "~"
 Source: The Book of Many Things (BMT)
 picture:
+Store:
 ---
 #### Secondhand Steal Trinket
 

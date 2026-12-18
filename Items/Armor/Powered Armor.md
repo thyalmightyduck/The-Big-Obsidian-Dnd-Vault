@@ -13,6 +13,7 @@ ItemDesc: This suit of technologically advanced plate armor includes an under-su
 ItemWeight: "~"
 Source: Quests from the Infinite Staircase (QftIS)
 picture:
+Store:
 ---
 #### Powered Armor
 

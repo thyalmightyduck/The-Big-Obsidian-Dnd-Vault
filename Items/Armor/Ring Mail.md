@@ -12,6 +12,8 @@ ItemDesc: AC 14. The wearer has Disadvantage on Dexterity (Stealth) checks.
 ItemWeight: 40 lb.
 Source: Player's Handbook 2024 (PHB24)
 picture: Ring Mail BGR PNG.png
+Store:
+  - Blacksmith
 ---
 #### Ring Mail
 

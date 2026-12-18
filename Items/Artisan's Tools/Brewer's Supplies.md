@@ -10,6 +10,7 @@ ItemDesc:
 ItemWeight:
 Source:
 picture:
+Store:
 ---
 #### Brewer's Supplies
 

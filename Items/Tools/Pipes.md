@@ -9,6 +9,7 @@ ItemWeight:
 Source:
 picture:
 Rarity: Mundane
+Store:
 ---
 _Tool_
 _1 $, 1/2 lbs._

@@ -11,6 +11,8 @@ ItemDesc: This 100-page leather-bound tome can be used as a Spellbook. It is clo
 ItemWeight: 3 lb.
 Source: "Forgotten Realms: Heroes of Faerûn (FRHoF)"
 picture: Locking Spellbook BGR PNG.png
+Store:
+  - Magic Shop
 ---
 #### Locking Spellbook
 

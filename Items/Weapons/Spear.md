@@ -15,6 +15,7 @@ ItemWeight:
 Source:
 picture:
 Rarity: Mundane
+Store:
 ---
 #### Spear
 Weapon, [[Simple Weapons|Simple Weapon]], [[Melee Weapons|Melee Weapon]], 1 GP, 3 lb.

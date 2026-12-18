@@ -11,6 +11,8 @@ ItemDesc: When you hit with Desecrated ammunition, the weapon's damage type beco
 ItemWeight: 0.8 oz.
 Source: "Grim Hallow: Player's Guide 2024 (GHPG24)"
 picture:
+Store:
+  - Magic Shop
 ---
 #### Arrow, Desecrated
 

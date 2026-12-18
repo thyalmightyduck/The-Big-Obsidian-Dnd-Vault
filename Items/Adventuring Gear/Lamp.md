@@ -11,6 +11,8 @@ ItemDesc: A Lamp burns *Oil* as fuel to cast Bright Light in a 15-foot radius an
 ItemWeight: 1 lb.
 Source: Player's Handbook 2024 (PHB24)
 picture: Lamp BGR PNG.png
+Store:
+  - General Store
 ---
 #### Lamp
 

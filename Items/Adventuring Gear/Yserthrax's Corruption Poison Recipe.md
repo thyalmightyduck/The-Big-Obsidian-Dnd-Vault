@@ -12,6 +12,8 @@ ItemDesc: This one-page recipe is written in Undercommon on a piece of bloodstai
 ItemWeight: "~"
 Source: "Where Evil Lives: The MCDM Book of Boss Battles (WEL)"
 picture:
+Store:
+  - Herbalist
 ---
 #### Yserthrax's Corruption Poison Recipe
 

@@ -11,6 +11,7 @@ ItemDesc: Phantasmic Circus Trinkets
 ItemWeight: "~"
 Source: Arcana Unleashed (AU)
 picture:
+Store:
 ---
 #### Phantasmic Circus Trinket
 

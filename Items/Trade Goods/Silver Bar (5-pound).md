@@ -1,5 +1,6 @@
 ---
 Rarity: Mundane
+Store:
 ---
 #### Silver Bar (5-pound)
 

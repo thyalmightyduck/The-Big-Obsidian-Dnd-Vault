@@ -9,6 +9,7 @@ ItemWeight:
 Source:
 picture:
 Rarity: Mundane
+Store:
 ---
 #### Gold comb shaped like a dragon with red garnets as eyes
 

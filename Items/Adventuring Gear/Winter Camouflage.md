@@ -11,6 +11,8 @@ ItemDesc: While you wear Winter Camouflage in an appropriate environment, you ha
 ItemWeight: 4 lb.
 Source: "Forgotten Realms: Heroes of Faerûn (FRHoF)"
 picture: Winter Camouflage BGR PNG.png
+Store:
+  - General Store
 ---
 #### Winter Camouflage
 

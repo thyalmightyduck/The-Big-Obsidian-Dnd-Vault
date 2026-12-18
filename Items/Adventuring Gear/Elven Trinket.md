@@ -11,6 +11,7 @@ ItemDesc:
 ItemWeight: "~"
 Source: Mordenkainen's Tome of Foes (MTF)
 picture:
+Store:
 ---
 #### Elven Trinket
 

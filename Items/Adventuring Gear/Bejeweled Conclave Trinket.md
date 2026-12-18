@@ -11,6 +11,7 @@ ItemDesc: Bejeweled Conclave Trinkets
 ItemWeight: "~"
 Source: Arcana Unleashed (AU)
 picture:
+Store:
 ---
 #### Bejeweled Conclave Trinket
 

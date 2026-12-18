@@ -11,6 +11,8 @@ ItemDesc: A Bedroll sleeps one Small or Medium creature. While in a Bedroll, you
 ItemWeight: 7 lb.
 Source: Player's Handbook 2024 (PHB24)
 picture:
+Store:
+  - General Store
 ---
 #### Bedroll
 

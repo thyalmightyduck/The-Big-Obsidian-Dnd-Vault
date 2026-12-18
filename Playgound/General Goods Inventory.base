@@ -1,19 +1,15 @@
+formulas:
+  Untitled: ""
 views:
   - type: cards
     name: View
     filters:
       or:
-        - file.folder.startsWith("Items/Adventuring Gear")
-        - file.folder.startsWith("Items/Ammunition")
-        - file.folder.startsWith("Items/Artisan's Tools")
-        - file.folder.startsWith("Items/Gaming Set")
-        - file.folder.startsWith("Items/Instruments")
-        - file.folder.startsWith("Items/Other")
-        - file.folder.startsWith("Items/Poison")
-        - file.folder.startsWith("Items/Rings")
-        - file.folder.startsWith("Items/Tack and Harnesses")
-        - file.folder.startsWith("Items/Tools")
-        - file.folder.startsWith("Items/Trade Goods")
+        - or:
+            - Store.contains("General Store")
+        - or:
+            - file.path.startsWith("Adventuring Gear")
+            - file.path.startsWith("Artisan's Tools")
     groupBy:
       property: Progress
       direction: ASC
@@ -21,4 +17,5 @@ views:
       - Game Ready
     order:
       - file.name
+      - formula.Untitled
     image: note.picture

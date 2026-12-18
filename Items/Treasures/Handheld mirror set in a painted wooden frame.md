@@ -9,6 +9,7 @@ ItemWeight:
 Source:
 picture:
 Rarity: Mundane
+Store:
 ---
 #### Handheld mirror set in a painted wooden frame
 

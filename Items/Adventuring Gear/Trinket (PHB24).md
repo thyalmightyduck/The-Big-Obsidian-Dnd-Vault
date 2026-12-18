@@ -13,6 +13,7 @@ Source: Player's Handbook 2024 (PHB24)
 picture: Trinket PHB24 BGR PNG.png
 aliases:
   - Trinket
+Store:
 ---
 #### Trinket
 

@@ -9,6 +9,7 @@ ItemWeight:
 Source:
 picture:
 Rarity: Mundane
+Store:
 ---
 #### Platinum 100-Zino Coin
 

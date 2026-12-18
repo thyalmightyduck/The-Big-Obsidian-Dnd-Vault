@@ -12,6 +12,8 @@ ItemDesc: AC 15. This armour is leather armour with heavy rings sewn into it. Th
 ItemWeight: 50 lb.
 Source: The Lord of the Rings Roleplaying (TLotRR)
 picture:
+Store:
+  - Blacksmith
 ---
 #### Ring-Mail
 

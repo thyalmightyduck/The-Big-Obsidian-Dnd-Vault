@@ -11,6 +11,8 @@ ItemDesc: A dark blue oil can be extracted from the rare fruit of the willowshad
 ItemWeight: "~"
 Source: Explorer's Guide to Wildemount (EGW)
 picture:
+Store:
+  - Herbalist
 ---
 #### Willowshade Oil
 

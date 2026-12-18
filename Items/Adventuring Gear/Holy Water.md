@@ -11,6 +11,8 @@ ItemDesc: When you take the Attack action, you can replace one of your attacks w
 ItemWeight: 1 lb.
 Source: Player's Handbook 2024 (PHB24)
 picture:
+Store:
+  - Herbalist
 ---
 #### Holy Water
 

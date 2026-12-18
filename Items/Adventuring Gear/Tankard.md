@@ -11,6 +11,8 @@ ItemDesc: A tankard holds 1 pint of liquid.
 ItemWeight: 1 lb.
 Source: Player's Handbook 2014 (PHB14)
 picture:
+Store:
+  - General Store
 ---
 #### Tankard
 

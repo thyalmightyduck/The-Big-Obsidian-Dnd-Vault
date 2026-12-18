@@ -12,6 +12,7 @@ ItemDesc:
 ItemWeight:
 Source:
 picture:
+Store:
 ---
 # Dungeon Master’s Guide 2024 (DMG24)
 #### Pair of engraved bone dice

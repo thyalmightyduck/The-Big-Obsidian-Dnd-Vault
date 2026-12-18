@@ -11,6 +11,9 @@ ItemDesc: A Magnifying Glass grants Advantage on any ability check made to appra
 ItemWeight: "~"
 Source: Player's Handbook 2024 (PHB24)
 picture:
+Store:
+  - General Store
+  - Herbalist
 ---
 #### Magnifying Glass
 

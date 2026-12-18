@@ -11,6 +11,7 @@ ItemDesc: Trinkets from the Frostfell and Everice
 ItemWeight: "~"
 Source: "Eberron: Rising from the Last War"
 picture:
+Store:
 ---
 #### Frostfell and Everice Trinket
 

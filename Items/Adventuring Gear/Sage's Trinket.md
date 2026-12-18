@@ -11,6 +11,7 @@ ItemDesc: Sage's Trinkets Table
 ItemWeight: "~"
 Source: Humblewood Tales (HWT)
 picture:
+Store:
 ---
 #### Sage's Trinket
 

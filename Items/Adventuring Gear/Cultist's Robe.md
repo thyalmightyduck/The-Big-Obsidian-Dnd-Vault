@@ -11,6 +11,7 @@ ItemDesc: While wearing this occult outfit, you have Advantage on any ability ch
 ItemWeight: "~"
 Source: Heroes of the Borderlands
 picture:
+Store:
 ---
 #### Cultist's Robe
 

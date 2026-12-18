@@ -11,6 +11,8 @@ ItemDesc: A rain catcher is a simple contraption consisting of a 5-foot-square l
 ItemWeight: 5 lb.
 Source: Tomb of Annihilation (ToA)
 picture:
+Store:
+  - General Store
 ---
 #### Rain Catcher
 

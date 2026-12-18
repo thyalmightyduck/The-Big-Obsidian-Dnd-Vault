@@ -11,6 +11,7 @@ ItemDesc: Trinkets from Xen'drik
 ItemWeight: "~"
 Source: "Eberron: Rising from the Last War"
 picture:
+Store:
 ---
 #### Xen'drik Trinket
 

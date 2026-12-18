@@ -9,6 +9,7 @@ ItemWeight:
 Source:
 picture:
 Rarity: Mundane
+Store:
 ---
 #### Fine robe with dinosaur feathers and silver embroidery (Sun Empire)
 

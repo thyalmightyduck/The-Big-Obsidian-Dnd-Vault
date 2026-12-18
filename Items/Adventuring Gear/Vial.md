@@ -11,6 +11,10 @@ ItemDesc: A Vial holds up to 4 ounces.
 ItemWeight: "~"
 Source: Player's Handbook 2024 (PHB24)
 picture:
+Store:
+  - General Store
+  - Herbalist
+  - Magic Shop
 ---
 #### Vial
 

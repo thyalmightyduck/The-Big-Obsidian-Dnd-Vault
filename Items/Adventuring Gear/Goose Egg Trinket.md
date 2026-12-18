@@ -11,6 +11,7 @@ ItemDesc: Sometimes, an egg laid by a **giant goose** inexplicably contains some
 ItemWeight: "~"
 Source: "Bigby Presents: Glory of the Giants (BGG)"
 picture:
+Store:
 ---
 #### Goose Egg Trinket
 

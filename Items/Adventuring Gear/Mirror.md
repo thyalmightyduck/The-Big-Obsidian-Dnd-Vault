@@ -11,6 +11,8 @@ ItemDesc: A handheld steel Mirror is useful for personal cosmetics but also for 
 ItemWeight: 1/2 lb.
 Source: Player's Handbook 2024 (PHB24)
 picture:
+Store:
+  - General Store
 ---
 # Player’s Handbook 2024 (PHB24)
 #### Mirror

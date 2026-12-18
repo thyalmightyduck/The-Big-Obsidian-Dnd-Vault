@@ -11,6 +11,7 @@ ItemDesc: Every few years, a ghost orchid colony grows a black pod as thick as a
 ItemWeight: "~"
 Source: Journeys through the Radiant Citadel
 picture:
+Store:
 ---
 #### Black Ghost Orchid Seed
 

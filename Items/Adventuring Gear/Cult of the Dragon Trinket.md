@@ -11,6 +11,7 @@ ItemDesc: Cult of the Dragon Trinkets
 ItemWeight: "~"
 Source: "Forgotten Realms: Heroes of Faerûn (FRHoF)"
 picture:
+Store:
 ---
 #### Cult of the Dragon Trinket
 

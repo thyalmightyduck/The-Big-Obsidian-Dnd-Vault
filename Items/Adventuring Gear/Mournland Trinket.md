@@ -11,6 +11,7 @@ ItemDesc: Mournland Trinkets
 ItemWeight: "~"
 Source: "Eberron: Rising from the Last War"
 picture:
+Store:
 ---
 #### Mournland Trinket
 

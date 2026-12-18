@@ -9,6 +9,7 @@ ItemWeight:
 Source:
 picture:
 Rarity: Mundane
+Store:
 ---
 #### Bottle stopper cork embossed with gold leaf and set with amethysts
 

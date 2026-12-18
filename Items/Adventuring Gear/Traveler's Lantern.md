@@ -11,6 +11,8 @@ ItemDesc: This compact hooded lantern features a large metal ring on its top, al
 ItemWeight: 1 lb.
 Source: Humblewood Tales (HWT)
 picture:
+Store:
+  - General Store
 ---
 #### Traveler's Lantern
 

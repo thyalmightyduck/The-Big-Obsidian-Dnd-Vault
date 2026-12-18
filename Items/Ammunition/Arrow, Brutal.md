@@ -11,6 +11,8 @@ ItemDesc: Designed to open wide wounds, such as with a broad-bladed arrowhead, B
 ItemWeight: 0.8 oz.
 Source: "Grim Hallow: Player's Guide 2024 (GHPG24)"
 picture:
+Store:
+  - Blacksmith
 ---
 #### Arrow, Brutal
 

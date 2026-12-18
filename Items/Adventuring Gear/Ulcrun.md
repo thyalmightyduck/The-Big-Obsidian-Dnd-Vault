@@ -11,6 +11,8 @@ ItemDesc: A creature subjected to Ulcrun must succeed on a DC 15 Constitution sa
 ItemWeight: "~"
 Source: "Forgotten Realms: Adventures in Faerûn (FRAiF)"
 picture:
+Store:
+  - Herbalist
 ---
 #### Ulcrun
 

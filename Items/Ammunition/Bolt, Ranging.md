@@ -11,6 +11,8 @@ ItemDesc: Advanced Ammunition that has the Ranging property is lighter and bette
 ItemWeight: 0.4 oz.
 Source: "Grim Hallow: Player's Guide 2024 (GHPG24)"
 picture:
+Store:
+  - Blacksmith
 ---
 #### Bolt, Ranging
 

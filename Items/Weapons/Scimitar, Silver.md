@@ -28,6 +28,7 @@ WeaponMastery:
 ItemDesc:
 ItemWeight:
 picture:
+Store:
 ---
 # Vampire: The Masquerade - Bound by Blood (VtMBB):
 #### Scimitar, Silver

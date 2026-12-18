@@ -9,6 +9,7 @@ ItemWeight:
 Source:
 picture:
 Rarity: Mundane
+Store:
 ---
 #### Bejeweled ivory drinking horn with gold inlay (Brazen Coalition)
 

@@ -11,6 +11,9 @@ ItemDesc: This garb appeals to Fey from one Domain of Delight, such as the Gloam
 ItemWeight: 6 lb.
 Source: "Forgotten Realms: Heroes of Faerûn (FRHoF)"
 picture:
+Store:
+  - General Store
+  - Magic Shop
 ---
 #### Garb of Light and Shadow
 

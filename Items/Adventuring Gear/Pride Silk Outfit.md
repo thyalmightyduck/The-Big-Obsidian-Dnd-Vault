@@ -11,6 +11,8 @@ ItemDesc: An outfit made of pride silk weighs 4 pounds and costs 500 gp. If you 
 ItemWeight: 4 lb.
 Source: Explorer's Guide to Wildemount (EGW)
 picture:
+Store:
+  - General Store
 ---
 #### Pride Silk Outfit
 

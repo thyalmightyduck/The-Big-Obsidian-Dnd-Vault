@@ -11,6 +11,9 @@ ItemDesc: Blowgun needles are used with a weapon that has the ammunition propert
 ItemWeight: 0.32 oz.
 Source: Player's Handbook 2024 (PHB24)
 picture:
+Store:
+  - Blacksmith
+  - General Store
 ---
 #### Needle
 

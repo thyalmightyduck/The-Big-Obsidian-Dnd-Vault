@@ -11,6 +11,9 @@ ItemDesc:
 ItemWeight: 10 lb.
 Source: Player's Handbook 2014 (PHB14)
 picture:
+Store:
+  - General Store
+  - Blacksmith
 ---
 #### Miner's Pick
 

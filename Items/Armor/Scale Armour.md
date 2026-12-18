@@ -12,6 +12,8 @@ ItemDesc: AC 14 + Dex (max 2). This armour consists of a coat and leggings (and 
 ItemWeight: 40 lb.
 Source: The Lord of the Rings Roleplaying (TLotRR)
 picture:
+Store:
+  - Blacksmith
 ---
 #### Scale Armour
 

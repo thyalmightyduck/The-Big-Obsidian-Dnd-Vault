@@ -11,6 +11,8 @@ ItemDesc: "A Diplomat's Pack contains the following items: *Chest*, *Fine Clothe
 ItemWeight: 39 lb.
 Source: Player's Handbook 2024 (PHB24)
 picture:
+Store:
+  - General Store
 ---
 #### Diplomat's Pack
 

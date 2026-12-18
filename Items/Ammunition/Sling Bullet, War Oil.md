@@ -11,6 +11,8 @@ ItemDesc: "***War Oil.*** A target hit by a piece of Alchemical Ammunition packe
 ItemWeight: 1/5 lb.
 Source: "Grim Hallow: Player's Guide 2024 (GHPG24)"
 picture:
+Store:
+  - Magic Shop
 ---
 #### Sling Bullet, War Oil
 

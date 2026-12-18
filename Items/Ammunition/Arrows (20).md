@@ -11,6 +11,9 @@ ItemDesc: Arrows are used with a weapon that has the ammunition property to make
 ItemWeight: 1 lb.
 Source: Player's Handbook 2024 (PHB24)
 picture:
+Store:
+  - Blacksmith
+  - General Store
 ---
 #### Arrows (20)
 

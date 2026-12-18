@@ -11,6 +11,8 @@ ItemDesc: "Cram is a biscuitish cake that keeps good indefinitely, made by the B
 ItemWeight: 1 lb.
 Source: The Lord of the Rings Roleplaying (TLotRR)
 picture:
+Store:
+  - General Store
 ---
 #### Rations, Cram
 

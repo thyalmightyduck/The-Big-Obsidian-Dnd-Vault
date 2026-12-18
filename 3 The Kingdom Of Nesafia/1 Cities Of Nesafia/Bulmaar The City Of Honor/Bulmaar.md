@@ -1,10 +1,10 @@
 # Business
 ## General Stores
-- [[1 Harvest Treasure General Store]] 
+- [[Harvest Treasure General Store]] 
 ## Blacksmiths
 - [[2 Steady Hand Blacksmith]]
 ## Apothecaries
-- [[3 Fruitful Harvest Apothecary]]
+- [[Fruitful Harvest Apothecary]]
 ## Magic Shops
 - [[4 The Wise Sphinx Magic Shop]]
 ## Inns

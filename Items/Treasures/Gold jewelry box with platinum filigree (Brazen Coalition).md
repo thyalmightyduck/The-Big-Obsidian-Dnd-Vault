@@ -9,6 +9,7 @@ ItemWeight:
 Source:
 picture:
 Rarity: Mundane
+Store:
 ---
 #### Gold jewelry box with platinum filigree (Brazen Coalition)
 

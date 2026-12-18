@@ -11,6 +11,7 @@ ItemDesc:
 ItemWeight: "~"
 Source: Sigil and the Outlands (SatO)
 picture:
+Store:
 ---
 #### Gate Warden Trinket
 

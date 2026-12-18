@@ -11,6 +11,8 @@ ItemDesc: While wearing skates, you ignore Difficult Terrain from slippery ice a
 ItemWeight: 2 lb.
 Source: Northlands Worldbook (NWB)
 picture:
+Store:
+  - General Store
 ---
 #### Skates
 

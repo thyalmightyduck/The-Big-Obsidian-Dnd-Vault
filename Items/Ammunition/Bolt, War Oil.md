@@ -11,6 +11,8 @@ ItemDesc: ar Oil.*** A target hit by a piece of Alchemical Ammunition packed wit
 ItemWeight: 1/5 lb.
 Source: "Grim Hallow: Player's Guide 2024 (GHPG24)"
 picture:
+Store:
+  - Magic Shop
 ---
 #### Bolt, War Oil
 

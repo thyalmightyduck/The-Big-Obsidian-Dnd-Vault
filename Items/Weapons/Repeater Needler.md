@@ -13,6 +13,7 @@ ItemWeight:
 Source:
 picture:
 Rarity: Mundane
+Store:
 ---
 **Weapon:** 1 Piercing, Advanced Weapon, Ranged Weapon
 **Properties:** Ammunition (Range 30/120 ft.; [[Needle]]), Light, Magazine (6), Repeater

@@ -11,6 +11,9 @@ ItemDesc: Iron Spikes come in bundles of ten. As a Utilize action, you can use a
 ItemWeight: 5 lb.
 Source: Player's Handbook 2024 (PHB24)
 picture:
+Store:
+  - Blacksmith
+  - General Store
 ---
 #### Iron Spikes
 

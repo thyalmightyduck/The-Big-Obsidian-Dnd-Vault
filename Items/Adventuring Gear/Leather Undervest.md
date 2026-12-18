@@ -11,6 +11,9 @@ ItemDesc: hese layered leather patches are worn under clothing or armor. The ves
 ItemWeight: "~"
 Source: "Vampire: The Masquerade - Bound by Blood (VtMBB)"
 picture:
+Store:
+  - Blacksmith
+  - General Store
 ---
 #### Leather Undervest
 

@@ -11,6 +11,8 @@ ItemDesc: This thick marsh root tastes bitter but is thought to aid digestive he
 ItemWeight: "~"
 Source: Explorer's Guide to Wildemount (EGW)
 picture:
+Store:
+  - Herbalist
 ---
 #### Theki Root
 

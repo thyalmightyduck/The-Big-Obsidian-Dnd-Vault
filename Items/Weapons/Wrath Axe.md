@@ -13,6 +13,7 @@ ItemWeight:
 Source:
 picture:
 Rarity: Mundane
+Store:
 ---
 **Weapon:** 2d6 Slashing, Advanced Weapon, Melee Weapon
 **Properties:** Hafted, Heavy, Momentum (2d8), Two‑Handed

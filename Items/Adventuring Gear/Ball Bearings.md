@@ -11,6 +11,8 @@ ItemDesc: As a Utilize action, you can spill Ball Bearings from their pouch. The
 ItemWeight: 2 lb.
 Source: Player's Handbook 2024 (PHB24)
 picture:
+Store:
+  - General Store
 ---
 #### Ball Bearings
 

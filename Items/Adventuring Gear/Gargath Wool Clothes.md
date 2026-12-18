@@ -11,6 +11,8 @@ ItemDesc: These items of warm, heavy clothing from the Gargan Steppe are made of
 ItemWeight: 8 lb.
 Source: Humblewood Tales (HWT)
 picture:
+Store:
+  - General Store
 ---
 #### Gargath Wool Clothes
 

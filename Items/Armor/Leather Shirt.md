@@ -12,6 +12,9 @@ ItemDesc: AC 11 + Dex (max 4). A lightweight garment of hardened leather, provid
 ItemWeight: 8 lb.
 Source: The Lord of the Rings Roleplaying (TLotRR)
 picture:
+Store:
+  - Blacksmith
+  - General Store
 ---
 #### Leather Shirt
 

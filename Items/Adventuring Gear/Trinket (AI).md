@@ -13,6 +13,7 @@ Source: Acquisitions Incorporated (AI)
 picture:
 aliases:
   - Trinket
+Store:
 ---
 #### Trinket
 

@@ -12,6 +12,8 @@ ItemDesc: A creature subjected to Lolth's Sting must succeed on a DC 13 Constitu
 ItemWeight: "~"
 Source: Dungeon Master's Guide 2024 (DMG24)
 picture:
+Store:
+  - Herbalist
 ---
 #### Lolth's Sting
 

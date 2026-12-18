@@ -1,5 +1,6 @@
 ---
 Rarity: Mundane
+Store:
 ---
 #### Gold Bar (5-pound)
 

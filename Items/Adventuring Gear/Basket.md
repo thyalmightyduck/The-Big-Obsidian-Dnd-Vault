@@ -11,6 +11,10 @@ ItemDesc: A Basket holds up to 40 pounds within 2 cubic feet.
 ItemWeight: 2 lb.
 Source: Player's Handbook 2024 (PHB24)
 picture:
+Store:
+  - General Store
+  - Herbalist
+  - Magic Shop
 ---
 #### Basket
 

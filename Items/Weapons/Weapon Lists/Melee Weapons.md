@@ -15,4 +15,5 @@ ItemWeight:
 Source:
 picture:
 Rarity: Mundane
+Store:
 ---

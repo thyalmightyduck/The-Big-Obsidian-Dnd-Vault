@@ -11,6 +11,9 @@ ItemDesc: A yahcha (pronounced YAH-chah) is a harmless, meaty beetle about the s
 ItemWeight: "~"
 Source: Tomb of Annihilation (ToA)
 picture:
+Store:
+  - Herbalist
+  - Magic Shop
 ---
 #### Yahcha
 

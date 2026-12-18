@@ -20,6 +20,8 @@ tags:
   - Items
   - AdvancedEquipment
   - GHPG24
+Store:
+  - Blacksmith
 ---
 #### Concealed Blade
 

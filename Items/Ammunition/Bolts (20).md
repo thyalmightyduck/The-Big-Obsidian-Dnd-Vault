@@ -11,6 +11,9 @@ ItemDesc: Crossbow bolts are used with a weapon that has the ammunition property
 ItemWeight: 1/2 lb.
 Source: Player's Handbook 2024 (PHB24)
 picture:
+Store:
+  - Blacksmith
+  - General Store
 ---
 #### Bolts (20)
 

@@ -11,6 +11,7 @@ ItemDesc:
 ItemWeight: "~"
 Source: "Icewind Dale: Rime of the Frostmaiden (IDRotF)"
 picture: Icewind Dale Trinket BGR PNG.png
+Store:
 ---
 #### Icewind Dale Trinket
 

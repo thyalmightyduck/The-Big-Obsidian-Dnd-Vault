@@ -11,6 +11,8 @@ ItemDesc: These dried leaves of the Olisuba tree, when steeped to make a tea, ca
 ItemWeight: "~"
 Source: Explorer's Guide to Wildemount (EGW)
 picture:
+Store:
+  - Herbalist
 ---
 #### Olisuba Leaf
 

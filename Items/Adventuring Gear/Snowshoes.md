@@ -11,6 +11,8 @@ ItemDesc: While wearing snowshoes, you can ignore Difficult Terrain from deep sn
 ItemWeight: 4 lb.
 Source: Northlands Worldbook (NWB)
 picture:
+Store:
+  - General Store
 ---
 #### Snowshoes
 

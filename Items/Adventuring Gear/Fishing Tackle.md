@@ -11,6 +11,8 @@ ItemDesc: This kit includes a wooden rod, silken line, corkwood bobbers, steel h
 ItemWeight: 4 lb.
 Source: Player's Handbook 2014 (PHB14)
 picture:
+Store:
+  - General Store
 ---
 #### Fishing Tackle
 

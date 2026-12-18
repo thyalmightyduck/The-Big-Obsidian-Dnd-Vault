@@ -11,6 +11,10 @@ ItemDesc: Working for 1 hour, you can use a Shovel to dig a hole that is 5 feet 
 ItemWeight: 5 lb.
 Source: Player's Handbook 2024 (PHB24)
 picture:
+Store:
+  - Blacksmith
+  - General Store
+  - Herbalist
 ---
 #### Shovel
 

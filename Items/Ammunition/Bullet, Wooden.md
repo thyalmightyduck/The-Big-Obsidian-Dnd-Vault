@@ -11,6 +11,8 @@ ItemDesc: "***Wooden Ammunition.*** Wooden ammunition is destroyed after hitting
 ItemWeight: 1.6 oz.
 Source: "Vampire: The Masquerade - Bound by Blood (VtMBB)"
 picture:
+Store:
+  - Blacksmith
 ---
 #### Bullet, Wooden
 

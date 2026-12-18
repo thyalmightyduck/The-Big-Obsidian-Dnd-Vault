@@ -11,6 +11,9 @@ ItemDesc: A Robe has vocational or ceremonial significance. Some events and loca
 ItemWeight: 4 lb.
 Source: Player's Handbook 2024 (PHB24)
 picture:
+Store:
+  - General Store
+  - Magic Shop
 ---
 #### Robe
 

@@ -11,6 +11,7 @@ ItemDesc: Red Wizard Trinkets
 ItemWeight: "~"
 Source: "Forgotten Realms: Heroes of Faerûn (FRHoF)"
 picture:
+Store:
 ---
 #### Red Wizard Trinket
 

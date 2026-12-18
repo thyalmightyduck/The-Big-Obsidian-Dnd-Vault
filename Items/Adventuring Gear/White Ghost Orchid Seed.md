@@ -11,6 +11,7 @@ ItemDesc: More rarely, the orchids produce a smaller pod holding a single white 
 ItemWeight: "~"
 Source: Journeys through the Radiant Citadel
 picture:
+Store:
 ---
 #### White Ghost Orchid Seed
 

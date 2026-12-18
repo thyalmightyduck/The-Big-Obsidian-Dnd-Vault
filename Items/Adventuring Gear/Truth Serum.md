@@ -12,6 +12,8 @@ ItemDesc: A creature subjected to Truth Serum must succeed on a DC 11 Constituti
 ItemWeight: "~"
 Source: Dungeon Master's Guide 2024 (DMG24)
 picture:
+Store:
+  - Herbalist
 ---
 #### Truth Serum
 

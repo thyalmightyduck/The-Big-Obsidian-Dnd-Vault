@@ -12,6 +12,8 @@ ItemDesc: Some monsters that have immunity or resistance to nonmagical weapons a
 ItemWeight: "~"
 Source: Player's Handbook 2014 (PHB14)
 picture:
+Store:
+  - Blacksmith
 ---
 #### Silvered Ammunition
 

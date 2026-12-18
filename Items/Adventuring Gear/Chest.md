@@ -11,6 +11,11 @@ ItemDesc: A Chest holds up to 12 cubic feet of contents.
 ItemWeight: 25 lb.
 Source: Player's Handbook 2024 (PHB24)
 picture:
+Store:
+  - General Store
+  - Blacksmith
+  - Herbalist
+  - Magic Shop
 ---
 #### Chest
 

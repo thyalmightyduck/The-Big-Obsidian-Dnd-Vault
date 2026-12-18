@@ -13,6 +13,7 @@ ItemWeight:
 Source:
 picture:
 Rarity: Mundane
+Store:
 ---
 _Ammunition_
 _3 GP, 2 lb._

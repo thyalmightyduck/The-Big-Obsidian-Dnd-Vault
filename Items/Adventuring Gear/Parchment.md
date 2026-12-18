@@ -11,6 +11,8 @@ ItemDesc: One sheet of Parchment can hold about 250 handwritten words.
 ItemWeight: "~"
 Source: Player's Handbook 2024 (PHB24)
 picture:
+Store:
+  - General Store
 ---
 #### Parchment
 

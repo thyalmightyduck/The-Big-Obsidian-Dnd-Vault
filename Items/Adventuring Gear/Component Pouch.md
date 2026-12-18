@@ -11,6 +11,10 @@ ItemDesc: A Component Pouch is watertight and filled with compartments that hold
 ItemWeight: 2 lb.
 Source: Player's Handbook 2024 (PHB24)
 picture:
+Store:
+  - General Store
+  - Herbalist
+  - Magic Shop
 ---
 #### Component Pouch
 

@@ -12,6 +12,8 @@ ItemDesc: This poison is harvested from the venom sac of a dead or incapacitated
 ItemWeight: "~"
 Source: Humblewood Tales (HWT)
 picture:
+Store:
+  - Herbalist
 ---
 #### Firelance Venom
 

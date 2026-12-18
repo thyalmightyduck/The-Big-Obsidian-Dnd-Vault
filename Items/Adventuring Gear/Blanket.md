@@ -11,6 +11,8 @@ ItemDesc: While wrapped in a blanket, you have [[Advantage]] on [[Saving Throw|S
 ItemWeight: 3 lb.
 Source: Player's Handbook 2024 (PHB24)
 picture:
+Store:
+  - General Store
 ---
 #### Blanket
 

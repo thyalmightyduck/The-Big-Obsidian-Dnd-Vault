@@ -11,6 +11,8 @@ ItemDesc: When you blow this whistle, any beast within 100 feet of you that hear
 ItemWeight: "~"
 Source: Humblewood Tales
 picture:
+Store:
+  - General Store
 ---
 #### Beast Whistle
 

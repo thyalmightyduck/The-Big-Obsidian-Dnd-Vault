@@ -11,6 +11,8 @@ ItemDesc: Ammunition is required by a weapon that has Ammunition. A weapon's des
 ItemWeight: 2.4 oz.
 Source: "The Gunslinger Class: Valda's Spire of Secrets"
 picture:
+Store:
+  - Blacksmith
 ---
 #### Bullet
 

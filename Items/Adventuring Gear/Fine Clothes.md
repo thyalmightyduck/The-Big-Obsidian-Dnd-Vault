@@ -11,6 +11,8 @@ ItemDesc: Fine Clothes are made of expensive fabrics and adorned with expertly c
 ItemWeight: 6 lb.
 Source: Player's Handbook 2024 (PHB24)
 picture:
+Store:
+  - General Store
 ---
 #### Fine Clothes
 

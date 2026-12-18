@@ -11,6 +11,8 @@ ItemDesc: It takes 4 hours to harvest and bottle 1d4 doses of *ichor from a gozo
 ItemWeight: 1 lb.
 Source: "Grim Hallow: Monster Grimoire 2024 (GHMG24)"
 picture:
+Store:
+  - Herbalist
 ---
 #### Gozomite Ichor (flask)
 

@@ -11,6 +11,8 @@ ItemDesc: "The hearty silk unique to the region has long been a point of pride w
 ItemWeight: 1 lb.
 Source: Explorer's Guide to Wildemount (EGW)
 picture:
+Store:
+  - General Store
 ---
 #### Pride Silk
 

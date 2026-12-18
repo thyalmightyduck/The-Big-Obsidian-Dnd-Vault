@@ -1,4 +1,4 @@
-Owns [[1 Harvest Treasure General Store]]
+Owns [[Harvest Treasure General Store]]
 
 Resides In: [[Bulmaar]]
 

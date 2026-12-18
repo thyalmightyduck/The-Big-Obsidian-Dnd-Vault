@@ -11,6 +11,10 @@ ItemDesc: A wukka nut rattles when shaken, causing its shell to shed bright ligh
 ItemWeight: "~"
 Source: Tomb of Annihilation (ToA)
 picture:
+Store:
+  - General Store
+  - Herbalist
+  - Magic Shop
 ---
 #### Wukka Nut
 

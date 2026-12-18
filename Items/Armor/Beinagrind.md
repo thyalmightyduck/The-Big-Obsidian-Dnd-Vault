@@ -12,6 +12,8 @@ ItemDesc: AC 15. This armor is formed by carving disks or short shingles out of 
 ItemWeight: 40 lb.
 Source: Northlands Worldbook (NWB)
 picture:
+Store:
+  - Blacksmith
 ---
 #### Beinagrind
 

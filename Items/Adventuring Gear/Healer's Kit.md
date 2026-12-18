@@ -11,6 +11,9 @@ ItemDesc: A Healer's Kit has ten uses. As a Utilize action, you can expend one o
 ItemWeight: 3 lb.
 Source: Player's Handbook 2024 (PHB24)
 picture:
+Store:
+  - General Store
+  - Herbalist
 ---
 #### Healer's Kit
 

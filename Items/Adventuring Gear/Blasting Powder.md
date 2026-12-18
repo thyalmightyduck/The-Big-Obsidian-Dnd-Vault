@@ -11,6 +11,7 @@ ItemDesc: Each creature within 5 feet of the exploding pouch must make a DC 13 D
 ItemWeight: "~"
 Source: Explorer's Guide to Wildemount (EGW)
 picture:
+Store:
 ---
 #### Blasting Powder
 

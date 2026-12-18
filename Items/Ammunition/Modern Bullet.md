@@ -12,6 +12,8 @@ ItemDesc:
 ItemWeight: 1.6 oz.
 Source: Dungeon Master's Guide 2014 (DMG14)
 picture:
+Store:
+  - Blacksmith
 ---
 #### Modern Bullet
 

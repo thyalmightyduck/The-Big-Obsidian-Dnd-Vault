@@ -11,6 +11,9 @@ ItemDesc: Target one creature or object you can see within 20 feet of yourself. 
 ItemWeight: 1 lb.
 Source: Player's Handbook 2024 (PHB24)
 WeaponDamage: 2d6 Acid
+Store:
+  - General Store
+  - Herbalist
 ---
 _Adventuring Gear_
 _25 GP, 1 lb._

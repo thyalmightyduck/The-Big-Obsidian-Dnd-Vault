@@ -12,6 +12,8 @@ ItemDesc: A creature subjected to Serpent Venom must succeed on a DC 11 Constitu
 ItemWeight: "~"
 Source: Dungeon Master's Guide 2024 (DMG24)
 picture:
+Store:
+  - Herbalist
 ---
 #### Serpent Venom
 

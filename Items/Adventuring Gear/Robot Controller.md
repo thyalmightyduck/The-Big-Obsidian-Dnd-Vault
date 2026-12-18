@@ -12,6 +12,7 @@ ItemDesc: This small handheld device features a glass pane with a glowing displa
 ItemWeight: "~"
 Source: Quests from the Infinite Staircase (QftIS)
 picture: Antigravity Belt BGR PNG.png
+Store:
 ---
 #### Robot Controller
 

@@ -10,6 +10,8 @@ tags:
   - Items
   - AdvancedEquipment
   - GHPG24
+Store:
+  - General Store
 ---
 #### Noisemaker
 

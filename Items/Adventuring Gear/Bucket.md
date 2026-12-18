@@ -11,6 +11,11 @@ ItemDesc: A Bucket holds up to half a cubic foot of contents.
 ItemWeight: 2 lb.
 Source: Player's Handbook 2024 (PHB24)
 picture:
+Store:
+  - Blacksmith
+  - General Store
+  - Herbalist
+  - Magic Shop
 ---
 #### Bucket
 

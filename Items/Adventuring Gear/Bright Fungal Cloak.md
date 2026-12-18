@@ -13,6 +13,10 @@ ItemDesc: |-
 ItemWeight: 4 lb.
 Source: "Forgotten Realms: Heroes of Faerûn (FRHoF)"
 picture: Bright Fungal Cloak BGR PNG.png
+Store:
+  - General Store
+  - Herbalist
+  - Magic Shop
 ---
 #### Bright Fungal Cloak
 

@@ -11,6 +11,9 @@ ItemDesc: As a Utilize action, you can wrap a Chain around an unwilling creature
 ItemWeight: 10 lb.
 Source: Player's Handbook 2024 (PHB24)
 picture:
+Store:
+  - Blacksmith
+  - General Store
 ---
 #### Chain
 

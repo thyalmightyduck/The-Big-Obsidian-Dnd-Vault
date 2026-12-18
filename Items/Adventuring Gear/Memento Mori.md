@@ -11,6 +11,7 @@ ItemDesc: A Memento Mori is a physical remnant of a deceased humanoid typically 
 ItemWeight: "~"
 Source: The Magus Class 2024 (TMC24)
 picture:
+Store:
 ---
 #### Memento Mori
 

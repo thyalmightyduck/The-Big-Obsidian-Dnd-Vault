@@ -12,6 +12,7 @@ ItemDesc: This poison bears a distinct scent and chemical message from Ivana Bor
 ItemWeight: "~"
 Source: Van Richten's Guide to Ravenloft (VRGR)
 picture:
+Store:
 ---
 #### Ivana's Whisper
 

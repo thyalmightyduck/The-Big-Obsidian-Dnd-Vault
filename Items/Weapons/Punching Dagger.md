@@ -19,6 +19,7 @@ ItemWeight:
 Source:
 picture:
 Rarity: Mundane
+Store:
 ---
 **Weapon:** 1d4 Piercing, Advanced Weapon, Melee Weapon
 **Properties:** Armor-Piercing, Finesse, Light

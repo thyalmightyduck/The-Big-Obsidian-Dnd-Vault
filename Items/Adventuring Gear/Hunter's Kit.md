@@ -11,6 +11,8 @@ ItemDesc: "Sometimes called a \"vampire hunting kit,\" the Hunter's Kit contains
 ItemWeight: "~"
 Source: "Vampire: The Masquerade - Bound by Blood (VtMBB)"
 picture:
+Store:
+  - General Store
 ---
 #### Hunter's Kit
 

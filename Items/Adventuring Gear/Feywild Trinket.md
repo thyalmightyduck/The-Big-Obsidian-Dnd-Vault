@@ -11,6 +11,7 @@ ItemDesc: The Feywild Trinkets table that follows offers a selection of trinkets
 ItemWeight: "~"
 Source: The Wild Beyond the Witchlight (WBtW)
 picture: Feywild Trinket BGR PNG.png
+Store:
 ---
 #### Feywild Trinket
 

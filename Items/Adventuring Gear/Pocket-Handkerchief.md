@@ -11,6 +11,8 @@ ItemDesc: A handkerchief is typically a hemmed square of thin fabric which can b
 ItemWeight: "~"
 Source: The Lord of the Rings Roleplaying (TLotRR)
 picture:
+Store:
+  - General Store
 ---
 #### Pocket-Handkerchief
 

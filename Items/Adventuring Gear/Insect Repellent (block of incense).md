@@ -11,6 +11,9 @@ ItemDesc: "Insect repellent can be purchased in Port Nyanzaru in two forms: bloc
 ItemWeight: "~"
 Source: Tomb of Annihilation (ToA)
 picture:
+Store:
+  - General Store
+  - Herbalist
 ---
 #### Insect Repellent (block of incense)
 

@@ -11,6 +11,7 @@ ItemDesc: When you open the door to this white-furred, red-eyed rat's cage, they
 ItemWeight: "~"
 Source: "Where Evil Lives: The MCDM Book of Boss Battles (WEL)"
 picture:
+Store:
 ---
 #### Treasure Rat
 

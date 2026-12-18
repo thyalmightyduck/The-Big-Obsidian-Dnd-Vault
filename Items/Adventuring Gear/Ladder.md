@@ -11,6 +11,8 @@ ItemDesc: A Ladder is 10 feet tall. You must climb to move up or down it.
 ItemWeight: 25 lb.
 Source: Player's Handbook 2024 (PHB24)
 picture:
+Store:
+  - General Store
 ---
 #### Ladder
 

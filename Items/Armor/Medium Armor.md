@@ -10,6 +10,8 @@ ItemDesc:
 ItemWeight:
 Source:
 picture:
+Store:
+  - Blacksmith
 ---
 - [[Breastplate]]
 - [[Chain Shirt]]

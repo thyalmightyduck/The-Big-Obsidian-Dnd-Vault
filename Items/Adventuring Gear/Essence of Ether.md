@@ -12,6 +12,8 @@ ItemDesc: A creature subjected to Essence of Ether must succeed on a DC 15 Const
 ItemWeight: "~"
 Source: Dungeon Master's Guide 2024 (DMG24)
 picture:
+Store:
+  - Herbalist
 ---
 #### Essence of Ether
 

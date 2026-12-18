@@ -11,6 +11,8 @@ ItemDesc: When blown as a Utilize action, a Signal Whistle produces a sound that
 ItemWeight: "~"
 Source: Player's Handbook 2024 (PHB24)
 picture:
+Store:
+  - General Store
 ---
 #### Signal Whistle
 

@@ -13,6 +13,8 @@ ItemWeight: "~"
 Source: Dungeon Master's Guide 2024 (DMG24)
 picture:
 WeaponDamage: 1d12 Poison
+Store:
+  - Herbalist
 ---
 #### Assassin's Blood
 

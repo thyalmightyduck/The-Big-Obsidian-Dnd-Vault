@@ -11,6 +11,8 @@ tags:
   - Items
   - AdvancedEquipment
   - GHPG24
+Store:
+  - Blacksmith
 ---
 #### Fire Bomb
 

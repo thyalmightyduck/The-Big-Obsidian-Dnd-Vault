@@ -11,6 +11,9 @@ ItemDesc: As a Utilize action, you can tie a knot with Rope if you succeed on a 
 ItemWeight: 5 lb.
 Source: Player's Handbook 2024 (PHB24)
 picture:
+Store:
+  - General Store
+  - Blacksmith
 ---
 #### Rope
 

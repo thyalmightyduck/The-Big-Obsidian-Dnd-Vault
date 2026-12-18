@@ -22,6 +22,7 @@ ItemWeight: 3 lb.
 Source: Player's Handbook 2024 (PHB24)
 ItemDesc:
 picture:
+Store:
 ---
 #### Scimitar
 

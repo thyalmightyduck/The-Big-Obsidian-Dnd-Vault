@@ -11,6 +11,8 @@ ItemDesc: "A Burglar's Pack contains the following items: *Backpack*, *Ball Bear
 ItemWeight: 47 1/2 lb.
 Source: Player's Handbook 2024 (PHB24)
 picture:
+Store:
+  - General Store
 ---
 #### Burglar's Pack
 

@@ -11,6 +11,8 @@ ItemDesc: As a Utilize action, you can throw the Grappling Hook at a railing, a 
 ItemWeight: 4 lb.
 Source: Player's Handbook 2024 (PHB24)
 picture:
+Store:
+  - General Store
 ---
 #### Grappling Hook
 

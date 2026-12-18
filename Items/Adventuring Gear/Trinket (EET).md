@@ -13,6 +13,7 @@ Source: "Elemental Eveil: Trinkets"
 picture:
 aliases:
   - Trinket
+Store:
 ---
 #### Trinket
 

@@ -11,6 +11,8 @@ ItemDesc: If you consult an accurate Map, you gain a +5 bonus to Wisdom (Surviva
 ItemWeight: "~"
 Source: Player's Handbook 2024 (PHB24)
 picture:
+Store:
+  - General Store
 ---
 #### Map
 

@@ -11,6 +11,10 @@ ItemDesc: Using *Ink*, an Ink Pen is used to write or draw.
 ItemWeight: "~"
 Source: Player's Handbook 2024 (PHB24)
 picture:
+Store:
+  - General Store
+  - Herbalist
+  - Magic Shop
 ---
 #### Ink Pen
 

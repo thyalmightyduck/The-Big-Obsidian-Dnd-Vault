@@ -11,6 +11,7 @@ ItemDesc: The Incantations of Iriolarthas is a weighty spellbook. Its black leat
 ItemWeight: 3 lb.
 Source: "Icewind Dale: Rime of the Frostmaiden (IDRotF)"
 picture:
+Store:
 ---
 #### The Incantations of Iriolarthas
 

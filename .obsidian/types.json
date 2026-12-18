@@ -6,6 +6,7 @@
     "picture": "text",
     "BastionPrerequisites": "multitext",
     "Weapon Property": "multitext",
-    "WeaponType": "multitext"
+    "WeaponType": "multitext",
+    "Store": "multitext"
   }
 }

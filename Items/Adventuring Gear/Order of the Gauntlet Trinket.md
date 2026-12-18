@@ -11,6 +11,7 @@ ItemDesc: Order of the Gauntlet Trinkets
 ItemWeight: "~"
 Source: "Forgotten Realms: Heroes of Faerûn (FRHoF)"
 picture:
+Store:
 ---
 #### Order of the Gauntlet Trinket
 

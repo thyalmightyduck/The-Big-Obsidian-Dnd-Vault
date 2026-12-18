@@ -11,6 +11,7 @@ ItemDesc: The Spaceship Trinkets table below offers a selection of trinkets appr
 ItemWeight: "~"
 Source: Quests from the Infinite Staircase (QftIS)
 picture:
+Store:
 ---
 #### Spaceship Trinket
 

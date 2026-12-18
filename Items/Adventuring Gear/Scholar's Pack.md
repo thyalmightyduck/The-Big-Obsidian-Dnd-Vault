@@ -11,6 +11,8 @@ ItemDesc: "A Scholar's Pack contains the following items: *Backpack*, *Book*, *I
 ItemWeight: 22 lb.
 Source: Player's Handbook 2024 (PHB24)
 picture:
+Store:
+  - General Store
 ---
 #### Scholar's Pack
 

@@ -12,6 +12,8 @@ ItemDesc: A creature subjected to Torpor poison must succeed on a DC 15 Constitu
 ItemWeight: "~"
 Source: Dungeon Master's Guide 2024 (DMG24)
 picture:
+Store:
+  - Herbalist
 ---
 #### Torpor
 

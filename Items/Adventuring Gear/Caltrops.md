@@ -11,6 +11,8 @@ ItemDesc: As a Utilize action, you can spread Caltrops from their bag to cover a
 ItemWeight: 2 lb.
 Source: Player's Handbook 2024 (PHB24)
 picture:
+Store:
+  - General Store
 ---
 #### Caltrops
 

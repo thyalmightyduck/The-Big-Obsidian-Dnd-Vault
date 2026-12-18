@@ -24,6 +24,11 @@ The inn is a grand stone-walled building, with a red tile roof and a tiled mosai
 [[Eleanor Alby]]
 ![[Eleanor Alby.png]]
 #### Patron 3
+[[Juana Silva]]
+![[Juana Silva.png]]
 ### Rumors
-1. The ravens of the Timber Lodge have gained sentience and speech
-2. The ghosts of a party of adventurers wanders the Old Fair.
+##### Rumor 1
+The ravens of the Timber Lodge have gained sentience and speech
+
+##### Rumor 2
+The ghosts of a party of adventurers wanders the Old Fair.

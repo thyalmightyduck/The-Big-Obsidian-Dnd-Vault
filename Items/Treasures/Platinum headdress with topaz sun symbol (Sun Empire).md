@@ -9,6 +9,7 @@ ItemWeight:
 Source:
 picture:
 Rarity: Mundane
+Store:
 ---
 #### Platinum headdress with topaz sun symbol (Sun Empire)
 

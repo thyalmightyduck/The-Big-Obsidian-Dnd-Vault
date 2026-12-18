@@ -11,6 +11,8 @@ ItemDesc: "A Priest's Pack contains the following items: *Backpack*, *Blanket*, 
 ItemWeight: 29 lb.
 Source: Player's Handbook 2024 (PHB24)
 picture:
+Store:
+  - General Store
 ---
 #### Priest's Pack
 

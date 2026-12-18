@@ -12,6 +12,7 @@ ItemDesc: A creature subjected to this poison takes 1d6 Poison damage. The creat
 ItemWeight: "~"
 Source: "Grim Hallow: Monster Grimoire 2024 (GHMG24)"
 picture:
+Store:
 ---
 #### Mukad Venom
 

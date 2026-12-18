@@ -11,6 +11,8 @@ ItemDesc: Introducing the juice of a wildroot into a poisoned creature's bloodst
 ItemWeight: "~"
 Source: Tomb of Annihilation (ToA)
 picture:
+Store:
+  - Herbalist
 ---
 #### Wildroot
 

@@ -11,6 +11,8 @@ ItemDesc: A creature hit by this ammunition takes the weapon's normal damage, an
 ItemWeight: 12 lb.
 Source: Steinhardt's Guide to Eldritch Hunt Player Pack
 picture: Explosive Cannonball BGR PNG.png
+Store:
+  - Blacksmith
 ---
 #### Explosive Cannonball
 

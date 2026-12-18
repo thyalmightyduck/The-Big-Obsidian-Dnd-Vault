@@ -11,6 +11,10 @@ ItemDesc: A Backpack holds up to 30 pounds within 1 cubic foot. It can also serv
 ItemWeight: 5 lb.
 Source: Player's Handbook 2024 (PHB24)
 picture:
+Store:
+  - General Store
+  - Herbalist
+  - Magic Shop
 ---
 #### Backpack
 

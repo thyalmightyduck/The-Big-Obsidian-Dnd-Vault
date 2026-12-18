@@ -12,6 +12,8 @@ ItemDesc: AC 14 + Dex (max 2). Spiked armor is a rare type of medium armor made 
 ItemWeight: 45 lb.
 Source: Sword Coast Adventurer's Guide (SCAG)
 picture:
+Store:
+  - Blacksmith
 ---
 #### Spiked Armor
 

@@ -11,6 +11,9 @@ ItemDesc: A Lock comes with a key. Without the key, a creature can use *Thieves'
 ItemWeight: 1 lb.
 Source: Player's Handbook 2024 (PHB24)
 picture:
+Store:
+  - Blacksmith
+  - General Store
 ---
 #### Lock
 

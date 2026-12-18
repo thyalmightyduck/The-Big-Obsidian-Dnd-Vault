@@ -9,6 +9,7 @@ ItemWeight:
 Source:
 picture:
 Rarity: Mundane
+Store:
 ---
 #### Lute crafted of exotic wood with mother-of-pearl inlay and zircon gems (Brazen Coalition)
 

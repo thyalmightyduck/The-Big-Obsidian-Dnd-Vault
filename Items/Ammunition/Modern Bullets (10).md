@@ -12,6 +12,8 @@ ItemDesc:
 ItemWeight: 1 lb.
 Source: Dungeon Master's Guide 2014 (DMG14)
 picture:
+Store:
+  - Blacksmith
 ---
 #### Modern Bullets (10)
 

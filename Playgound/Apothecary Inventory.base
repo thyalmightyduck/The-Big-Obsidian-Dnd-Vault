@@ -3,6 +3,8 @@ views:
     name: View
     filters:
       or:
+        - and:
+            - Store.contains("Herbalist")
         - file.folder.startsWith("Items/Drugs")
         - file.folder.startsWith("Items/Poison")
         - file.folder.startsWith("7 Magic Items/Drugs")

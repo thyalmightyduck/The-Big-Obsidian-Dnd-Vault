@@ -12,6 +12,7 @@ ItemDesc: "When you smoke requiem bliss, you experience feelings of euphoria. Yo
 ItemWeight: "~"
 Source: Book of Ebon Tides (BoET)
 picture:
+Store:
 ---
 #### Requiem Bliss
 

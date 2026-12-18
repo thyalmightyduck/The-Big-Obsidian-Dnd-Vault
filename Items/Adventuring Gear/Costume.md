@@ -11,6 +11,8 @@ ItemDesc: While wearing a Costume, you have Advantage on any ability check you m
 ItemWeight: 4 lb.
 Source: Player's Handbook 2024 (PHB24)
 picture:
+Store:
+  - General Store
 ---
 #### Costume
 

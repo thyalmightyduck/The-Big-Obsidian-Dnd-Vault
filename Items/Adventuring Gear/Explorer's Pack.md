@@ -11,6 +11,8 @@ ItemDesc: "An Explorer's Pack contains the following items: *Backpack*, *Bedroll
 ItemWeight: 55 lb.
 Source: Player's Handbook 2024 (PHB24)
 picture:
+Store:
+  - General Store
 ---
 #### Explorer's Pack
 

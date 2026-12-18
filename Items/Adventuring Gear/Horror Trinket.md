@@ -11,6 +11,7 @@ ItemDesc: Before you finish making a character, roll once on the Horror Trinkets
 ItemWeight: "~"
 Source: Van Richten's Guide to Ravenloft (VRGR)
 picture:
+Store:
 ---
 #### Horror Trinket
 

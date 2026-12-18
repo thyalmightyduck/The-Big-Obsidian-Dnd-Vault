@@ -13,6 +13,8 @@ ItemDesc: Ammunition made of or coated with adamantine is unusually effective wh
 ItemWeight: "~"
 Source: Xanathar's Guide to Everything (XGE)
 picture:
+Store:
+  - Blacksmith
 ---
 #### Adamantine Ammunition
 

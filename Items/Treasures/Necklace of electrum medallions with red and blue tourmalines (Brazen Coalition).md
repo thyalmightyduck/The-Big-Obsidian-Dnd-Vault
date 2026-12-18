@@ -9,6 +9,7 @@ ItemWeight:
 Source:
 picture:
 Rarity: Mundane
+Store:
 ---
 #### Necklace of electrum medallions with red and blue tourmalines (Brazen Coalition)
 

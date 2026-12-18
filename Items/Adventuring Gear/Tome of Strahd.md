@@ -11,6 +11,7 @@ ItemDesc: The Tome of Strahd is an ancient work penned by Strahd, a tragic tale 
 ItemWeight: 5 lb.
 Source: Curse of Strahd (CoS)
 picture: Tome of Strahd BGR PNG.png
+Store:
 ---
 #### Tome of Strahd
 

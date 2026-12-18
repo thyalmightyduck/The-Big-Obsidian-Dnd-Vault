@@ -10,6 +10,7 @@ ItemDesc: Whoever drinks this concoction gains advantage on death saving throws 
 ItemWeight: "~"
 Source: "Strixhaven: A Curriculum of Chaos"
 picture:
+Store:
 ---
 #### Murgaxor's Elixir of Life
 

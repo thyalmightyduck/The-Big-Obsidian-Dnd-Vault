@@ -12,6 +12,7 @@ ItemDesc: As an action while holding this pistol, you can expend 1 of its charge
 ItemWeight: "~"
 Source: Quests from the Infinite Staircase (QftIS)
 picture: Antigravity Belt BGR PNG.png
+Store:
 ---
 #### Paralysis Pistol
 

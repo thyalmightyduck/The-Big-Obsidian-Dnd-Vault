@@ -11,6 +11,7 @@ ItemDesc: Lords' Alliance Trinkets
 ItemWeight: "~"
 Source: "Forgotten Realms: Heroes of Faerûn (FRHoF)"
 picture:
+Store:
 ---
 #### Lords' Alliance Trinket
 

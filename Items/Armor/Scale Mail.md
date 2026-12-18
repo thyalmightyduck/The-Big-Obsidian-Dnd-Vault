@@ -12,6 +12,8 @@ ItemDesc: AC 14 + Dex (max 2). The wearer has Disadvantage on Dexterity (Stealth
 ItemWeight: 45 lb.
 Source: Player's Handbook 2024 (PHB24)
 picture: Scale Mail BGR PNG.png
+Store:
+  - Blacksmith
 ---
 #### Scale Mail
 

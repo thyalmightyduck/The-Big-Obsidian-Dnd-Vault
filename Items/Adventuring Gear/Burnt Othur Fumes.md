@@ -13,6 +13,8 @@ ItemWeight: "~"
 Source: Dungeon Master's Guide 2024 (DMG24)
 picture:
 WeaponDamage: 3d6 Poison 1d6 Poison
+Store:
+  - Herbalist
 ---
 #### Burnt Othur Fumes
 

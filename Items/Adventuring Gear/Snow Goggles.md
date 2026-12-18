@@ -11,6 +11,8 @@ ItemDesc: These thick glasses are set with lenses of smoky glass, preventing sno
 ItemWeight: "~"
 Source: Northlands Worldbook (NWB)
 picture:
+Store:
+  - General Store
 ---
 #### Snow Goggles
 

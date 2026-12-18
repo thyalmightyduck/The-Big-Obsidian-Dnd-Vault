@@ -12,6 +12,8 @@ ItemDesc: A Climber's Kit includes boot tips, gloves, pitons, and a harness. As 
 ItemWeight: 12 lb.
 Source: Player's Handbook 2024 (PHB24)
 picture:
+Store:
+  - General Store
 ---
 ## Player’s Handbook 2024 (PHB24):
 #### Climber's Kit

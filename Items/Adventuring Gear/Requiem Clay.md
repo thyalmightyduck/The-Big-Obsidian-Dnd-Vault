@@ -12,6 +12,7 @@ ItemDesc: When you smoke requiem clay, you summon the spirit of a single decease
 ItemWeight: "~"
 Source: Book of Ebon Tides (BoET)
 picture:
+Store:
 ---
 #### Requiem Clay
 

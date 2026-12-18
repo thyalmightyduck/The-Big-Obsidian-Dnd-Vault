@@ -11,6 +11,7 @@ ItemDesc: This book describes various mundane techniques and theories related to
 ItemWeight: "~"
 Source: "Where Evil Lives: The MCDM Book of Boss Battles (WEL)"
 picture:
+Store:
 ---
 #### Crog's Guide to Disarming Magic Traps
 

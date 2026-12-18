@@ -10,6 +10,7 @@ Price: "~"
 ItemDesc: Trinkets from Aerenal
 ItemWeight: "~"
 Source: "Eberron: Rising from the Last War"
+Store:
 ---
 #### Aerenal Trinket
 

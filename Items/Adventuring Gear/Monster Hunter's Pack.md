@@ -11,6 +11,8 @@ ItemDesc: "Includes: a *chest* a *crowbar* a *hammer* three wooden stakes a *hol
 ItemWeight: 48 1/2 lb.
 Source: Van Richten's Guide to Ravenloft (VRGR)
 picture:
+Store:
+  - General Store
 ---
 #### Monster Hunter's Pack
 

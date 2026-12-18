@@ -12,6 +12,8 @@ ItemDesc: A creature subjected to Purple Worm Poison makes a DC 21 Constitution 
 ItemWeight: "~"
 Source: Dungeon Master's Guide 2024 (DMG24)
 picture:
+Store:
+  - Herbalist
 ---
 #### Purple Worm Poison
 

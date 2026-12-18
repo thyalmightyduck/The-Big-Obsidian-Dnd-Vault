@@ -12,6 +12,8 @@ ItemDesc: AC 14 + Dex (max 3). The leaves and bark that form an **Epachrach**'s 
 ItemWeight: 45 lb.
 Source: "Grim Hallow: Monster Grimoire 2024 (GHMG24)"
 picture:
+Store:
+  - Blacksmith
 ---
 #### Epachrach Scale Mail
 

@@ -11,6 +11,8 @@ ItemDesc: While wearing skis, you ignore Difficult Terrain from deep snow and mo
 ItemWeight: 6 lb.
 Source: Northlands Worldbook (NWB)
 picture:
+Store:
+  - General Store
 ---
 #### Skis
 

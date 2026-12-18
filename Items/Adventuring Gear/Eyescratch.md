@@ -11,6 +11,7 @@ ItemDesc: A creature that comes into contact with this poison must succeed on a 
 ItemWeight: "~"
 Source: "Waterdeep: Dragon Heist (WDH)"
 picture:
+Store:
 ---
 #### Eyescratch
 

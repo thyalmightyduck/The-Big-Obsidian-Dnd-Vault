@@ -11,6 +11,7 @@ ItemDesc: Seers of Sea and Sky Trinkets
 ItemWeight: "~"
 Source: Arcana Unleashed (AU)
 picture:
+Store:
 ---
 #### Seers of Sea and Sky Trinket
 

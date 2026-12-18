@@ -11,6 +11,8 @@ ItemDesc: When you hit with Desecrated ammunition, the weapon's damage type beco
 ItemWeight: 1.6 oz.
 Source: "Grim Hallow: Player's Guide 2024 (GHPG24)"
 picture:
+Store:
+  - Blacksmith
 ---
 #### Sling Bullet, Desecrated
 

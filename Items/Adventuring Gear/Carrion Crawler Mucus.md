@@ -12,6 +12,8 @@ ItemDesc: A creature subjected to Carrion Crawler Mucus must succeed on a DC 13 
 ItemWeight: "~"
 Source: Dungeon Master's Guide 2024 (DMG24)
 picture:
+Store:
+  - Herbalist
 ---
 #### Carrion Crawler Mucus
 

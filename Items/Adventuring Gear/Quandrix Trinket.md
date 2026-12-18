@@ -11,6 +11,7 @@ ItemDesc: When you make your character, you may roll once on the Quandrix Trinke
 ItemWeight: "~"
 Source: "Strixhaven: A Curriculum of Chaos"
 picture:
+Store:
 ---
 #### Quandrix Trinket
 

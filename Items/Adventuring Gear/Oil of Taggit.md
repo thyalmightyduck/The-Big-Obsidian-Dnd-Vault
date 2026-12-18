@@ -11,6 +11,8 @@ ItemDesc: A creature subjected to Oil of Taggit must succeed on a DC 13 Constitu
 ItemWeight: "~"
 Source: Dungeon Master's Guide 2024 (DMG24)
 picture:
+Store:
+  - Herbalist
 ---
 #### Oil of Taggit
 

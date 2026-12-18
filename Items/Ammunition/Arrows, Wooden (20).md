@@ -11,6 +11,9 @@ ItemDesc: ooden Ammunition.*** Wooden ammunition is destroyed after hitting or m
 ItemWeight: 1/2 lb.
 Source: "Vampire: The Masquerade - Bound by Blood (VtMBB)"
 picture:
+Store:
+  - Blacksmith
+  - General Store
 ---
 #### Arrows, Wooden (20)
 

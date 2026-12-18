@@ -11,6 +11,10 @@ ItemDesc: As a Utilize action, you can use Manacles to bind an unwilling Small o
 ItemWeight: 6 lb.
 Source: Player's Handbook 2024 (PHB24)
 picture:
+Store:
+  - Blacksmith
+  - General Store
+  - Magic Shop
 ---
 #### Manacles
 

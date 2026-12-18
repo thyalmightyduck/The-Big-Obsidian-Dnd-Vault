@@ -12,6 +12,9 @@ ItemDesc: AC 11 + Dex. The wearer has Disadvantage on Dexterity (Stealth) checks
 ItemWeight: 8 lb.
 Source: Player's Handbook 2024 (PHB24)
 picture: Padded Armor BGR PNG.png
+Store:
+  - Blacksmith
+  - General Store
 ---
 #### Padded Armor
 

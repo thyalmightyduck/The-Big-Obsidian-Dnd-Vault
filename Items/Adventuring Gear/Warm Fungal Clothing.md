@@ -11,6 +11,9 @@ ItemDesc: When you're wearing Warm Fungal Clothing, you automatically succeed on
 ItemWeight: 4 lb.
 Source: "Forgotten Realms: Heroes of Faerûn (FRHoF)"
 picture:
+Store:
+  - General Store
+  - Herbalist
 ---
 #### Warm Fungal Clothing
 

@@ -11,6 +11,8 @@ ItemDesc: Ammunition with the Whistling property creates a high-pitched sound af
 ItemWeight: 0.8 oz.
 Source: "Grim Hallow: Player's Guide 2024 (GHPG24)"
 picture:
+Store:
+  - Blacksmith
 ---
 #### Sling Bullet, Whistling
 

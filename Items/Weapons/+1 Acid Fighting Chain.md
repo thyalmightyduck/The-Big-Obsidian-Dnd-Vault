@@ -13,6 +13,7 @@ ItemWeight:
 Source:
 picture:
 Rarity: Mundane
+Store:
 ---
 **Weapon:** 1d4 Bludgeoning Advanced Weapon, Melee Weapon
 **Properties:** Alt. 1d6, Double, Finesse, Reach, Two‑Handed

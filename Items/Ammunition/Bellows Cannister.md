@@ -11,6 +11,8 @@ ItemDesc:
 ItemWeight: 1/5 lb.
 Source: "Grim Hallow: Player's Guide 2024 (GHPG24)"
 picture:
+Store:
+  - Blacksmith
 ---
 #### Bellows Cannister
 

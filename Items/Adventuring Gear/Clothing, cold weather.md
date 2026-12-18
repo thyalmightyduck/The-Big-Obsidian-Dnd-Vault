@@ -11,6 +11,8 @@ ItemDesc: This outfit consists of a heavy fur coat or cloak over layers of wool 
 ItemWeight: 5 lb.
 Source: "Icewind Dale: Rime of the Frostmaiden (IDRotF)"
 picture:
+Store:
+  - General Store
 ---
 #### Clothing, cold weather
 

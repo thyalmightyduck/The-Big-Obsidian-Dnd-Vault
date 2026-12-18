@@ -11,6 +11,8 @@ ItemDesc: This tarry substance harvested from the dark boughs of the death's hea
 ItemWeight: "~"
 Source: Explorer's Guide to Wildemount (EGW)
 picture:
+Store:
+  - Herbalist
 ---
 #### Black Sap
 

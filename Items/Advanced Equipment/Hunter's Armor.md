@@ -9,6 +9,8 @@ tags:
   - Items
   - AdvancedEquipment
   - Armor
+Store:
+  - Blacksmith
 ---
 #### Hunter's Armor
 

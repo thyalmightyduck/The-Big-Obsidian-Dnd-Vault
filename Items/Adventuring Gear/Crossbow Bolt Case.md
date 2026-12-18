@@ -11,6 +11,9 @@ ItemDesc: A *Crossbow Bolt Case* holds up to 20 Bolts.
 ItemWeight: 1 lb.
 Source: Player's Handbook 2024 (PHB24)
 picture:
+Store:
+  - Blacksmith
+  - General Store
 ---
 #### Crossbow Bolt Case
 

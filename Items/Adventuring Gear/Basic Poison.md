@@ -11,6 +11,9 @@ ItemDesc: As a Bonus Action, you can use a vial of Basic Poison to coat one weap
 ItemWeight: "~"
 Source: Player's Handbook 2024 (PHB24)
 picture:
+Store:
+  - General Store
+  - Herbalist
 ---
 #### Basic Poison
 

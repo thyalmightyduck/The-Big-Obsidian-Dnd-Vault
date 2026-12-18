@@ -13,6 +13,7 @@ ItemWeight:
 Source:
 picture:
 Rarity: Mundane
+Store:
 ---
 **Weapon:** 1d10 Slashing Advanced Weapon, Melee Weapon
 **Properties:** Damage (Piercing), Hafted, Heavy, Reach, Two‑Handed

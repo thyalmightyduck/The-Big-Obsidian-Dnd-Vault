@@ -12,6 +12,7 @@ ItemDesc: This colorless poison is harvested from the blooms of a living hydrang
 ItemWeight: "~"
 Source: The Field to Floral Dragons (FGFD)
 picture:
+Store:
 ---
 #### Hydrangea Dragon Poison
 

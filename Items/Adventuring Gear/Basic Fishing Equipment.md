@@ -11,6 +11,8 @@ ItemDesc: Basic Fishing Equipment includes a pole, a line, a hook, and either a 
 ItemWeight: "~"
 Source: Astral Adventurer's Guide (AAG)
 picture:
+Store:
+  - General Store
 ---
 #### Basic Fishing Equipment
 

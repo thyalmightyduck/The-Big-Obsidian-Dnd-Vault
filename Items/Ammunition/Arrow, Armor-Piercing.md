@@ -11,6 +11,8 @@ ItemDesc: This ammunition works like an Armor-Piercing Melee weapon, but you fir
 ItemWeight: 0.8 oz.
 Source: "Grim Hallow: Player's Guide 2024 (GHPG24)"
 picture:
+Store:
+  - Magic Shop
 ---
 #### Arrow, Armor-Piercing
 

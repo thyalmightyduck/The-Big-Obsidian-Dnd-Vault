@@ -11,6 +11,7 @@ ItemDesc: Submerged amid a sea of legal terms on this scroll of human skin, this
 ItemWeight: "~"
 Source: "Where Evil Lives: The MCDM Book of Boss Battles (WEL)"
 picture:
+Store:
 ---
 #### Deed to Addlecove Castle
 

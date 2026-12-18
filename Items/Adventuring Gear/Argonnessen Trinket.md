@@ -11,6 +11,7 @@ ItemDesc: Trinkets from Argonnessen
 ItemWeight: "~"
 Source: "Eberron: Rising from the Last War"
 picture:
+Store:
 ---
 #### Argonnessen Trinket
 

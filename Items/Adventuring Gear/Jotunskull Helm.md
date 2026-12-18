@@ -11,6 +11,10 @@ ItemDesc: Favored by those who wish to project a fearsome aspect, these helms ar
 ItemWeight: 4 lb.
 Source: Northlands Worldbook (NWB)
 picture:
+Store:
+  - Blacksmith
+  - General Store
+  - Magic Shop
 ---
 #### Jotunskull Helm
 

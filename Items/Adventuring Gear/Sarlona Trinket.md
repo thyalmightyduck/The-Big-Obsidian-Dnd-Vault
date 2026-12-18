@@ -11,6 +11,7 @@ ItemDesc: Trinkets from Sarlona
 ItemWeight: "~"
 Source: "Eberron: Rising from the Last War"
 picture:
+Store:
 ---
 #### Sarlona Trinket
 

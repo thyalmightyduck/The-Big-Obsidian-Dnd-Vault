@@ -11,6 +11,7 @@ ItemDesc: Zhentarim Trinkets
 ItemWeight: "~"
 Source: "Forgotten Realms: Heroes of Faerûn (FRHoF)"
 picture:
+Store:
 ---
 #### Zhentarim Trinket
 

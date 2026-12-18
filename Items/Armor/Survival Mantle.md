@@ -15,6 +15,8 @@ ItemDesc: |-
 ItemWeight: 40 lb.
 Source: Volo's Guide to Monsters (VGM)
 picture:
+Store:
+  - Blacksmith
 ---
 #### Survival Mantle
 

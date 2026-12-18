@@ -9,6 +9,7 @@ ItemDesc:
 ItemWeight:
 Source:
 picture:
+Store:
 ---
 #### Pipe-weed, Longbottom Leaf (10 uses)
 

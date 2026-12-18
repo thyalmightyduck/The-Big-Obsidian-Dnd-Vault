@@ -12,6 +12,8 @@ ItemDesc: A creature that ingests Midnight Tears suffers no effect until the str
 ItemWeight: "~"
 Source: Dungeon Master's Guide 2024 (DMG24)
 picture:
+Store:
+  - Herbalist
 ---
 #### Midnight Tears
 

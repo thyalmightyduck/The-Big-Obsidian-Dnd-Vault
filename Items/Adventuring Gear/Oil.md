@@ -11,6 +11,8 @@ ItemDesc: You can douse a creature, object, or space with Oil or use it as fuel,
 ItemWeight: 1 lb.
 Source: Player's Handbook 2024 (PHB24)
 picture:
+Store:
+  - General Store
 ---
 #### Oil
 

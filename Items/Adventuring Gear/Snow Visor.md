@@ -11,6 +11,8 @@ ItemDesc: These thick bone or wood visors are bound to the head and are construc
 ItemWeight: "~"
 Source: Northlands Worldbook (NWB)
 picture:
+Store:
+  - General Store
 ---
 #### Snow Visor
 

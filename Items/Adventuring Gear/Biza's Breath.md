@@ -12,6 +12,7 @@ ItemDesc: A creature subjected to this poison must succeed on a DC 16 Constituti
 ItemWeight: "~"
 Source: Journeys through the Radiant Citadel
 picture:
+Store:
 ---
 #### Biza's Breath
 

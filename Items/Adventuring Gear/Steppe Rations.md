@@ -11,6 +11,8 @@ ItemDesc: These small rations are made of smoked plants, dried berries, ground n
 ItemWeight: 1/2 lb.
 Source: Humblewood Tales (HWT)
 picture:
+Store:
+  - General Store
 ---
 #### Steppe Rations
 

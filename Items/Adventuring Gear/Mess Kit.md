@@ -11,6 +11,8 @@ ItemDesc: This tin box contains a cup and simple cutlery. The box clamps togethe
 ItemWeight: 1 lb.
 Source: Player's Handbook 2014 (PHB14)
 picture:
+Store:
+  - General Store
 ---
 #### Mess Kit
 

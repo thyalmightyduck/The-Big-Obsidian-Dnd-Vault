@@ -11,6 +11,8 @@ ItemDesc: When you hit with Incendiary ammunition, the target takes an additiona
 ItemWeight: 0.8 oz.
 Source: "Grim Hallow: Player's Guide 2024 (GHPG24)"
 picture:
+Store:
+  - Magic Shop
 ---
 #### Arrow, Incendiary
 

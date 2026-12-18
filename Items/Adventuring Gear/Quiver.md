@@ -12,6 +12,9 @@ tags:
   - PHB24
   - Mundane
 picture:
+Store:
+  - Blacksmith
+  - General Store
 ---
 #### Quiver
 

@@ -11,6 +11,9 @@ ItemDesc: While you are wearing a Devil Mask, other creatures have Disadvantage 
 ItemWeight: "~"
 Source: "Forgotten Realms: Heroes of Faerûn (FRHoF)"
 picture: Devil Mask BGR PNG.png
+Store:
+  - General Store
+  - Magic Shop
 ---
 #### Devil Mask
 

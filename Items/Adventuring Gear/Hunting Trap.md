@@ -12,6 +12,8 @@ ItemDesc: As a [[Utilize action]], you can set a Hunting Trap, which is a sawtoo
 ItemWeight: 25 lb.
 Source: Player's Handbook 2024 (PHB24)
 picture:
+Store:
+  - General Store
 ---
 ## Player’s Handbook 2024 (PHB24):
 #### Hunting Trap

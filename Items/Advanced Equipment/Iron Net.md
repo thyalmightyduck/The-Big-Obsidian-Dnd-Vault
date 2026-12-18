@@ -14,6 +14,9 @@ tags:
   - Items
   - AdvancedEquipment
   - GHPG24
+Store:
+  - General Store
+  - Blacksmith
 ---
 #### Iron Net
 

@@ -11,6 +11,7 @@ ItemDesc: When you make your character, you may roll once on the Lorehold Trinke
 ItemWeight: "~"
 Source: "Forgotten Realms: Heroes of Faerûn (FRHoF)"
 picture:
+Store:
 ---
 #### Lorehold Trinket
 

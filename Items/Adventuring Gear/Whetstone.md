@@ -11,6 +11,9 @@ ItemDesc:
 ItemWeight: 1 lb.
 Source: Player's Handbook 2014 (PHB14)
 picture:
+Store:
+  - Blacksmith
+  - General Store
 ---
 #### Whetstone
 

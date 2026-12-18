@@ -11,6 +11,8 @@ ItemDesc: Designed to open wide wounds, such as with a broad-bladed arrowhead, B
 ItemWeight:
 Source:
 picture:
+Store:
+  - Blacksmith
 ---
 #### Bolt, Brutal
 

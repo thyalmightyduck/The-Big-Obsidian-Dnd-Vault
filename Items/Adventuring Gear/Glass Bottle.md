@@ -11,6 +11,10 @@ ItemDesc: A Glass Bottle holds up to 1½ pints.
 ItemWeight: 2 lb.
 Source: Player's Handbook 2024 (PHB24)
 picture:
+Store:
+  - General Store
+  - Herbalist
+  - Magic Shop
 ---
 #### Glass Bottle
 

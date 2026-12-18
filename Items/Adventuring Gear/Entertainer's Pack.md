@@ -11,6 +11,8 @@ ItemDesc: "An Entertainer's Pack contains the following items: *Backpack*, *Bedr
 ItemWeight: 58 1/2 lb.
 Source: Player's Handbook 2024 (PHB24)
 picture:
+Store:
+  - General Store
 ---
 #### Entertainer's Pack
 

@@ -13,6 +13,7 @@ ItemWeight:
 Source:
 picture:
 Rarity: Mundane
+Store:
 ---
 **Weapon:** 2d4 Slashing, Martial Weapon, Melee Weapon
 **Properties:** Two‑handed, special

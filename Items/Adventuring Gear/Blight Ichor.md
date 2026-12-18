@@ -11,6 +11,8 @@ ItemDesc: This bitter chartreuse concoction is distilled from a fungus native to
 ItemWeight: "~"
 Source: Explorer's Guide to Wildemount (EGW)
 picture:
+Store:
+  - Herbalist
 ---
 #### Blight Ichor
 

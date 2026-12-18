@@ -11,6 +11,8 @@ ItemDesc: The dried leaves of a menga bush can be ground, dissolved in a liquid,
 ItemWeight: 1 oz.
 Source: Tomb of Annihilation (ToA)
 picture:
+Store:
+  - Herbalist
 ---
 #### Menga leaves (1 ounce)
 

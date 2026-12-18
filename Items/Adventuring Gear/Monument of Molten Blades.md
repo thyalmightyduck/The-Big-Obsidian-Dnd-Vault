@@ -11,6 +11,8 @@ ItemDesc: This 8-foot-tall sculpture of a giant's hand holding a volcanic glass 
 ItemWeight: 1,200 lb.
 Source: "Where Evil Lives: The MCDM Book of Boss Battles (WEL)"
 picture:
+Store:
+  - General Store
 ---
 #### Monument of Molten Blades
 

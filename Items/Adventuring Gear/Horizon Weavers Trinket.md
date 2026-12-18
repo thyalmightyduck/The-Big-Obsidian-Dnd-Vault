@@ -11,6 +11,7 @@ ItemDesc: Horizon Weavers Trinkets
 ItemWeight: "~"
 Source: Arcana Unleashed (AU)
 picture:
+Store:
 ---
 #### Horizon Weavers Trinket
 

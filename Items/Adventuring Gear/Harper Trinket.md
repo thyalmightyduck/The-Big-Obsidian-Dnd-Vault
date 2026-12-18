@@ -11,6 +11,7 @@ ItemDesc:
 ItemWeight: "~"
 Source: "Forgotten Realms: Heroes of Faerûn (FRHoF)"
 picture:
+Store:
 ---
 #### Harper Trinket
 

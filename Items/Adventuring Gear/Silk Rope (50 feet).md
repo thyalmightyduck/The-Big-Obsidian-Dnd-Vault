@@ -11,6 +11,8 @@ ItemDesc: Rope, whether made of hemp or silk, has 2 hit points and can be burst 
 ItemWeight: 5 lb.
 Source: Player's Handbook 2014 (PHB14)
 picture:
+Store:
+  - General Store
 ---
 #### Silk Rope (50 feet)
 

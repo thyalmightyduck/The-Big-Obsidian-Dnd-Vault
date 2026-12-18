@@ -12,6 +12,7 @@ ItemDesc: As a bonus action, you can expend any number of the belt's charges to 
 ItemWeight: "~"
 Source: Quests from the Infinite Staircase (QftIS)
 picture: Antigravity Belt BGR PNG.png
+Store:
 ---
 #### Antigravity Belt
 

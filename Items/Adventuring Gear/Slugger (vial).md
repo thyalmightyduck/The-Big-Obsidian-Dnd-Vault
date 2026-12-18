@@ -11,6 +11,8 @@ ItemDesc: These enhanced acids are called *Sluggers*, cost 40 GP, and weigh the 
 ItemWeight: 1 lb.
 Source: "Grim Hallow: Monster Grimoire 2024 (GHMG24)"
 picture:
+Store:
+  - Herbalist
 ---
 #### Slugger (vial)
 

@@ -11,6 +11,7 @@ ItemDesc: Sheltering Hands Trinkets
 ItemWeight: "~"
 Source: Arcana Unleashed (AU)
 picture:
+Store:
 ---
 #### Sheltering Hands Trinket
 

@@ -11,6 +11,8 @@ ItemDesc: Any creature that ingests a ryath root gains 2d4 temporary hit points.
 ItemWeight: "~"
 Source: Tomb of Annihilation (ToA)
 picture:
+Store:
+  - Herbalist
 ---
 #### Ryath Root
 

@@ -9,6 +9,7 @@ ItemWeight:
 Source:
 picture:
 Rarity: Mundane
+Store:
 ---
 #### Silver headdress with amber and red-coral feathers (Sun Empire)
 

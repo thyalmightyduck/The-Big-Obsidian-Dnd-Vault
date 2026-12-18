@@ -11,6 +11,9 @@ ItemDesc: A Barrel holds up to 40 gallons of liquid or up to 4 cubic feet of dry
 ItemWeight: 70 lb.
 Source: Player's Handbook 2024 (PHB24)
 picture:
+Store:
+  - General Store
+  - Herbalist
 ---
 #### Barrel
 

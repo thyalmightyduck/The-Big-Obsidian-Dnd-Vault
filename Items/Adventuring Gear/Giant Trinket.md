@@ -11,6 +11,7 @@ ItemDesc: While exploring your home, you discovered some trivial remnant of the 
 ItemWeight: "~"
 Source: "Bigby Presents: Glory of the Giants (BGG)"
 picture:
+Store:
 ---
 #### Giant Trinket
 

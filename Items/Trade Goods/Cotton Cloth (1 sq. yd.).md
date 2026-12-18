@@ -1,5 +1,6 @@
 ---
 Rarity: Mundane
+Store:
 ---
 #### Cotton Cloth (1 sq. yd.)
 

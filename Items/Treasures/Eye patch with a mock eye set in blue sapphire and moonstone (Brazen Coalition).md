@@ -9,6 +9,7 @@ ItemWeight:
 Source:
 picture:
 Rarity: Mundane
+Store:
 ---
 #### Eye patch with a mock eye set in blue sapphire and moonstone (Brazen Coalition)
 

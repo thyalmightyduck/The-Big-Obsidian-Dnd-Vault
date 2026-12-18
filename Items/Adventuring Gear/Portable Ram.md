@@ -11,6 +11,9 @@ ItemDesc: You can use a Portable Ram to break down doors. When doing so, you gai
 ItemWeight: 35 lb.
 Source: Player's Handbook 2024 (PHB24)
 picture:
+Store:
+  - Blacksmith
+  - General Store
 ---
 #### Portable Ram
 

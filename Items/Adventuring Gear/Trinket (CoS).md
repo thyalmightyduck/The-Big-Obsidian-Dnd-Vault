@@ -13,6 +13,7 @@ Source: Curse of Strahd (CoS)
 picture:
 aliases:
   - Trinket
+Store:
 ---
 #### Trinket
 

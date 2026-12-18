@@ -11,6 +11,8 @@ ItemDesc: A Waterskin holds up to 4 pints. If you don't drink sufficient water, 
 ItemWeight: 5 lb. (full)
 Source: Player's Handbook 2024 (PHB24)
 picture:
+Store:
+  - General Store
 ---
 #### Waterskin
 

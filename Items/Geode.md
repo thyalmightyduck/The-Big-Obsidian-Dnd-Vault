@@ -1,5 +1,6 @@
 ---
 Rarity: Mundane
+Store:
 ---
 *Delerium*
 *5,000 GP, 20 lb.*

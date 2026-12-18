@@ -11,6 +11,8 @@ ItemDesc: "***Upkeep.*** When you make an attack roll with a silver weapon or pi
 ItemWeight: 0.32 oz.
 Source: "Vampire: The Masquerade - Bound by Blood (VtMBB)"
 picture:
+Store:
+  - Blacksmith
 ---
 #### Needle, Silver
 

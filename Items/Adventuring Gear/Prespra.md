@@ -12,6 +12,8 @@ ItemDesc: A creature subjected to Prespra must succeed on a DC 11 Constitution s
 ItemWeight: "~"
 Source: "Forgotten Realms: Adventures in Faerûn (FRAiF)"
 picture:
+Store:
+  - Herbalist
 ---
 #### Prespra
 

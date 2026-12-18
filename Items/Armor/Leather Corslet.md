@@ -12,6 +12,8 @@ ItemDesc: AC 12 + Dex (max 3). A close-fitting shirt of hardened leather with lo
 ItemWeight: 10 lb.
 Source: The Lord of the Rings Roleplaying (TLotRR)
 picture:
+Store:
+  - Blacksmith
 ---
 #### Leather Corslet
 

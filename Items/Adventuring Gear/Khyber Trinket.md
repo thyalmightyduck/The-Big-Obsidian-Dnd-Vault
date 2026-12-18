@@ -11,6 +11,7 @@ ItemDesc: Trinkets from Khyber
 ItemWeight: "~"
 Source: "Eberron: Rising from the Last War"
 picture:
+Store:
 ---
 #### Khyber Trinket
 

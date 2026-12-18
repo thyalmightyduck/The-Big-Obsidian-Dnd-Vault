@@ -11,6 +11,7 @@ ItemDesc: Purple Dragon Knight Trinkets
 ItemWeight: "~"
 Source: "Forgotten Realms: Heroes of Faerûn (FRHoF)"
 picture:
+Store:
 ---
 #### Purple Dragon Knight Trinket
 

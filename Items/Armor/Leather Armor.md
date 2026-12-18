@@ -12,6 +12,9 @@ ItemDesc: AC 11 + Dex
 ItemWeight: 10 lb.
 Source: Player's Handbook 2024 (PHB24)
 picture: Leather Armor BGR PNG.png
+Store:
+  - Blacksmith
+  - General Store
 ---
 #### Leather Armor
 

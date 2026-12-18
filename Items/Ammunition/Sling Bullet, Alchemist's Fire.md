@@ -11,6 +11,8 @@ ItemDesc: "***Alchemist's Fire.*** When one of these pieces of Alchemical Ammuni
 ItemWeight: 1/5 lb.
 Source: "Grim Hallow: Player's Guide 2024 (GHPG24)"
 picture:
+Store:
+  - Magic Shop
 ---
 #### Sling Bullet, Alchemist's Fire
 

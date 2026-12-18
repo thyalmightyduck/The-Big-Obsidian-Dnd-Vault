@@ -1,5 +1,6 @@
 ---
 Rarity: Mundane
+Store:
 ---
 #### Gold
 

@@ -11,6 +11,8 @@ ItemDesc: Advanced Ammunition named after a damage type deals that damage type. 
 ItemWeight: 1.6 oz.
 Source: "Grim Hallow: Player's Guide 2024 (GHPG24)"
 picture:
+Store:
+  - Blacksmith
 ---
 #### Arrow, Slashing
 

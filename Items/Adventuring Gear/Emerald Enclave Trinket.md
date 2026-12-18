@@ -11,6 +11,7 @@ ItemDesc: Emerald Enclave Trinkets
 ItemWeight: "~"
 Source: "Forgotten Realms: Heroes of Faerûn (FRHoF)"
 picture:
+Store:
 ---
 #### Emerald Enclave Trinket
 

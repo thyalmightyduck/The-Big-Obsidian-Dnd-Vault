@@ -11,6 +11,8 @@ ItemDesc: A scale includes a small balance, pans, and a suitable assortment of w
 ItemWeight: 3 lb.
 Source: Player's Handbook 2024 (PHB24)
 picture:
+Store:
+  - General Store
 ---
 #### Merchant's Scale
 

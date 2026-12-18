@@ -11,6 +11,8 @@ ItemDesc: Dex Save DC 8 + Dex Mod Prof. 20ft. 1d4 Fire damage and start burning
 ItemWeight: 1 lb.
 Source: Player's Handbook 2024 (PHB24)
 WeaponDamage: 1d4 Fire
+Store:
+  - Herbalist
 ---
 #### Alchemist's Fire
 

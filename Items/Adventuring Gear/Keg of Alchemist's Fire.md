@@ -11,6 +11,7 @@ ItemDesc: A keg of alchemist's fire lobbed at a creature or an object deals 21 (
 ItemWeight: "~"
 Source: Light of Xaryxis (LoX)
 picture:
+Store:
 ---
 #### Keg of Alchemist's Fire
 

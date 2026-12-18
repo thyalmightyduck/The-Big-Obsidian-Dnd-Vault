@@ -9,6 +9,7 @@ ItemWeight:
 Source:
 picture:
 Rarity: Mundane
+Store:
 ---
 #### Ceremonial silver dagger with gold pommel and black pearl (Legion of Dusk)
 

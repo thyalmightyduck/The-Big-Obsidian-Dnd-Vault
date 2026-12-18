@@ -11,6 +11,9 @@ ItemDesc: Using a Crowbar gives you Advantage on Strength checks where the Crowb
 ItemWeight: 5 lb.
 Source: Player's Handbook 2024 (PHB24)
 picture:
+Store:
+  - Blacksmith
+  - General Store
 ---
 #### Crowbar
 

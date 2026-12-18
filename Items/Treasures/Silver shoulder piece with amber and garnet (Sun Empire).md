@@ -9,6 +9,7 @@ ItemWeight:
 Source:
 picture:
 Rarity: Mundane
+Store:
 ---
 #### Silver shoulder piece with amber and garnet (Sun Empire)
 

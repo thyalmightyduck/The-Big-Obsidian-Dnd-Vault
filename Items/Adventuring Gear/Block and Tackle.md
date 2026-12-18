@@ -11,6 +11,8 @@ ItemDesc: A *Block and Tackle* allows you to hoist up to four times the weight y
 ItemWeight: 5 lb.
 Source: Player's Handbook 2024 (PHB24)
 picture:
+Store:
+  - General Store
 ---
 #### Block and Tackle
 

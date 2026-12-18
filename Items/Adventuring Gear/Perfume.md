@@ -11,6 +11,8 @@ ItemDesc: Perfume comes in a 4-ounce vial. For 1 hour after applying Perfume to 
 ItemWeight: "~"
 Source: Player's Handbook 2024 (PHB24)
 picture:
+Store:
+  - General Store
 ---
 #### Perfume
 

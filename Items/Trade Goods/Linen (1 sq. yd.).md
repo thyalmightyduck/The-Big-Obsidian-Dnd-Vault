@@ -1,5 +1,6 @@
 ---
 Rarity: Mundane
+Store:
 ---
 #### Linen (1 sq. yd.)
 

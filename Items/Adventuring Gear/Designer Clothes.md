@@ -11,6 +11,8 @@ ItemDesc: Zephyr & Co. sells garments designed by well-known tailors throughout 
 ItemWeight: 6 lb.
 Source: Humblewood Tales
 picture:
+Store:
+  - General Store
 ---
 #### Designer Clothes
 

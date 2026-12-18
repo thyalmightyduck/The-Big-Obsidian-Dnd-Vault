@@ -11,6 +11,8 @@ ItemDesc: A Tinderbox is a small container holding flint, fire steel, and tinder
 ItemWeight: 1 lb.
 Source: Player's Handbook 2024 (PHB24)
 picture:
+Store:
+  - General Store
 ---
 #### Tinderbox
 

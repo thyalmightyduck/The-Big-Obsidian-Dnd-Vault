@@ -11,6 +11,8 @@ ItemDesc: Soothsalts are consumed orally in lozenge-sized doses, and frequent us
 ItemWeight: "~"
 Source: Explorer's Guide to Wildemount (EGW)
 picture:
+Store:
+  - Herbalist
 ---
 #### Soothsalts
 

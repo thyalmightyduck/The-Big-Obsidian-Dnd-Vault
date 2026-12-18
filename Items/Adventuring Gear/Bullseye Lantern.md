@@ -11,6 +11,8 @@ ItemDesc: A Bullseye Lantern burns Oil as fuel to cast Bright Light in a 60-foot
 ItemWeight: 2 lb.
 Source: Player's Handbook 2024 (PHB24)
 picture:
+Store:
+  - General Store
 ---
 #### Bullseye Lantern
 

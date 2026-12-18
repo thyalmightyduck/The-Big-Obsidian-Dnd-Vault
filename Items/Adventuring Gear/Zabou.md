@@ -11,6 +11,8 @@ ItemDesc: Zabou mushrooms feed on offal and the rotting wood of dead trees. If h
 ItemWeight: "~"
 Source: Tomb of Annihilation (ToA)
 picture:
+Store:
+  - Herbalist
 ---
 #### Zabou
 

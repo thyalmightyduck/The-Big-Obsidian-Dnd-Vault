@@ -11,6 +11,8 @@ ItemDesc: Most commonly found inside a bag of ball bearings.
 ItemWeight: 0.032 oz.
 Source: Player's Handbook 2014 (PHB14)
 picture:
+Store:
+  - General Store
 ---
 #### Ball Bearing
 

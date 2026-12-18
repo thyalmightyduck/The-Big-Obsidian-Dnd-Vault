@@ -11,6 +11,7 @@ ItemDesc: While you're wearing this tabard, NPCs in the Keep on the Borderlands 
 ItemWeight: "~"
 Source: Heroes of the Borderlands
 picture:
+Store:
 ---
 #### Borderlands Tabard
 

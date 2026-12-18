@@ -11,6 +11,8 @@ ItemDesc: Alchemical Ammunition is heavier than normal; the weapon's normal and 
 ItemWeight: 1/5 lb.
 Source: "Grim Hallow: Player's Guide 2024 (GHPG24)"
 picture:
+Store:
+  - Magic Shop
 ---
 #### Arrow, Alchemist's Fire
 

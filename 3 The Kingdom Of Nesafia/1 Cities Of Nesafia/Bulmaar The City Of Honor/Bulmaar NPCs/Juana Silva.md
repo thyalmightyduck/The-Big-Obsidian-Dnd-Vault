@@ -22,3 +22,5 @@ Her relatives are trying to arrange a marriage.
 **Languages:** Common, Halfling
 **Attacks:** Melee +1 / 1d4-1, Ranged +5 / 1d4+3, Grapple +3
 **Possessions:** 90 gp.
+
+![[Juana Silva.png]]

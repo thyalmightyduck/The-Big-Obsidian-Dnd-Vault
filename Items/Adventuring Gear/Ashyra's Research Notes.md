@@ -11,6 +11,7 @@ ItemDesc: When you fail an Intelligence (Arcana) check to recall lore, you can s
 ItemWeight: "~"
 Source: "Where Evil Lives: The MCDM Book of Boss Battles (WEL)"
 picture:
+Store:
 ---
 #### Ashyra's Research Notes
 

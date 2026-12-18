@@ -18,6 +18,10 @@ ItemDesc: |-
 ItemWeight: 8 lb.
 Source: Player's Handbook 2024 (PHB24)
 picture:
+Store:
+  - General Store
+  - Herbalist
+  - Magic Shop
 ---
 #### Alchemist's Supplies
 

@@ -11,6 +11,10 @@ ItemDesc: Ink comes in a 1-ounce bottle, which provides enough ink to write abou
 ItemWeight: "~"
 Source: Player's Handbook 2024 (PHB24)
 picture:
+Store:
+  - General Store
+  - Herbalist
+  - Magic Shop
 ---
 #### Ink
 

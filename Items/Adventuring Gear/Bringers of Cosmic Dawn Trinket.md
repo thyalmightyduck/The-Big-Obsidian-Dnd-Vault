@@ -11,6 +11,7 @@ ItemDesc: Bringers of Cosmic Dawn Trinkets
 ItemWeight: "~"
 Source: Arcana Unleashed (AU)
 picture:
+Store:
 ---
 #### Bringers of Cosmic Dawn Trinket
 

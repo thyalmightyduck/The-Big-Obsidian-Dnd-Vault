@@ -12,6 +12,8 @@ ItemDesc: AC 17. Also called tvifold brynja, the rings of this chain mail are do
 ItemWeight: 65 lb.
 Source: Northlands Worldbook (NWB)
 picture:
+Store:
+  - Blacksmith
 ---
 #### Double Mail
 

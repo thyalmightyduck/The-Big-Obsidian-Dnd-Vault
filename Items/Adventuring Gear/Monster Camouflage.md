@@ -11,6 +11,10 @@ ItemDesc: A suit of Monster Camouflage looks like a Beast or Monstrosity, such a
 ItemWeight: 6 lb.
 Source: "Forgotten Realms: Heroes of Faerûn (FRHoF)"
 picture: Monster Camouflage BGR PNG.png
+Store:
+  - Blacksmith
+  - General Store
+  - Magic Shop
 ---
 #### Monster Camouflage
 

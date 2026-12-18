@@ -11,6 +11,8 @@ ItemDesc: When rung as a Utilize action, a Bell produces a sound that can be hea
 ItemWeight: "~"
 Source: Player's Handbook 2024 (PHB24)
 picture:
+Store:
+  - General Store
 ---
 #### Bell
 

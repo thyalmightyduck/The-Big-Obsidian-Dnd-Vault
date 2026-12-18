@@ -11,6 +11,8 @@ ItemDesc: "***Holy Water.*** When one of these pieces of Alchemical Ammunition h
 ItemWeight: 1/5 lb.
 Source: "Grim Hallow: Player's Guide 2024 (GHPG24)"
 picture:
+Store:
+  - Magic Shop
 ---
 #### Sling Bullet, Holy Water
 

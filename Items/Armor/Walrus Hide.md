@@ -12,6 +12,8 @@ ItemDesc: AC 13 + Dex (max 2). These thick, treated walrus hide suits are flexib
 ItemWeight: 20 lb.
 Source: Northlands Worldbook (NWB)
 picture:
+Store:
+  - Blacksmith
 ---
 #### Walrus Hide
 

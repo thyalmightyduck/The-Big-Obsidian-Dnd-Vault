@@ -11,6 +11,8 @@ ItemDesc: Firearm Bullets are destroyed upon use in a modern firearm.
 ItemWeight: 1/5 lb.
 Source: Player's Handbook 2024 (PHB24)
 picture:
+Store:
+  - Blacksmith
 ---
 #### Firearm Bullet
 

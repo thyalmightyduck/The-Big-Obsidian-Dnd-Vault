@@ -11,6 +11,7 @@ ItemDesc: "This book contains Xorannox's collection of dirty secrets about other
 ItemWeight: "~"
 Source: "Where Evil Lives: The MCDM Book of Boss Battles (WEL)"
 picture:
+Store:
 ---
 #### Book of Secrets
 

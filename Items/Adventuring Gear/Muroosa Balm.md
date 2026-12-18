@@ -11,6 +11,8 @@ ItemDesc: This paste made from the muroosa bush is known to help prevent sunburn
 ItemWeight: "~"
 Source: Explorer's Guide to Wildemount (EGW)
 picture:
+Store:
+  - Herbalist
 ---
 #### Muroosa Balm
 

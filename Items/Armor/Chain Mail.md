@@ -12,6 +12,8 @@ ItemDesc: AC 16. The wearer has Disadvantage on Dexterity (Stealth) checks. If t
 ItemWeight: 55 lb.
 Source: Player's Handbook 2024 (PHB24)
 picture: Chain Mail BGR PNG.png
+Store:
+  - Blacksmith
 ---
 #### Chain Mail
 

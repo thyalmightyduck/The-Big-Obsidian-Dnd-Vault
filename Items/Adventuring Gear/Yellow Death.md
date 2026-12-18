@@ -12,6 +12,8 @@ ItemDesc: A creature subjected to Yellow Death makes a DC 13 Constitution saving
 ItemWeight: "~"
 Source: "Forgotten Realms: Adventures in Faerûn (FRAiF)"
 picture:
+Store:
+  - Herbalist
 ---
 #### Yellow Death
 

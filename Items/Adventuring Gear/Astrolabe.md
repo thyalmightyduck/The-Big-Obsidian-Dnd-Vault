@@ -11,6 +11,8 @@ ItemDesc: An Astrolabe is a small instrument made of metal that can be used as a
 ItemWeight: 1 lb.
 Source: The Magus Class 2024 (TMC24)
 picture:
+Store:
+  - General Store
 ---
 #### Astrolabe
 

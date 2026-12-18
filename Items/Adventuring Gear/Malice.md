@@ -12,6 +12,8 @@ ItemDesc: A creature subjected to Malice must succeed on a DC 15 Constitution sa
 ItemWeight: "~"
 Source: Dungeon Master's Guide 2024 (DMG24)
 picture:
+Store:
+  - Herbalist
 ---
 #### Malice
 

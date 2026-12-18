@@ -18,6 +18,8 @@ tags:
   - MartialWeapon
   - LightProperty
   - GHPG24
+Store:
+  - Blacksmith
 ---
 ## Grim Hallow Player’s Guide 2024 (GHPG24)
 #### Buckler

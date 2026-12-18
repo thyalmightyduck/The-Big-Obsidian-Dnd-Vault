@@ -11,6 +11,7 @@ ItemDesc: This backpack-sized device holds a balloon-based parachute. If you fal
 ItemWeight: "~"
 Source: "Dragonlance: Shadow of the Dragon Queen (DSotDQ)"
 picture: Narycrash BGR PNG.png
+Store:
 ---
 #### Narycrash
 

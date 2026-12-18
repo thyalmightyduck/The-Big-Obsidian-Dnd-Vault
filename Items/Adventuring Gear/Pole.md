@@ -11,6 +11,9 @@ ItemDesc: A Pole is 10 feet long. You can use it to touch something up to 10 fee
 ItemWeight: 7 lb.
 Source: Player's Handbook 2024 (PHB24)
 picture:
+Store:
+  - Blacksmith
+  - General Store
 ---
 #### Pole
 

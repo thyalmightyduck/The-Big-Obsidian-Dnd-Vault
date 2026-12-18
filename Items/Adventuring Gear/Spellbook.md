@@ -11,6 +11,8 @@ ItemDesc: Essential for wizards, a spellbook is a leather-bound tome with 100 bl
 ItemWeight: 3 lb.
 Source: Player's Handbook 2014 (PHB14)
 picture:
+Store:
+  - Magic Shop
 ---
 #### Spellbook
 

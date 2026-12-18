@@ -13,6 +13,9 @@ ItemDesc: A Blessed Stake is a necessary tool in the arsenal of vampire hunters 
 ItemWeight: 1.6 oz.
 Source: "Grim Hallow: Player's Guide 2024 (GHPG24)"
 picture:
+Store:
+  - Blacksmith
+  - General Store
 ---
 ## Grim Hallow Player’s Guide 2024 (GHPG24)
 #### Blessed Stake

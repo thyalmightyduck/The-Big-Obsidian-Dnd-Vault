@@ -13,6 +13,7 @@ ItemWeight:
 Source:
 picture:
 Rarity: Mundane
+Store:
 ---
 **Weapon:** 1d8 Piercing, Advanced Weapon, Ranged Weapon
 **Properties:** Ammunition (Range 80/300 ft.; Bolt), Magazine (6), Repeater, Two‑Handed

@@ -12,6 +12,8 @@ Rarity: Mundane
 ItemType: Armor
 aliases:
   - Shields
+Store:
+  - Blacksmith
 ---
 Armor (Shield)
 *10 GP, 6 lb.*

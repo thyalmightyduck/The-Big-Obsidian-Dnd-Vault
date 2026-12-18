@@ -1,0 +1,21 @@
+{
+  "id": "map-1797565506935-701090",
+  "name": "Trading Post Occupied Light 14x14 72 DPI",
+  "mapFilePath": "atlas-vtt/assets/Trading_Post_Occupied_Light_14x14_72_DPI_1797565506793_mveu0g.jpg",
+  "tags": [],
+  "collection": "Default",
+  "createdAt": 1797565506935,
+  "modifiedAt": 1797565506935,
+  "atlasRecord": {
+    "format": 1,
+    "type": "map",
+    "name": "Trading Post Occupied Light 14x14 72 DPI",
+    "mapFilePath": "atlas-vtt/assets/Trading_Post_Occupied_Light_14x14_72_DPI_1797565506793_mveu0g.jpg",
+    "collection": "Default",
+    "tags": [],
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Trading_Post_Occupied_Light_14x14_72_DPI_1797565506793_mveu0g-30282e3c.webp",
+    "id": "map-1797565506935-701090",
+    "createdAt": 1797565506935,
+    "modifiedAt": 1797565506935
+  }
+}

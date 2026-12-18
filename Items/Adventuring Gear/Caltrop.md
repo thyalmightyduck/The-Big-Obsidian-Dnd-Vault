@@ -11,6 +11,8 @@ ItemDesc: As an action, you can spread a single bag of caltrops to cover a 5-foo
 ItemWeight: 1.6 oz.
 Source: Player's Handbook 2014 (PHB14)
 picture:
+Store:
+  - General Store
 ---
 #### Caltrop
 

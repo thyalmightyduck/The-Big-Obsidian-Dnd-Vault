@@ -11,6 +11,8 @@ ItemDesc: This ammunition works like an Armor-Piercing Melee weapon, but you fir
 ItemWeight: 1.6 oz.
 Source: "Grim Hallow: Player's Guide 2024 (GHPG24)"
 picture:
+Store:
+  - Blacksmith
 ---
 #### Bolt, Armor-Piercing
 

@@ -11,6 +11,10 @@ ItemDesc: A Memento Mori is a physical remnant of a deceased humanoid typically 
 ItemWeight: 2 lb.
 Source: The Magus Class 2024 (TMC24)
 picture:
+Store:
+  - General Store
+  - Herbalist
+  - Magic Shop
 ---
 #### Humanoid Skull
 

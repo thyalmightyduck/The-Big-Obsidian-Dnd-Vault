@@ -11,6 +11,7 @@ ItemDesc: Crucible Keepers Trinkets
 ItemWeight: "~"
 Source: Arcana Unleashed (AU)
 picture:
+Store:
 ---
 #### Crucible Keepers Trinket
 

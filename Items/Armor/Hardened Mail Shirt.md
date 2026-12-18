@@ -12,6 +12,8 @@ ItemDesc: AC 15 + Dex (max 2). This chain shirt has rings of adamantine or mithr
 ItemWeight: 40 lb.
 Source: Northlands Worldbook (NWB)
 picture:
+Store:
+  - Blacksmith
 ---
 #### Hardened Mail Shirt
 

@@ -11,6 +11,7 @@ ItemDesc: A creature using the balm adds double their proficiency bonus to any a
 ItemWeight: "~"
 Source: "Where Evil Lives: The MCDM Book of Boss Battles (WEL)"
 picture:
+Store:
 ---
 #### Balm of Shifting Form
 

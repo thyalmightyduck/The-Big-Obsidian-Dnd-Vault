@@ -11,6 +11,9 @@ ItemDesc: This robe appeals to Elementals associated with a particular Elemental
 ItemWeight: 6 lb.
 Source: "Forgotten Realms: Heroes of Faerûn (FRHoF)"
 picture: Genie Robe BGR PNG.png
+Store:
+  - General Store
+  - Magic Shop
 ---
 #### Genie Robe
 

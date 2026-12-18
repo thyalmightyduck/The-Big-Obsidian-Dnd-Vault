@@ -11,6 +11,8 @@ ItemDesc: A type of Ammunition for weapons with the Artillery property. Ammuniti
 ItemWeight: 10 lb.
 Source: Steinhardt's Guide to Eldritch Hunt Player Pack
 picture:
+Store:
+  - Blacksmith
 ---
 #### Cannonball
 

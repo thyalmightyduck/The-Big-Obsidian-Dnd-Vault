@@ -12,6 +12,7 @@ ItemDesc: As an action, you can either throw a grenade at a point up to 60 feet 
 ItemWeight: 7 lb.
 Source: Dungeon Master's Guide 2024 (DMG24)
 picture:
+Store:
 ---
 #### Grenade Launcher
 
