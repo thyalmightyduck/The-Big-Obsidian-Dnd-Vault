@@ -17,6 +17,7 @@ ItemWeight: 2 lb.
 Source: Monsters of Drakkenheim (MoDk)
 picture:
 Store:
+  - Magic Shop
 ---
 #### Crystal
 
