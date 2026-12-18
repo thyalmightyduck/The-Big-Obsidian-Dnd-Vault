@@ -23,3 +23,5 @@ To pay off her debts; and to get a good night's sleep
 **Languages:** Common
 **Attacks:**  Melee +2 / 1d4+0, Ranged +2 / 1d4+0, Grapple +0
 **Possessions:** 3 Alchemist’s fire.
+
+![[Eleanor Alby.png]]

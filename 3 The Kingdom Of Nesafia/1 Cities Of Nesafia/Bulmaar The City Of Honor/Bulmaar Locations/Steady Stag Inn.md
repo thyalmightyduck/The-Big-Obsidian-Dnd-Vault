@@ -21,7 +21,8 @@ The inn is a grand stone-walled building, with a red tile roof and a tiled mosai
 [[Bethrynna Xistsrith]]
 ![[Bethrynna Xistsrith.png]]
 #### Patron 2
-
+[[Eleanor Alby]]
+![[Eleanor Alby.png]]
 #### Patron 3
 ### Rumors
 1. The ravens of the Timber Lodge have gained sentience and speech
