@@ -9,13 +9,12 @@ Rarity: Very Rare
 Progress: Game Ready
 ItemType: Ammunition
 Price: 20000 GP
-ItemWeight:
+ItemWeight: 0.32 oz.
 Source: Dungeon Master’s Guide 2024 (DMG24)
 picture:
 Store: Magic Shop
-ItemDesc:
+ItemDesc: You have a +3 bonus to attack and damage rolls made with this piece of magic ammunition. Once it hits a target, the ammunition is no longer magical.
 ---
-# Dungeon Master’s Guide 2024 (DMG24)
 #### +3 Needle, Silver
 ***Ammunition ([[Needle, Silver]]), Very Rare, 0.32 oz.***
 

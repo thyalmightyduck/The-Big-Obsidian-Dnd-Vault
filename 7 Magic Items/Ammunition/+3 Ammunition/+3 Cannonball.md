@@ -8,13 +8,12 @@ Rarity: Very Rare
 Progress: Game Ready
 ItemType: Ammunition
 Price: 20000 GP
-ItemWeight:
+ItemWeight: 10 lb.
 Source: Dungeon Master’s Guide 2024 (DMG24)
 picture:
 Store: Magic Shop
-ItemDesc:
+ItemDesc: You have a +3 bonus to attack and damage rolls made with this piece of magic ammunition. Once it hits a target, the ammunition is no longer magical.
 ---
-# Dungeon Master’s Guide 2024 (DMG24)
 #### +3 Cannonball
 ***Ammunition ([[Cannonball]]), Very Rare, 10 lb.***
 
@@ -33,7 +32,7 @@ Firearm ammunition is destroyed upon use.
 ```itemcard
 name: "+3 Cannonball"
 type: "Ammunition (Cannonball), 10 lb."
-subtype: "Very Rare"
+rarity: "Very Rare"
 attunement: "False"
 price: "20,000 GP x10"
 text_align: "center"

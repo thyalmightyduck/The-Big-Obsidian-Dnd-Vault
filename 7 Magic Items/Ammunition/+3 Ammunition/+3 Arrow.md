@@ -12,7 +12,7 @@ ItemWeight: 0.8 oz.
 Source: Dungeon Master’s Guide 2024 (DMG24)
 picture:
 Store: Magic Shop
-ItemDesc:
+ItemDesc: You have a +3 bonus to attack and damage rolls made with this piece of magic ammunition. Once it hits a target, the ammunition is no longer magical.
 ---
 #### +3 Arrow
 ***Ammunition ([[Arrow]]), Very Rare, 0.8 oz.***
