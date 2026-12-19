@@ -14,6 +14,7 @@ Source: Dungeon Master's Guide 2024 (DMG24)
 picture:
 Store: Magic Shop
 ItemDesc:
+  - You have a +1 bonus to attack and damage rolls made with this piece of magic ammunition. Once it hits a target, the ammunition is no longer magical.
 ---
 #### +1 Bullet, Wooden
 ***Ammunition ([[Bullet, Wooden]]), Uncommon, 1.6 oz.***

@@ -13,6 +13,7 @@ Source: Dungeon Master's Guide 2024 (DMG24)
 picture:
 Store: Magic Shop
 ItemDesc:
+  - You have a +2 bonus to attack and damage rolls made with this piece of magic ammunition. Once it hits a target, the ammunition is no longer magical.
 ---
 #### +2 Bolt, Silver
 ***Ammunition ([[Bolt, Silver]]), Rare, 1.2 oz.***

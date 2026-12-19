@@ -10,7 +10,7 @@ Progress: Game Ready
 ItemType: Ammunition
 Price: 20000 GP
 ItemWeight:
-Source:
+Source: Dungeon Master’s Guide 2024 (DMG24)
 picture:
 Store: Magic Shop
 ItemDesc:
