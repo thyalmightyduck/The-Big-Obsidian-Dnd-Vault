@@ -9,6 +9,7 @@ ItemDesc:
 ItemWeight:
 Source:
 picture:
+Store:
 ---
 #### Orb of Shielding (Lamannian Flint)
 

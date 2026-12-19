@@ -9,6 +9,7 @@ ItemDesc:
 ItemWeight:
 Source:
 picture:
+Store:
 ---
 #### +1 Chain Mail of Acid Resistance
 

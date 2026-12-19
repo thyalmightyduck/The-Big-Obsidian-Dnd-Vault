@@ -9,6 +9,7 @@ ItemDesc:
 ItemWeight:
 Source:
 picture:
+Store:
 ---
 #### Scroll of Protection (Humanoids)
 

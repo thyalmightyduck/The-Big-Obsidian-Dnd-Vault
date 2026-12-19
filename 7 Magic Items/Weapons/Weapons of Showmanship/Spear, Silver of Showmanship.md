@@ -13,6 +13,7 @@ Weapon Property:
 WeaponDamage:
 WeaponMastery:
 WeaponType:
+Store:
 ---
 #### Spear, Silver of Showmanship
 

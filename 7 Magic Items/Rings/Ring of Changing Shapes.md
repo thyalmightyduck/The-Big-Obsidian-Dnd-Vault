@@ -9,6 +9,7 @@ ItemDesc:
 ItemWeight:
 Source:
 picture:
+Store:
 ---
 #### Ring of Changing Shapes
 

@@ -9,6 +9,7 @@ ItemDesc:
 ItemWeight:
 Source:
 picture:
+Store:
 ---
 #### Wooden Chain of the Unbroken Circle
 

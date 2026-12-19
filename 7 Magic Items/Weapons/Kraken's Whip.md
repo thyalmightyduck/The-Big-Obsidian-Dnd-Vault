@@ -13,6 +13,7 @@ Weapon Property:
 WeaponDamage:
 WeaponMastery:
 WeaponType:
+Store:
 ---
 #### Kraken's Whip
 

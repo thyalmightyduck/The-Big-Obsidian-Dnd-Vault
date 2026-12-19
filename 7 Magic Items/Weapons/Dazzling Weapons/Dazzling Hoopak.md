@@ -13,6 +13,7 @@ Weapon Property:
 WeaponDamage:
 WeaponMastery:
 WeaponType:
+Store:
 ---
 *Weapon [[Hoopak]], Rare (Requires Attunement)*
 **Weapon:** 1d6 Piercing, Martial Weapon, Melee Weapon

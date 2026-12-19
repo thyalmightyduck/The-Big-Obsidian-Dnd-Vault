@@ -12,6 +12,7 @@ Price:
 ItemDesc:
 ItemWeight:
 picture:
+Store:
 ---
 # The Book of Many Things (BMT)
 #### Bloodseeker Bellows Cannister

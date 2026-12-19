@@ -13,6 +13,7 @@ Weapon Property:
 WeaponDamage:
 WeaponMastery:
 WeaponType:
+Store:
 ---
 #### Shortbow (Wooden Arrows) of Showmanship
 

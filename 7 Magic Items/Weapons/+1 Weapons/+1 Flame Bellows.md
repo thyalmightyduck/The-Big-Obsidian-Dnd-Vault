@@ -13,6 +13,7 @@ Weapon Property:
 WeaponDamage:
 WeaponMastery:
 WeaponType:
+Store:
 ---
 *Weapon [[Items/Weapons/Flame Bellows]], Uncommon*
 **Weapon:** 2d6 Fire Advanced Weapon, Ranged Weapon

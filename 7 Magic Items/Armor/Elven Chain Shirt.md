@@ -10,6 +10,7 @@ ItemDesc:
 ItemWeight:
 Source:
 picture:
+Store:
 ---
 [[Heavy Armor]] ([[Chain Mail]]), Rare
 55 lb.

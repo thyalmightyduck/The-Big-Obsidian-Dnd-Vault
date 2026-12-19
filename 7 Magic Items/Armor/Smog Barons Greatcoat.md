@@ -10,6 +10,7 @@ ItemDesc:
 ItemWeight:
 Source:
 picture:
+Store:
 ---
 # Smog Barons Greatcoat
 > [!infobox]

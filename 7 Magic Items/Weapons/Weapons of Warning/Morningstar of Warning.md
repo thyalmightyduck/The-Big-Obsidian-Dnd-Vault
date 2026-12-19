@@ -13,6 +13,7 @@ Weapon Property:
 WeaponDamage:
 WeaponMastery:
 WeaponType:
+Store:
 ---
 *Weapon [[Morningstar]], Uncommon (Requires Attunement)*
 **Weapon:** 1d8 Piercing, Martial Weapon, Melee Weapon

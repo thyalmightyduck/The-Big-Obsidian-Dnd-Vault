@@ -23,6 +23,7 @@ Weapon Property:
   - Two Handed
 WeaponMastery: Slow
 picture:
+Store:
 ---
 # Dungeon Master’s Guide 2024 (DMG24)
 #### +1 Longbow

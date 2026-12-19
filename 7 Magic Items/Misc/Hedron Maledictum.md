@@ -9,6 +9,7 @@ ItemDesc:
 ItemWeight:
 Source:
 picture:
+Store:
 ---
 *Wonderous Item, Legendary (Requires [[Attunement]])*
 > [!infobox]

@@ -13,6 +13,7 @@ Weapon Property:
 WeaponDamage:
 WeaponMastery:
 WeaponType:
+Store:
 ---
 *Weapon [[Greatsword]], Uncommon*
 **Weapon:** 2d6 Slashing, [[Martial Weapons]], [[Melee Weapons]] 

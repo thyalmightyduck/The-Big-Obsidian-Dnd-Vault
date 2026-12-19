@@ -13,6 +13,7 @@ Weapon Property:
 WeaponDamage:
 WeaponMastery:
 WeaponType:
+Store:
 ---
 *Weapon [[Catchpole]], Rare (Requires Attunement)*
 **Weapon:** 1d6 Piercing Advanced Weapon, Melee Weapon

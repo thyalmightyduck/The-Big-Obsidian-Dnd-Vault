@@ -13,6 +13,7 @@ Weapon Property:
 WeaponDamage:
 WeaponMastery:
 WeaponType:
+Store:
 ---
 *Weapon ([[Cavalry Flail]]), Uncommon*
 **Weapon:** 1d8 Bludgeoning, Advanced Weapon, Melee Weapon

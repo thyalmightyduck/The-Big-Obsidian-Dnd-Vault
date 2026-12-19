@@ -13,6 +13,7 @@ Weapon Property:
 WeaponDamage:
 WeaponMastery:
 WeaponType:
+Store:
 ---
 *Weapon [[Breidox]], Rare (Requires Attunement)*
 **Weapon:** 1d10 Slashing Martial Weapon, Melee Weapon

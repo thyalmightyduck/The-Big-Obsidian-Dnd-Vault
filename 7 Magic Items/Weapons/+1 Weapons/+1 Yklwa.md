@@ -13,6 +13,7 @@ Weapon Property:
 WeaponDamage:
 WeaponMastery:
 WeaponType:
+Store:
 ---
 *Weapon [[Yklwa]], Uncommon*
 **Weapon:** 1d8 Piercing, Simple Weapon, Melee Weapon

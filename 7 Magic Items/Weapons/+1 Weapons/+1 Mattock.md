@@ -13,6 +13,7 @@ Weapon Property:
 WeaponDamage:
 WeaponMastery:
 WeaponType:
+Store:
 ---
 *Weapon [[Mattock]], Uncommon*
 **Weapon:** 1d12 Piercing, Martial Weapon, Melee Weapon

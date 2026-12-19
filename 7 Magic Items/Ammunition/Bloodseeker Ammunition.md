@@ -13,6 +13,7 @@ ItemDesc:
 ItemWeight:
 Source:
 picture:
+Store:
 ---
 # The Book of Many Things (BMT)
 #### Bloodseeker Ammunition

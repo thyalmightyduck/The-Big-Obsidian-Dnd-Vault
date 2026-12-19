@@ -13,6 +13,7 @@ Weapon Property:
 WeaponDamage:
 WeaponMastery:
 WeaponType:
+Store:
 ---
 *Weapon [[Pistol]], Uncommon (Requires Attunement)*
 **Weapon:** 1d10 Piercing, [[Martial Weapons]], [[Ranged Weapons]], [[Firearms]]

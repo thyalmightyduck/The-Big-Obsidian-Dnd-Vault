@@ -13,6 +13,7 @@ Weapon Property:
 WeaponDamage:
 WeaponMastery:
 WeaponType:
+Store:
 ---
 *Uncommon (Requires Attunement)*
 **Weapon:** 1d8 Piercing, [[Simple Weapons]], [[Ranged Weapons]]

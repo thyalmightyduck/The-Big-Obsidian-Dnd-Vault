@@ -12,6 +12,7 @@ Price:
 ItemDesc:
 ItemWeight:
 Source:
+Store:
 ---
 # The Griffon’s Saddlebag, Book 1 2024 (TGS124)
 #### Acidlight Bullet

@@ -12,6 +12,7 @@ Price:
 ItemDesc:
 ItemWeight:
 picture:
+Store:
 ---
 # Book the Many Things (BMT)
 #### Bloodseeker Needle

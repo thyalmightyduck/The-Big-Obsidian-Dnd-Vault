@@ -13,6 +13,7 @@ Weapon Property:
 WeaponDamage:
 WeaponMastery:
 WeaponType:
+Store:
 ---
 *Uncommon*
 **Weapon:** 1d6 Piercing [[Simple Weapons]], [[Melee Weapons]]

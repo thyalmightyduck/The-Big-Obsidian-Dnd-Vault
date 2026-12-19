@@ -13,6 +13,7 @@ Price:
 ItemDesc:
 ItemWeight:
 Source:
+Store:
 ---
 # Dungeon Master’s Guide (DMG24)
 #### Arrow, Wooden of Slaying

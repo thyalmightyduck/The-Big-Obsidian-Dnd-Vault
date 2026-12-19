@@ -13,6 +13,7 @@ Weapon Property:
 WeaponDamage:
 WeaponMastery:
 WeaponType:
+Store:
 ---
 *Weapon [[Blowgun]], Uncommon (Requires Attunement)*
 **Weapon:** 1 Piercing Martial Weapon, Ranged Weapon

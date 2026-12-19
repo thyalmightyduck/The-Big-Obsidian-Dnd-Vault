@@ -13,6 +13,7 @@ Weapon Property:
 WeaponDamage:
 WeaponMastery:
 WeaponType:
+Store:
 ---
 *Weapon [[Items/Weapons/Military Fork]], Rare (Requires Attunement)*
 **Weapon:** 2d6 Piercing, Advanced Weapon, Melee Weapon

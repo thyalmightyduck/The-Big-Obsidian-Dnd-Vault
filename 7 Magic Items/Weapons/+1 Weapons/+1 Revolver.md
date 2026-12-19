@@ -13,6 +13,7 @@ Weapon Property:
 WeaponDamage:
 WeaponMastery:
 WeaponType:
+Store:
 ---
 *Weapon [[Revolver]], Uncommon*
 **Weapon:** 2d6 Piercing, Simple, Ranged, Firearm

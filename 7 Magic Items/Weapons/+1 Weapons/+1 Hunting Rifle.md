@@ -13,6 +13,7 @@ Weapon Property:
 WeaponDamage:
 WeaponMastery:
 WeaponType:
+Store:
 ---
 *Weapon [[Hunting Rifle]], Uncommon*
 **Weapon:** 2d6 Piercing Simple Weapon, Ranged Weapon, Firearm

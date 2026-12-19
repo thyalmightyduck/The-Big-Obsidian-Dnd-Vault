@@ -13,6 +13,7 @@ Weapon Property:
 WeaponDamage:
 WeaponMastery:
 WeaponType:
+Store:
 ---
 *Uncommon (Requires Attunement)*
 **Weapon:** 2d4 Piercing Martial Weapon, Ranged Weapon, Firearm

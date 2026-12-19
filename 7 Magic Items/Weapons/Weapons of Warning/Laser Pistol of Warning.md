@@ -13,6 +13,7 @@ Weapon Property:
 WeaponDamage:
 WeaponMastery:
 WeaponType:
+Store:
 ---
 *Weapon [[Laser Pistol]], Uncommon (Requires Attunement)*
 **Weapon:** 3d8 Radiant, Futuristic, Martial Weapon, Ranged Weapon, Firearm

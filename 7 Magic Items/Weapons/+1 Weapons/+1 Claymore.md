@@ -13,6 +13,7 @@ Weapon Property:
 WeaponDamage:
 WeaponMastery:
 WeaponType:
+Store:
 ---
 *Weapon ([[Items/Weapons/Claymore]]), Uncommon*
 **Weapon:** 1d8 Piercing Advanced Weapon, Melee Weapon

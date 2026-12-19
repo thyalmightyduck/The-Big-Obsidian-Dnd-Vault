@@ -12,6 +12,7 @@ Price:
 ItemDesc:
 ItemWeight:
 picture:
+Store:
 ---
 #### Dispelling Flare
 

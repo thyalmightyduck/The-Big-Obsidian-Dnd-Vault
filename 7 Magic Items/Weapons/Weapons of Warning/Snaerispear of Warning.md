@@ -13,6 +13,7 @@ Weapon Property:
 WeaponDamage:
 WeaponMastery:
 WeaponType:
+Store:
 ---
 *Weapon [[Snaerispear]], Uncommon (Requires Attunement)*
 **Weapon:** 1d6 Piercing Simple Weapon, Melee Weapon

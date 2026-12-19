@@ -13,6 +13,7 @@ Weapon Property:
 WeaponDamage:
 WeaponMastery:
 WeaponType:
+Store:
 ---
 *Weapon [[Items/Weapons/Punching Dagger]], Uncommon*
 **Weapon:** 1d4 Piercing, Advanced Weapon, Melee Weapon

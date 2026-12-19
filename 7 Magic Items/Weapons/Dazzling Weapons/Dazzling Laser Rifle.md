@@ -17,6 +17,7 @@ Weapon Property:
 WeaponDamage:
 WeaponMastery:
 WeaponType:
+Store:
 ---
 *Weapon [[Laser Rifle]], Rare (Requires [[Attunement]])*
 **Weapon:** 3d8 Radiant, Futuristic, [[Martial Weapons|Martial Weapon]], Ranged Weapon, Firearm

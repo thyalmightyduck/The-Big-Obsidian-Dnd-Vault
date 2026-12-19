@@ -13,6 +13,7 @@ Weapon Property:
 WeaponDamage:
 WeaponMastery:
 WeaponType:
+Store:
 ---
 *Weapon [[Items/Weapons/Repeater Needler]], Uncommon*
 **Weapon:** 1 Piercing, Advanced Weapon, Ranged Weapon

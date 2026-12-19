@@ -13,6 +13,7 @@ Weapon Property:
 WeaponDamage:
 WeaponMastery:
 WeaponType:
+Store:
 ---
 *Weapon [[Handaxe]], Uncommon*
 **Weapon:** 1d6 Slashing Simple Weapon, Melee Weapon

@@ -13,6 +13,7 @@ Weapon Property:
 WeaponDamage:
 WeaponMastery:
 WeaponType:
+Store:
 ---
 *Weapon [[Quarterstaff]], Uncommon*
 **Weapon:** 1d6 Bludgeoning Simple Weapon, Melee Weapon

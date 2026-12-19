@@ -13,6 +13,7 @@ Price:
 ItemDesc:
 ItemWeight:
 Source:
+Store:
 ---
 # Dungeon Master’s Guide 2024 (DMG24)
 #### Ammunition of Slaying

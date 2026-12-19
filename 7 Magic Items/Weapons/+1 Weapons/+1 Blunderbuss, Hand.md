@@ -13,6 +13,7 @@ Weapon Property:
 WeaponDamage:
 WeaponMastery:
 WeaponType:
+Store:
 ---
 *Weapon ([[Blunderbuss, Hand]]), Uncommon*
 **Weapon:** 2d4 Piercing Advanced Weapon, Ranged Weapon

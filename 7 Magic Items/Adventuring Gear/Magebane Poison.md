@@ -8,14 +8,14 @@ tags:
   - TGS2
   - MagicItem
 Progress: Game Ready
-Rarity:
-ItemType:
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+Rarity: Very Rare
+ItemType: Adventuring Gear
+Price: "~"
+ItemDesc: A creature that ingests this poison must make a DC 19 Constitution [[saving throw]]. On a failed save, a creature takes 4d6 poison damage and is [[poisoned]] for 1 hour. If the [[poisoned]] creature is a spellcaster, it takes an additional 4d6 psychic damage and can't cast cantrips until this poison ends. In addition, a [[poisoned]] spellcaster can only cast spells of 1st level or higher by using a spell slot at least 4 levels higher than the desired slot level, without the added benefits of using the higher spell slot level.
+ItemWeight: "~"
+Source: The Griffon’s Saddlebag, Book 2 (TGS2)
+Store:
 ---
-# The Griffon’s Saddlebag, Book 2 (TGS2)
 #### Magebane Poison
 ***Adventuring Gear, Poison, Very Rare***
 

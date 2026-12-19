@@ -12,6 +12,7 @@ ItemDesc:
 ItemWeight:
 Source:
 picture:
+Store:
 ---
 # Dungeon Maser’s Guide 2024 (DMG24)
 #### +3 Paper Cartridge Bullet

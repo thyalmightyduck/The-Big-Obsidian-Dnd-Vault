@@ -6,14 +6,16 @@ tags:
   - Rare
 Rarity: Rare
 Progress: Game Ready
-ItemType:
-Price:
+ItemType: Ammunition
+Price: 2000 GP
 ItemDesc:
-ItemWeight:
-Source:
+  - You have a +2 bonus to attack and damage rolls made with this piece of magic ammunition. Once it hits a target
+  - " the ammunition is no longer magical."
+ItemWeight: 1.2 oz.
+Source: Dungeon Master's Guide 2024 (DMG24)
 picture:
+Store: Magic Shop
 ---
-# Dungeon Master’s Guide 2024 (DMG24)
 #### +2 Bolt, Silver
 ***Ammunition ([[Bolt, Silver]]), Rare, 1.2 oz.***
 

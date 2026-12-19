@@ -13,6 +13,7 @@ Weapon Property:
 WeaponDamage:
 WeaponMastery:
 WeaponType:
+Store:
 ---
 *Weapon [[Lance]], Rare (Requires Attunement)*
 **Weapon:** 1d10 Piercing, Martial Weapon, Melee Weapon

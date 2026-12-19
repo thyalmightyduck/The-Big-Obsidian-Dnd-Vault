@@ -13,6 +13,7 @@ Weapon Property:
 WeaponDamage:
 WeaponMastery:
 WeaponType:
+Store:
 ---
 *Weapoon [[Items/Weapons/Knightly Sword]], Uncommon*
 **Weapon:** 1d8 Slashing, Advanced Weapon, Melee Weapon

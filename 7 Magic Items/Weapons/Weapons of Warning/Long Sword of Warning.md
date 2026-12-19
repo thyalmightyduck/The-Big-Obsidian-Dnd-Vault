@@ -13,6 +13,7 @@ Weapon Property:
 WeaponDamage:
 WeaponMastery:
 WeaponType:
+Store:
 ---
 *Weapon [[Long Sword]], Uncommon (Requires Attunement)*
 **Weapon:** 1d8 Slashing, Martial Weapon, Melee Weapon

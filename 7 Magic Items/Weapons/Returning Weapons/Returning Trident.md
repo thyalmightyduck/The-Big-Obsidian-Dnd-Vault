@@ -13,6 +13,7 @@ Weapon Property:
 WeaponDamage:
 WeaponMastery:
 WeaponType:
+Store:
 ---
 *Uncommon*
 **Weapon:** 1d8 Piercing Martial Weapon, Ranged Weapon

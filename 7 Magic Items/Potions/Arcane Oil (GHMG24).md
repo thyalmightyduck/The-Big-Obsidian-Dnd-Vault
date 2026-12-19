@@ -12,6 +12,7 @@ ItemDesc:
 ItemWeight:
 Source:
 picture:
+Store:
 ---
 ### Grim Hallow: Monster Grimoire 2024 (GHMG24)
 #### Arcane Oil

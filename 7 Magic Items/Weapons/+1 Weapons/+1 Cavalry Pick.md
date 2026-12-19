@@ -13,6 +13,7 @@ Weapon Property:
 WeaponDamage:
 WeaponMastery:
 WeaponType:
+Store:
 ---
 *Weapon ([[Cavalry Pick]]), Uncommon*
 **Weapon:** 1d8 Piercing, Advanced Weapon, Melee Weapon

@@ -13,6 +13,7 @@ Weapon Property:
 WeaponDamage:
 WeaponMastery:
 WeaponType:
+Store:
 ---
 *Weapon [[Sling]], Uncommon*
 **Weapon:** 1d4 Bludgeoning, Simple Weapon, Ranged Weapon

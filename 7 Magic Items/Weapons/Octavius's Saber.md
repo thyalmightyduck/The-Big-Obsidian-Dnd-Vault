@@ -21,6 +21,7 @@ Weapon Property:
 WeaponDamage:
 WeaponMastery:
 WeaponType:
+Store:
 ---
 # The Griffon’s Saddlebag, Book 2 (TGS2)
 #### Octavius's Saber

@@ -7,14 +7,16 @@ tags:
   - DMG24
 Rarity: Rare
 Progress: Game Ready
-ItemType:
-Price:
+ItemType: Ammunition
+Price: 2000 GP
 ItemDesc:
-ItemWeight:
-Source:
+  - You have a +2 bonus to attack and damage rolls made with this piece of magic ammunition. Once it hits a target
+  - " the ammunition is no longer magical."
+ItemWeight: 1/2 lb.
+Source: Dungeon Master's Guide 2024 (DMG24)
 picture:
+Store: Magic Shop
 ---
-# Dungeon Master’s Guide 2024 (DMG24)
 #### +2 Energy Cell
 ***Ammunition ([[Energy Cell]]), Rare, Futuristic, ½ lb.***
 

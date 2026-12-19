@@ -4,15 +4,15 @@ tags:
   - AdventuringGear
   - MagicItem
 Progress: Game Ready
-Rarity:
-ItemType:
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+Rarity: Mundane
+ItemType: Adventuring Gear
+Price: "~"
+ItemDesc: "Spicule's vast tome contains secrets concerning celestials and how to use them to fuel dark magic. You must spend 50 hours studying this tome to gain the following benefits:"
+ItemWeight: "~"
+Source: "Where Evil Lives: The MCDM Book of Boss Battles (WEL)"
 picture:
+Store:
 ---
-# Where Evil Lives: The MCDM Book of Boss Battles (WEL)
 #### Heavenkiller Chronicles
 ***Adventuring Gear***
 

@@ -13,6 +13,7 @@ Weapon Property:
 WeaponDamage:
 WeaponMastery:
 WeaponType:
+Store:
 ---
 *Weapon [[Automatic Rifle]], Rare (Requires Attunement)*
 **Weapon:** 2d8 Piercing Modern, Martial Weapon, Ranged Weapon, Firearm

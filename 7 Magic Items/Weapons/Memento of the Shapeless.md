@@ -17,6 +17,7 @@ Weapon Property:
 WeaponDamage:
 WeaponMastery:
 WeaponType:
+Store:
 ---
 # The Griffon’s Saddlebag, Book 1 2024 (TGS124)
 #### Memento of the Shapeless

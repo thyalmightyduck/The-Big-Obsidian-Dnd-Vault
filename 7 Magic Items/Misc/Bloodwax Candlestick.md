@@ -9,6 +9,7 @@ ItemDesc:
 ItemWeight:
 Source:
 picture:
+Store:
 ---
 *Wondrous Item, Rare (Requires Attunement)*
 

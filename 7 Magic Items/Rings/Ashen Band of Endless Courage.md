@@ -11,6 +11,7 @@ ItemDesc: This metal band is adorned with five gleaming crystals suggesting a be
 ItemWeight: "~"
 Source: "World of Warcraft: Icecrown Citadel (ICC)"
 image:
+Store:
 ---
 #### Ashen Band of Endless Courage
 

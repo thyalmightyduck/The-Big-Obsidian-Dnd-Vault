@@ -13,6 +13,7 @@ Weapon Property:
 WeaponDamage:
 WeaponMastery:
 WeaponType:
+Store:
 ---
 *Weapon [[Light Sentira Lens]], Rare (Requires Attunement)*
 **Weapon:** 1d6 Psychic, Simple Weapon, Ranged Weapon

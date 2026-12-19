@@ -13,6 +13,7 @@ Weapon Property:
 WeaponDamage:
 WeaponMastery:
 WeaponType:
+Store:
 ---
 *Weapon [[Glaive]], Uncommon*
 **Weapon:** 1d10 Slashing Martial Weapon, Melee Weapon

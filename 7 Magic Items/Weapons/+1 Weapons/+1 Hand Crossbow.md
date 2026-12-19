@@ -13,6 +13,7 @@ Weapon Property:
 WeaponDamage:
 WeaponMastery:
 WeaponType:
+Store:
 ---
 *Weapon [[Hand Crossbow]], Uncommon*
 **Weapon:** 1d6 Piercing Martial Weapon, Ranged Weapon

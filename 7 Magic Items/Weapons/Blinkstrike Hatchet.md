@@ -19,6 +19,7 @@ Weapon Property:
 WeaponDamage:
 WeaponMastery:
 WeaponType:
+Store:
 ---
 # bonus_action (Homebrew)
 #### Blindstrike Hatchet

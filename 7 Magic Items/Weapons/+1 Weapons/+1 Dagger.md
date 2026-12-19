@@ -13,6 +13,7 @@ Weapon Property:
 WeaponDamage:
 WeaponMastery:
 WeaponType:
+Store:
 ---
 *Weapon ([[Dagger]]), Uncommon*
 **Weapon:** 1d4 Piercing, Finesse, Light, Thrown (20/60 ft.)

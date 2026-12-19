@@ -13,6 +13,7 @@ Weapon Property:
 WeaponDamage:
 WeaponMastery:
 WeaponType:
+Store:
 ---
 *Weapons [[Dart]], Uncommon (Requires Attunement)*
 **Weapon:** 1d4 Piercing Simple Weapon, Ranged Weapon

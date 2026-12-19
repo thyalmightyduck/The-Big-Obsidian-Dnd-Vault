@@ -13,6 +13,7 @@ Weapon Property:
 WeaponDamage:
 WeaponMastery:
 WeaponType:
+Store:
 ---
 *Weapon [[Spear]], Uncommon*
 **Weapon:** 1d6 Piercing Simple Weapon, Ranged Weapon

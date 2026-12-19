@@ -17,6 +17,7 @@ Weapon Property:
 WeaponDamage:
 WeaponMastery:
 WeaponType:
+Store:
 ---
 # [the_mithral_canvas](https://www.instagram.com/the_mithral_canvas) (Homebrew)
 #### Hook Chain

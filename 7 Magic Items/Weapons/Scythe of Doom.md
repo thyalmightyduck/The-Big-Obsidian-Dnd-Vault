@@ -20,6 +20,7 @@ Weapon Property:
 WeaponDamage:
 WeaponMastery:
 WeaponType:
+Store:
 ---
 # [rudokstraven](https://www.instagram.com/rudokstavern) (Homebrew)
 #### Scythe of Doom

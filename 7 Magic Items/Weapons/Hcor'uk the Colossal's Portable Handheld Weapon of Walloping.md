@@ -13,6 +13,7 @@ Weapon Property:
 WeaponDamage:
 WeaponMastery:
 WeaponType:
+Store:
 ---
 #### Hcor'uk the Colossal's Portable Handheld Weapon of Walloping
 

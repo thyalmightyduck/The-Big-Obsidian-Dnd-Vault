@@ -13,6 +13,7 @@ Weapon Property:
 WeaponDamage:
 WeaponMastery:
 WeaponType:
+Store:
 ---
 *Weapon ([[+1 Acid Fighting Chain]]), Uncommon*
 **Weapon:** 1d4 Bludgeoning Advanced Weapon, Melee Weapon

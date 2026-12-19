@@ -12,6 +12,7 @@ Price:
 ItemDesc:
 ItemWeight:
 picture:
+Store:
 ---
 # Tal’Dorei Campaign Setting Reborn (TDCSR)
 #### Cataclysm Bolts

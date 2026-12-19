@@ -13,6 +13,7 @@ ItemDesc:
 ItemWeight:
 Source:
 picture:
+Store:
 ---
 # Grim Hallow: Campaign Guide 2024 (GHCG24)
 #### Ring of Nightmares

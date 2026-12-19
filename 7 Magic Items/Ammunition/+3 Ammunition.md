@@ -13,6 +13,7 @@ ItemDesc:
 ItemWeight:
 Source:
 picture:
+Store:
 ---
 # Dungeon Master’s Guild 2024 (DMG24)
 #### +3 Ammunition

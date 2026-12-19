@@ -12,6 +12,7 @@ Price:
 ItemDesc:
 ItemWeight:
 picture:
+Store:
 ---
 # Book of Many Things (BMT)
 #### Bloodseeker Flare

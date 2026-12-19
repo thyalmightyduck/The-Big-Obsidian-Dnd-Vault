@@ -13,6 +13,7 @@ Weapon Property:
 WeaponDamage:
 WeaponMastery:
 WeaponType:
+Store:
 ---
 *Weapon [[Submachine Gun]], Rare (Requires Attunement)*
 **Weapon:** 2d4 Piercing Martial Weapon, Ranged Weapon, Firearm

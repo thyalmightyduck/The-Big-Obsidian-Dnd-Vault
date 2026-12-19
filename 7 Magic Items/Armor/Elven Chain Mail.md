@@ -10,6 +10,7 @@ ItemDesc:
 ItemWeight:
 Source:
 picture:
+Store:
 ---
 [[Medium Armor]] ([[Chain Shirt]]), Rare
 20 lb.

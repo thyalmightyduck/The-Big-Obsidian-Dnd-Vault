@@ -13,6 +13,7 @@ Weapon Property:
 WeaponDamage:
 WeaponMastery:
 WeaponType:
+Store:
 ---
 *Weapon [[Items/Weapons/Repeater Crossbow, Hand]], Uncommon*
 **Weapon:** 1d6 Piercing, Advanced Weapon, Ranged Weapon

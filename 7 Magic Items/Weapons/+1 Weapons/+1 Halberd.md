@@ -13,6 +13,7 @@ Weapon Property:
 WeaponDamage:
 WeaponMastery:
 WeaponType:
+Store:
 ---
 *Weapon [[Halberd]], Uncommon*
 **Weapon:** 1d10 Slashing, [[Martial Weapons]], [[Melee Weapons]]

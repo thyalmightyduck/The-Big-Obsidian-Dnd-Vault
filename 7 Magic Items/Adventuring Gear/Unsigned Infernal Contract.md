@@ -4,15 +4,15 @@ tags:
   - AdventuringGear
   - WEL
 Progress: Game Ready
-Rarity:
-ItemType:
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+Rarity: Mundane
+ItemType: Adventuring Gear
+Price: "~"
+ItemDesc: The archdevil who created Shadowkeep for [[Count Rhodar von Glauer]] wrote up another contract on human skin that Rhodar hasn't signed. The contract is written in Infernal.
+ItemWeight: "~"
+Source: "Where Evil Lives: The MCDM Book of Boss Battles (WEL)"
 picture:
+Store:
 ---
-# Where Evil Lives: The MCDM Book of Boss Battles (WEL)
 #### Unsigned Infernal Contract
 ***Adventuring Gear***
 

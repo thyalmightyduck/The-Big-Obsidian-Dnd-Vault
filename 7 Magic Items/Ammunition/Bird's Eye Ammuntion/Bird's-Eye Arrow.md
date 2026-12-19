@@ -12,6 +12,7 @@ Price:
 ItemDesc:
 ItemWeight:
 Source:
+Store:
 ---
 # The Griffon’s Saddlebag, Book 2 (TGS2)
 #### Bird's-Eye Arrow

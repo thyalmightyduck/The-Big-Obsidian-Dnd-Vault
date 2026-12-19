@@ -12,6 +12,7 @@ ItemDesc:
 ItemWeight:
 Source:
 picture:
+Store:
 ---
 # Northlands Worldbook (NWB)
 #### Arrow of Ice-Trapping

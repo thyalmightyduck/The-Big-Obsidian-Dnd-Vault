@@ -9,6 +9,7 @@ ItemDesc:
 ItemWeight:
 Source:
 picture:
+Store:
 ---
 #### Scroll of Titan Summoning (Blob of Annihilation)
 

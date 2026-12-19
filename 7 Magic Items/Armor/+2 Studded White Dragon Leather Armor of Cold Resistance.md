@@ -9,6 +9,7 @@ ItemDesc:
 ItemWeight:
 Source:
 picture:
+Store:
 ---
 #### +2 Studded White Dragon Leather Armor of Cold Resistance
 

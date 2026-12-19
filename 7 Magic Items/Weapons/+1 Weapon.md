@@ -15,6 +15,7 @@ Weapon Property:
 WeaponDamage:
 WeaponMastery:
 WeaponType:
+Store:
 ---
 *Generic Variant, Uncommon*
 - - - 

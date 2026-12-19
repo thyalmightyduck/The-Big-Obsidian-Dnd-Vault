@@ -13,6 +13,7 @@ Weapon Property:
 WeaponDamage:
 WeaponMastery:
 WeaponType:
+Store:
 ---
 *Uncommon*
 **Weapon:** 1d6 Slashing Simple Weapon, Melee Weapon

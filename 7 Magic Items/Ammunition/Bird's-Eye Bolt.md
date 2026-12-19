@@ -13,6 +13,7 @@ Price:
 ItemDesc:
 ItemWeight:
 Source:
+Store:
 ---
 # The Griffon’s Saddlebag, Book 2
 #### Bird's-Eye Bolt

@@ -17,6 +17,7 @@ Weapon Property:
 WeaponDamage:
 WeaponMastery:
 WeaponType:
+Store:
 ---
 # Heliana’s Guide to Monster Hunting (GHtMH):
 #### Haemstrike (rare)

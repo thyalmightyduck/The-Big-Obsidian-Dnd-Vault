@@ -12,6 +12,7 @@ Price:
 ItemDesc:
 ItemWeight:
 picture:
+Store:
 ---
 # The Book Of Many Things (BMT)
 #### Bloodseeker Bolt

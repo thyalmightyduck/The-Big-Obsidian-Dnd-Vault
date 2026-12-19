@@ -4,15 +4,15 @@ tags:
   - WEL
   - MagicItem
 Progress: Game Ready
-Rarity:
-ItemType:
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+Rarity: Mundane
+ItemType: Adventuring Gear
+Price: "~"
+ItemDesc: To decipher the grimoire, you must be a spellcaster who can cast spells of 7th level or higher. If you spend 80 hours over a period of 30 days or fewer studying the book, you learn the ritual to create a soulstone and turn yourself into a [[lich]]. The ritual takes 1 hour to perform and requires you kill a loved one during the procedure. In addition, the ritual requires components and gems worth 100,000 gp, which the ritual consumes.
+ItemWeight: "~"
+Source: "Where Evil Lives: The MCDM Book of Boss Battles (WEL)"
 picture:
+Store:
 ---
-# Where Evil Lives: The MCDM Book of Boss Battles (WEL)
 #### Soulstone Grimoire
 ***Adventuring Gear***
 

@@ -13,6 +13,7 @@ ItemDesc:
 ItemWeight:
 Source:
 picture:
+Store:
 ---
 # Tasha’s Cauldron of Everything (TCE)
 #### Force Absorbing Tattoo

@@ -21,6 +21,7 @@ Weapon Property:
 WeaponDamage:
 WeaponMastery:
 WeaponType:
+Store:
 ---
 ## Explorer’s Guide to Wildemount (EGW):
 #### The Bloody End (Awakened)

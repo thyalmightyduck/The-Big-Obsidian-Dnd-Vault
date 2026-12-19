@@ -13,6 +13,7 @@ Weapon Property:
 WeaponDamage:
 WeaponMastery:
 WeaponType:
+Store:
 ---
 *Weapon [[Hooked Shortspear]], Uncommon*
 **Weapon:** 1d4 Piercing, Martial Weapon, Melee Weapon

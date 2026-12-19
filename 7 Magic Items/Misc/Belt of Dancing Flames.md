@@ -12,6 +12,7 @@ Price:
 ItemDesc:
 ItemWeight:
 Source:
+Store:
 ---
 # thefantasticepmorium (Homebrew)
 #### Belt of Dancing Flames
