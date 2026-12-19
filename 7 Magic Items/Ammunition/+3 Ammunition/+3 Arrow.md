@@ -6,15 +6,14 @@ tags:
   - DMG24
 Rarity: Very Rare
 Progress: Game Ready
-ItemType:
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+ItemType: Ammunition
+Price: 20000 GP
+ItemWeight: 0.8 oz.
+Source: Dungeon Master’s Guide 2024 (DMG24)
 picture:
-Store:
+Store: Magic Shop
+ItemDesc:
 ---
-# Dungeon Master’s Guide 2024 (DMG24)
 #### +3 Arrow
 ***Ammunition ([[Arrow]]), Very Rare, 0.8 oz.***
 

@@ -6,13 +6,13 @@ tags:
   - DMG24
 Rarity: Very Rare
 Progress: Game Ready
-ItemType:
-Price:
-ItemDesc:
+ItemType: Ammunition
+Price: 20000 GP
 ItemWeight:
 Source:
 picture:
-Store:
+Store: Magic Shop
+ItemDesc:
 ---
 # Dungeon Master’s Guide 2024 (DMG24)
 #### +3 Sling Bullet
