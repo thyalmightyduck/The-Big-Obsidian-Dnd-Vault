@@ -12,4 +12,9 @@ initiative: 4
 speed: 30 ft.
 stats:
   - 8
+  - 18
+  - 12
+  - 16
+  - 13
+  - 10
 ---
