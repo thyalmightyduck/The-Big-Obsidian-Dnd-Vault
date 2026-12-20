@@ -8,6 +8,7 @@ Resides: [[Bulmaar]]
 **Height:** Short
 **Voice:** Sensual and smooth
 A man with a cold, calculating air about him, he likes to wear ponchos typically of a light brown in addition to tight pants. His red hair is knotted and matted. His face possesses mild wrinkles. His smile is extraordinarily sincere though he does not smile often.
+![[Thoradin Bazzik.png]]
 ### Personality
 He is intelligent and cunning, but he will too often allow his rage to get the better of him. He will lose his cool and rely on brute force to carry the day. Flattery will make him almost putty in your hands.
 ### History
