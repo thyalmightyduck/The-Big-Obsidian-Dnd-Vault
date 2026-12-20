@@ -19,7 +19,7 @@ ItemWeight: 20 lb.
 Source: Arcana Unleashed (AU)
 picture:
 Store: Magic Shop
-Attunement: Requires Attunement
+Requires Attunement: Requires Attunement
 ---
 #### Regal Breastplate of the Tyrant (*)
 

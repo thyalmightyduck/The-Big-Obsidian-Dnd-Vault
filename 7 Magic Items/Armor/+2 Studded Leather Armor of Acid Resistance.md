@@ -11,7 +11,7 @@ ItemWeight:
 Source:
 picture:
 Store: Magic Shop
-Attunement:
+Requires Attunement:
 ---
 #### +2 Studded Leather Armor of Acid Resistance
 

@@ -1,20 +1,51 @@
 ---
 tags:
   - MagicItem
-Progress:
-Rarity:
-ItemType:
-Price:
-ItemDesc:
-ItemWeight:
-Source:
-picture:
+  - Weapon
+  - Uncommon
+  - Attunement
+  - PiercingDamage
+  - SimpleWeapon
+  - RangedWeapon
+  - Firearm
+  - AmmunitionProperty
+  - RangeProperty
+  - FirearmProperty
+  - IndustrialEraProperty
+  - LightProperty
+  - ReloadProperty
+  - MasteryVex
+  - DMG24
+Progress: Game Ready
+Rarity: Uncommon
+ItemType: Weapon
+Price: 475 GP
+ItemDesc: |-
+  As long as this weapon is within your reach and you are attuned to it, you and allies within 30 feet of you gain the following benefits.
+
+  **Alarm:** The weapon magically awakens each subject who is sleeping naturally when combat begins. This benefit doesn't wake a subject from magically induced sleep.
+
+  **Supernatural Readiness:** Each subject has [[Advantage]] on its [[Initiative]] rolls.
+ItemWeight: 1 lb.
+Source: Dungeon Master’s Guide (DMG24)
+picture: Weapon of Warning BGR PNG.png
 Weapon Property:
-WeaponDamage:
-WeaponMastery:
+  - Ammunition
+  - Range
+  - Firearm
+  - Industrial Era
+  - Light
+  - Reload
+WeaponDamage: 2d4 Piercing
+WeaponMastery: Vex
 WeaponType:
+  - Simple
+  - Ranged
+  - Firearm
 Store:
+  - Magic Shop
 ---
+#### Parlor Gun of Warning
 *Weapon [[Parlor Gun]], Uncommon (Requires Attunement)*
 **Weapon:** 2d4 Piercing Simple Weapon, Ranged Weapon, Firearm
 **Properties:** Ammunition (Range 30/120ft.; Bullet), Firearm, Industrial Era, Light, Reload

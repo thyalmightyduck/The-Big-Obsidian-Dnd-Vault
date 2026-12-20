@@ -8,7 +8,7 @@ Price:
 ItemDesc:
 ItemWeight:
 Source:
-picture:
+picture: Weapon of Warning BGR PNG.png
 Weapon Property:
 WeaponDamage:
 WeaponMastery:

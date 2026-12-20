@@ -11,7 +11,7 @@ ItemWeight:
 Source:
 picture:
 Store: Magic Shop
-Attunement:
+Requires Attunement:
 ---
 #### Ring Mail of Radiant Resistance
 

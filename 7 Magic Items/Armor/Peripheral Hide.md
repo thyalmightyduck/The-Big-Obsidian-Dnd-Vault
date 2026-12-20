@@ -11,7 +11,7 @@ ItemDesc:
 ItemWeight:
 Source:
 Store: Magic Shop
-Attunement:
+Requires Attunement:
 ---
 # [the_mithral_canval](https://www.instagram.com/the_mithral_canvas) (Homebrew)
 #### Peripheral Hide

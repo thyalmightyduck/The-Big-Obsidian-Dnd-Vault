@@ -11,7 +11,7 @@ ItemWeight:
 Source:
 picture:
 Store: Magic Shop
-Attunement:
+Requires Attunement:
 ---
 [[Heavy Armor]] ([[Chain Mail]]), Rare
 55 lb.

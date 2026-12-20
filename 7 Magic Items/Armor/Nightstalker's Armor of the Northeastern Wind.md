@@ -11,7 +11,7 @@ ItemWeight:
 Source:
 picture:
 Store: Magic Shop
-Attunement:
+Requires Attunement:
 ---
 #### Nightstalker's Armor of the Northeastern Wind
 

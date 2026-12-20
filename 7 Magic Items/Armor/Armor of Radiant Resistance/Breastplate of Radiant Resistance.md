@@ -14,7 +14,7 @@ ItemWeight:
 Source:
 picture:
 Store: Magic Shop
-Attunement:
+Requires Attunement:
 ---
 #### Breastplate of Radiant Resistance
 

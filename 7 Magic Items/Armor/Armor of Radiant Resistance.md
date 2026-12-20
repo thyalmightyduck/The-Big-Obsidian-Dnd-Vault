@@ -11,7 +11,7 @@ ItemWeight:
 Source:
 picture:
 Store: Magic Shop
-Attunement:
+Requires Attunement:
 ---
 # Dungeon Master’s Guide 2024 (DMG24)
 #### Armor of Radiant Resistance

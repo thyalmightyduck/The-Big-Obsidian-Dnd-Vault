@@ -5,16 +5,19 @@ tags:
   - LightArmor
   - Uncommon
   - GHCG24
-Progress:
-Rarity:
+Progress: Game Ready
+Rarity: Uncommon
 ItemType: Armor
 Price: 410 GP
-ItemDesc:
-ItemWeight:
-Source:
+ItemDesc: |-
+  AC 12 + Dex. This strong, flexible armor made from the hide of ogre swine is surprisingly supple. It is considered light armor rather than medium armor. When a Critical Hit is scored on you, roll 1d20. On a 17-20, you treat it as a hit instead.
+
+  However, while wearing the armor, you snore uncontrollably while sleeping, and your food intake doubles.
+ItemWeight: 12 lb.
+Source: "Grim Hallow: Campaign Guide 2024 (GHCG24)"
 picture:
 Store: Magic Shop
-Attunement:
+Requires Attunement: false
 ---
 #### Pigskin Armor
 
