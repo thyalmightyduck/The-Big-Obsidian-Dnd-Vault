@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "showRing": true,
+    "name": "Screenshot 2026 12 20 144029",
+    "imagePath": "atlas-vtt/assets/Screenshot_2026_12_20_144029_1797806471197_6gs2bj.webp",
+    "playerCharacter": true,
+    "collection": "Default",
+    "tags": [],
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Screenshot_2026_12_20_144029_1797806471197_6gs2bj-2688dcae.webp",
+    "id": "token-1797806471556-ojxxj1",
+    "createdAt": 1797806471556,
+    "modifiedAt": 1797806545767,
+    "statblockPath": "Playgound/Screenshot 2026 12 20 144029.md"
+  }
+}
