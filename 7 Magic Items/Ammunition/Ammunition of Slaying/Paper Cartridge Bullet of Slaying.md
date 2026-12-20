@@ -7,14 +7,13 @@ tags:
   - DMG24
 Rarity: Very Rare
 Progress: Game Ready
-ItemType:
-Price:
-ItemDesc:
-ItemWeight:
-Source:
-Store:
+ItemType: Ammunition
+Price: 20000 GP
+ItemDesc: This magic ammunition is meant to slay creatures of a particular type, which the DM chooses or determines randomly by rolling on the table below. If a creature of that type takes damage from the ammunition, the creature makes a DC 17 Constitution [[saving throw]], taking an extra 6d10 Force damage on a failed save or half as much extra damage on a successful one.
+ItemWeight: 1.6 oz.
+Source: Dungeon Master’s Guide 2024 (DMG24)
+Store: Magic Shop
 ---
-# Dungeon Master’s Guide 2024 (DMG24)
 #### Paper Cartridge Bullet of Slaying
 
 Ammunition (*[[Paper Cartridge Bullet]]*), Very Rare, 1.6 oz.

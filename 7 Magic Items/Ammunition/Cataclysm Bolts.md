@@ -6,15 +6,15 @@ tags:
   - TDCSR
 Source: Tal'Dorei Campaign Setting Reborn (TDCSR)
 Rarity: Very Rare
-Progress:
-ItemType:
-Price:
-ItemDesc:
-ItemWeight:
+Progress: Game Ready
+ItemType: Ammunition
+Price: 20,000 GP
+ItemDesc: These steel *crossbow bolts* were first created by the Jaggenstrike Clan during the *Scattered War*, and the secret to crafting them remains well guarded by the *Houses of Kraghammer*. Cataclysm bolts are usually kept in sets of ten, though anyone who holds even one can feel it thrumming with magical power. When you hit with an [[Attack Action|attack]] using a cataclysm bolt, the attack deals normal damage. Then roll a d6 on the following table to determine its additional effect.
+ItemWeight: 1.2 oz.
 picture:
 Store:
+  - Magic Shop
 ---
-# Tal’Dorei Campaign Setting Reborn (TDCSR)
 #### Cataclysm Bolts
 
 Ammunition, Very Rare, 1.2 oz.

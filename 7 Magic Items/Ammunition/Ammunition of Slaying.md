@@ -7,15 +7,15 @@ tags:
   - DMG24
 Rarity: Very Rare
 picture: Ammunition of Slaying BGR PNG.png
-Progress:
-ItemType:
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+Progress: Game Ready
+ItemType: Ammunition
+Price: 20,000 GP
+ItemDesc: This magic ammunition is meant to slay creatures of a particular type, which the DM chooses or determines randomly by rolling on the table below. If a creature of that type takes damage from the ammunition, the creature makes a DC 17 Constitution [[saving throw]], taking an extra 6d10 Force damage on a failed save or half as much extra damage on a successful one.
+ItemWeight: "~"
+Source: Dungeon Master’s Guide 2024 (DMG24)
 Store:
+  - Magic Shop
 ---
-# Dungeon Master’s Guide 2024 (DMG24)
 #### Ammunition of Slaying
 
 Ammunition, Generic Variant, Very Rare

@@ -7,14 +7,13 @@ tags:
   - Ammunition
   - VeryRare
 Progress: Game Ready
-ItemType:
-Price:
-ItemDesc:
-ItemWeight:
+ItemType: Ammunition
+Price: 20000 GP
+ItemDesc: Ranged [[attack rolls]] made with this ammunition have [[advantage]] against any creature that doesn't have all its [[Hit Point|hit points]].
+ItemWeight: 1/5 lb.
 picture:
-Store:
+Store: Magic Shop
 ---
-# The Book of Many Things (BMT)
 #### Bloodseeker Bellows Cannister
 
 Ammunition (*[[Bellows Cannister]]*), Very Rare, ⅕ lb.

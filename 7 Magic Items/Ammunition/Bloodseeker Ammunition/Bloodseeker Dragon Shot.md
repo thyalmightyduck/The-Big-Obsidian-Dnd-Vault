@@ -7,14 +7,13 @@ tags:
   - Ammunition
   - VeryRare
 Progress: Game Ready
-ItemType:
-Price:
-ItemDesc:
-ItemWeight:
+ItemType: Ammunition
+Price: 20000 GP
+ItemDesc: Ranged [[attack rolls]] made with this ammunition have [[advantage]] against any creature that doesn't have all its [[Hit Point|hit points]].
+ItemWeight: 1.6 oz.
 picture:
-Store:
+Store: Magic Shop
 ---
-# Book of Many Things (BMT)
 #### Bloodseeker Dragon Shot
 
 Ammunition (*[[Dragon Shot]]*), Very Rare, 1.6 oz.

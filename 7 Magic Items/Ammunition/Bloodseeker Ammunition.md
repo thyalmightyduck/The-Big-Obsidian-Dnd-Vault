@@ -6,16 +6,16 @@ tags:
   - VeryRare
   - BMT
 Rarity: Very Rare
-Progress:
-ItemType:
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+Progress: Game Ready
+ItemType: Ammunition
+Price: 20,000 GP
+ItemDesc: Ranged [[attack rolls]] made with this ammunition have [[advantage]] against any creature that doesn't have all its [[Hit Point|hit points]].
+ItemWeight: "~"
+Source: The Book of Many Things (BMT)
 picture:
 Store:
+  - Magic Shop
 ---
-# The Book of Many Things (BMT)
 #### Bloodseeker Ammunition
 
 Ammunition, Generic Variant, Very Rare

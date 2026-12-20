@@ -1,15 +1,19 @@
 ---
 tags:
   - MagicItem
-Progress:
-Rarity:
-ItemType:
-Price:
-ItemDesc:
-ItemWeight:
-Source:
-picture:
+  - Ammunition
+  - Uncommon
+  - VSSPP1
+Progress: Game Ready
+Rarity: Uncommon
+ItemType: Ammunition
+Price: 200 GP
+ItemDesc: As a Bonus Action, you can speak the command word, which causes a number of the balls that you choose to expand into full-size cannonballs weighing 10 pounds each, suitable for firing from a cannon. A creature in the path of one or more cannonballs rolling downhill must succeed on a DC 13 Dexterity saving throw or take 2d10 Bludgeoning damage and have the Prone condition if it is Large or smaller.
+ItemWeight: 4 lb.
+Source: "Valda's Spire of Secrets: Player's Pack 1 (VSSPP1)"
+picture: Portable Cannonballs BGR PNG.png
 Store:
+  - Magic Shop
 ---
 #### Portable Cannonballs
 

@@ -7,14 +7,13 @@ tags:
   - Ammunition
   - VeryRare
 Progress: Game Ready
-ItemType:
-Price:
-ItemDesc:
-ItemWeight:
+ItemType: Ammunition
+Price: 20000 GP
+ItemDesc: Ranged [[attack rolls]] made with this ammunition have [[advantage]] against any creature that doesn't have all its [[Hit Point|hit points]].
+ItemWeight: 0.8 oz.
 picture:
-Store:
+Store: Magic Shop
 ---
-# Book of Many Things (BMT)
 #### Bloodseeker Bolt, Wooden
 
 Ammunition (*[[Bolt, Wooden]]*), Very Rare, 0.8 oz.
