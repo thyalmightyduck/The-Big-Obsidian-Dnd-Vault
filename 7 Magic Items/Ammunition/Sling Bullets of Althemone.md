@@ -1,15 +1,22 @@
 ---
 tags:
   - MagicItem
-Progress:
-Rarity:
-ItemType:
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+  - Ammunition
+  - VeryRare
+  - MOT
+Progress: Game Ready
+Rarity: Very Rare
+ItemType: Ammunition
+Price: 20,000 GP
+ItemDesc: |-
+  The sling bullets come in a pouch, which contains 1d4 + 4 bullets. Roll on the Magic Sling Bullets table for each bullet to determine its magical property.
+
+  You have a +2 bonus to attack and damage rolls made with each of these bullets. If a bullet misses its target, the bullet teleports back into the pouch. Once a bullet hits a target, the bullet loses its magic.
+ItemWeight: "~"
+Source: Mythic Odysseys of Theros (MOT)
 picture:
 Store:
+  - Magic Shop
 ---
 #### Sling Bullets of Althemone
 
