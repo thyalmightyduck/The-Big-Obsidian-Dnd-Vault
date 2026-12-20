@@ -29,4 +29,4 @@ You have Resistance to Psychic damage while you wear this armor.
 
 ***Base items.*** This item variant can be applied to the following base items:
 
-- *Breastplate* (*Regal Breastplate of the Tyrant*)
+- *[[Breastplate]]* (*Regal Breastplate of the Tyrant*)

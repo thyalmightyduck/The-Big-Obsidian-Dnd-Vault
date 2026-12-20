@@ -17,7 +17,7 @@ Store:
 ---
 #### Blade of Forlorn Hope
 
-Weapon (*Scimitar*), Legendary (Requires Attunement), Martial Weapon, Melee Weapon, 3 lb.
+Weapon (*[[Scimitar]]*), Legendary (Requires Attunement), Martial Weapon, Melee Weapon, 3 lb.
 
 1d6 Slashing
 

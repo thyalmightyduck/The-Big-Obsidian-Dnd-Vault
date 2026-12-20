@@ -17,7 +17,7 @@ Store:
 ---
 #### Riptide Crossbow
 
-Weapon (*Heavy Crossbow*), Rare (Requires Attunement), Martial Weapon, Ranged Weapon, Major Tier, 18 lb.
+Weapon (*[[Heavy Crossbow]]*), Rare (Requires Attunement), Martial Weapon, Ranged Weapon, Major Tier, 18 lb.
 
 1d10 Piercing
 

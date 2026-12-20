@@ -11,7 +11,7 @@ Source:
 picture:
 Store:
 ---
-#### Scroll of Protection (Aberrations)
+#### Scroll of Protectio (Aberrations)
 
 Scroll, Rare
 

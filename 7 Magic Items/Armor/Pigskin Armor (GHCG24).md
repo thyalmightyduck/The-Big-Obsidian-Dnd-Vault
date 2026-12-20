@@ -15,7 +15,7 @@ Attunement:
 ---
 #### Pigskin Armor
 
-Light Armor (*Hide Armor*), Uncommon, 12 lb.
+Light Armor (*[[Hide Armor]]*), Uncommon, 12 lb.
 
 AC 12 + Dex
 
