@@ -444,10 +444,11 @@
     "party": [
       {
         "id": "d6178f81-a5be-4bf9-9bce-4f7fda59adff",
-        "name": "Wormomancer"
+        "name": "Wormomancer",
+        "imagePath": "Pictures/Characters/Wormomancer-removebg-preview.png"
       }
     ]
   },
   "createdAt": 1790659852594,
-  "modifiedAt": 1797794070317
+  "modifiedAt": 1797806030121
 }
