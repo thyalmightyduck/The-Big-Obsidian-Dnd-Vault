@@ -2,11 +2,11 @@
 ## General Stores
 - [[Harvest Treasure General Store]] 
 ## Blacksmiths
-- [[2 Steady Hand Blacksmith]]
+- [[Steady Hand Blacksmith]]
 ## Apothecaries
 - [[Fruitful Harvest Apothecary]]
 ## Magic Shops
-- [[4 The Wise Sphinx Magic Shop]]
+- [[The Wise Sphinx Magic Shop]]
 ## Inns
 - [[Steady Stag Inn]]
 

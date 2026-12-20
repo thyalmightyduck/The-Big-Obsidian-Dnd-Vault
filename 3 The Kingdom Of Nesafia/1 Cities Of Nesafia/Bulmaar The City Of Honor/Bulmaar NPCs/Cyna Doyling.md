@@ -1,4 +1,4 @@
-Owns: [[4 The Wise Sphinx Magic Shop]]
+Owns: [[The Wise Sphinx Magic Shop]]
 
 Resides In [[Bulmaar]]
 

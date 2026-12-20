@@ -1,4 +1,4 @@
-Owns: [[2 Steady Hand Blacksmith]] 
+Owns: [[Steady Hand Blacksmith]] 
 
 Resides: [[Bulmaar]]
 
