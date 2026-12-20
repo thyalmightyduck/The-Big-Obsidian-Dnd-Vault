@@ -1,15 +1,19 @@
 ---
 tags:
   - MagicItem
-Progress:
-Rarity:
-ItemType:
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+  - Ammunition
+  - Uncommon
+  - FM
+Progress: Game Ready
+Rarity: Uncommon
+ItemType: Ammunition
+Price: 200 GP
+ItemDesc: This arrow is carved from the boughs of a living **treant**. When a creature takes damage from the arrow, they are restrained by vines that sprout from the shaft. A creature can make a DC 15 Strength (Athletics) or Dexterity (Acrobatics) check as an action, freeing themself or another creature restrained by the arrow within their reach on a success.
+ItemWeight: 0.8 oz.
+Source: Flee, Mortals! (FM)
 picture:
 Store:
+  - Magic Shop
 ---
 #### Treant Arrow
 

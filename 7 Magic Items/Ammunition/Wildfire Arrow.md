@@ -1,19 +1,6 @@
----
-tags:
-  - MagicItem
-Progress:
-Rarity:
-ItemType:
-Price:
-ItemDesc:
-ItemWeight:
-Source:
-picture:
-Store:
----
-#### Wildfire Ammunition
+#### Wildfire Arrow
 
-Generic Variant, Rare, Minor Tier
+Ammunition (*Arrow*), Rare, Minor Tier, 0.8 oz.
 
 ---
 
@@ -25,6 +12,6 @@ If the ammunition remains in its extradimensional space for the full duration wi
 
 An arrow or bolt is destroyed when it explodes in this way.
 
-***Base items.*** This item variant can be applied to the following base items:
+Arrows are used with a weapon that has the ammunition property to make a ranged attack. Each time you attack with the weapon, you expend one piece of ammunition. Drawing the ammunition from a quiver, case, or other container is part of the attack (you need a free hand to load a one-handed weapon). At the end of the battle, you can recover half your expended ammunition by taking a minute to search the battlefield.
 
-- *Arrow* (*Wildfire Arrow*)
+Arrows are typically stored in a *Quiver* (bought separately).
