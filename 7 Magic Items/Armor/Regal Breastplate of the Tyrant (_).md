@@ -2,16 +2,24 @@
 tags:
   - MagicItem
   - Armor
-Progress:
-Rarity:
+  - GenericVariant
+  - VeryRare
+  - Attunement
+Progress: Game Ready
+Rarity: Very Rare
 ItemType: Armor
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+Price: 40,400
+ItemDesc: |-
+  You have Resistance to Psychic damage while you wear this armor.
+
+  ***Regal.*** When the characters travel to an ancient battlefield, the DM decides the armor evolves, becoming Very Rare and gaining the Regal property. As the characters explore, they uncover iconography matching that on the armor.
+
+  ***Evolving Item.*** *This item is an Evolving Item, see *Evolving Magic Items* for more information.*
+ItemWeight: 20 lb.
+Source: Arcana Unleashed (AU)
 picture:
 Store: Magic Shop
-Attunement:
+Attunement: Requires Attunement
 ---
 #### Regal Breastplate of the Tyrant (*)
 

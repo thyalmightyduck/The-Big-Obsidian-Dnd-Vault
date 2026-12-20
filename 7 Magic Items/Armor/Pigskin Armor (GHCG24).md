@@ -2,10 +2,13 @@
 tags:
   - MagicItem
   - Armor
+  - LightArmor
+  - Uncommon
+  - GHCG24
 Progress:
 Rarity:
 ItemType: Armor
-Price:
+Price: 410 GP
 ItemDesc:
 ItemWeight:
 Source:

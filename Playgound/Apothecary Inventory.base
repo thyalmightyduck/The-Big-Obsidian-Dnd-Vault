@@ -5,7 +5,7 @@ views:
       or:
         - and:
             - Store.contains("Herbalist")
+        - file.folder.startsWith("7 Magic Items/Potions")
+        - file.folder.endsWith("7 Magic Items/Drugs")
         - file.folder.startsWith("Items/Drugs")
         - file.folder.startsWith("Items/Poison")
-        - file.folder.startsWith("7 Magic Items/Drugs")
-        - file.folder.startsWith("7 Magic Items/Potions")
