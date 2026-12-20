@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "showRing": true,
+    "name": "Azvidal Harmonious The Mad",
+    "imagePath": "atlas-vtt/assets/Azvidal_Harmonious_The_Mad_1797807226057_sga3ux.webp",
+    "playerCharacter": true,
+    "collection": "Default",
+    "tags": [],
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Azvidal_Harmonious_The_Mad_1797807226057_sga3ux-b3c6fae2.webp",
+    "id": "token-1797807226419-6ojvog",
+    "createdAt": 1797807226419,
+    "modifiedAt": 1797807233581,
+    "statblockPath": "Playgound/Azvidal Harmonious The Mad.md"
+  }
+}
