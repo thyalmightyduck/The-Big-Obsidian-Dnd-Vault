@@ -1,15 +1,20 @@
 ---
 tags:
-  - 
+  - MagicItem
+  - Armor
+  - MediumArmor
+  - Rare
+  - Attunement
 Progress:
 Rarity:
-ItemType:
+ItemType: Armor
 Price:
 ItemDesc:
 ItemWeight:
 Source:
 picture:
-Store:
+Store: Magic Shop
+Attunement:
 ---
 #### Breastplate of Radiant Resistance
 

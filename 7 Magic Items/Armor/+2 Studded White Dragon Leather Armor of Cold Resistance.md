@@ -1,15 +1,17 @@
 ---
 tags:
   - MagicItem
+  - Armor
 Progress:
 Rarity:
-ItemType:
+ItemType: Armor
 Price:
 ItemDesc:
 ItemWeight:
 Source:
 picture:
-Store:
+Store: Magic Shop
+Attunement:
 ---
 #### +2 Studded White Dragon Leather Armor of Cold Resistance
 

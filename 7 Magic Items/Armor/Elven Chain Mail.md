@@ -1,16 +1,17 @@
 ---
 tags:
   - MagicItem
-  - DMG24
+  - Armor
 Progress:
 Rarity:
-ItemType:
+ItemType: Armor
 Price:
 ItemDesc:
 ItemWeight:
 Source:
 picture:
-Store:
+Store: Magic Shop
+Attunement:
 ---
 [[Medium Armor]] ([[Chain Shirt]]), Rare
 20 lb.

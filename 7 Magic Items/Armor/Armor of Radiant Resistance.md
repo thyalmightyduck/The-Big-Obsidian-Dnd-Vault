@@ -2,18 +2,16 @@
 tags:
   - MagicItem
   - Armor
-  - GenericVariant
-  - Rare
-  - Attunement
 Progress:
 Rarity:
-ItemType:
+ItemType: Armor
 Price:
 ItemDesc:
 ItemWeight:
 Source:
 picture:
-Store:
+Store: Magic Shop
+Attunement:
 ---
 # Dungeon Master’s Guide 2024 (DMG24)
 #### Armor of Radiant Resistance

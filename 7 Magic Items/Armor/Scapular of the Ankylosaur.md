@@ -1,16 +1,17 @@
 ---
 tags:
   - MagicItem
-  - Homebrew
+  - Armor
 Progress:
 Rarity:
-ItemType:
+ItemType: Armor
 Price:
 ItemDesc:
 ItemWeight:
 Source:
 picture:
-Store:
+Store: Magic Shop
+Attunement:
 ---
 # Scapular of the Ankylosaur 
 ___  

@@ -1,16 +1,17 @@
 ---
 tags:
   - MagicItem
-  - DMG24
+  - Armor
 Progress:
 Rarity:
-ItemType:
+ItemType: Armor
 Price:
 ItemDesc:
 ItemWeight:
 Source:
 picture:
-Store:
+Store: Magic Shop
+Attunement:
 ---
 [[Heavy Armor]] ([[Chain Mail]]), Rare
 55 lb.

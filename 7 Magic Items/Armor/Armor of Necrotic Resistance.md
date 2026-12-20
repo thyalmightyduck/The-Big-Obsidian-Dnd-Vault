@@ -1,15 +1,17 @@
 ---
 tags:
   - MagicItem
+  - Armor
 Progress:
 Rarity:
-ItemType:
+ItemType: Armor
 Price:
 ItemDesc:
 ItemWeight:
 Source:
 picture:
-Store:
+Store: Magic Shop
+Attunement:
 ---
 #### Armor of Necrotic Resistance
 

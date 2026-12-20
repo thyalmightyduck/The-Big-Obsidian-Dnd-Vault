@@ -2,17 +2,16 @@
 tags:
   - MagicItem
   - Armor
-  - Rare
-  - Attunement
-Rarity: Rare
-picture: Peripheral Hide BGR PNG.png
+Rarity:
+picture:
 Progress:
-ItemType:
+ItemType: Armor
 Price:
 ItemDesc:
 ItemWeight:
 Source:
-Store:
+Store: Magic Shop
+Attunement:
 ---
 # [the_mithral_canval](https://www.instagram.com/the_mithral_canvas) (Homebrew)
 #### Peripheral Hide

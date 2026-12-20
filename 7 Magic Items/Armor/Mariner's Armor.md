@@ -1,19 +1,17 @@
 ---
 tags:
   - MagicItem
-  - GenericVariant
-  - Uncommon
   - Armor
-  - DMG24
-Rarity: Uncommon
-picture: Mariner's Armor BGR PNG.png
+Rarity:
+picture:
 Progress:
-ItemType:
+ItemType: Armor
 Price:
 ItemDesc:
 ItemWeight:
 Source:
-Store:
+Store: Magic Shop
+Attunement:
 ---
 # Dungeon Master’s Guide 2024 (DMG24)
 #### Mariner's Armor
