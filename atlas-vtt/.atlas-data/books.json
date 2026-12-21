@@ -1,0 +1,50 @@
+{
+  "format": 1,
+  "books": [
+    {
+      "id": "f30cb21b11e3a5a3ba6873dd2e6733c2b480cf04b7a49f1578ffe83ab237775c",
+      "type": "book",
+      "customName": null,
+      "tags": [],
+      "createdAt": 1797868498753,
+      "name": "618 A Nightmare of Clay",
+      "collection": "Default",
+      "collectionUid": "01dd9c67-4f48-4239-9fff-dd995c059ad2",
+      "coverPath": ".obsidian/plugins/atlas-books/covers/f30cb21b11e3a5a3ba6873dd2e6733c2b480cf04b7a49f1578ffe83ab237775c.png",
+      "pdfPath": "PDFs/618 A Nightmare of Clay.pdf",
+      "aspect": 0.7727272727272727,
+      "provider": "atlas-books",
+      "modifiedAt": 1797868554083
+    },
+    {
+      "id": "17e93b9abfc8abcc69083c809aa18b9444b37c2f52579b380bc57bfe1ac11050",
+      "type": "book",
+      "customName": null,
+      "tags": [],
+      "createdAt": 1797868499071,
+      "name": "RNG Character 1",
+      "collection": "Default",
+      "collectionUid": "01dd9c67-4f48-4239-9fff-dd995c059ad2",
+      "coverPath": ".obsidian/plugins/atlas-books/covers/17e93b9abfc8abcc69083c809aa18b9444b37c2f52579b380bc57bfe1ac11050.png",
+      "pdfPath": "PDFs/RNG Sheets/RNG Character 1.pdf",
+      "aspect": 0.7790697674418605,
+      "provider": "atlas-books",
+      "modifiedAt": 1797868499081
+    },
+    {
+      "id": "1beb536aa751071254d728490b3d57f7f90c0755bf3f4a0e2a94be4141cafd68",
+      "type": "book",
+      "customName": null,
+      "tags": [],
+      "createdAt": 1797868499564,
+      "name": "Earth Worm",
+      "collection": "Default",
+      "collectionUid": "01dd9c67-4f48-4239-9fff-dd995c059ad2",
+      "coverPath": ".obsidian/plugins/atlas-books/covers/1beb536aa751071254d728490b3d57f7f90c0755bf3f4a0e2a94be4141cafd68.png",
+      "pdfPath": "PDFs/Spells/Level 6/Earth Worm.pdf",
+      "aspect": 0.7727272727272727,
+      "provider": "atlas-books",
+      "modifiedAt": 1797868499583
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "stripWidth": 400,
+  "sideWidth": 264,
+  "openLinksInAtlas": true,
+  "pageTurnAnimation": true,
+  "pageTurnSound": true,
+  "watch": {
+    "folders": [
+      {
+        "path": "PDFs",
+        "collectionId": "Default"
+      }
+    ],
+    "passedOver": []
+  }
+}
