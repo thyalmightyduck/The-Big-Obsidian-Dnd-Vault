@@ -1167,12 +1167,28 @@
           "max": 1
         }
       ]
+    },
+    {
+      "key": "points",
+      "label": "Points",
+      "type": "counters",
+      "counterRows": [
+        {
+          "name": "Ki",
+          "max": 1
+        }
+      ]
     }
   ],
   "layout": {
     "maxColumns": 2,
     "columnWidth": 22,
     "blocks": [
+      {
+        "id": "9msoykws",
+        "type": "counters",
+        "field": "points"
+      },
       {
         "id": "b5line00",
         "type": "line",
@@ -1448,6 +1464,9 @@
         "orientation": "row"
       }
     ]
+  },
+  "players": {
+    "points": "hidden"
   },
   "lookups": {
     "xp": {
