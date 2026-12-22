@@ -220,4 +220,17 @@ spellcasting:
       You hurl a beam of crackling energy. Make a ranged spell attack against one creature or object in range. On a hit, the target takes 1d10 Force damage.
 
       Cantrip Upgrade. The spell creates two beams at level 5, three beams at level 11, and four beams at level 17. You can direct the beams at the same target or at different ones. Make a separate attack roll for each beam.
+  - name: Mind Sliver
+    spell_save_dc: Int 16
+    damage: 2d6 Psychic
+    effects: Debuff
+    range: 60 ft.
+    casting_time: Action
+    componenets: Vocal
+    duration: Instantaneous
+    school: Enchantment
+    desc: |-
+      You drive a disorienting spike of psychic energy into the mind of one creature you can see within range. The target must succeed on an Intelligence saving throw or take 1d6 psychic damage and subtract 1d4 from the next saving throw it makes before the end of your next turn.
+
+      This spell’s damage increases by 1d6 when you reach certain levels: 5th level (2d6), 11th level (3d6), and 17th level (4d6).
 ---
