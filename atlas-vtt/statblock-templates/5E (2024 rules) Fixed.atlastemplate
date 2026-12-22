@@ -167,7 +167,21 @@
     {
       "key": "traits",
       "label": "Traits",
-      "type": "entries"
+      "type": "entries",
+      "entry": {
+        "extras": [
+          {
+            "key": "uses",
+            "label": "Uses",
+            "type": "number"
+          },
+          {
+            "key": "max_uses",
+            "label": "Max Uses",
+            "type": "number"
+          }
+        ]
+      }
     },
     {
       "key": "actions",
@@ -206,12 +220,40 @@
     {
       "key": "bonus_actions",
       "label": "Bonus Actions",
-      "type": "entries"
+      "type": "entries",
+      "entry": {
+        "extras": [
+          {
+            "key": "uses",
+            "label": "Uses",
+            "type": "number"
+          },
+          {
+            "key": "max_uses",
+            "label": "Max Uses",
+            "type": "number"
+          }
+        ]
+      }
     },
     {
       "key": "reactions",
       "label": "Reactions",
-      "type": "entries"
+      "type": "entries",
+      "entry": {
+        "extras": [
+          {
+            "key": "uses",
+            "label": "Uses",
+            "type": "number"
+          },
+          {
+            "key": "max_uses",
+            "label": "Max Uses",
+            "type": "number"
+          }
+        ]
+      }
     },
     {
       "key": "legendary_description",
@@ -1151,7 +1193,12 @@
           },
           {
             "key": "cost",
-            "label": "Charges",
+            "label": "Uses",
+            "type": "number"
+          },
+          {
+            "key": "uses",
+            "label": "Max Uses",
             "type": "number"
           }
         ]
@@ -1333,11 +1380,6 @@
         "heading": "Actions"
       },
       {
-        "id": "g9vdainp",
-        "type": "counters",
-        "field": "action_charges"
-      },
-      {
         "id": "b5bonus0",
         "type": "entries",
         "field": "bonus_actions",
@@ -1480,13 +1522,6 @@
         "type": "entries",
         "field": "reactions",
         "heading": "Reactions"
-      },
-      {
-        "id": "b5legen0",
-        "type": "entries",
-        "field": "legendary_actions",
-        "heading": "Legendary Actions",
-        "introField": "legendary_description"
       },
       {
         "id": "cm3sfpmk",
