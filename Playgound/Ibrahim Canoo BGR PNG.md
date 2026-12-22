@@ -233,4 +233,14 @@ spellcasting:
       You drive a disorienting spike of psychic energy into the mind of one creature you can see within range. The target must succeed on an Intelligence saving throw or take 1d6 psychic damage and subtract 1d4 from the next saving throw it makes before the end of your next turn.
 
       This spell’s damage increases by 1d6 when you reach certain levels: 5th level (2d6), 11th level (3d6), and 17th level (4d6).
+tab_2_2:
+  - name: Comprehend Languages
+    effects: Social
+    range: Self
+    casting_time: Action
+    componenets: Vocal, Semantic, Material
+    material_com: a pinch of soot and salt
+    duration: 1 hour
+    school: Divination
+    desc: For the duration, you understand the literal meaning of any language that you hear or see signed. You also understand any written language that you see, but you must be touching the surface on which the words are written. It takes about 1 minute to read one page of text. This spell doesn’t decode symbols or secret messages.
 ---
