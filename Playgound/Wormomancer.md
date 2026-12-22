@@ -13,8 +13,8 @@ speed: "25"
 stats:
   - 8
   - 14
+  - 19
   - 18
-  - 17
   - 13
   - 8
 skillsaves:
