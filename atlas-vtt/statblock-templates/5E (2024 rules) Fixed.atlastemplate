@@ -1178,6 +1178,26 @@
           "max": 1
         }
       ]
+    },
+    {
+      "key": "count",
+      "label": "COunt",
+      "type": "entries",
+      "entry": {
+        "extras": [
+          {
+            "key": "cost",
+            "label": "Cost",
+            "type": "choice",
+            "options": [
+              "[ ]",
+              "[ ]",
+              "[ ]"
+            ],
+            "several": true
+          }
+        ]
+      }
     }
   ],
   "layout": {
@@ -1451,6 +1471,12 @@
         "heading": "Reactions"
       },
       {
+        "id": "ypcasw5l",
+        "type": "entries",
+        "field": "count",
+        "heading": "COunt"
+      },
+      {
         "id": "b5legen0",
         "type": "entries",
         "field": "legendary_actions",
@@ -1464,9 +1490,6 @@
         "orientation": "row"
       }
     ]
-  },
-  "players": {
-    "points": "hidden"
   },
   "lookups": {
     "xp": {
