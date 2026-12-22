@@ -270,4 +270,22 @@ tab_2_2:
       If the target drops to 0 Hit Points before this spell ends, you can take a Bonus Action on a later turn to curse a new creature.
 
       Using a Higher-Level Spell Slot. Your Concentration can last longer with a spell slot of level 2 (up to 4 hours), 3–4 (up to 8 hours), or 5+ (24 hours).
+  - name: Protection from Evil and Good
+    effects: Buff
+    range: Touch
+    casting_time: Action
+    componenets: Vocal, Semantic, Material
+    material_com: a flask of holy water worth 25 + GP, which the spell consumes
+    duration: Concentration. up to 10 minutes
+    school: Abjuration
+    desc: Until the spell ends, one willing creature you touch is protected against creatures that are Aberrations, Celestials, Elementals, Fey, Fiends, or Undead. The protection grants several benefits. Creatures of those types have Disadvantage on attack rolls against the target. The target also can’t be possessed by or gain the Charmed or Frightened conditions from them. If the target is already possessed, Charmed, or Frightened by such a creature, the target has Advantage on any new saving throw against the relevant effect.
+tab_3:
+  - name: Lesser Restoration
+    effects: Buff
+    range: Touch
+    casting_time: Action
+    componenets: Vocal, Semantic
+    duration: Instantaneous
+    school: Abjuration
+    desc: You touch a creature and can end either one disease or one condition afflicting it. The condition can be blinded, deafened, paralyzed, or poisoned.
 ---
