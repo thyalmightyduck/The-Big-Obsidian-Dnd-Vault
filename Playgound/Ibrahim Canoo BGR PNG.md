@@ -243,4 +243,31 @@ tab_2_2:
     duration: 1 hour
     school: Divination
     desc: For the duration, you understand the literal meaning of any language that you hear or see signed. You also understand any written language that you see, but you must be touching the surface on which the words are written. It takes about 1 minute to read one page of text. This spell doesn’t decode symbols or secret messages.
+  - name: Hellish Rebuke
+    spell_save_dc: Dex 16
+    damage: 3d10
+    range: 60 ft.
+    casting_time: 1 reaction, which you take in response to taking damage from a creature that you can see within 60 ft. of yoursef
+    componenets: Vocal, Semantic
+    duration: Instantaneous
+    school: Evocatoin
+    desc: |-
+      The creature that damaged you is momentarily surrounded by green flames. It makes a Dexterity saving throw, taking 2d10 Fire damage on a failed save or half as much damage on a successful one.
+
+      Using a Higher-Level Spell Slot. The damage increases by 1d10 for each spell slot level above 1.
+  - name: Hex
+    damage: 1d6 Necrotic
+    effects: Debuff
+    range: 90 ft.
+    casting_time: Bonus Action
+    componenets: Vocal, Semantic, Material
+    material_com: the petrified eye of a newt
+    duration: Concentration, up to 1 hour
+    school: Enchantment
+    desc: |-
+      You place a curse on a creature that you can see within range. Until the spell ends, you deal an extra 1d6 Necrotic damage to the target whenever you hit it with an attack roll. Also, choose one ability when you cast the spell. The target has Disadvantage on ability checks made with the chosen ability.
+
+      If the target drops to 0 Hit Points before this spell ends, you can take a Bonus Action on a later turn to curse a new creature.
+
+      Using a Higher-Level Spell Slot. Your Concentration can last longer with a spell slot of level 2 (up to 4 hours), 3–4 (up to 8 hours), or 5+ (24 hours).
 ---
