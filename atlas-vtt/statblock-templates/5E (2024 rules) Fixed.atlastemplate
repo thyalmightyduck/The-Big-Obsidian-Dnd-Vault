@@ -1150,8 +1150,8 @@
             "type": "text"
           },
           {
-            "key": "uses",
-            "label": "Uses",
+            "key": "cost",
+            "label": "Charges",
             "type": "number"
           }
         ]
@@ -1198,17 +1198,23 @@
           }
         ]
       }
+    },
+    {
+      "key": "action_charges",
+      "label": "Action Charges",
+      "type": "counters",
+      "counterRows": [
+        {
+          "name": "Attack Charges",
+          "max": 1
+        }
+      ]
     }
   ],
   "layout": {
     "maxColumns": 2,
     "columnWidth": 22,
     "blocks": [
-      {
-        "id": "9msoykws",
-        "type": "counters",
-        "field": "points"
-      },
       {
         "id": "b5line00",
         "type": "line",
@@ -1325,6 +1331,11 @@
         "type": "entries",
         "field": "tab_2_3",
         "heading": "Actions"
+      },
+      {
+        "id": "g9vdainp",
+        "type": "counters",
+        "field": "action_charges"
       },
       {
         "id": "b5bonus0",
@@ -1469,12 +1480,6 @@
         "type": "entries",
         "field": "reactions",
         "heading": "Reactions"
-      },
-      {
-        "id": "ypcasw5l",
-        "type": "entries",
-        "field": "count",
-        "heading": "COunt"
       },
       {
         "id": "b5legen0",
