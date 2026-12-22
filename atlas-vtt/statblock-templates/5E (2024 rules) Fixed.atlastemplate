@@ -194,6 +194,11 @@
             "key": "range",
             "label": "Range",
             "type": "text"
+          },
+          {
+            "key": "uses",
+            "label": "Uses",
+            "type": "number"
           }
         ]
       }
@@ -1117,13 +1122,42 @@
       "key": "saves_3",
       "label": "Saves",
       "type": "number"
+    },
+    {
+      "key": "tab_2_3",
+      "label": "Tab 2",
+      "type": "entries",
+      "entry": {
+        "extras": [
+          {
+            "key": "atk_bonus_dc",
+            "label": "ATK Bonus",
+            "type": "dice"
+          },
+          {
+            "key": "save_dc",
+            "label": "Save DC",
+            "type": "text"
+          },
+          {
+            "key": "damage",
+            "label": "Damage",
+            "type": "dice"
+          },
+          {
+            "key": "range",
+            "label": "Range",
+            "type": "text"
+          },
+          {
+            "key": "uses",
+            "label": "Uses",
+            "type": "number"
+          }
+        ]
+      }
     }
   ],
-  "header": {
-    "hidden": [
-      "description"
-    ]
-  },
   "layout": {
     "maxColumns": 2,
     "columnWidth": 22,
@@ -1254,11 +1288,10 @@
         "heading": "Traits"
       },
       {
-        "id": "b5actio0",
+        "id": "hwqihijg",
         "type": "entries",
-        "field": "actions",
-        "heading": "Actions",
-        "addLabel": "Add action"
+        "field": "tab_2_3",
+        "heading": "Actions"
       },
       {
         "id": "b5bonus0",
