@@ -37,4 +37,18 @@ skillsaves:
   - Sleight of Hand: 1
   - Stealth: 1
   - Survival: 8
+senses: Passive Perception 14, Passive Insight 14, Passive Stealth 11
+languages: Common, Common Sign Language, Draconic
+traits:
+  - name: Hunter’s Bane
+    desc: |-
+      At 1st level, you have survived the Hunter’s Bane—a dangerous, long-guarded ritual that alters your life’s blood, forever binding you to the darkness and honing your senses against it. You have advantage on Wisdom (Survival) checks to track fey, fiends, or undead, as well as on Intelligence checks to recall information about such creatures.
+
+      The Hunter’s Bane also empowers your body to control and shape hemocraft magic, using your own blood and life essence to fuel your abilities. Some of your features require your target to make a saving throw to resist the feature’s effects. The saving throw DC is calculated as follows:
+
+      Hemocraft save DC = 8 + your proficiency bonus + your Hemocraft modifier
+      (your choice between Intelligence or Wisdom)
+
+      Hemocraft Modifier: Wisdom
+      Your Hemocraft modifier is Wisdom.
 ---
