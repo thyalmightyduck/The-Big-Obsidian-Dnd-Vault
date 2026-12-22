@@ -64,17 +64,6 @@ traits:
     desc: As a blood hunter, you have access to a range of blood curses that can tax the resilience of any foe.
   - name: Great Weapon Fighting
     desc: When you roll a 1 or 2 on a damage die for an attack you make with a melee weapon that you are wielding with two hands, you can reroll the die and must use the new roll. The weapon must have the two-handed or versatile property for you to gain this benefit.
-  - name: Crimson Rite
-    desc: |-
-      Also at 2nd level, you learn to invoke a rite of hemocraft that infuses your weapon strikes with elemental energy. As a bonus action, you can activate any rite you know on one weapon you’re holding. The effect of the rite lasts until you finish a short or long rest. When you activate a rite, you take necrotic damage equal to one roll of your hemocraft die. This damage can’t be reduced in any way.
-
-      While the rite is in effect, attacks you make with this weapon are magical, and deal extra damage equal to your hemocraft die of the type determined by the chosen rite. A weapon can hold only one active rite at a time. Other creatures can’t gain the benefit of your rite.
-
-      You choose one rite from the crimson rites below when you first gain this feature. You learn an additional crimson rite at 7th level, and again at 14th level.
-  - name: Rite of the Storm
-    desc: The extra damage dealt by your rite is lightning damage.
-  - name: Rite of the Frozen
-    desc: The extra damage dealt by your rite is cold damage.
   - name: Pact Magic
     desc: |-
       Also at 3rd level, you augment your combat techniques with the ability to cast spells. See chapter 10 of the Player’s Handbook for the general rules of spellcasting and chapter 11 of the Player’s Handbook for the warlock spell list.
@@ -172,10 +161,63 @@ bonus_actions:
       While the rite is in effect, attacks you make with this weapon are magical, and deal extra damage equal to your hemocraft die of the type determined by the chosen rite. A weapon can hold only one active rite at a time. Other creatures can’t gain the benefit of your rite.
 
       You choose one rite from the crimson rites below when you first gain this feature. You learn an additional crimson rite at 7th level, and again at 14th level.
+
+      *Rite of the Frozen.* The extra damage dealt by your rite is cold damage.
+
+      *Rite of the Storm.* The extra damage dealt by your rite is lightning damage.
 reactions:
   - name: Blood Curse of the Fallen Puppet
     desc: |-
       When a creature you can see within 30 feet of you drops to 0 hit points, you can use your reaction to instill that creature with a final act of aggression. The creature immediately makes one weapon attack against a target of your choice within its range.
 
       Amplify. You can first cause the cursed creature to move up to half its speed, and you grant a bonus to its attack roll equal to your Hemocraft modifier (minimum of +1).
+tab_2_3:
+  - name: Bloodrage Battleaxe
+    atk_bonus_dc: "+6"
+    damage: 1d12+2 Slashing
+    range: 5 ft.
+    desc: You gain a +2 bonus to attack and damage rolls made with this magic greataxe while you have half your hit points or fewer.
+  - name: Crossbow, Light
+    atk_bonus_dc: "+5"
+    damage: 1d8+1 Piercing
+    range: 80 ft. (320 ft.)
+    desc: Proficiency with a Light Crossbow allows you to add your proficiency bonus to the attack roll for any attack you make with it.
+  - name: Eldritch Blast
+    atk_bonus_dc: "+8"
+    damage: 1d10 Force
+    desc: |-
+      You hurl a beam of crackling energy. Make a ranged spell attack against one creature or object in range. On a hit, the target takes 1d10 Force damage.
+
+      Cantrip Upgrade. The spell creates two beams at level 5, three beams at level 11, and four beams at level 17. You can direct the beams at the same target or at different ones. Make a separate attack roll for each beam.
+    range: 120 ft.
+  - name: Unarmed Strike
+    atk_bonus_dc: "+6"
+    damage: "3"
+    range: 5 ft
+    desc: |-
+      Instead of using a weapon to make a melee attack, you can use a punch, kick, head-butt, or similar forceful blow. In game terms, this is an Unarmed Strike—a melee attack that involves you using your body to damage, grapple, or shove a target within 5 feet of you.
+
+      Whenever you use your Unarmed Strike, choose one of the following options for its effect.
+
+      *Damage.* You make an attack roll against the target. Your bonus to the roll equals your Strength modifier plus your Proficiency Bonus. On a hit, the target takes Bludgeoning damage equal to 1 plus your Strength modifier.
+
+      *Grapple.* The target must succeed on a Strength or Dexterity saving throw (it chooses which), or it has the Grappled condition. The DC for the saving throw and any escape attempts equals 8 plus your Strength modifier and Proficiency Bonus. This grapple is possible only if the target is no more than one size larger than you and if you have a hand free to grab it.
+
+      *Shove.* The target must succeed on a Strength or Dexterity saving throw (it chooses which), or you either push it 5 feet away or cause it to have the Prone condition. The DC for the saving throw equals 8 plus your Strength modifier and Proficiency Bonus. This shove is possible only if the target is no more than one size larger than you.
+spellcasting_6:
+  - [Wisdom, 4, 16, 8]
+  - []
+spellcasting:
+  - name: Eldritch Blast
+    spell_atk_bonus: "+8"
+    damage: 1d10 Force
+    range: 120 ft.
+    casting_time: Action
+    componenets: Vocal, Semantic
+    duration: Instantaneous
+    school: Evocation
+    desc: |-
+      You hurl a beam of crackling energy. Make a ranged spell attack against one creature or object in range. On a hit, the target takes 1d10 Force damage.
+
+      Cantrip Upgrade. The spell creates two beams at level 5, three beams at level 11, and four beams at level 17. You can direct the beams at the same target or at different ones. Make a separate attack roll for each beam.
 ---
