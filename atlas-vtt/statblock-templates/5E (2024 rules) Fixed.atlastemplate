@@ -160,7 +160,7 @@
     },
     {
       "key": "cr",
-      "label": "CR",
+      "label": "Level",
       "type": "rating",
       "meaning": "rating"
     },
@@ -1254,12 +1254,6 @@
         "pattern": "{damage_immunities, condition_immunities|join:; }"
       },
       {
-        "id": "b5gear00",
-        "type": "stat",
-        "field": "gear",
-        "look": "run-in"
-      },
-      {
         "id": "b5sense0",
         "type": "stat",
         "field": "senses",
@@ -1272,14 +1266,6 @@
         "look": "run-in",
         "whenEmpty": "fallback",
         "fallback": "None"
-      },
-      {
-        "id": "b5cr0000",
-        "type": "stat",
-        "field": "cr",
-        "label": "XP",
-        "look": "run-in",
-        "pattern": "{cr|lookup:xp}[; PB {cr|lookup:pb}]"
       },
       {
         "id": "b5trait0",
