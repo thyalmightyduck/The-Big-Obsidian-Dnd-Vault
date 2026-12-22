@@ -1156,6 +1156,17 @@
           }
         ]
       }
+    },
+    {
+      "key": "blood_maledict",
+      "label": "Blood Maledict",
+      "type": "counters",
+      "counterRows": [
+        {
+          "name": "Uses",
+          "max": 1
+        }
+      ]
     }
   ],
   "layout": {
