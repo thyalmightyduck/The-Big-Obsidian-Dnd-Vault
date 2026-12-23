@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Sigil of Flame
 *Level 2 Evocation*
 ___

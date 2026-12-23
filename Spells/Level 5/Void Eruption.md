@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Void Eruption
 *Level 5 Necromancy*
 ___

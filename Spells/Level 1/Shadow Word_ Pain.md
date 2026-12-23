@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Shadow Word: Pain
 *Level 1 Necromancy*
 ___

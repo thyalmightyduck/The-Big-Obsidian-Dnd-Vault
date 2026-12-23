@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Arcane Pulse
 *Evocation Cantrip*
 ___

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Throw Glaive
 *Level 1 Evocation*
 ___

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Serpent Sting
 *Level 3 Necromancy*
 ___

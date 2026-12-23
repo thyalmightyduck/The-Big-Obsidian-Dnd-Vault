@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Scourge Strike
 *Level 1 Necromancy*
 ___

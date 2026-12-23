@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Explosive Trap
 *Level 5 Evocation*
 ___

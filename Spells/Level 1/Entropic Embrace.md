@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Entropic Embrace
 *Level 1 Necromancy*
 ___

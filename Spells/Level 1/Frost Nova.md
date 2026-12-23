@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Frost Nova
 *Level 1 Evocation*
 ___

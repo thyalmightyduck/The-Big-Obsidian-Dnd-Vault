@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Consecration
 *Level 2 Evocation*
 ___

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Consume Soul
 *Level 1 Necromancy*
 ___

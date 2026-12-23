@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Freezing Trap
 *Level 1 Evocation*
 ___

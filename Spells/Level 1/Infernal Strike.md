@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Infernal Strike
 *Level 1 Evocation*
 ___

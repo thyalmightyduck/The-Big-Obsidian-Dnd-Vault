@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Hand of Gul'dan
 *Level 3 Conjuration*
 ___

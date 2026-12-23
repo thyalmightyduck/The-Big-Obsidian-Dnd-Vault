@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Curse of Agony
 *Level 2 Necromancy*
 ___

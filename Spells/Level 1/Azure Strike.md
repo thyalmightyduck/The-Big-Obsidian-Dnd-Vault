@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Azure Strike
 *Level 1 Evocation*
 ___

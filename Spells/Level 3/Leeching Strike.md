@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Leeching Strike
 *Level 3 Necromancy*
 ___
