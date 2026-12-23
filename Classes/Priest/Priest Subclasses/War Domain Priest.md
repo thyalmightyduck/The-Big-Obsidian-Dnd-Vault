@@ -123,6 +123,10 @@ Your connection to this divine domain ensures you always have certain spells rea
 
 As a Bonus Action, you can make one attack with a weapon or an Unarmed Strike. You can use this Bonus Action a number of times equal to your Wisdom modifier (minimum of once). You regain all expended uses when you finish a Short or Long Rest.
 
+###### Level 3: Guided Strike
+
+When you or a creature within 30 feet of you misses with an attack roll, you can expend one use of your Channel Divinity and give that roll a +10 bonus, potentially causing it to hit. When you use this feature to benefit another creature's attack roll, you must take a Reaction to do so.
+
 #### Level 4: Ability Score Improvement
 
 You gain the Ability Score Improvement feat or another [feats.html](feat) of your choice for which you qualify. You gain this feature again at Cleric levels 8, 12, and 16.
@@ -134,6 +138,10 @@ Whenever you use Turn Undead, you can roll a number of d8s equal to your Wisdom 
 #### Level 6: Subclass Feature
 
 You gain a feature from your Cleric Subclass.
+
+###### Level 6: War God's Blessing
+
+You can expend a use of your Channel Divinity to cast Shield of Faith or Spiritual Weapon rather than expending a spell slot. When you cast either spell in this way, the spell doesn't require Concentration. Instead the spell lasts for 1 minute, but it ends early if you cast that spell again, have the Incapacitated condition, or die
 
 #### Level 7: Blessed Strikes
 
@@ -170,6 +178,10 @@ You gain the Ability Score Improvement feat or another [feats.html](feat) of you
 #### Level 17: Subclass Feature
 
 You gain a feature from your Cleric Subclass.
+
+###### Level 17: Avatar of Battle
+
+You gain Resistance to Bludgeoning, Piercing, and Slashing damage.
 
 #### Level 19: Epic Boon
 
