@@ -39,3 +39,6 @@ Choose one of the following weyrns to align yourself with: the Dark Talons, the 
 “_Even if someone made you for one thing, you can choose to be another._”
 
 — Chromie
+
+## Picture
+![[Dracthyr PNG.png]]
