@@ -2,6 +2,7 @@
 tags:
   - Feat
   - PHB24
+Progress: In Progress
 ---
 ## Boon of Energy Resistance (PHB24):
 _Epic Boon Feat (Prerequisite: Level 19+)_

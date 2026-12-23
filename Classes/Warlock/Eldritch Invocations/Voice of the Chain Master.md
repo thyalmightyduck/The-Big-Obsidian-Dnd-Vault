@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Voice of the [[Chain]] Master
 
 Prerequisite: [[Pact of the Chain]]

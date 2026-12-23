@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Flowering
 *Transmutation Cantrip*

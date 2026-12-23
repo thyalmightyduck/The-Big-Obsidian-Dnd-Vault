@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Power Word Pain
 *Level 7 Enchantment*

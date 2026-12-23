@@ -9,7 +9,7 @@ tags:
   - MajorTier
   - Finesse
   - PiercingDamage
-Progress:
+Progress: In Progress
 Rarity:
 ItemType:
 Price:

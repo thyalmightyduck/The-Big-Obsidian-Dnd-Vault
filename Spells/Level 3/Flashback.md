@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Flashback
 *Level 3 Divination (chronomancy)*

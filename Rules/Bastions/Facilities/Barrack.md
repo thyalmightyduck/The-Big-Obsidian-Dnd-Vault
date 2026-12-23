@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Barrack
 
 *Level 5 Bastion Facility*

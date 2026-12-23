@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Aspect of the Narwhal
 *Level 2 Transmutation*

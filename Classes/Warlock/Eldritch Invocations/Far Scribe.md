@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Far Scribe
 
 Prerequisite: Level 5+, [[Pact of the Tome]]

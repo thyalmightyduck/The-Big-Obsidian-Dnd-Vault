@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ```leaflet  
 id: Shrine Of The Hopeless Blood ID ### Must be unique with no spaces  
 image: [[Shrine Of The Hopeless Blood DM View.png]] ### Link to the map image file. Do not add a ! in front of the image  

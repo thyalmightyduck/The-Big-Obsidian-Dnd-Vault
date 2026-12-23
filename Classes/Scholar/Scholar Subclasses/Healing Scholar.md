@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Healing Scholar
 ## The Lord of the Rings Scholar

@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Grim Surgeon Rogue
 ## The Griffon’s Saddlebag, Book 2

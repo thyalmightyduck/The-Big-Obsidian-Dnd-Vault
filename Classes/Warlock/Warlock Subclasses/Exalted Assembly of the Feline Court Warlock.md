@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Exalted Assembly of the Feline Court Warlock
 ## Cthulhu by Torchlight

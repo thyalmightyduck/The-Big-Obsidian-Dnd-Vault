@@ -3,6 +3,7 @@ picture: Giff BGR PNG.png
 tags:
   - Species
   - AAG
+Progress: In Progress
 ---
 # Astral Adventurer’s Guide (AAG)
 ## Traits

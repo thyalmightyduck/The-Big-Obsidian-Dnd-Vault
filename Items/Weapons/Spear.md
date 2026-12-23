@@ -3,7 +3,7 @@ aliases:
   - Spears
 tags:
   - 
-Progress:
+Progress: In Progress
 ItemType:
 WeaponDamage:
 Weapon Property:

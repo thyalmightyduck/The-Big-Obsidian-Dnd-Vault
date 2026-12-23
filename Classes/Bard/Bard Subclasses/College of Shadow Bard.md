@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Bard: Book of Ebon Tides
 

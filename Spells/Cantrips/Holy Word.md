@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Holy Word
 *Evocation Cantrip*

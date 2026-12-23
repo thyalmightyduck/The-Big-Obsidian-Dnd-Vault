@@ -3,6 +3,7 @@ picture: Dhakaani Ghaal'dar (Hobgoblin).png
 tags:
   - Species
   - ExE24
+Progress: In Progress
 ---
 # Exploring Eberron 2024 (ExE24)
 ## Traits

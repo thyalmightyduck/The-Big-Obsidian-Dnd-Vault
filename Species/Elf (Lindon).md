@@ -3,6 +3,7 @@ picture: Elf TLotRR BGR PNG.png
 tags:
   - Species
   - TLotRR
+Progress: In Progress
 ---
 # The Lord of the Rings Roleplaying (TLotRR)
 ## Traits

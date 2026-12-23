@@ -5,6 +5,7 @@ picture: Elf PHB24 BGR PNG.png
 tags:
   - Species
   - PHB24
+Progress: In Progress
 ---
 # Player’s Handbook 2024 (PHB24)
 ## Traits

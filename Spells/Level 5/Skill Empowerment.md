@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Skill Empowerment
 *Level 5 Transmutation*

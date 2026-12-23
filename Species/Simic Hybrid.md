@@ -1,5 +1,5 @@
 ---
-{}
+Progress: In Progress
 ---
 ### Species Traits: Guildmasters' Guide to Ravnica
 **Ability Scores:** Constitution +2; Choose any other +1

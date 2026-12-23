@@ -3,6 +3,7 @@ tags:
   - spells
 aliases:
   - Shield
+Progress: In Progress
 ---
 _Abjuration Level 1_
 

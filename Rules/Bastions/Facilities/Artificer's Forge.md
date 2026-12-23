@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Artificer's Forge
 
 *Level 13 Bastion Facility*

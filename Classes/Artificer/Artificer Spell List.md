@@ -1,6 +1,7 @@
 ---
 tags:
   - SpellList
+Progress: In Progress
 ---
 ## Cantrips
 - [[Acid Splash]]

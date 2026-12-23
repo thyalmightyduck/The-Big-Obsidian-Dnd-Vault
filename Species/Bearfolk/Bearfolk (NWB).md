@@ -5,6 +5,7 @@ aliases:
 tags:
   - Species
   - NWB
+Progress: In Progress
 ---
 # Northlands Wordbook (NWB)
 ## Traits

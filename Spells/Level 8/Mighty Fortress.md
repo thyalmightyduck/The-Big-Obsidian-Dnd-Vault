@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Mighty Fortress
 *Level 8 Conjuration*
 ___

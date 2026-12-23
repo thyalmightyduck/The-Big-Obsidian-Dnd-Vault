@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Cavalier Fighter
 ## Xanathar’s Guide to Everything 

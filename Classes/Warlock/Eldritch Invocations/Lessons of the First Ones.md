@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Lessons of the First Ones
 
 Prerequisite: Level 2+  [[Warlock]]

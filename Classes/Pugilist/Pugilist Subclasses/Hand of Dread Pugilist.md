@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Hand of Dread Pugilist
 ## The Pugilist Class (2024)

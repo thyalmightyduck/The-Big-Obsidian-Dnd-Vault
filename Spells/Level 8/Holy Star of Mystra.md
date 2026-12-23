@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Holy Star of Mystra
 *Level 8 Evocation*

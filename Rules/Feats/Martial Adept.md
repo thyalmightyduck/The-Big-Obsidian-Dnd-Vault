@@ -2,6 +2,7 @@
 tags:
   - Feat
   - PHB24
+Progress: In Progress
 ---
 ## Player’s Handbook 2014 (PHB14):
 You have martial training that allows you to perform special combat maneuvers. You gain the following benefits:

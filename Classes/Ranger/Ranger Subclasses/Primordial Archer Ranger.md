@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Primordial Archer Ranger
 ## Grim Hallow: Player’s Guide (2024)

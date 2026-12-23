@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Messenger: The Lord Of The Rings Roleplaying:
 

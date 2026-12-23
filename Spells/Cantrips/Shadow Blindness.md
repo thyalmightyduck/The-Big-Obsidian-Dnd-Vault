@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Shadow Blindness
 *Illusion Cantrip*
 ___

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Circus Tent
 
 *Level 9 Bastion Facility*

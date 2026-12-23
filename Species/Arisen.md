@@ -3,6 +3,7 @@ tags:
   - Species
   - GHPG24
 picture: Arisen BGR PNG.png
+Progress: In Progress
 ---
 # Grim Hallows: Player’s Guide (2024):
 ## Traits

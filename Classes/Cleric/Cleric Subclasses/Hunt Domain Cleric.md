@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Hunt Domain Cleric
 ## Heliana’s Guide to Monster Hunting

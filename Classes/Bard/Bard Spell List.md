@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 ## Cantrip
 - [[Aundair's Silent Sanctum]]

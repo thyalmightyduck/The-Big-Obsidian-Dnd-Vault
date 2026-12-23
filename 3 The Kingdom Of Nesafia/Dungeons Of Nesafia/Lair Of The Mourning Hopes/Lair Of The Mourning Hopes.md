@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ```leaflet  
 id: Lair Of The Mourning Hopes ID ### Must be unique with no spaces  
 image: [[Lair Of The Mourning Hopes DM View.png]] ### Link to the map image file. Do not add a ! in front of the image  

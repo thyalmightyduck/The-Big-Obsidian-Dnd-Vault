@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 Owns: [[2 Molten Cast Blacksmith]] 
 Resides: [[Thalanor]] 
 

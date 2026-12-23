@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Magic Jar
 *Level 6 Necromancy*
 ___

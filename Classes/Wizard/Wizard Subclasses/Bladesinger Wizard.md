@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Bladesinger Wizard
 ## Forgotten Realms: Heroes of Faurûn

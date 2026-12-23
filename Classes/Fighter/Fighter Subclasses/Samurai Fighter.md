@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Samurai Fighter
 ## Xanathar’s Guide to Everything

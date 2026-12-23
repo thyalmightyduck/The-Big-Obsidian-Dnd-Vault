@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Arcanomagnetic Repulsion
 *Level 2 Abjuration*

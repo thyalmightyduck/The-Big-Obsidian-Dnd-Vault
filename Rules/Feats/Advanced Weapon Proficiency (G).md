@@ -2,6 +2,7 @@
 tags:
   - Feat
   - GHPG24
+Progress: In Progress
 ---
 ## Advanced Weapon Proficiency (G) (GHPG24)
 _General Feat (Prerequisite: Level 8+)_

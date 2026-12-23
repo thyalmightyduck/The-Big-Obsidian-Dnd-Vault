@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Kindred
 ## Vampire: The Masquerade - Bound by Blood (VTMBB)
@@ -192,7 +193,7 @@ You embody the supernatural powers of ancient vampire legends, transforming for 
 
 Beast Form. As a [[Magic action]], you can expend a number of Blood Points to shape-shift into a Beast form applicable to this feature (see "Known Forms" below). You stay in that form for a number of hours equal to half your Kindred level or until you use Corporeal Mastery again, have the [[Incapacitated]] [[condition]], or die. You can also leave the form early as a [[Bonus Action]].
 
-Known Forms. You can expend 2 Blood Points to shape-shift into a [[Bat]], [[Cat]], [[Rat]], [[Raven]], or [[Wolf]]. You can expend 4 Blood Points to shape-shift into a [[Dire Wolf]], [[Giant Bat]], [[Giant Rat]], or [[Panther]].
+Known Forms. You can expend 2 Blood Points to shape-shift into a [[Bat]], [[Cat]], [[Rat]], [[Raven]], or [[Wolf]]. You can expend 4 Blood Points to shape-shift into a [[Dire Wolf Mount]], [[Giant Bat]], [[Giant Rat]], or [[Panther]].
 
 [[Temporary Hit Point|Temporary Hit Points]]. When you assume a Beast form, you gain a number of [[Temporary Hit Point|Temporary Hit Points]] equal to your Kindred level.
 

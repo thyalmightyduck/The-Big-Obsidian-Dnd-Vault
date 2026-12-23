@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Oath of the Crown Paladin
 ## Sword Coast Adventurer’s Guild

@@ -2,6 +2,7 @@
 tags:
   - NWB
   - Feat
+Progress: In Progress
 ---
 ## Battle Cry (NWB):
 _General Feat (Prerequisite: Level 4+)_

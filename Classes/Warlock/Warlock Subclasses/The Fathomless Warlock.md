@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # The Fathomless Warlock
 ## Tasha’s Cauldron of Everything

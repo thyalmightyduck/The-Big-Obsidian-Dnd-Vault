@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Lost and Wandering
 *Level 5 Enchantment*

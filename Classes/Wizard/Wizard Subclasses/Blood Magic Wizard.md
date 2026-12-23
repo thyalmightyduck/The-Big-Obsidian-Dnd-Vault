@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Blood Magic Wizard
 ## Tal’Dorei Campaign Setting Reborn

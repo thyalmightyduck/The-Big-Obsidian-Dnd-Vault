@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Hero Fighter
 ## Cthulhu by Torchlight

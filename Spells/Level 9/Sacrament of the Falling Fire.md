@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Sacrament of the Falling Fire
 *Level 9 Abjuration*

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Mind Thrust
 *Level 2 Enchantment*
 ___

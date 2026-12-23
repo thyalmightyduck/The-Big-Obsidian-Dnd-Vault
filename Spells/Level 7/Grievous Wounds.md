@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Grievous Wounds
 *Level 7 Necromancy*

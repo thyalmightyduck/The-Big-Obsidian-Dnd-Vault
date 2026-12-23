@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Unraveling Whisper
 *Level 2 Enchantment*

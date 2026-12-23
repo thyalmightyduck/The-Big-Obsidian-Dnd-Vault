@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 **Alignment:** Lawful Good
 **Category:** None
 **Domains:** Forge, Knowledge

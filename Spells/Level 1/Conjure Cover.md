@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Conjure Cover
 *Level 1 Conjuration*

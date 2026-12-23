@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Warrior of the Celestial Monk
 ## The Griffon’s Saddlebag, Book 1 (2024)

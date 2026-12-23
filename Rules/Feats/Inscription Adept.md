@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Inscription Adept
 
 General Feat (Prerequisite: Level 4+; Proficiency with Calligrapher's Supplies, Cartographer's Tools, or Painter's Supplies)

@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Vile Necrosis
 *Level 6 Necromancy*

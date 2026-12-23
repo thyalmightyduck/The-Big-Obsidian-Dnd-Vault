@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Way of Shadow Monk
 ## Player’s Handbook (2014):

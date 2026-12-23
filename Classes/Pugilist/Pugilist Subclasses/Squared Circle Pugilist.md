@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Squared Circle Pugilist
 ## The Pugilist Class (2024)

@@ -7,7 +7,7 @@ tags:
   - Attunement
 picture: Haemstrike BGR PNG.png
 Rarity: Rare
-Progress:
+Progress: In Progress
 ItemType:
 Price:
 ItemDesc:

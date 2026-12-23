@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Bloodbane Rune
 *Level 1 Transmutation (sangromancy)*

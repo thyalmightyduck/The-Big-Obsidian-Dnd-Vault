@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Somnolence
 *Level 1 Enchantment (sangromancy)*

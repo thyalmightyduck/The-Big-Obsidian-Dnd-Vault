@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Sanguine Thief Rogue
 ## Grim Hallow: Player’s Guide (2024)

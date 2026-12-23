@@ -5,6 +5,7 @@ picture: Centaur MOT BGR PNG.png
 tags:
   - Species
   - MOT
+Progress: In Progress
 ---
 # Mythic Odysseys of Theros (MOT)
 ## Traits

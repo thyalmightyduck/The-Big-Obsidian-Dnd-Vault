@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Pins & Needles
 *Biomancy Cantrip*

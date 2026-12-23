@@ -1,5 +1,5 @@
 ---
-{}
+Progress: In Progress
 ---
 ### Species Traits:Eberron: Forge of the Artificer
 **Creature Type:** [[Humanoid]]

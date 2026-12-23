@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Insidious Rhythm
 *Level 1 Enchantment*

@@ -2,6 +2,7 @@
 tags:
   - SpellList
 aliases:
+Progress: In Progress
 ---
 ## Cantrip
 - [[Acid Burn]]

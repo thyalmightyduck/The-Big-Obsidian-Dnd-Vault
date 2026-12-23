@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Oath of the Open Sea Paladin
 ## Tal’Dorei Campaign Setting Reborn

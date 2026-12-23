@@ -1,6 +1,7 @@
 ---
 aliases:
   - Enfeebled Condition
+Progress: In Progress
 ---
 ## Enfeebled
 

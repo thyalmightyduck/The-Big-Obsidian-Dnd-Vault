@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Silvery Barbs
 *Level 1 Enchantment*

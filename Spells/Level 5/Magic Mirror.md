@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Magic Mirror
 *Level 5 Abjuration*
 ___

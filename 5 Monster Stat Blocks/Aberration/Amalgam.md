@@ -4,6 +4,7 @@ tags:
   - Aberration
   - CR5
   - WEL
+Progress: In Progress
 ---
 # Where Evil Lives: The MCDM Book of Boss Battles (WEL)
 ___

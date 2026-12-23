@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Priest
 ### D&D: World of Warcraft (WoW)
 

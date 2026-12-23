@@ -1,6 +1,7 @@
 ---
 aliases:
   - Study Magical Items
+Progress: In Progress
 ---
 ## Study Magical Items
 

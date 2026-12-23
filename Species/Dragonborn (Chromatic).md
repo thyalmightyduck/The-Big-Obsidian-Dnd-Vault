@@ -3,6 +3,7 @@ picture: Dragonborn Chromatic BGR PNG.png
 tags:
   - Species
   - FTD
+Progress: In Progress
 ---
 # Fizban’s Treasury of Dragons (FTD)
 ## Traits

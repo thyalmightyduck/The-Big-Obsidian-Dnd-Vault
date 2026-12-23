@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Feast of Flesh
 *Level 5 Transmutation*

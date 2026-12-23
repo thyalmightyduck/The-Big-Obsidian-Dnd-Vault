@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Radiant Beacon
 *Level 5 Evocation*

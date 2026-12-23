@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Path of the Ancestral Guardian Barbarian
 ## Xanathar’s Guardian to Everything:

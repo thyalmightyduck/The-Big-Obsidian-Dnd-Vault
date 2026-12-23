@@ -2,6 +2,7 @@
 tags:
   - Feat
   - DSotDQ
+Progress: In Progress
 ---
 # Adept of the White Robes (DSotDQ):
 _Prerequisites: Level 4+, [[initiate of high sorcery]] (solinari)_

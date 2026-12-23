@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 # The Crooked Moon (2024):
 _Level 2 Necromancy_

@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Strom Sorcery Sorcerer
 ## Xanathar’s Guide to Everything

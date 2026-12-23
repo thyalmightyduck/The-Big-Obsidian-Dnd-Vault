@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Primordial Ward
 *Level 6 Abjuration*

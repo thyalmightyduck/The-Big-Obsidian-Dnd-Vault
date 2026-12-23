@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 Owns: [[1 Jovial Junk General Store]] 
 Resides: [[Scrya]]
 

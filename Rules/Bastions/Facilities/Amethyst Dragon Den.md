@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Amethyst Dragon Den
 
 *Level 5 Bastion Facility*

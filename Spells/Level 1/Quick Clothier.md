@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Quick Clothier
 *Level 1 Transmutation*

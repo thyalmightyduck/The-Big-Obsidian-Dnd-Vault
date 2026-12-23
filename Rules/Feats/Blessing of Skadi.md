@@ -2,6 +2,7 @@
 tags:
   - Feat
   - NWB
+Progress: In Progress
 ---
 ## Blessing of Skadi (NWB):
 General Feat (Prerequisite: Level 4+)

@@ -1,5 +1,5 @@
 ---
-{}
+Progress: In Progress
 ---
 ### Species Traits: Acquisitions Incorporated
 **Ability Scores:** Charisma +2; Constitution +1

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 Resides: [[Scrya]] 
 Owns: [[4 The Striped Sword Magic Shop]]
 

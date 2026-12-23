@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # WOP Painkiller Illrigger
 ## The Illrigger Revised

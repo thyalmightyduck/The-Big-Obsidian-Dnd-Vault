@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Emmeline's Essence Infusion
 *Level 3 Transmutation*
 ___

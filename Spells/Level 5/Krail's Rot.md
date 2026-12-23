@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Krail's Rot
 *Level 5 Necromancy*

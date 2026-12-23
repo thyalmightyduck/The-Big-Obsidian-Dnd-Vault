@@ -5,7 +5,7 @@ tags:
   - variant
   - Attunement
   - EFA
-Progress:
+Progress: In Progress
 Rarity:
 ItemType:
 Price:

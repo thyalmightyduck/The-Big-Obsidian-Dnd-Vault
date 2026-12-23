@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Bladesinging Wizard
 ## Tasha’s Cauldron of Everything

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 Name: Althea Diaz
 Description: Old, Male, Kobold, A mullet, Average height, Slim build, Nose piercing
 Voice: Deep, Whispering, Normal speed, Long pauses between words

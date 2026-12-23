@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 By channeling psionic power, you gain the ability to control other creatures by substituting your will for their own.
 

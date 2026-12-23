@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Lightning Arrow
 *Level 3 Transmutation*
 ___

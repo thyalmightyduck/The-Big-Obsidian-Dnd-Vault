@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Lunar Sorcery Sorcerer
 ## Dragonlance: Shadow of the Dragon Queen

@@ -1,6 +1,7 @@
 ---
 aliases:
   - Recount a Story
+Progress: In Progress
 ---
 ## Recount a Story
 

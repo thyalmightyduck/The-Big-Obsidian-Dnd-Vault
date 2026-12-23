@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Deadeye Gunslinger
 ## The Gunslinger Class: Valda’s Spier of Secrets

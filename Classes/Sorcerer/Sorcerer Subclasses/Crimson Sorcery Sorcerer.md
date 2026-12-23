@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Crimson Sorcery Sorcerer
 ## The Crooked Moon (2024)

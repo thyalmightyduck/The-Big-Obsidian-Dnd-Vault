@@ -2,6 +2,7 @@
 tags:
   - TLotRR
   - Feat
+Progress: In Progress
 ---
 ## Baruk Khazâd! (TLotRR):
 _Virtues of the Dwarves Feat (Prerequisite: Dwarven Culture)_

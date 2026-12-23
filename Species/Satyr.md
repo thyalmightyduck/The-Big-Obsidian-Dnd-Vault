@@ -1,5 +1,5 @@
 ---
-{}
+Progress: In Progress
 ---
 ### Satyr: MOT
 - Ability Scores: Charisma +2; Dexterity +1

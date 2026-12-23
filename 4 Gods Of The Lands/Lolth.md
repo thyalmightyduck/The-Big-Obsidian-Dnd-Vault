@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 **Alignment:** Chaotic Evil
 **Category:** The Dark Seldarine
 **Domains:** Trickery, War

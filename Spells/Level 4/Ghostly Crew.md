@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Ghostly Crew
 *Level 4 Necromancy*

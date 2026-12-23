@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # The Undying Warlock
 ## Sword Coast Adventurer’s Guide

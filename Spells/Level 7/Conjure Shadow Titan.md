@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Conjure Shadow Titan
 *Level 7 Conjuration*
 ___

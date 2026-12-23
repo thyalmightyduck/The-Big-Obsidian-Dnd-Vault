@@ -1,5 +1,5 @@
 ---
-{}
+Progress: In Progress
 ---
 ## Jhorgun'taal (Half-Orc)
 

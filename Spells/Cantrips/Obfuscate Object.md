@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Obfuscate Object
 *Illusion Cantrip*

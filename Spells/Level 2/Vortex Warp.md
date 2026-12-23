@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Vortex Warp
 *Level 2 Conjuration*

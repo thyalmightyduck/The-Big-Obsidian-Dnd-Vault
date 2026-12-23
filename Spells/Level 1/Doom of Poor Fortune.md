@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Doom of Poor Fortune
 *Level 1 Necromancy*

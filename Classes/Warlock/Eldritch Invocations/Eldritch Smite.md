@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Eldritch Smite
 
 Prerequisite: Level 5+  [[Warlock]], [[Pact of the Blade]]

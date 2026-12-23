@@ -1,6 +1,7 @@
 ---
 aliases:
   - Dash
+Progress: In Progress
 ---
 ## Dash
 

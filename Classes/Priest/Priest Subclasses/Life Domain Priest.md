@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Life Domain Priest
 ### D&D: World of Warcraft (WoW)
 

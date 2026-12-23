@@ -10,6 +10,7 @@ componenets:
   - Semantic
   - Material
 duration: Instantaneous
+Progress: In Progress
 ---
 # The Magus Class 2024 (TMC24)
 #### Towerfall Tactic

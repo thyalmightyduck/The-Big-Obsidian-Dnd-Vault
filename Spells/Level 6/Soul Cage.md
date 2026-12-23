@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Soul Cage
 *Level 6 Necromancy*
 ___

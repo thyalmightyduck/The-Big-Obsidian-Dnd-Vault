@@ -3,6 +3,7 @@ tags:
   - Species
   - GHPG24
 picture: "[[Accursed BGR PNG.png]]"
+Progress: In Progress
 ---
 # ## Grim Hallow: Player’s Guide  (2024):
 ## Traits

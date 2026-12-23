@@ -4,6 +4,7 @@ tags:
   - PHB24
 aliases:
   - Rarys Telepathic Bond
+Progress: In Progress
 ---
 _Level 5 Divination_
 

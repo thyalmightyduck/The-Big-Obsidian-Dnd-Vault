@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 You allow the primal fury lurking deep within your mind to burst forth, catching you and your allies in an implacable bloodthirst.
 

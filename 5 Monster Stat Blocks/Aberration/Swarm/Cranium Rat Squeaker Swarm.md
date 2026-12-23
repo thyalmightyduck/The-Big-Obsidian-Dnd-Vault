@@ -5,6 +5,7 @@ tags:
   - CR5
   - MPP
   - Monster
+Progress: In Progress
 ---
 # Morte’s Planar Parade (MPP)
 ___

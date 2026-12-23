@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Arcane Vigor
 *Level 2 Abjuration*

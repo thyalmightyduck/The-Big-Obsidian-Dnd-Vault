@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Red Rain
 *Level 8 Conjuration (sangromancy)*

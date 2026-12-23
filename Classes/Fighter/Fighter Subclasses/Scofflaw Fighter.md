@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Scofflaw Fighter
 ## Humblewood Campaign Setting

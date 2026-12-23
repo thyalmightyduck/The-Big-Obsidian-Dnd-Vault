@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 Owns: [[3 Helpful Vine Apothecary]]
 Resides: [[Pinepass]]
 

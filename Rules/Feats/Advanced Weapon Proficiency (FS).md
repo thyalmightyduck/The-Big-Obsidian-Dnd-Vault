@@ -2,6 +2,7 @@
 tags:
   - Feat
   - GHPG24
+Progress: In Progress
 ---
 ## Advanced Weapon Proficiency (FS) (GHPG24) 
 _Fighting Style Feat (Prerequisite: Fighting Style Feature)_

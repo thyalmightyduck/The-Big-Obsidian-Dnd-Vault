@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Frigid Blade
 *Evocation Cantrip*
 ___

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Jallarzi's Storm of Radiance
 *Level 5 Evocation*
 ___

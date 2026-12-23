@@ -1,5 +1,5 @@
 ---
-{}
+Progress: In Progress
 ---
 ___
 >## Astral Elf Star Priest

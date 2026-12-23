@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Community Domain Cleric
 ## Humblewood Campaign Setting:

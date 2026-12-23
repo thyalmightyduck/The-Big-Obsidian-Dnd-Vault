@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 A condition is a temporary game state. The definition of a condition says how it affects its recipient, and various rules define how to end a condition. This glossary defines these conditions:
 
 - [[Blinded]]

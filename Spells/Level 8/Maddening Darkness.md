@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Maddening Darkness
 *Level 8 Evocation*
 ___

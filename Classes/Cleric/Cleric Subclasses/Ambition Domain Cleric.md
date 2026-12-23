@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Cleric: Plane Shift: Amonkhet:
 

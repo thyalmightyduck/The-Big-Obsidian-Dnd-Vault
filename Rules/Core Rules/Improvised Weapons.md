@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 An improvised weapon is an object wielded as a makeshift weapon, such as broken glass, a table leg, or a frying pan. A Simple or Martial weapon also counts as an improvised weapon if it's wielded in a way contrary to its design; if you use a Ranged weapon to make a melee attack or throw a Melee weapon that lacks the Thrown property, the weapon counts as an improvised weapon. An improvised weapon follows the rules below.
 
 **Proficiency:** Don't add your [[Proficiency Bonus]] to attack rolls with an improvised weapon.

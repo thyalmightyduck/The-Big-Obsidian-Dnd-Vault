@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Bard: The Griffon’s Saddlebag, Book 2: 
 

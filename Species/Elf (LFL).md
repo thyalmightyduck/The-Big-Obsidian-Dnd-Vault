@@ -5,6 +5,7 @@ tags:
   - LFL
 aliases:
   - Elf
+Progress: In Progress
 ---
 # Lorwyn: First Light (LFL)
 ## Traits

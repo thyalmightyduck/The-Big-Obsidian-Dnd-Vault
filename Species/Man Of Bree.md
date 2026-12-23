@@ -1,5 +1,5 @@
 ---
-{}
+Progress: In Progress
 ---
 - Ability Scores: Wisdom +1; Charisma +1
     

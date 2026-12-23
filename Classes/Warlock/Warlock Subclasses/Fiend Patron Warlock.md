@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Fiend Patron Warlock
 ## Player’s Handbook (2024)

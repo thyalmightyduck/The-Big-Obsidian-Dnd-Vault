@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Zeal Domain Cleric
 # Plane Shift: Amonkhet

@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Neutralizing Field
 *Level 5 Abjuration*

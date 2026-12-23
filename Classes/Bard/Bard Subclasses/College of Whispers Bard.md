@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Bard: Xanathar’s Guide to Everything:
 

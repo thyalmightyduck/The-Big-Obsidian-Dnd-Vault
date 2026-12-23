@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # The Hexblade Warlock
 ## Xanathar’s Guide to Everything

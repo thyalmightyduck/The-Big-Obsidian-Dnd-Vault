@@ -4,6 +4,7 @@ tags:
   - PHB24
 aliases:
   - Heroes Feast
+Progress: In Progress
 ---
 _Conjuration Level 6_
 

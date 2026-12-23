@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Divine Soul Sorcerer
 ## Xanathar’s Guide to Everything

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Devil's Sight
 
 Prerequisite: Level 2+  [[Warlock]]

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Gift of the Protectors
 
 Prerequisite: Level 9+  [[Warlock]], [[Pact of the Tome]]

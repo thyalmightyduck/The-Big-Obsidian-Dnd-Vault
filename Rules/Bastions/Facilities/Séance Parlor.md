@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Séance Parlor
 
 *Level 5 Bastion Facility*

@@ -1,5 +1,5 @@
 ---
-{}
+Progress: In Progress
 ---
 ___
 >## Mage of Usamigaras

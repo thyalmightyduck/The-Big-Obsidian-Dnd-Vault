@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Undead Patron Warlock
 ## Ravenloft: The Horrors Within

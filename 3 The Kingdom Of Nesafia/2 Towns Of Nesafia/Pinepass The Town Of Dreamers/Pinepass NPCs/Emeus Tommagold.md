@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 Owns: [[Tailor Diamond And Chicory]]
 Resides: [[Pinepass]] 
 

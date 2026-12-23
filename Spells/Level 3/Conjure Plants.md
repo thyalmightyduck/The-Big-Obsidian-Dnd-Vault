@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Conjure Plants
 *Level 3 Conjuration*

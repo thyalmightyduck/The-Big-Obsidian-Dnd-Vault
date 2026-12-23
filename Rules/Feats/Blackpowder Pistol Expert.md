@@ -2,6 +2,7 @@
 tags:
   - GHPG24
   - Feat
+Progress: In Progress
 ---
 ## Blackpowder Pistol Expert (GHPG):
 _General Feat (Prerequisite: Level 4+)_

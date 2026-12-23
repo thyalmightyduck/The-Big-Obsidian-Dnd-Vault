@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Spirit Swarm
 *Level 5 Necromancy*

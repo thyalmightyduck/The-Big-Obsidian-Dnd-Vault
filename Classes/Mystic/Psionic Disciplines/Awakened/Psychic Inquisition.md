@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 You reach into a creature’s mind to uncover information or plant ideas within it.
 

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 Location: [[Nanaia]]
 Owns: [[4 The Crafty Branch Magic Shop]]
 

@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Leomund's Lamentable Belaborment
 *Level 6 Enchantment*

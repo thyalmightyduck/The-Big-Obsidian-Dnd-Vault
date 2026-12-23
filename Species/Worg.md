@@ -1,5 +1,5 @@
 ---
-{}
+Progress: In Progress
 ---
 # Worg Traits:
 ## Frontiers of Eberron: Quickstone:

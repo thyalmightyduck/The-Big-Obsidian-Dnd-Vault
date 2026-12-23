@@ -1,6 +1,7 @@
 ---
 tags:
   - backgrounds
+Progress: In Progress
 ---
 ## Purple Dragon Squire
 

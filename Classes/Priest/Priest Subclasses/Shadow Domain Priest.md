@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Shadow Domain Priest
 ### D&D: World of Warcraft (WoW)
 

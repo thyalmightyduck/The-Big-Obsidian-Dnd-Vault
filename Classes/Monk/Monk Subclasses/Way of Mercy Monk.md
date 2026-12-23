@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Way of Mercy Monk
 ## Tasha’s Cauldron of Everything

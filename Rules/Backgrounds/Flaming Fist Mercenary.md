@@ -2,6 +2,7 @@
 tags:
   - backgrounds
   - FRHoF
+Progress: In Progress
 ---
 ## Forgotten Realms: Heroes of Faerûn
 ### Flaming Fist Mercenary

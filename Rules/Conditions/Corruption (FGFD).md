@@ -2,6 +2,7 @@
 aliases:
   - Corruption Condition
   - Corruption
+Progress: In Progress
 ---
 # The Field Guide to Floral Dragons (FGFD)
 ## Corruption

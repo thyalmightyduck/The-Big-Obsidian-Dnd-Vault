@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Lighthouse
 
 *Level 9 Bastion Facility*

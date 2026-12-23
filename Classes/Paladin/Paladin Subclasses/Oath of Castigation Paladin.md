@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Oath of Castigation Paladin
 ## The Crooked Moon (2024)

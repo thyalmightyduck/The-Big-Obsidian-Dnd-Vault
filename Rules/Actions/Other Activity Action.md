@@ -1,6 +1,7 @@
 ---
 aliases:
   - Other Activity
+Progress: In Progress
 ---
 ## Other Activity
 

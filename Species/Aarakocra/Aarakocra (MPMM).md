@@ -5,6 +5,7 @@ tags:
   - Species
   - MPMM
 picture: "[[AArakocra BGR PNG.png]]"
+Progress: In Progress
 ---
 # Mordenkainen Presents: Monsters of the Multiverse (MPMM)
 ## Traits

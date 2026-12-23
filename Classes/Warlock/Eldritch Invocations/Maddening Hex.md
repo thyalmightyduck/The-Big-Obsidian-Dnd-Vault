@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Maddening Hex
 
 Prerequisite: Level 5+; [[Hex]] spell or a [[Warlock]] feature that curses

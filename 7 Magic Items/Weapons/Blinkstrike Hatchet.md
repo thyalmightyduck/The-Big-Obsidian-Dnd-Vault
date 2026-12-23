@@ -8,7 +8,7 @@ tags:
   - SlashingDamage
   - Range
 Rarity: Rare
-Progress:
+Progress: In Progress
 ItemType:
 Price:
 ItemDesc:

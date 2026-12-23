@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 Location: [[Narxes]]
 Owns: [[5 Cyclops Shuteye Inn]]
 

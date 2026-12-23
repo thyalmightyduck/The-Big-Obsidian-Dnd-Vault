@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Path of the Primal Spirit Barbarian 
 ## Grim Hallow: Player’s Guide (2024):

@@ -6,7 +6,7 @@ tags:
   - MeleeWeapon
   - SlashingDamage
   - MaseryNick
-Progress: Game Ready
+Progress: In Progress
 Rarity: Mundane
 ItemType: Weapon
 WeaponType:

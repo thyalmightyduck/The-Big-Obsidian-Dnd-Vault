@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Gaze of Two Minds
 
 Prerequisite: Level 5+  [[Warlock]]

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Planar Gateway
 
 *Level 17 Bastion Facility*

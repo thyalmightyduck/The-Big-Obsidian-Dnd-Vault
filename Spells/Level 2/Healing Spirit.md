@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Healing Spirit
 *Level 2 Conjuration*

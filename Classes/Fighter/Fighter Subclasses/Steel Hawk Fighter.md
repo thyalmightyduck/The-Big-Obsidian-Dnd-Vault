@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Steel Hawk Fighter
 ## The Griffon’s Saddlebag, Book 2

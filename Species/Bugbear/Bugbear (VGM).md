@@ -5,6 +5,7 @@ picture: Bugbear VGM BGR PNG.png
 tags:
   - Species
   - VGM
+Progress: In Progress
 ---
 # Volo’s Guide to Monsters (VGM)
 ## Traits

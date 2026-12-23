@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Leiloch's Arduous Shuffle
 *Level 7 Enchantment*

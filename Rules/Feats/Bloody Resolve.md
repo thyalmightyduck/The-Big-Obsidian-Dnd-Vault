@@ -2,6 +2,7 @@
 tags:
   - Feat
   - NWB
+Progress: In Progress
 ---
 ## Bloody Resolve (NWB):
 General Feat (Prerequisite: Constitution 13+)

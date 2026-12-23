@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Drayfn's Curse of Incompetence
 *Level 4 Necromancy*

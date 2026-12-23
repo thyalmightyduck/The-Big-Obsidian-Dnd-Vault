@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 # Players Handbook (2024):
 _Enchantment Level 1_

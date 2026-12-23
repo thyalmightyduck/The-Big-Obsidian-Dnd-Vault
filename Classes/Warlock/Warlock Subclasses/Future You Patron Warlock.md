@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Future You Patron Warlock
 ## Valda’s Spire of Secrets: Player Pack

@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Skaldic Scolding
 *Level 4 Enchantment*

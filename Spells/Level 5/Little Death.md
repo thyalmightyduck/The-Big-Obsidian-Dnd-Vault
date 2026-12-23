@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 # Grim Hallow: Player’s Guide (2024):
 _Level 5 Necromancy_

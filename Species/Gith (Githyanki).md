@@ -3,6 +3,7 @@ picture: Gith (Githyanki) BGR PNG.png
 tags:
   - Species
   - MTF
+Progress: In Progress
 ---
 # Mordenkainen’s Tome of Foes (MTF)
 ## Traits 

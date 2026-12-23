@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Heroic Sorcery Sorcerer 
 ## Valda’s Spire of Secrets: Player Pack 2

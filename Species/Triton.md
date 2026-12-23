@@ -1,5 +1,5 @@
 ---
-{}
+Progress: In Progress
 ---
 ### Species Traits: MOT
 - Ability Scores: Strength +1; Constitution +1; Charisma +1

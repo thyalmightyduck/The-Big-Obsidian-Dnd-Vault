@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Angrboda's Fury
 *Level 4 Transmutation*

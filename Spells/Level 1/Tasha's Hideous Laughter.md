@@ -3,6 +3,7 @@ tags:
   - Spell
 aliases:
   - Tashas Hideous Laughter
+Progress: In Progress
 ---
 _Enchantment Level 1_
 

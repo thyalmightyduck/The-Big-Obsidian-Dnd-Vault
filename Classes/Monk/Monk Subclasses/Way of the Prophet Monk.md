@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Way of the Prophet Monk
 ## Book of Ebon Tides

@@ -1,5 +1,5 @@
 ---
-{}
+Progress: In Progress
 ---
 ___
 >## Initiate of the Comet

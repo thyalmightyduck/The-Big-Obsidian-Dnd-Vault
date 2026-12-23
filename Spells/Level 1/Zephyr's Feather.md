@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Zephyr's Feather
 *Level 1 Conjuration*

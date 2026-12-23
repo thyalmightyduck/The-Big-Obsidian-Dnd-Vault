@@ -1,6 +1,7 @@
 ---
 aliases:
   - Staggered Condition
+Progress: In Progress
 ---
 ## Staggered
 

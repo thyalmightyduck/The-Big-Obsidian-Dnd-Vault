@@ -5,6 +5,7 @@ picture: Centaur GGR BGR PNG.png
 tags:
   - Species
   - GGR
+Progress: In Progress
 ---
 # Guildmasters’ Guide to Ravnica (GGR)
 ## Traits

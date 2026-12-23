@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Shadow Sorcery Sorcerer
 ## Ravenloft: The Horrors Within

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Order of the Gauntlet Tournament Field
 
 *Level 9 Bastion Facility*

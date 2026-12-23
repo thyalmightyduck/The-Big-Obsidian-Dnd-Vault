@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ```leaflet  
 id: ThalanorCityMapLeaf ### Must be unique with no spaces  
 image: [[thalanor.png]] ### Link to the map image file. Do not add a ! in front of the image  

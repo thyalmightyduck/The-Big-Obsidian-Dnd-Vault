@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Agonizing Blast
 Prerequisite: Level 2+  [[Warlock]], a Warlock Cantrip That Deals Damage
 

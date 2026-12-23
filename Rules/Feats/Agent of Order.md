@@ -2,6 +2,7 @@
 tags:
   - Feat
   - SatO
+Progress: In Progress
 ---
 ## Agent of Order (SatO)
 _Prerequisites: Level 4+, [[Scion of the Outer Planes]] (lawful outer plane)_

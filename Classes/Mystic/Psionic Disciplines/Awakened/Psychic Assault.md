@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 You wield your mind like a weapon, unleashing salvos of psionic energy.
 

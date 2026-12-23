@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Undying Servitude
 
 Prerequisite: Level 5+

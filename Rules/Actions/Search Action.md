@@ -1,6 +1,7 @@
 ---
 aliases:
   - Search
+Progress: In Progress
 ---
 ## Search
 

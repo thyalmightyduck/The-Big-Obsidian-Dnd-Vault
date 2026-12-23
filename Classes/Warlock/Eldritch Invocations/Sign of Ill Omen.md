@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Sign of Ill Omen
 
 Prerequisite: Level 5+

@@ -1,6 +1,7 @@
 ---
 aliases:
   - Invisible
+Progress: In Progress
 ---
 While you have the Invisible condition, you experience the following effects.
 

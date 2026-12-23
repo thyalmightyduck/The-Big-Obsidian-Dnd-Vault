@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Barbarian: The Griffon’s Saddlebag, Book 2
 

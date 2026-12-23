@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # WOP Sheep Dragon Shepherd Monk
 ## Obojima: Tales from the Tall Grass

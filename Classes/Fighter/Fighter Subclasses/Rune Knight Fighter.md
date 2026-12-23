@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Run Knight Fighter
 ## Tasha’s Cauldron of Everything

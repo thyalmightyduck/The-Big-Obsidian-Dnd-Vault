@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 
 # Path of Wild Magic Barbarian: Tasha’s Cauldron of Everything:

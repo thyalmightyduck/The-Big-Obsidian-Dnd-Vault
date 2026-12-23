@@ -5,6 +5,7 @@ tags:
   - CR5
   - MM25
 picture: Giant Crocodile BGR PNG.png
+Progress: In Progress
 ---
 # Monster Manual 2025 (MM25):
 ___

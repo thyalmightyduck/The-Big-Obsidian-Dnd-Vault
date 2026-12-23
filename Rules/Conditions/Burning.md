@@ -1,6 +1,7 @@
 ---
 aliases:
   - Burning Condition
+Progress: In Progress
 ---
 ## Burning
 

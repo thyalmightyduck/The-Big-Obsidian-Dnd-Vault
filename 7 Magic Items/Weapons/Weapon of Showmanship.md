@@ -4,7 +4,7 @@ tags:
   - GenericVariant
   - Common
 picture: Weapon of Showmanship BGR PNG.png
-Progress:
+Progress: In Progress
 Rarity:
 ItemType:
 Price:

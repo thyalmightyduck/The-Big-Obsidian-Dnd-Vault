@@ -3,6 +3,7 @@ tags:
   - spells
   - Level2
   - SCC
+Progress: In Progress
 ---
 #### Borrowed Knowledge
 *Level 2 Divination*

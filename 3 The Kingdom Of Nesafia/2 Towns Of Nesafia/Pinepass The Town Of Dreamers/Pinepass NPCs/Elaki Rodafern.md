@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 Owns: [[2 Angry Bellows Blacksmith]] 
 Resides: [[Pinepass]]
 

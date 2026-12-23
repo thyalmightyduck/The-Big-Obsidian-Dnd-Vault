@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Dread Curse of Azathoth
 *Level 7 Evocation*
 ___

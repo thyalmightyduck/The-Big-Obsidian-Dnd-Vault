@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Faerie Toast
 *Level 3 Transmutation*

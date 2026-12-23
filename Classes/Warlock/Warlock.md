@@ -2,6 +2,7 @@
 tags:
   - classes
 level: 7
+Progress: In Progress
 ---
 # Warlock: Player’s Handbook (2024):
 

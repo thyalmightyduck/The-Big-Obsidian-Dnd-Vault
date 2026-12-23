@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Candy Blast
 *Conjuration Cantrip*
 ___

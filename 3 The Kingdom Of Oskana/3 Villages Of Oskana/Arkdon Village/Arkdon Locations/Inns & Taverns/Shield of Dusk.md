@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 # Basic Info:
 **Location:** [[Arkdon]]
 **Owner:** Jack Marquez

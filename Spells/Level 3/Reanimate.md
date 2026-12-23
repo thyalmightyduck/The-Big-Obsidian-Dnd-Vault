@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Reanimate
 *Level 3 Evocation (sangromancy)*

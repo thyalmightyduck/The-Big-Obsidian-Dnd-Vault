@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Dreamwalk
 *Level 2 Enchantment*

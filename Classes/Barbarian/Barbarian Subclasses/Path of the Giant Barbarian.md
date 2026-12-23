@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Barbarian: Bigby Presents: Glory of the Giants
 

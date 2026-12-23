@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Oath of Revelry Paladin
 ## Valda’s Spire of Secrets: Player’s Pack

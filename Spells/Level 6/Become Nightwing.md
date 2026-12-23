@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Become Nightwing
 *Level 6 Enchantment*
 ___

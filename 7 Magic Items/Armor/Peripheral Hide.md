@@ -4,7 +4,7 @@ tags:
   - Armor
 Rarity:
 picture:
-Progress:
+Progress: In Progress
 ItemType: Armor
 Price:
 ItemDesc:

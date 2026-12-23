@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Solidarity Domain Cleric
 ## Plane Shift: Amonkhet

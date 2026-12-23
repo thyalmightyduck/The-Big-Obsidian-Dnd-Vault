@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 Owns: [[1 Simple Stash General Store]] 
 Resides: [[Pinepass]]
 

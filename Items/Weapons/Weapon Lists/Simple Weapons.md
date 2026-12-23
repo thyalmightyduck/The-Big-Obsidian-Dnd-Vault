@@ -3,7 +3,7 @@ aliases:
   - Simple Weapon
 tags:
   - 
-Progress:
+Progress: In Progress
 ItemType:
 WeaponDamage:
 Weapon Property:

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 Location: [[Narxes]]
 Owns: [[4 The Hidden Griffin Magic Shop]]
 

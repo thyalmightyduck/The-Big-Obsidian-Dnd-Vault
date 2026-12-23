@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Word of Misfortune
 *Enchantment Cantrip*
 ___

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Wail of the Banshee
 *Level 9 Necromancy*
 ___

@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 You infuse yourself with psionic energy to grow to tremendous size, bolstering your strength and durability.
 

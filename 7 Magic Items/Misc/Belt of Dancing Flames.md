@@ -6,7 +6,7 @@ tags:
   - Homebrew
 Rarity: Uncommon
 picture: Belt of Dancing Flames BGR PNG.png
-Progress:
+Progress: In Progress
 ItemType:
 Price:
 ItemDesc:

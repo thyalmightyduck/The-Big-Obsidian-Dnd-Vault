@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Red Wizard Necropolis
 
 *Level 5 Bastion Facility*

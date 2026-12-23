@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Entrancing Mirrors
 *Level 8 Illusion*

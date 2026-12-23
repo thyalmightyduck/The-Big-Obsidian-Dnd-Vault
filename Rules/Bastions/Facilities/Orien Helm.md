@@ -5,6 +5,7 @@ tags:
 BastionPrerequisites:
   - Level 9, House Orien
   - House Orien
+Progress: In Progress
 ---
 # Eberron: Forge of the Artificer (EFA)
 ## Orien Helm

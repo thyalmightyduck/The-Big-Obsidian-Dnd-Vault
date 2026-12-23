@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 You manipulate the matter that composes your body, drastically reducing your size without surrendering any of your might.
 

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Reliquary
 
 *Level 13 Bastion Facility*

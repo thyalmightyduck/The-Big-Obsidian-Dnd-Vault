@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Entertainment Salon
 
 *Level 5 Bastion Facility*

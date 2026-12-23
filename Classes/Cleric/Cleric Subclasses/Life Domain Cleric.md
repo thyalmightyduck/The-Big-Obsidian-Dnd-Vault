@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Life Domain Cleric
 ## Player’s Handbook (2024)

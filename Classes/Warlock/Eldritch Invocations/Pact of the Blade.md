@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Pact of the Blade
 
 As a [[Bonus Action]], you can conjure a pact weapon in your hand—a Simple or Martial [[Melee Weapons|Melee weapon]] of your choice with which you bond—or create a bond with a [[Magic Weapon]] you touch; you can't bond with a [[Magic Weapon]] if someone else is attuned to it or another [[Warlock]] is bonded with it. Until the bond ends, you have [[proficiency]] with the weapon, and you can use it as a [[Spellcasting Focus]].

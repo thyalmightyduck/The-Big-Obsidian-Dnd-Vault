@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 Owns: [[4 The Siren's Song Magic Shop]] 
 Resides: [[Thalanor]]
 

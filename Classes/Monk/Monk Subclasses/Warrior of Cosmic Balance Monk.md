@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Warrior of Cosmic Balance Monk
 ## Cthulhu by Torchlight

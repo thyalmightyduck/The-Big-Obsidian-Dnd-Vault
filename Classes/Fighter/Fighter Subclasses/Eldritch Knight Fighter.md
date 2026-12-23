@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Eldritch Knight Fighter
 ## Player’s Handbook (2024):

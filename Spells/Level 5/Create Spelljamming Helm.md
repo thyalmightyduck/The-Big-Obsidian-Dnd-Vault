@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Create Spelljamming Helm
 *Level 5 Transmutation*

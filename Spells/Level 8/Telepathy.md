@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Telepathy
 *Level 8 Divination*
 ___

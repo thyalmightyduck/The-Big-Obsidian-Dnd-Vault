@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Graviturgy Magic Wizard
 ## Explorer’s Guide to Wildemount

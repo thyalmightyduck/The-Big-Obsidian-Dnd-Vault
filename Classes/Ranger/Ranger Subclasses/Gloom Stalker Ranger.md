@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Gloom Stalker Ranger
 ## Player’s Handbook (2024)

@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Power Word Shield
 *Level 7 Abjuration*

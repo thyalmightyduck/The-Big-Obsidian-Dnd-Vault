@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Disrupt the Wyrd
 *Level 2 Abjuration*

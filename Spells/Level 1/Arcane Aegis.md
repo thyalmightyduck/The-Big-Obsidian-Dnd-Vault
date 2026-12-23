@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Arcane Aegis
 *Level 1 Abjuration*
 ___

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 **Owns:** [[Familiar Formula]]
 **Resides:** [[Arkdon]]
 **Description:** Young, Non-binary, [[Strig (Stout)]] [[Strig (Swift)]], A short braid, Average height, Athletic build, Scar on their cheek

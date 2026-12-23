@@ -3,6 +3,7 @@ tags:
   - Species
   - PSZ
 picture: Elf PSZ 1 PNG.png
+Progress: In Progress
 ---
 # Plane Shift: Zendikar (PSZ)
 ## Traits

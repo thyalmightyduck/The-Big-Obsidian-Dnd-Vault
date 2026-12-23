@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Conjure Giant
 *Level 6 Conjuration*

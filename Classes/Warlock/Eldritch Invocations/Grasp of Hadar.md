@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Grasp of Hadar
 
 Prerequisite: [[Eldritch Blast]] cantrip

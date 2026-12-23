@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 **Alignment:** Neutral Good
 **Alternate Names:** Pelor
 **Category:** Prime Deities

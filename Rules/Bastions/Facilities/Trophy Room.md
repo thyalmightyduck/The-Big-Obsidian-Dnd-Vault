@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Trophy Room
 
 *Level 9 Bastion Facility*

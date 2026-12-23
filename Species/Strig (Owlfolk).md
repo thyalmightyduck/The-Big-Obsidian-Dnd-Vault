@@ -1,5 +1,5 @@
 ---
-{}
+Progress: In Progress
 ---
 ### Traits: HWCS
 - Ability Scores: Strength +2

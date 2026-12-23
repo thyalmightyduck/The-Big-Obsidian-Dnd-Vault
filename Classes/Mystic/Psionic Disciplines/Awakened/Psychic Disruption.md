@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 You create psychic static that disrupts other creatures’ ability to think clearly.
 

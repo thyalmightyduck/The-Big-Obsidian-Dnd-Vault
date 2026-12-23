@@ -9,7 +9,7 @@ tags:
   - ReloadProperty
   - PiercingDamage
   - HGtMH
-Progress: Game Ready
+Progress: In Progress
 ItemType: Weapon
 WeaponDamage: 1d6 Piercing
 Weapon Property:

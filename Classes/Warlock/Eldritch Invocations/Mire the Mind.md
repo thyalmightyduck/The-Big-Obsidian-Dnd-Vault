@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Mire the Mind
 
 Prerequisite: Level 5+

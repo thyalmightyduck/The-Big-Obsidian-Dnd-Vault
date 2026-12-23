@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Aura of Desecration
 *Level 4 Abjuration*

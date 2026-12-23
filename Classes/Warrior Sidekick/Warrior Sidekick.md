@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Warrior Sidekick
 ## Tasha’s Cauldron of Everything

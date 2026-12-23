@@ -1,5 +1,5 @@
 ---
-{}
+Progress: In Progress
 ---
 ___
 >## Human Brawler Slime Servant

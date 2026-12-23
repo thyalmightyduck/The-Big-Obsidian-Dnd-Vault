@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Noble Sacrifice
 *Level 4 Abjuration*

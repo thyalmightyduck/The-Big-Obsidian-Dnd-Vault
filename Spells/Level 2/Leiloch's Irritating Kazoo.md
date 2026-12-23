@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Leiloch's Irritating Kazoo
 *Level 2 Enchantment*

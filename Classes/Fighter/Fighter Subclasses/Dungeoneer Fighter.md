@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Dungeoneer Fighter
 ## Valda’s Spire of Secrets: Player’s Pack

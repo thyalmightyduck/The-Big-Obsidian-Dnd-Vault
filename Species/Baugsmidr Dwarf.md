@@ -3,6 +3,7 @@ tags:
   - NWB
   - Species
 picture: Baugsmidr Dwarf BGR PNG.png
+Progress: In Progress
 ---
 # Northlands Worldbook (NWB)
 ## Traits

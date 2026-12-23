@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Wrath of Nature
 *Level 5 Evocation*

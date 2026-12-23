@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Dazing Blast
 *Level 2 Evocation*
 ___

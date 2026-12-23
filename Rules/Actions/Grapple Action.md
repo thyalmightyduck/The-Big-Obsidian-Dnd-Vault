@@ -1,6 +1,7 @@
 ---
 aliases:
   - Grapple
+Progress: In Progress
 ---
 ## Grapple
 

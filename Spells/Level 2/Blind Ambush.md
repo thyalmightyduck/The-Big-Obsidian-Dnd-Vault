@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Blind Ambush
 *Level 2 Conjuration*

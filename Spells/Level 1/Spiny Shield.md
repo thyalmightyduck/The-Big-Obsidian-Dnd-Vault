@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Spiny Shield
 *Level 1 Abjuration*

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 Owns: [[Blunted Blade Blacksmith]]
 Resides: [[Soccuba]]
 

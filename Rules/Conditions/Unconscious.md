@@ -1,6 +1,7 @@
 ---
 aliases:
   - Unconscious Condition
+Progress: In Progress
 ---
 ## Unconscious
 

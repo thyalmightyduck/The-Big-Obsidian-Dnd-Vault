@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # The Many Warlock
 ## The Griffon’s Saddlebag, Book 2

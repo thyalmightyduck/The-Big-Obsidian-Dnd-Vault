@@ -1,6 +1,7 @@
 ---
 Rarity: Mundane
 Store:
+Progress: In Progress
 ---
 #### Platinum
 

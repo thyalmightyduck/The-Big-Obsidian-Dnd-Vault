@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Shackles of Pain
 *Level 4 Abjuration*

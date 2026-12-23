@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Storm Maiden's Edge
 *Level 4 Evocation*
 ___

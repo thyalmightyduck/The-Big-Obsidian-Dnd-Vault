@@ -4,6 +4,7 @@ tags:
   - VSSPP2
 aliases:
   - Seance
+Progress: In Progress
 ---
 #### Séance
 *Level 3 Necromancy*

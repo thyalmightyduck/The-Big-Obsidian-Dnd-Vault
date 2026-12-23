@@ -3,6 +3,7 @@ picture: Gallus PNG.png
 tags:
   - Species
   - HWCS
+Progress: In Progress
 ---
 # Humblewood Campaign Setting (HWCS)
 ## Traits HWCS

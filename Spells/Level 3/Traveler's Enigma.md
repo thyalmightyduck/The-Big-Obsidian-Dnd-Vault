@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Traveler's Enigma
 *Level 3 Illusion*

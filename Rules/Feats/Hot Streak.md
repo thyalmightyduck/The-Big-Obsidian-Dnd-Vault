@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Hot Streak
 
 General Feat (Prerequisite: Level 4+)

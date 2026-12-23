@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Festus Domain Cleric
 ## The Griffon’s Saddlebag, Book 2:

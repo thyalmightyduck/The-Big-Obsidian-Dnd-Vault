@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Beast Master Hunter
 ### D&D: World of Warcraft (WoW)
 

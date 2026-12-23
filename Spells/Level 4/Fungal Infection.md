@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Fungal Infection
 *Level 4 Biomancy*

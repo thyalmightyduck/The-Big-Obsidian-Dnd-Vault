@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Jim's Magic Missile
 *Level 1 Evocation*
 ___

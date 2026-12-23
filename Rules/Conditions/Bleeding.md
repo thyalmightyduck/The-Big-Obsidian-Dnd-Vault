@@ -1,6 +1,7 @@
 ---
 aliases:
   - Bleeding Condition
+Progress: In Progress
 ---
 ## Bleeding
 

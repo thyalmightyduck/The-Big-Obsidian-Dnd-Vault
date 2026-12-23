@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Call the Rabid Beast
 *Level 3 Transmutation*

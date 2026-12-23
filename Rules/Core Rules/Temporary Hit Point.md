@@ -1,6 +1,7 @@
 ---
 aliases:
   - Temporary Hit Points
+Progress: In Progress
 ---
 Some spells and special abilities confer temporary hit points to a creature. Temporary hit points aren't actual hit points; they are a buffer against damage, a pool of hit points that protect you from injury.
 

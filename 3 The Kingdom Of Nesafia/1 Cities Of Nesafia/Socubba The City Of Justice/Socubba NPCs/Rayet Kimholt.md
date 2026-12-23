@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 Owns: [[Welcome Dusk Inn]]
 Resides: [[Soccuba]] 
 

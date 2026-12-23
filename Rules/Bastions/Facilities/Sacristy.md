@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Sacristy
 
 *Level 9 Bastion Facility*

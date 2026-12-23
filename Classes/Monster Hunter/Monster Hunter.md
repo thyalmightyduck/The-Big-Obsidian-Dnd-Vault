@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Monster Hunter: Grim Hallow: Player’s Guide:
 

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Void Star
 *Level 7 Necromancy*
 ___

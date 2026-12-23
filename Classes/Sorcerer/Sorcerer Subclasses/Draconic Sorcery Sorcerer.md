@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Draconic Sorcery Sorcerer
 ## Player’s Handbook (2024)

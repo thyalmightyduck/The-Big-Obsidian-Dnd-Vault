@@ -12,7 +12,7 @@ tags:
   - TCM24
 picture: Shovel of Yorgrim BGR PNG.png
 Rarity: Rare
-Progress:
+Progress: In Progress
 ItemType:
 Price:
 ItemDesc:

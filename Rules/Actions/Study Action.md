@@ -1,6 +1,7 @@
 ---
 aliases:
   - Study
+Progress: In Progress
 ---
 ## Study
 

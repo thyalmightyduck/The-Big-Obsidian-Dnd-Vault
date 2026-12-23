@@ -9,7 +9,7 @@ tags:
   - TGS2
 picture: Jo'Catian Denier BGR PNG.png
 Rarity: Uncommon
-Progress:
+Progress: In Progress
 ItemType:
 Price:
 ItemDesc:

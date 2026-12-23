@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Sanguine Knight Illrigger
 ## The Illrigger Revised

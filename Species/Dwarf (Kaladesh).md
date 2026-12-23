@@ -3,6 +3,7 @@ picture: Dwarf Kaladesh BGR PNG.png
 tags:
   - Species
   - PSK
+Progress: In Progress
 ---
 # Plane Shift: Kaladesh (PSK)
 ## Traits

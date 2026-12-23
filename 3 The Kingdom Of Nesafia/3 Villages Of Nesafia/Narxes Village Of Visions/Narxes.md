@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 # Business
 ## General Stores
 >  - [[1 Rare Abundance General Store]] 

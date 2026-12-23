@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Warrior of Pride Monk
 ## Grim Hallow: Player’s Guide (2024)

@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Hunter Warden
 ## The Lord of the Rings Roleplaying:

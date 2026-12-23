@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Mystic: Unearthed Arcana: The Mystic Class
 

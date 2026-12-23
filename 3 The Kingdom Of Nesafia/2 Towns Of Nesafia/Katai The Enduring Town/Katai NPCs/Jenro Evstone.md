@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 Owns: [[3 Pink Dragon's Snap Apothecary]] 
 Resides: [[Katai]]
 

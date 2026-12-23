@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 **Mayor of:** [[Klont]]
 Name: Ifora Mitchell
 Description: Young, Female, Vedalken, A mullet, Tall, Average build, They wear a pendant around their neck

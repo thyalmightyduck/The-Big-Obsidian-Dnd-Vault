@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Grave Domain Cleric
 ## Xanathar’s Guide to Everything:

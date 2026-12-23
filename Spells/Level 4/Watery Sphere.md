@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Watery Sphere
 *Level 4 Conjuration*

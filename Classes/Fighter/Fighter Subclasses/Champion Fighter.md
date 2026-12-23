@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Champion Fighter
 ## Player’s Handbook (2024):

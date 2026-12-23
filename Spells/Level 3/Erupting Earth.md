@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Erupting Earth
 *Level 3 Transmutation*

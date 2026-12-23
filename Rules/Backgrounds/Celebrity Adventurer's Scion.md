@@ -1,6 +1,7 @@
 ---
 tags:
   - backgrounds
+Progress: In Progress
 ---
 ## Celebrity Adventurer's Scion
 

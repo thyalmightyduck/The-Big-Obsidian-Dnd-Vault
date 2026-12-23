@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Tidal Wave
 *Level 3 Conjuration*

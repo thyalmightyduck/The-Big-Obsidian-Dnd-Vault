@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 # Buisness
 [[Little Flower Elixir Apothecary]]
 [[Elegant Flame Blacksmith]]

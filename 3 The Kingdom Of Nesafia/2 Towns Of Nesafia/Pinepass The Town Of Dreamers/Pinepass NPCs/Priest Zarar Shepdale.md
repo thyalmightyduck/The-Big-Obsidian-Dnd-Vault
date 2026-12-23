@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 Priest at [[Church Of Ollous Pinepass]] 
 Resides: [[Pinepass]]
 

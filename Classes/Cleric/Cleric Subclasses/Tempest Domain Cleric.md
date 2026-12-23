@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Tempest Domain Cleric
 ## Cleric: Player’s Handbook (2014):

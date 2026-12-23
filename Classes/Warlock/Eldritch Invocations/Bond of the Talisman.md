@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Bond of the Talisman
 
 Prerequisite: Level 12+, Pact of the Talisman

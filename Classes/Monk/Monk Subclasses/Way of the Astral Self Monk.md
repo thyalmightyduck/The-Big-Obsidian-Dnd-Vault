@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Way of the Astral Self Monk
 ## Tasha’s Cauldron of Everything

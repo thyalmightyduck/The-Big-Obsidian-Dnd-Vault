@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Guildhall
 
 *Level 17 Bastion Facility*

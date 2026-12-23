@@ -7,7 +7,7 @@ tags:
   - Weapon
 Rarity: Legendary
 picture: Memento of the Shapeless BGR PNG.png
-Progress:
+Progress: In Progress
 ItemType:
 Price:
 ItemDesc:

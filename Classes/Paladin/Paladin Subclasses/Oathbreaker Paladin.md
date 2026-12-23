@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Oathbreaker Paladin
 ## Dungeon Master’s Guide (2024)

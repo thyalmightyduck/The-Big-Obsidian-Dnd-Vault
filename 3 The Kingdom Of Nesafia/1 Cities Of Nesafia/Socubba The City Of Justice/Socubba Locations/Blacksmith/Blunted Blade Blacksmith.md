@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 # Basic Info:
 Located: [[Soccuba]]
 Owner: [[Loue Greygold]]

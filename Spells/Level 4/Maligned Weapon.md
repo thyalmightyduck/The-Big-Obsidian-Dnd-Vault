@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Maligned Weapon
 *Level 4 Evocation*
 ___

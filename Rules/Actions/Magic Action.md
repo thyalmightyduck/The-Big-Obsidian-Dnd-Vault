@@ -1,6 +1,7 @@
 ---
 aliases:
   - Magic
+Progress: In Progress
 ---
 ## Magic
 

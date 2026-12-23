@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Inquisitive Rogue
 ## Xanathar’s Guide to Everything

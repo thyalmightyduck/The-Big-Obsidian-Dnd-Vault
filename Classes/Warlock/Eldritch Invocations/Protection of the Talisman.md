@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Protection of the Talisman
 
 Prerequisite: Level 7+, Pact of the Talisman

@@ -3,7 +3,7 @@ tags:
   - Items
   - Mount
   - NWB
-Progress: Game Ready
+Progress: In Progress
 Rarity: Mundane
 ItemType: Mount
 Price: "~"

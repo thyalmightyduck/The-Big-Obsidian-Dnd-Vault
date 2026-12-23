@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Murmurs of Doom
 *Level 3 Necromancy*

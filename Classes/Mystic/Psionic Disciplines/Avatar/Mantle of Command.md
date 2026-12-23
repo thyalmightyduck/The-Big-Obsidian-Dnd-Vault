@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 You exert an aura of trust and authority, enhancing the coordination among your allies.
 

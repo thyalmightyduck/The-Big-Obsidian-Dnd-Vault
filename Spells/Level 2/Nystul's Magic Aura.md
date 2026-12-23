@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Nystul's Magic Aura
 *Level 2 Illusion*
 ___

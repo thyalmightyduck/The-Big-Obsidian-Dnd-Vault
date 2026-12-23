@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Shadow Gateway
 *Level 5 Conjuration*
 ___

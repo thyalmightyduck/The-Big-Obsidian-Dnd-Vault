@@ -1,6 +1,7 @@
 ---
 aliases:
   - Ponder Storied and Figured Maps
+Progress: In Progress
 ---
 ## Ponder Storied and Figured Maps
 

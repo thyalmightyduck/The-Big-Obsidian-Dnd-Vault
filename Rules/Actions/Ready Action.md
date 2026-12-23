@@ -1,6 +1,7 @@
 ---
 aliases:
   - Ready
+Progress: In Progress
 ---
 ## Ready
 

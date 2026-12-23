@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Detonate
 *Level 9 Evocation*
 ___

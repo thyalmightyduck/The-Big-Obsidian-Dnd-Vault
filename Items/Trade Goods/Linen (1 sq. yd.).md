@@ -1,6 +1,7 @@
 ---
 Rarity: Mundane
 Store:
+Progress: In Progress
 ---
 #### Linen (1 sq. yd.)
 

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 **Guard:** [[Klont]]
 Name: Baran Barros
 Description: Old, Male, [[Gnome (Wyrd)]], Long hair, Tall, Heavy build, They wear a pendant around their neck

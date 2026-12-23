@@ -1,5 +1,5 @@
 ---
-{}
+Progress: In Progress
 ---
 ### Species Traits MPMM
 **Ability Scores:** Choose one of the following:

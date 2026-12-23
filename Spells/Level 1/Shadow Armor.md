@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Shadow Armor
 *Level 1 Abjuration*
 ___

@@ -3,6 +3,7 @@ picture: Downcast BGR PNG.png
 tags:
   - Species
   - GHPG24
+Progress: In Progress
 ---
 # Grim Hallow: Players Guide (2024)
 ## Traits

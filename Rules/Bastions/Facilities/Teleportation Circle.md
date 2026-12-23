@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Teleportation Circle
 
 *Level 9 Bastion Facility*

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Perforating Shot
 *Level 1 Evocation*
 ___

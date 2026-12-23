@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Blade of Disaster
 *Level 9 Conjuration*
 ___

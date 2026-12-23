@@ -3,6 +3,7 @@ picture: Dhakaani Ghaal'dar (Hobgoblin).png
 tags:
   - ExE24
   - Species
+Progress: In Progress
 ---
 # Exploring Eberron 2024 (ExE24)
 ## Dhakaani Guul'dar (Bugbear)

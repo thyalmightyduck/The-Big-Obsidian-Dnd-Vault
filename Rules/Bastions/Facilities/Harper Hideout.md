@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Harper Hideout
 
 *Level 5 Bastion Facility*

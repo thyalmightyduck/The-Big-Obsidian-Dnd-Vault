@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 You forge an indomitable wall of psionic energy around your mind — one that allows you to launch counterattacks against your opponents.
 

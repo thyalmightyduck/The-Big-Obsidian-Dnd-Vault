@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Frost Sorcery Sorcerer
 ## The Griffon’s Saddlebag, Book 1

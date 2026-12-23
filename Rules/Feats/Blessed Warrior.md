@@ -2,6 +2,7 @@
 tags:
   - Feat
   - PHB24
+Progress: In Progress
 ---
 ## Blessed Warrior (PHB24):
 _Fighting Style Replacement ([[Paladin]]) (Prerequisite: When Gaining the Level 2 [[Paladin]] "Fighting Style" Feature)_

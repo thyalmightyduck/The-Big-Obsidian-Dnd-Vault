@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Necromancer Tamer
 ## Heliana’s Guide to Monster Hunting

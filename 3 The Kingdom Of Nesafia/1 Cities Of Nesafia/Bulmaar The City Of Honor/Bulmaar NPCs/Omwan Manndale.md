@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 Owns [[Harvest Treasure General Store]]
 
 Resides In: [[Bulmaar]]

@@ -4,6 +4,7 @@ tags:
   - warlock
   - subclass
   - PHB14
+Progress: In Progress
 ---
 # The Great Old One Warlock
 # Player’s Handbook 2014 (PHB14):

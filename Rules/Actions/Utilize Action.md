@@ -1,6 +1,7 @@
 ---
 aliases:
   - Utilize
+Progress: In Progress
 ---
 ## Utilize
 

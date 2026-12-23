@@ -3,6 +3,7 @@ picture: Elf Kaladesh 1 BGR PNG.png
 tags:
   - Species
   - PSK
+Progress: In Progress
 ---
 # Plane Shift: Kaladesh (PSK)
 ## Traits

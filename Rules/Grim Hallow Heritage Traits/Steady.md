@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 No matter what kind of upheaval surrounds you, you stand your ground. You have [[Advantage]] on saving throws against having the [[Prone]] condition.
 
 Stand Fast. If you take this trait twice, standing from [[Prone]] takes only five feet of movement instead of half your movement.

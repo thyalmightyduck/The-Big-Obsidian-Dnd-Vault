@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Street Saint Pugilist
 ## The Pugilist Class (2024)

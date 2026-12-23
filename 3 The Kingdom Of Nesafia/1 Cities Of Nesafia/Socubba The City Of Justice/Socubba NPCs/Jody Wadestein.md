@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 Owns: [[4 The Lonely Artifact Magic Shop]] 
 Resides: [[Soccuba]] 
 

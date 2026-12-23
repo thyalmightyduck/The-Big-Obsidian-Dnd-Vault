@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Shadow Domain Cleric
 ## Sebastian Crowe’s Guide to Drakkenheim:

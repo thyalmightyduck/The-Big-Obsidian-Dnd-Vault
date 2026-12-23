@@ -1,6 +1,7 @@
 ---
 aliases:
   - Miserable Condition
+Progress: In Progress
 ---
 ## Miserable
 

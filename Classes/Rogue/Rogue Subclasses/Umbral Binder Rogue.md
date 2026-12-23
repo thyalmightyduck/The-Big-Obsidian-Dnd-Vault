@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Umbral Binder Rogue
 ## Book of Ebon Tides

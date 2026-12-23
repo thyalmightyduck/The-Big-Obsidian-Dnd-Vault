@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Banneret Fighter
 ## Forgotten Realms: Heroes of Faerun 

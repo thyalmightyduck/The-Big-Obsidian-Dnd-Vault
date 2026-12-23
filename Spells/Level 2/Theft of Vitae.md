@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Theft of Vitae
 *Level 2 Transmutation (sangromancy)*

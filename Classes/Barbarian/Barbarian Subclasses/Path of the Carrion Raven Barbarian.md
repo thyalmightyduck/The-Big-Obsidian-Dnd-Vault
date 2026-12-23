@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Path of the Carrion Raven Barbarian
 ## Grim Hallow: Player’s Pack

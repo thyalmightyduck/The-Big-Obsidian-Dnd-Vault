@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Meditation Chamber
 
 *Level 13 Bastion Facility*

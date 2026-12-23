@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Smuggler Rogue
 ## Sebastian Crowe’s Guide to Drakkenheim

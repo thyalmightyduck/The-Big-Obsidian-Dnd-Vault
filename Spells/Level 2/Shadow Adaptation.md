@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Shadow Adaptation
 *Level 2 Abjuration*
 ___

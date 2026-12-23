@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Shared Expertise
 *Level 3 Transmutation*

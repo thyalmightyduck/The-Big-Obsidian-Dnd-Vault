@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Reverse Gravity
 *Level 7 Transmutation*

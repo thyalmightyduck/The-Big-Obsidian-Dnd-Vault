@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 You tap into a well of primal fear and turn yourself into a beacon of terror to your enemies.
 

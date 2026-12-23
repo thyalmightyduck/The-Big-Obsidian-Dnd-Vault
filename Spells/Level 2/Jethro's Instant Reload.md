@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Jethro's Instant Reload
 *Level 2 Conjuration*

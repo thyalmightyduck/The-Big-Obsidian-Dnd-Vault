@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 _Adventuring Gear_
 _1 GP_
 - - - 

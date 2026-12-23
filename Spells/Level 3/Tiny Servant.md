@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Tiny Servant
 *Level 3 Transmutation*

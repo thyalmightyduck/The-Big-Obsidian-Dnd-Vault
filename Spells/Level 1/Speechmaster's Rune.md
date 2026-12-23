@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Speechmaster's Rune
 *Level 1 Evocation*
 ___

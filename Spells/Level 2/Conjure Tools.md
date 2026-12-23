@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Conjure Tools
 *Level 2 Conjuration*

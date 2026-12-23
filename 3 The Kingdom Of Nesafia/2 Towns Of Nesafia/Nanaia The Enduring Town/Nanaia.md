@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ```leaflet  
 id: NanaiaTownMapLeaf ### Must be unique with no spaces  
 image: [[nanaia.png]] ### Link to the map image file. Do not add a ! in front of the image  

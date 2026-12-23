@@ -8,6 +8,7 @@ tags:
   - CR-1
   - MM25
 picture: Swarm of Insects BGR PNG.png
+Progress: In Progress
 ---
 # Monster Manual 2025 (MM25)
 ___

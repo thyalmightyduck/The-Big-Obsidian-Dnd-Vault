@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Claws of Darkness
 *Evocation Cantrip*
 ___

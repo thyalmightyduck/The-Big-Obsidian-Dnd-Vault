@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Wotan's Retribution
 *Level 2 Conjuration*

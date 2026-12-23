@@ -1,5 +1,5 @@
 ---
-{}
+Progress: In Progress
 ---
 ___
 >## Stone Giant of Evil Earth

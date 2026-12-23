@@ -5,7 +5,7 @@ tags:
   - DMG24
   - ArtObject
 Rarity: Mundane
-Progress:
+Progress: In Progress
 ItemType:
 Price:
 ItemDesc:

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 **Owns:** [[The Dusty Tome Magic Shop]]
 Name: Riley Tan
 Description: Old, Male, [[Raptor]], A mohawk, Short, Muscular build, They are dressed entirely in one color

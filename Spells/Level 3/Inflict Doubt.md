@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Inflict Doubt
 *Level 3 Enchantment*

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ```leaflet  
 id: Tomb Of The Mad Hopes ID ### Must be unique with no spaces  
 image: [[Tomb Of The Mad Hopes DM View.png]] ### Link to the map image file. Do not add a ! in front of the image  

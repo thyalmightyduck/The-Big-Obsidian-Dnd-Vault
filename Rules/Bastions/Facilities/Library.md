@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Library
 
 *Level 5 Bastion Facility*

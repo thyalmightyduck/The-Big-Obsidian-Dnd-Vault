@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Peace Domain Cleric
 ## Tasha’s Cauldron of Everything:

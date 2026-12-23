@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Demiplane
 
 *Level 17 Bastion Facility*

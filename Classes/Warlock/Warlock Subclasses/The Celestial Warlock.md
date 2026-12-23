@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # The Celestial Warlock
 ## Xanathar’s Guide to Everything

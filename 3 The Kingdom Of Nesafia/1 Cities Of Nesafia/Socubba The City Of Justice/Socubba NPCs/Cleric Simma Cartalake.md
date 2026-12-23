@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 Location: [[Soccuba]]
 Worships: [[Leher God Of Beginnings]] 
 

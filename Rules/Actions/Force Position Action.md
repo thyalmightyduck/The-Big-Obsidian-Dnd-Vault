@@ -1,6 +1,7 @@
 ---
 aliases:
   - Force Position
+Progress: In Progress
 ---
 ## Force Position
 

@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Spellcaster Sidekick
 ## Tasha’s Cauldron of Everything

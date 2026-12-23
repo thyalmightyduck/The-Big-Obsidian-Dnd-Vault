@@ -1,6 +1,7 @@
 ---
 aliases:
   - Exhaustion Condition
+Progress: In Progress
 ---
 While you have the Exhaustion condition, you experience the following effects.
 

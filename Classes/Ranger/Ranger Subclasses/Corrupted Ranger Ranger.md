@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # WOP Corrupted Ranger Ranger
 ## Obojima: Tales from the Tall Grass

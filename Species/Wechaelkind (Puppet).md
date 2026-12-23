@@ -1,5 +1,5 @@
 ---
-{}
+Progress: In Progress
 ---
 ### Species Traits: GH:PP
 - Ability Scores: Constitution +2; Charisma +1

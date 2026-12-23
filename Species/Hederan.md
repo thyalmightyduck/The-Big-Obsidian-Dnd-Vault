@@ -1,5 +1,5 @@
 ---
-{}
+Progress: In Progress
 ---
 ### Traits OSW”HAP
 - Creature Type: Humanoid

@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Way of the Long Death Monk
 ## Sword Coast Adventurer’s Guide

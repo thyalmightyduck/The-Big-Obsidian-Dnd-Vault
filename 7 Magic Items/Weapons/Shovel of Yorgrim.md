@@ -8,7 +8,7 @@ tags:
   - MeleeWeapon
   - TCM24
 picture: Shovel of Yorgrim BGR PNG.png
-Progress:
+Progress: In Progress
 Rarity:
 ItemType:
 Price:

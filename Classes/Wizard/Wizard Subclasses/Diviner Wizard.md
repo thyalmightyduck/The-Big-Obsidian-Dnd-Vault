@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Diviner Wizard 
 ## Player’s Handbook (2024):

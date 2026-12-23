@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Spirit Shroud
 *Level 3 Necromancy*

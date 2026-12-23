@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Assisted Aim
 *Level 1 Enchantment*

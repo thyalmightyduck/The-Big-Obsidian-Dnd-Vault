@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Melody of Sheltered Rest
 *Level 2 Abjuration*

@@ -12,7 +12,7 @@ tags:
   - TwoHandedProperty
   - MasteryScatter
   - FireDamage
-Progress: Game Ready
+Progress: In Progress
 ItemType: Weapon
 WeaponDamage: 2d6 Fire
 Weapon Property:

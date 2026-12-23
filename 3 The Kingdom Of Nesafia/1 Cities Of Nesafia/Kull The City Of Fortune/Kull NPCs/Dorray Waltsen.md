@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 Owns: [[1 Thrifty Browser General Store]] 
 
 Resides In: [[Kull]]

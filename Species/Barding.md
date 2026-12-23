@@ -3,6 +3,7 @@ tags:
   - Species
   - TLotRR
 picture: Barding BGR PNG.png
+Progress: In Progress
 ---
 # The Lord of the Ring Roleplaying
 ## Traits

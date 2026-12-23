@@ -2,6 +2,7 @@
 tags:
   - Feat
   - NWB
+Progress: In Progress
 ---
 ## Blood of the Berserker (NWB):
 General Feat (Prerequisite: Level 4+)

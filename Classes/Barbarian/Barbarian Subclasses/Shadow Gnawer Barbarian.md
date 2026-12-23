@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Shadow Knawer Barbarian: Book of Ebon Tides:
 

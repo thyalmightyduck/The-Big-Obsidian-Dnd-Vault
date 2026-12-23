@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Thorn Armor
 *Level 1 Abjuration*

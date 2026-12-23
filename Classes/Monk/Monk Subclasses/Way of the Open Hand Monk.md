@@ -4,6 +4,7 @@ tags:
   - subclass
   - monk
   - PHB14
+Progress: In Progress
 ---
 # Way of the Open Hand Monk
 ## Player’s Handbook 2014 (PHB14):

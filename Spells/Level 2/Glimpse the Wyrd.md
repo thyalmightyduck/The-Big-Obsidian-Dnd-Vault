@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Glimpse the Wyrd
 *Level 2 Divination*

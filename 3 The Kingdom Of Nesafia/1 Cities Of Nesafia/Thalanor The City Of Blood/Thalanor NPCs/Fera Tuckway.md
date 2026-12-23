@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 Owns: [[5 The Obnoxious Barracuda Inn]] 
 Resides: [[Thalanor]] 
 

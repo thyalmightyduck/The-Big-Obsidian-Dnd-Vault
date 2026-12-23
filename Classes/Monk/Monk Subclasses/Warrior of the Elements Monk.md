@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Warrior of the Elements Monk
 ## Player’s Handbook (2024)

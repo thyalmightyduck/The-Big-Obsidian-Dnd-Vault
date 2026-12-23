@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Ferocious Strike
 *Biomancy Cantrip*

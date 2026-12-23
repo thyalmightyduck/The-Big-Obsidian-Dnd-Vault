@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Temple of the Gods
 *Level 7 Conjuration*

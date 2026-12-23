@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Incendiary Cloud
 *Level 8 Conjuration*

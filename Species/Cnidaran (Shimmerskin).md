@@ -2,6 +2,7 @@
 tags:
   - Species
   - HGtMH
+Progress: In Progress
 ---
 # Heliana’s Guide to Monster Hunting (HGtMH)
 ## Traits

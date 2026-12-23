@@ -36,6 +36,7 @@ tags:
   - monster
   - undead
   - MM25
+Progress: In Progress
 ---
 
 # Zombie

@@ -1,7 +1,7 @@
 ---
 tags:
   - 
-Progress:
+Progress: In Progress
 Rarity:
 ItemType:
 Price:

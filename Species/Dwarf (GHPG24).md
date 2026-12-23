@@ -5,6 +5,7 @@ picture: Dwarf GHPG24 BGR PNG.png
 tags:
   - Species
   - GHPG24
+Progress: In Progress
 ---
 # Grim Hallow Player’s Guide (GHPG24)
 ## Traits

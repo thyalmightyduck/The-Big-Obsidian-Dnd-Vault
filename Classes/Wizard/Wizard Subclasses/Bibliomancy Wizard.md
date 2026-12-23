@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Bibliomancy Wizard
 ## Cthulhu by Torchlight

@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Trapper Ranger 
 ## Heliana’s Guide to Monster Hunting

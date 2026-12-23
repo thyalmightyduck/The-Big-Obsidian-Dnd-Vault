@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Tentacle Lash
 *Level 4 Biomancy*

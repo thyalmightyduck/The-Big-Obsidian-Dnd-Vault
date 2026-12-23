@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Valhalla's Cohort
 *Level 4 Conjuration*

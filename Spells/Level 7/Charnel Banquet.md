@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Charnel Banquet
 *Level 7 Necromancy*

@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Beats Master Ranger
 ## Player’s Handbook (2024)

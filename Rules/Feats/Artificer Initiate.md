@@ -2,6 +2,7 @@
 tags:
   - Feat
   - TCE
+Progress: In Progress
 ---
 ## Artificer Initiate (TCE):
 You've learned some of an artificer's inventiveness:

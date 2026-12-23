@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Oath of Redemption Paladin
 ## Xanathar’s Guide to Everthing

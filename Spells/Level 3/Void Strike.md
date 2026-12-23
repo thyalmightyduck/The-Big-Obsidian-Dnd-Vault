@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Void Strike
 *Level 3 Evocation*
 ___

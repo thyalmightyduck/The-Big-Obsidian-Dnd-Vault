@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 **Owns:** [[Simple Stock General Store]]
 Name: Ava Harris
 Description: Middle-aged, Non-binary, Mapach, Short wavy hair, Tall, Stout build, They have a unibrow

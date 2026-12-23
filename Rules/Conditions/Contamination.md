@@ -1,6 +1,7 @@
 ---
 aliases:
   - Contamination Condition
+Progress: In Progress
 ---
 While you have Contamination, you experience the following effects.
 

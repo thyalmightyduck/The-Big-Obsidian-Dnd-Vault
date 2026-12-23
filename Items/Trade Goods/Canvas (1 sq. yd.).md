@@ -1,6 +1,7 @@
 ---
 Rarity: Mundane
 Store:
+Progress: In Progress
 ---
 #### Canvas (1 sq. yd.)
 

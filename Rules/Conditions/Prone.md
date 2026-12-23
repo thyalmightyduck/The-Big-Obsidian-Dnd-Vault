@@ -1,6 +1,7 @@
 ---
 aliases:
   - Prone Condition
+Progress: In Progress
 ---
 While you have the Prone condition, you experience the following effects.
 

@@ -2,6 +2,7 @@
 tags:
   - Feat
   - PHB24
+Progress: In Progress
 ---
 _Fighting Style Feat (Prerequisite: Fighting Style Feature)_
 

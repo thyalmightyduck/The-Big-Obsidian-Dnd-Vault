@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Mother of Sorrows Warlock
 ## Book of Ebon Tides

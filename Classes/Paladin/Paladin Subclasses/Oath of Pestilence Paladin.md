@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Oath of Pestilence Paladin
 ## Grim Hallow: Player’s Guide (2024)

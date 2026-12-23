@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Antipathy/Sympathy
 *Level 8 Enchantment*

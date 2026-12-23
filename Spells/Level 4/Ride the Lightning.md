@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Ride the Lightning
 *Level 4 Conjuration*

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 Gave The Party Main Quest
 Used Her Observatory To Find The Champion Of Ravens Asteroid Before The A Years Time
 - [ ] Get All The Stones

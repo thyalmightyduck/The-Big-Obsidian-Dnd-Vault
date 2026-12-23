@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Brujah Kindred
 ## Vampire: The Masquerade - Bound by Blood (VTMBB)

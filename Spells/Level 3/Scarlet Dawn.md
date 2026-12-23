@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Scarlet Dawn
 *Level 3 Evocation*

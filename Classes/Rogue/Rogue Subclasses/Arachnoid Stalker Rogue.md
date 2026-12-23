@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Arachnoid Stalker Rogue
 ## Valda’s Spire of Secrets: Player Pack

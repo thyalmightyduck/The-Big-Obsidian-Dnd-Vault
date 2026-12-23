@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Conjure Constructs
 *Level 3 Conjuration*
 ___

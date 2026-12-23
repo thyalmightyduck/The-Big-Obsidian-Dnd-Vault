@@ -2,6 +2,7 @@
 tags:
   - Feat
   - ExE24
+Progress: In Progress
 ---
 ## Aereni Half-Life (ExE24)
 _General Feat (Prerequisites: Level 4+, Elf)_

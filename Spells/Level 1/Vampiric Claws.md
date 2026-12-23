@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Vampiric Claws
 *Level 1 Transmutation*

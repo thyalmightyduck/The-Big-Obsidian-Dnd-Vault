@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Emerald Enclave Grove
 
 *Level 9 Bastion Facility*

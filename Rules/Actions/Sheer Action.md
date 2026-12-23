@@ -1,6 +1,7 @@
 ---
 aliases:
   - Sheer
+Progress: In Progress
 ---
 ## Sheer
 

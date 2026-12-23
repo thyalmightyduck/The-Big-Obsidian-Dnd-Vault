@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Orros Mark of Fate
 *Level 3 Necromancy*

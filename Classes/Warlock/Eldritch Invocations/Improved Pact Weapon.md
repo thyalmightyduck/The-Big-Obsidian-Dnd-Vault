@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Improved Pact Weapon
 
 Prerequisite: [[Pact of the Blade]]

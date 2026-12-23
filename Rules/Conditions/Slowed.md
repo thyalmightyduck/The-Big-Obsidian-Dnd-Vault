@@ -1,6 +1,7 @@
 ---
 aliases:
   - Slowed Condition
+Progress: In Progress
 ---
 ## Slowed
 

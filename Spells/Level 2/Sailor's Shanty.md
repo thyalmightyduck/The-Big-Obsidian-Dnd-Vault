@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Sailor's Shanty
 *Level 2 Enchantment*

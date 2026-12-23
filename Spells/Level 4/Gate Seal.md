@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Gate Seal
 *Level 4 Abjuration*
 ___

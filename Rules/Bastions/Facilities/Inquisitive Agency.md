@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Inquisitive Agency
 
 *Level 13 Bastion Facility*

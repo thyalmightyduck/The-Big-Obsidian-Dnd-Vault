@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # White Hat Gunslinger
 ## The Gunslinger Class: Valda’s Spire of Secrets

@@ -1,6 +1,7 @@
 ---
 aliases:
   - Flanked Conditon
+Progress: In Progress
 ---
 ## Flanked
 

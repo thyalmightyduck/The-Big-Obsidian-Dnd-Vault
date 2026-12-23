@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Eldritch Domain Cleric
 ## Grim Hallow: Player’s Guide (2024):

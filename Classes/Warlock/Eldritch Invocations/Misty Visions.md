@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Misty Visions
 
 Prerequisite: Level 2+  [[Warlock]]

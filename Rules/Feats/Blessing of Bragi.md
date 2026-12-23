@@ -2,6 +2,7 @@
 tags:
   - Feat
   - NWB
+Progress: In Progress
 ---
 ## Blessing of Bragi (NWB):
 _General Feat (Prerequisite: Level 4+)_

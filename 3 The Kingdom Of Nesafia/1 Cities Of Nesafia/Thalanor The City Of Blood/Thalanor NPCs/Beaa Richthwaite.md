@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 Owns: [[1 Lavish Emporium General Store]] 
 Resides: [[Thalanor]]
 

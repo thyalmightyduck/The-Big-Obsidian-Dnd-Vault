@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Inbar's Giant-Friend
 *Level 1 Illusion*

@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Corrosive Blast
 *Level 3 Evocation*

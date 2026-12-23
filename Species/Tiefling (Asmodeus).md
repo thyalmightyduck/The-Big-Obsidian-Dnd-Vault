@@ -1,5 +1,5 @@
 ---
-{}
+Progress: In Progress
 ---
 ### Species Traits: MTF
 **Ability Scores:** Charisma +2; Intelligence +1

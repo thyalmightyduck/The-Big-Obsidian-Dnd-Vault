@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Barrow Guard Fighter
 ## The Crooked Moon (2024) 

@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Battle Master Fighter
 ## Player’s Handbook (2024):

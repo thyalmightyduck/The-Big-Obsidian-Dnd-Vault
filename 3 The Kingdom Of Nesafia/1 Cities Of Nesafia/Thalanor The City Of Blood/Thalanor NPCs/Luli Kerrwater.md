@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 Owns: [[Greasy Gourmet Restaurant]] 
 Resides: [[Thalanor]]
 

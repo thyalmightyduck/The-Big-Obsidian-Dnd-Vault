@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Waves of Exhaustion
 *Level 5 Necromancy*
 ___

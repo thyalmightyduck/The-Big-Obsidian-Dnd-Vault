@@ -4,7 +4,7 @@ tags:
   - SpellcastingFocus
   - PHB24
   - Mundane
-Progress: Game Ready
+Progress: In Progress
 Rarity: Mundane
 ItemType: Adventuring Gear
 ItemDesc: |-

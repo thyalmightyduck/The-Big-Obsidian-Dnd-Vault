@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 Resides: [[Scrya]]
 Owns: [[3 Ground Mercy Apothecary]]
 

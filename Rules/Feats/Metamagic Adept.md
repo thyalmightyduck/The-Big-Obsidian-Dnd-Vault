@@ -2,6 +2,7 @@
 tags:
   - Feat
   - TCE
+Progress: In Progress
 ---
 ## Tasha’s Cauldron of Everything (TCE):
 _Prerequisite: Spellcasting or Pact Magic Feature_

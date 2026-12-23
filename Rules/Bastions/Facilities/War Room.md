@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## War Room
 
 *Level 17 Bastion Facility*

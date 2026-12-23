@@ -1,5 +1,5 @@
 ---
-{}
+Progress: In Progress
 ---
 # Species Traits: Book of Ebon Tides:
 **Ability Scores:** Choose any +2; choose any other +1

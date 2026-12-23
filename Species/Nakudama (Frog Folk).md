@@ -1,5 +1,5 @@
 ---
-{}
+Progress: In Progress
 ---
 ### Traits: 
 **Size:** Small (2-3ft)

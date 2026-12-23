@@ -1,6 +1,7 @@
 ---
 tags:
   - backgrounds
+Progress: In Progress
 ---
 ## Variant Treasure Seeker (Soldier of Fortune)
 

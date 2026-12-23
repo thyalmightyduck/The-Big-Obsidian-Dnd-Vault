@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Arcanomagnetic Storm
 *Level 7 Evocation*

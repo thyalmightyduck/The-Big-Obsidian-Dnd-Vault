@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Celestial Patron Warlock
 ## Player’s Handbook (2024)

@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Elemental Exhalation
 *Level 3 Evocation*

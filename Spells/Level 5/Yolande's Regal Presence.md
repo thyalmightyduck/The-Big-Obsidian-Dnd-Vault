@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Yolande's Regal Presence
 *Level 5 Enchantment*

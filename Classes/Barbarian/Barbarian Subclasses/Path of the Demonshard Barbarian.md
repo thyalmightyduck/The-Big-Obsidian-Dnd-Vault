@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Path of the Demonshard Barbarian
 ## Frontiers of Eberron: Quickstone

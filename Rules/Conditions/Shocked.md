@@ -1,6 +1,7 @@
 ---
 aliases:
   - Shocked Condition
+Progress: In Progress
 ---
 ## Shocked
 

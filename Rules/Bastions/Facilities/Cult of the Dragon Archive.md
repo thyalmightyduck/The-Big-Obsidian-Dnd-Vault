@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Cult of the Dragon Archive
 
 *Level 13 Bastion Facility*

@@ -8,7 +8,7 @@ tags:
   - hombrew
 Rarity: Legendary
 picture: Magisters Mantle BGR PNG.png
-Progress:
+Progress: In Progress
 ItemType:
 Price:
 ItemDesc:

@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Harvest Domain Cleric
 ## The Crooked Moon (2024):

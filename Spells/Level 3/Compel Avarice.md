@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Compel Avarice
 *Level 3 Enchantment*

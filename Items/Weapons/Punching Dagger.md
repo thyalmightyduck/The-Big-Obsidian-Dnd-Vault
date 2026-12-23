@@ -7,7 +7,7 @@ tags:
   - Finesse
   - Light
   - MasteryDefending
-Progress:
+Progress: In Progress
 ItemType:
 WeaponDamage:
 Weapon Property:

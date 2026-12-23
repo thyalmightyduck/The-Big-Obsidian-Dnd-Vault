@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Apocalypse Domain Cleric
 ## Cthulhu by Torchlight:

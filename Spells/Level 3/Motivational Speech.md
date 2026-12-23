@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Motivational Speech
 *Level 3 Enchantment*

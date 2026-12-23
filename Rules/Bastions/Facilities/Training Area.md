@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Training Area
 
 *Level 9 Bastion Facility*

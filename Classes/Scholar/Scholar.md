@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Scholar: The Lord of the Rings Roleplaying:
 

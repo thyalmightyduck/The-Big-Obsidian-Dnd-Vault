@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Fury's Chorus
 *Level 1 Enchantment*

@@ -3,6 +3,7 @@ picture: Boggart BGR PNG.png
 tags:
   - Species
   - LFL
+Progress: In Progress
 ---
 # Lorwyn: First Light (LFL)
 ## Traits

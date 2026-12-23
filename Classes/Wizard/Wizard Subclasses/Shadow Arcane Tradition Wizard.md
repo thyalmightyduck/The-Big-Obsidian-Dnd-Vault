@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Shadow Arcane Tradition Wizard
 ## Book of Ebon Tides:

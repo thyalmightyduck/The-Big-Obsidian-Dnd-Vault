@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Mortiferous Pulse
 *Level 2 Biomancy*

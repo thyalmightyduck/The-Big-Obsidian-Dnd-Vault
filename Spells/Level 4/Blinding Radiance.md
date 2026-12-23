@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Blinding Radiance
 *Level 4 Evocation*

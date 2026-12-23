@@ -1,6 +1,7 @@
 ---
 aliases:
   - Ennui Condition
+Progress: In Progress
 ---
 ## Ennui
 

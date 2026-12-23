@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Oath of Glory Paladin
 ## Player’s Handbook (2024)

@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Stream of Consumption
 *Level 1 Necromancy*

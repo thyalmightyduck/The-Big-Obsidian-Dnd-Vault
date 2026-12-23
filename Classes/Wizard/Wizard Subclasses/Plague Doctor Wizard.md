@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Plague Doctor Wizard
 ## Grim Hollow: Player’s Guide (2024)

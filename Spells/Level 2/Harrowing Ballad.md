@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Harrowing Ballad
 *Level 2 Enchantment*

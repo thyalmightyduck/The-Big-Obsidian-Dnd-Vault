@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Path of the Wrathful Dead Barbarian: Grim Hallow: Player’s Guide (2024):
 

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Ghastly Charge
 *Level 6 Necromancy*
 ___

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Vengeful Blade
 *Evocation Cantrip*
 ___

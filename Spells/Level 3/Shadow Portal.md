@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Shadow Portal
 *Level 3 Conjuration*

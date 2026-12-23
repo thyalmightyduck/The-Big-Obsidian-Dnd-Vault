@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Assess Enemy
 *Level 4 Divination*
 ___

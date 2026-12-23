@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Knife of Fate
 *Level 4 Necromancy*

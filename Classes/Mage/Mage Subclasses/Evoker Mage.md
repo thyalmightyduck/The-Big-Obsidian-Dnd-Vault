@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Mage
 ### D&D: World of Warcraft (WoW) & Player’s Handbook 2024 (PHB24)
 

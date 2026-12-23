@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Call of the Wild
 *Level 4 Enchantment*

@@ -3,6 +3,7 @@ picture: Curseborn BGR PNG.png
 tags:
   - TCM24
   - Species
+Progress: In Progress
 ---
 # The Crooked Moon 2024 (TCM24)
 ## Traits

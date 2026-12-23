@@ -4,6 +4,7 @@ tags:
   - PHB24
 aliases:
   - Ottos Irresistible Dance
+Progress: In Progress
 ---
 _Level 6 Enchantment_
 

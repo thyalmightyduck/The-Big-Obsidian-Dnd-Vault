@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Octarine Spray
 *Level 7 Evocation (contaminated)*

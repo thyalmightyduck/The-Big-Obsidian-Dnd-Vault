@@ -1,6 +1,7 @@
 ---
 aliases:
   - Helpless Condition
+Progress: In Progress
 ---
 ## Helpless
 

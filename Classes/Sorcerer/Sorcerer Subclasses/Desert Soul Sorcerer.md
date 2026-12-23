@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Desert Soul Sorcerer
 ## The Griffon’s Saddlebag, Book 2

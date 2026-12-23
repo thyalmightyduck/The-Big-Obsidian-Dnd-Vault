@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Moment of Prescience
 *Level 8 Divination*
 ___

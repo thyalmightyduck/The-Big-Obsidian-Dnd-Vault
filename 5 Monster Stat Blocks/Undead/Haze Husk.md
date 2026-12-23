@@ -37,6 +37,7 @@ tags:
   - monster
   - MODK
   - Undead
+Progress: In Progress
 ---
 # Monsters of Drakkenheim (MODK):
 ## Haze Husk

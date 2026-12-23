@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Black Hand
 *Level 4 Necromancy*
 ___

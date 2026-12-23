@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 Two of the subclasses in this book, the cleric's Blood Domain and the wizard's Blood Magic arcane tradition, use the magical art of hemocraft. This involves using your own blood and the blood of other creatures to heal, hex, and even bend bodies to your will.
 
 ### Blood and Session Zero

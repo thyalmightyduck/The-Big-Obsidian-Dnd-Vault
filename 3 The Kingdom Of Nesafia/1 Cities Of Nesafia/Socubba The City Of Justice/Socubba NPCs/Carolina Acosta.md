@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 # Description
 Name: Carolina Acosta
 Description: Old, Non-binary, Centaur, Short frizzy hair, Short, Heavy build, They have a unibrow

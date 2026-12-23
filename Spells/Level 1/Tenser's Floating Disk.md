@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Tenser's Floating Disk
 *Level 1 Conjuration*

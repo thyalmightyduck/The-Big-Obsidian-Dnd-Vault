@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Warrior of the Pestilent Haze Monk
 ## The Crooked Moon (2024)

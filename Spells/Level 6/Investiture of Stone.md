@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Investiture of Stone
 *Level 6 Transmutation*

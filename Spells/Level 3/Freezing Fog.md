@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Freezing Fog
 *Level 3 Transmutation*

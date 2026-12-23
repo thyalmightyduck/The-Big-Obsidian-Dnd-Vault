@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Spectral Fury
 *Level 3 Conjuration*
 ___

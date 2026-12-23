@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Fey Wanderer Ranger
 ## Player’s Handbook (2024)

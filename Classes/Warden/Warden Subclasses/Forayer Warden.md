@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Forayer Warden
 ## The Lord of the Rings Roleplaying:

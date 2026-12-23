@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Aspiration Domain Cleric Cleric
 ## Chronicles of Eberron

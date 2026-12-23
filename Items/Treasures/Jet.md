@@ -4,7 +4,7 @@ tags:
   - Treasure
   - Gemstone
   - DMG24
-Progress:
+Progress: In Progress
 ItemType:
 Price:
 ItemDesc:

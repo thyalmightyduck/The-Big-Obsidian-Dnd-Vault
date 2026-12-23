@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Heist Planning Chamber
 
 *Level 9 Bastion Facility*

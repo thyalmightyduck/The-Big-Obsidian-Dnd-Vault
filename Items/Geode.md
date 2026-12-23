@@ -1,6 +1,7 @@
 ---
 Rarity: Mundane
 Store:
+Progress: In Progress
 ---
 *Delerium*
 *5,000 GP, 20 lb.*

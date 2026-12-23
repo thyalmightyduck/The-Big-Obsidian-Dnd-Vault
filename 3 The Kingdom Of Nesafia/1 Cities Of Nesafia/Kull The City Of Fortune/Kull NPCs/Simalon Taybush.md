@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 Owns [[4 The Sleeping Owl Magic Shop]]
 Resides In: [[Kull]]
 

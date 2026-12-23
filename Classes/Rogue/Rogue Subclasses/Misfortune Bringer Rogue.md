@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Misfortune Bringer Rogue
 ## Grim Hallow: Player’s Guide (2024)

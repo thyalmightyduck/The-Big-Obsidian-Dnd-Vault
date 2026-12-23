@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Trickster's Escape
 
 Prerequisite: Level 7+

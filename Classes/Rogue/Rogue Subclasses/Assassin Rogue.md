@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Assassin Rogue
 ## Player’s Handbook (2024)

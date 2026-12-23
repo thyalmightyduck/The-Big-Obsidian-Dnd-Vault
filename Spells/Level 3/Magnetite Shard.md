@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Magnetite Shard
 *Level 3 Evocation*

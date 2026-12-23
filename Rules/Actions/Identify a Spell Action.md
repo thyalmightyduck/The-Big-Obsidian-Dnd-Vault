@@ -1,6 +1,7 @@
 ---
 aliases:
   - Identify a Spell
+Progress: In Progress
 ---
 ## Identify a Spell
 

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Witch Sight
 
 Prerequisite: Level 15+  [[Warlock]]

@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Mockery's Snare
 *Level 2 Abjuration*

@@ -5,7 +5,7 @@ tags:
   - Rare
   - GHMG24
 Rarity: Rare
-Progress:
+Progress: In Progress
 ItemType:
 Price:
 ItemDesc:

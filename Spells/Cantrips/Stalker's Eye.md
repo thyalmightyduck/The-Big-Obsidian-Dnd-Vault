@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Stalker's Eye
 *Enchantment Cantrip*

@@ -3,6 +3,7 @@ picture: Elf PHB14 BGR PNG.png
 tags:
   - Species
   - BoET
+Progress: In Progress
 ---
 # Book of Ebon Tides (BoET)
 ## Traits

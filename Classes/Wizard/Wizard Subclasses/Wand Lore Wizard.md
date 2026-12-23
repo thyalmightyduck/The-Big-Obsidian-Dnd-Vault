@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Wand Lore Wizard
 ## The Griffon’s Saddlebag, Book 2:

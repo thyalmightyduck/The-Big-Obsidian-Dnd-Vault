@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #  Business
 ## Apothecary
 - [[Soothing Goods Apothecary]] - [[Artjom Kvaratskhelia]]. Old, Non-Binary, [[Ravenfolk]]

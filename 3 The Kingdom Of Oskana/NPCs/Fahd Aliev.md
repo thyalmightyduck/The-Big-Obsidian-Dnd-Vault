@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 Name: Fahd Aliev
 Description: Young, Female, [[Raptor (Mistral)]], A widow's peak, Tall, Muscular build, Scar on their cheek
 Voice: Deep, Normal volume, Fast, Gruff

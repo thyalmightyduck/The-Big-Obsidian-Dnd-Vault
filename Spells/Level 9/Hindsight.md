@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Hindsight
 *Level 9 Divination*
 ___

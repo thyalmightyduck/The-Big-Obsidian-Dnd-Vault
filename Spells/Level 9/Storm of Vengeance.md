@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Storm of Vengeance
 *Level 9 Conjuration*

@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Great Old One Patron Warlock
 ## Player’s Handbook (2024)

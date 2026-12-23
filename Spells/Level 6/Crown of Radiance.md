@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Crown of Radiance
 *Level 6 Evocation*

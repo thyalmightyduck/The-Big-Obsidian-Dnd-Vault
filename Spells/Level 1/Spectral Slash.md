@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Spectral Slash
 *Level 1 Conjuration*
 ___

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 **Alignment:** Neutral Good
 **Alternate Names:** Sarenrae, Raei
 **Category:** Prime Deities

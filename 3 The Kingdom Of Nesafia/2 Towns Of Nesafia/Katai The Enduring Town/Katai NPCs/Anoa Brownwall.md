@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 Location: [[Katai]]
 Owns: [[5 City's Hum Inn]]
 

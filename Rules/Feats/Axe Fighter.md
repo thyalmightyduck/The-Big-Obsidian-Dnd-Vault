@@ -2,6 +2,7 @@
 tags:
   - Feat
   - NWB
+Progress: In Progress
 ---
 ## Axe Fighter (NWB):
 _General Feat (Prerequisites: Level 4+, Strength 13+, [[Martial Weapons|Martial Weapon]] [[Proficiency]])_

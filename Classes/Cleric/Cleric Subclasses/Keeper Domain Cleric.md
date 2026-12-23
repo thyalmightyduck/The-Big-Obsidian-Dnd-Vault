@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Keeper Domain Cleric
 ## Book of Ebon Tides:

@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # The Coven Warlock
 ## Grim Hallow: Player’s Guide (2024)

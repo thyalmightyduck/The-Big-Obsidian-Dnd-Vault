@@ -1,5 +1,5 @@
 ---
-{}
+Progress: In Progress
 ---
 ### Species Traits
 **Ability Scores:** Charisma +2; Wisdom +1

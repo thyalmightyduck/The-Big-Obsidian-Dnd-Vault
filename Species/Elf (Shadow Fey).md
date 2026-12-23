@@ -3,6 +3,7 @@ picture: Elf Lunar BGR PNG.png
 tags:
   - Species
   - BoET
+Progress: In Progress
 ---
 # Book of Ebon Tides (BoET)
 ## Traits

@@ -1,5 +1,5 @@
 ---
-{}
+Progress: In Progress
 ---
 ### Species Traits: ERLW
 - Ability Scores: Strength +2; Dexterity +1

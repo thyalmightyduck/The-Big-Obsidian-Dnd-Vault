@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Path of the Elements Shaman
 ### D&D: World of Warcraft (WoW)
 

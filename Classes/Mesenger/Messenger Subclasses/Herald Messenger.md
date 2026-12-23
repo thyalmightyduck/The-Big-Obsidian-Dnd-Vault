@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Herald Messenger
 ## The Lord of the Rings Roleplaying

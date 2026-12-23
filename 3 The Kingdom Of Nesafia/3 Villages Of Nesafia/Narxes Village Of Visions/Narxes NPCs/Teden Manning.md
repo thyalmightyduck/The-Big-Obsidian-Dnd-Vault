@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 Location: [[Narxes]]
 Owns: [[3 Earthlord's Boon Apothecary]]
 

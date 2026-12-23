@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Barbarian: Obojima: Tales From the Tall Grass
 

@@ -3,7 +3,7 @@ tags:
   - MagicItem
   - GenericVariant
   - Uncommon
-Progress:
+Progress: In Progress
 Rarity:
 ItemType:
 Price:

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 **Alignment:** Chaotic Evil
 **Alternate Names:** Tharizdun
 **Category:** Betrayer Gods

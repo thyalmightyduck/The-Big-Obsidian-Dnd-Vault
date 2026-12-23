@@ -2,6 +2,7 @@
 tags:
   - Feat
   - VtMBB
+Progress: In Progress
 ---
 ## Boon of Generations (VtMBB):
 Epic Boon Feat (Prerequisite: Level 19+  [[Kindred]])

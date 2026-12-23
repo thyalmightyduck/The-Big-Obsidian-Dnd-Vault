@@ -1,6 +1,7 @@
 ---
 aliases:
   - End Concentration
+Progress: In Progress
 ---
 ## End Concentration
 

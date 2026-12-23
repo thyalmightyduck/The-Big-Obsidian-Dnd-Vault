@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Giantbane
 *Level 2 Transmutation*
 ___

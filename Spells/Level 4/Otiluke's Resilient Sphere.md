@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Otiluke's Resilient Sphere
 *Level 4 Abjuration*
 ___

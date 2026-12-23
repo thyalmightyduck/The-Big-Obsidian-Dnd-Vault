@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 Owns: [[5 The Glistening Potato Inn]] 
 Resides: [[Nanaia]]
 

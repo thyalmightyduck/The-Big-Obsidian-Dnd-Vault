@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Cursed Cacophany
 *Level 3 Enchantment*

@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # The Archfey Warlock 
 ## Player’s Handbook (2014):

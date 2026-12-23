@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Vision of Elapsing Eons
 *Level 9 Illusion*

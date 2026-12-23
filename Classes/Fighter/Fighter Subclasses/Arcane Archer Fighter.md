@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Arcane Archer Fighter
 ## Xanathar’s Guide to Everything

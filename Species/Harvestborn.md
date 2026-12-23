@@ -1,5 +1,5 @@
 ---
-{}
+Progress: In Progress
 ---
 ### Traits TCM’14
 - Ability Scores: Choose one of: (a) Choose any +2; choose any other +1 (b) Choose three different +1

@@ -3,6 +3,7 @@ tags:
   - Feat
   - GHMG24
   - GHLoE
+Progress: In Progress
 ---
 # Adroit Crafter
 ## Grim Hallow: Monster Grimoire 2024 (GHMG24):

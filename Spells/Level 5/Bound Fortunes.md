@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Bound Fortunes
 *Level 5 Necromancy*

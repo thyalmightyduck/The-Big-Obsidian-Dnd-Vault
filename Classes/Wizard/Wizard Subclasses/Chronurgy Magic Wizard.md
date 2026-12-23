@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Chronurgy Magic Wizard
 ## Explorer’s Guide to Wildemount

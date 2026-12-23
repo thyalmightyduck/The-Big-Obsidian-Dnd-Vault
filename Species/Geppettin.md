@@ -3,6 +3,7 @@ picture: Geppettin  BGR PNG.png
 tags:
   - Species
   - VSSPP1
+Progress: In Progress
 ---
 # Velda’s Spire of Secrets: Player Pack 1 (VSSPP1)
 ## Traits 

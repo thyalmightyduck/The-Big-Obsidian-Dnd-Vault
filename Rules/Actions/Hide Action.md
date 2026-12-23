@@ -1,6 +1,7 @@
 ---
 aliases:
   - Hide
+Progress: In Progress
 ---
 ## Hide
 

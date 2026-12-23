@@ -1,6 +1,7 @@
 ---
 aliases:
   - Drunk Condition
+Progress: In Progress
 ---
 ## Drunk
 

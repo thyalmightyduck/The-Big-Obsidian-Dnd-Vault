@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Wild Magic Sorcerer 
 ## Player’s Handbook (2024)

@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Beast of Ragnarok
 *Level 9 Conjuration*

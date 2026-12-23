@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Garden
 
 *Level 5 Bastion Facility*

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 **Owns:** [[Vaea Yildiz]]
 Name: Vaea Yildiz
 Description: Young, Male, Shadar-Kai, A long braid, Average height, Slim build, Scar on their nose

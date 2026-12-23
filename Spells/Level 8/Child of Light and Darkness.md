@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Child of Light and Darkness
 *Level 8 Transmutation*

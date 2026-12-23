@@ -1,5 +1,5 @@
 ---
-{}
+Progress: In Progress
 ---
 ### Species Traits: Mythic Odysseys of Theros
 **Ability Scores:** Choose one of the following:

@@ -1,6 +1,7 @@
 ---
 aliases:
   - Disable Station
+Progress: In Progress
 ---
 ## Disable Station
 

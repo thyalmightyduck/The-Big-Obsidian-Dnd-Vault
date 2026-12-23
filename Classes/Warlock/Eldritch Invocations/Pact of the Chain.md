@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Pact of the Chain
 
 You learn the *[[Find Familiar]]* spell and can cast it as a [[Magic action]] without expending a spell slot.

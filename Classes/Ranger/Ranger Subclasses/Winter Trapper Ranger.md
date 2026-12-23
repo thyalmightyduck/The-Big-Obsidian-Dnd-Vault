@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Winter Trapper Ranger
 ## The Griffon’s Saddlebag, Book 1 (2024)

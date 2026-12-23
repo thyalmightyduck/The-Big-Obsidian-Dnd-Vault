@@ -2,6 +2,7 @@
 tags:
   - Feat
   - NWB
+Progress: In Progress
 ---
 ## Blessing of Freyr and Freyja (NWB):
 Origin Feat

@@ -2,6 +2,7 @@
 tags:
   - Feat
   - NWB
+Progress: In Progress
 ---
 ## Blessing of Tyr (NWB):
 General Feat (Prerequisite: Level 4+)

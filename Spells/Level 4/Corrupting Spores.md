@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Corrupting Spores
 *Level 4 Necromancy*

@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Doom of Summer Years
 *Level 7 Transmutation*

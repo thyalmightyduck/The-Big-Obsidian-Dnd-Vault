@@ -1,6 +1,7 @@
 ---
 aliases:
   - Immobilized Condition
+Progress: In Progress
 ---
 ## Immobilized
 

@@ -2,6 +2,7 @@
 aliases:
   - Dazed
   - Dazed Condition
+Progress: In Progress
 ---
 # Flee, Mortals! (FM)
 ## Dazed

@@ -3,6 +3,7 @@ picture: Canisar BGR PNG.png
 tags:
   - Species
   - OSWHAP
+Progress: In Progress
 ---
 # One Shot Wonders: Holiday Adventure Pack(OSWHAP):
 ## Traits

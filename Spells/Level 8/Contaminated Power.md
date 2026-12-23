@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Contaminated Power
 *Level 8 Transmutation (contaminated)*
 ___

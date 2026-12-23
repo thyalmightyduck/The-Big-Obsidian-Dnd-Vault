@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Echo Knight Fighter
 ## Explorer’s Guide to Wildemount

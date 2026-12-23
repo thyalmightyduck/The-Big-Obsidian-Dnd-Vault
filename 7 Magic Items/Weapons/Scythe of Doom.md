@@ -10,7 +10,7 @@ tags:
   - Homebrew
 Rarity: Very Rare
 picture: Scythe of Doom BGR PNG.png
-Progress:
+Progress: In Progress
 ItemType:
 Price:
 ItemDesc:

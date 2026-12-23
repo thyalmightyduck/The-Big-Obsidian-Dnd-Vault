@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Power Word Maim
 *Level 7 Enchantment*

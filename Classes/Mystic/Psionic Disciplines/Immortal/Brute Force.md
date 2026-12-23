@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 You augment your natural strength with psionic energy, granting you the ability to achieve incredible feats of might.
 

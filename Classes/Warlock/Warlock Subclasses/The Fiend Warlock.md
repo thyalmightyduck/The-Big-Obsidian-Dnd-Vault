@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # The Fiend Warlock
 ## Player’s Handbook 2014

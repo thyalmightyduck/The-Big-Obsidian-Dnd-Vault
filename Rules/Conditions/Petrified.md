@@ -1,6 +1,7 @@
 ---
 aliases:
   - Petrified Condition
+Progress: In Progress
 ---
 While you have the Petrified condition, you experience the following effects.
 

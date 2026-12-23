@@ -1,5 +1,5 @@
 ---
-{}
+Progress: In Progress
 ---
 ### Traits: EGW
 - Ability Scores: Strength +2; Constitution +1

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Searing Sun
 *Level 4 Transmutation*
 ___

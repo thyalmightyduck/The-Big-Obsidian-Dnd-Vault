@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # College of Fleshweaving Bard
 ## Heliana’s Guide to Monster Hunting

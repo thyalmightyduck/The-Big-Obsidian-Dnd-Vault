@@ -1,6 +1,7 @@
 ---
 aliases:
   - Defenseless Condition
+Progress: In Progress
 ---
 ## Defenseless
 

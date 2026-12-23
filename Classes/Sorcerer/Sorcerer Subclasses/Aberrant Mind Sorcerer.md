@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Aberrant Mind Sorcerer
 ## Tasha’s Cauldron of Everything

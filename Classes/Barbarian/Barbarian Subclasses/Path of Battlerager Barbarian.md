@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Barbarian: Sword Coast Adventure’s Guide:
 

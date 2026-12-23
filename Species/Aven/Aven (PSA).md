@@ -5,6 +5,7 @@ tags:
 aliases:
   - Aven
 picture: Aven PSA 2 BGR PNG.png
+Progress: In Progress
 ---
 # Plane Shift: Amonkhet (PSA)
 ## Traits

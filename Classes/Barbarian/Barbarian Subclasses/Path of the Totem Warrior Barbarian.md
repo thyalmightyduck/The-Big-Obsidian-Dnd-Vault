@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Path of the Totem Warrior Barbarian: Player’s Handbook (2014):
 

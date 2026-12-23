@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Lords' Alliance Noble Residence
 
 *Level 9 Bastion Facility*

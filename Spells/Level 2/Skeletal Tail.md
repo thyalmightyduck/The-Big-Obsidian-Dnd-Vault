@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Skeletal Tail
 *Level 2 Conjuration (osteomancy)*

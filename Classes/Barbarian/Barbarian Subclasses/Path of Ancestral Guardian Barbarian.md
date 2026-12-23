@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Barbarian: Xanathar’s Guide to Everything
 

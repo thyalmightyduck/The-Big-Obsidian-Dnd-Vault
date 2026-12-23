@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # College of Choreography Bard 
 ## Exploring Eberron (2024)

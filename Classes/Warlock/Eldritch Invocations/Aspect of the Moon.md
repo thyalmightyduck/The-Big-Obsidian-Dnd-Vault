@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Aspect of the Moon
 
 Prerequisite: [[Pact of the Tome]]

@@ -2,6 +2,7 @@
 tags:
   - Feat
   - TCE
+Progress: In Progress
 ---
 ## Tasha’s Cauldron of Everything (TCE):
 You have a quick hand and keen eye when employing firearms, granting you the following benefits:

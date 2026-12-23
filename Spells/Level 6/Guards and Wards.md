@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Guards and Wards
 *Level 6 Abjuration*

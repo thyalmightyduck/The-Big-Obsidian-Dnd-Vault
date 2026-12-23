@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Delerium Soul Sorcerer
 ## Sebastian Crowe’s Guide to Drakkenheim

@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Valkyrie's Vision
 *Level 2 Divination*

@@ -3,6 +3,7 @@ tags:
   - Species
   - VGM
 picture: Aasimar VGM BGR PNG.png
+Progress: In Progress
 ---
 # Volo’s Guide to Monsters
 ## Traits:

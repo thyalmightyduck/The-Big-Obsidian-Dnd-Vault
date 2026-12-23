@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Scion of the Three Rogue
 ## Forgotten Realms: Heroes of Faurûn

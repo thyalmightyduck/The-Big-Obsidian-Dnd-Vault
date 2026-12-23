@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Materializer Wizard
 ## The Griffon’s Saddlebag, Book 1 (2024):

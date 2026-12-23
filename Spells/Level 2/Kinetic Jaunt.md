@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Kinetic Jaunt
 *Level 2 Transmutation*

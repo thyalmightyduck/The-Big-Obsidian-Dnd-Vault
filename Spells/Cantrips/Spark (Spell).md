@@ -1,6 +1,7 @@
 ---
 aliases:
   - Spark
+Progress: In Progress
 ---
 #### Spark
 *Evocation Cantrip*

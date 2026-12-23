@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # War Magic Wizard
 ## Xanathar’s Guide to Everything:

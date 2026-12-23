@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Phoenix Flames
 *Level 9 Evocation*

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Gaming Hall
 
 *Level 9 Bastion Facility*

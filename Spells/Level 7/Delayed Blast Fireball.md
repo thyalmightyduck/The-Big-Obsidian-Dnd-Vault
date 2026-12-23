@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Delayed Blast Fireball
 *Level 7 Evocation*
 ___

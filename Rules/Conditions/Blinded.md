@@ -1,6 +1,7 @@
 ---
 aliases:
   - Blinded Condition
+Progress: In Progress
 ---
 While you have the Blinded condition, you experience the following effects.
 

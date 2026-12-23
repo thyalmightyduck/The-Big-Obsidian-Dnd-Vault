@@ -1,6 +1,7 @@
 ---
 aliases:
   - Opportunity Attack
+Progress: In Progress
 ---
 ## Opportunity Attack
 

@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Jam Weapon
 *Level 2 Transmutation*

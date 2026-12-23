@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Philosopher Wizard
 ## The Crooked Moon (2024)

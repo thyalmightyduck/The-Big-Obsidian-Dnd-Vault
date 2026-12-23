@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Path of the Zealot Barbarian: Player’s Handbook (2024):
 

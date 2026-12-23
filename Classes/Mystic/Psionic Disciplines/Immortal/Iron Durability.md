@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 You transform your body to become a living metal, allowing you to shrug off attacks that would cripple weaker creatures.
 

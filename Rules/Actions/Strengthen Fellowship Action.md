@@ -1,6 +1,7 @@
 ---
 aliases:
   - Strengthen Fellowship
+Progress: In Progress
 ---
 ## Strengthen Fellowship
 

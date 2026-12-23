@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Hollow Warden Ranger
 ## Ravenloft: The Horrors Within:

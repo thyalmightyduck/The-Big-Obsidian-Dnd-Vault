@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Oath of Conquest Paladin
 ## Xanathar’s Guide to Everything

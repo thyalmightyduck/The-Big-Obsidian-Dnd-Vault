@@ -38,6 +38,7 @@ tags:
   - Aberration
   - CR-1
   - GHMG24
+Progress: In Progress
 ---
 
 # Grim Hallow: Monster Grimoire 2024 (GHMG24)

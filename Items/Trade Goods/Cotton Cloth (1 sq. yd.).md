@@ -1,6 +1,7 @@
 ---
 Rarity: Mundane
 Store:
+Progress: In Progress
 ---
 #### Cotton Cloth (1 sq. yd.)
 

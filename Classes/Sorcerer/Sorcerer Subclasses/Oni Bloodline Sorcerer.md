@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # WOP Oni Bloodline Sorcerer
 ## Obojima: Tales from the Tall Grass

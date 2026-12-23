@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Ballistic Smite
 *Level 1 Evocation*
 ___

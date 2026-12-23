@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 You dispatch part of your psyche into the noosphere, the collective vista of minds and knowledge possessed by living things.
 

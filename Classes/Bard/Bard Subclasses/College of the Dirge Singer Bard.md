@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # College of the Dirge Singer Bard 
 ## Exploring Eberron (2024)

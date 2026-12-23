@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Warrior of the Leaden Crown
 ## Grim Hallow: Player’s Guide (2024)

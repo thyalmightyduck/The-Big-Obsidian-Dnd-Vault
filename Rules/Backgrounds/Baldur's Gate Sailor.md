@@ -2,6 +2,7 @@
 tags:
   - backgrounds
   - BGDIA
+Progress: In Progress
 ---
 # Baldur’s Gate: Descent into Avernus (BGDIA)
 ## Baldur's Gate Sailor

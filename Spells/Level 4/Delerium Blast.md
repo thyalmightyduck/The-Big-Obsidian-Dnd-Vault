@@ -2,6 +2,7 @@
 tags:
   - Spell
   - DoDk
+Progress: In Progress
 ---
 #### Delerium Blast
 *Level 4 Evocation (contaminated)*

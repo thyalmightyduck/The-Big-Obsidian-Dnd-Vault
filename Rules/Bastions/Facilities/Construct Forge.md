@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Construct Forge
 
 *Level 17 Bastion Facility*

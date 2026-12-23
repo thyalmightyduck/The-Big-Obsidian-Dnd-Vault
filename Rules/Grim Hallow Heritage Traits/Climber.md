@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 Sometimes staying away from what threatens you means getting clear of those threats. You have a [Climb Speed](https://5e.tools/variantrules.html#climb%20speed_xphb) equal to your [Speed](https://5e.tools/variantrules.html#speed_xphb).
 
 Wall Walker. If you take this trait twice, you can use your [Climb Speed](https://5e.tools/variantrules.html#climb%20speed_xphb) to move up, down, and across vertical surfaces and upside down along ceilings, while leaving your hands free.

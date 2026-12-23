@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Splattering Smite
 *Level 5 Abjuration (sangromancy)*
 ___

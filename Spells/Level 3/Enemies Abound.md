@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Enemies Abound
 *Level 3 Enchantment*

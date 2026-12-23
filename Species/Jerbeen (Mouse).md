@@ -1,5 +1,5 @@
 ---
-{}
+Progress: In Progress
 ---
 ### Traits HWCS
 - Ability Scores: Dexterity +2; Charisma +1

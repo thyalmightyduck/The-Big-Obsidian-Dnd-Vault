@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 You Master the power of ice, shaping it to meet you demands.
 

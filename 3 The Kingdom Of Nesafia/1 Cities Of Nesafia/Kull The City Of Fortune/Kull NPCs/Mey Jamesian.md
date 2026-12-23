@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 Owns: [[The Whistling Pixy]]
 Resides:[[Kull]]
 

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Spellfire Flare
 *Level 1 Evocation*
 ___

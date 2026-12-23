@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # College of the Fury Bard 
 ## Chronicles of Eberron

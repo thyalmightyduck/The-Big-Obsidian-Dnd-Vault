@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Talons of the Eagle
 *Level 1 Transmutation*

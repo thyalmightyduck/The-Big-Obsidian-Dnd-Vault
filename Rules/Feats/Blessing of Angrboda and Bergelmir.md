@@ -2,6 +2,7 @@
 tags:
   - Feat
   - NWB
+Progress: In Progress
 ---
 ## Blessing of Angrboda and Bergelmir (NWB):
 _General Feat (Prerequisites: Level 4+; Giantkin, Trollkin, or GM permission)_

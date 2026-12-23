@@ -5,6 +5,7 @@ picture: Bugbear ERLW BGR PNG.png
 tags:
   - Species
   - ERLW
+Progress: In Progress
 ---
 # Eberron: Rising of the Last War (ERLW):
 ## Traits

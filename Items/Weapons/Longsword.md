@@ -8,7 +8,7 @@ tags:
   - VersatileProperty
   - MaserySap
   - PHB24
-Progress: Game Ready
+Progress: In Progress
 ItemType: Weapon
 WeaponDamage: 1d8 (1d10) Slashing
 Weapon Property:

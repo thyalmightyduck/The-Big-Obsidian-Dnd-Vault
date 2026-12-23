@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Investment of the Chain Master
 
 Prerequisite: Level 5+  [[Warlock]], [[Pact of the Chain]]

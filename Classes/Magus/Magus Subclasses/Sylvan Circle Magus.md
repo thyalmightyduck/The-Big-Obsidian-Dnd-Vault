@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 # The Magus Class (2024):
 
 | Level | [[Proficiency Bonus]] | Features                                                 | Cantrips | Prepared Spells | 1st | 2nd | 3rd | 4th | 5th |

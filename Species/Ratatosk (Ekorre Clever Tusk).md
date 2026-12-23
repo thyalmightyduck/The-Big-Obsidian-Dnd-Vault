@@ -1,5 +1,5 @@
 ---
-{}
+Progress: In Progress
 ---
 - Ability Scores: Dexterity +2; Strength −2; Choose Intelligence or Charisma +1
     

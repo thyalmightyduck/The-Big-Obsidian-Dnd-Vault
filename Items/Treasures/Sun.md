@@ -2,7 +2,7 @@
 Rarity: Mundane
 tags:
   - 
-Progress:
+Progress: In Progress
 ItemType:
 Price:
 ItemDesc:

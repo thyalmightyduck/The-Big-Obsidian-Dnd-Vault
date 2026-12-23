@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Forge Domain Cleric
 ## Xanathar’s Guide to Everything:

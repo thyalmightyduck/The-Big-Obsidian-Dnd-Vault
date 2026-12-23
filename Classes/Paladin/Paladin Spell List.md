@@ -1,6 +1,7 @@
 ---
 tags:
   - SpellList
+Progress: In Progress
 ---
 ## Level 1
 - [[Assisted Aim]]

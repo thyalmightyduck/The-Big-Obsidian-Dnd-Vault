@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Sequester
 *Level 7 Transmutation*
 ___

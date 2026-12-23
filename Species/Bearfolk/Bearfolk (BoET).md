@@ -5,6 +5,7 @@ aliases:
 tags:
   - Species
   - BoET
+Progress: In Progress
 ---
 # Book of Ebon Tides (BoET)
 ## Traits

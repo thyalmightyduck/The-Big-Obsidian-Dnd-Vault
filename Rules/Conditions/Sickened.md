@@ -1,6 +1,7 @@
 ---
 aliases:
   - Sickened Condition
+Progress: In Progress
 ---
 ## Sickened
 

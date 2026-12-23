@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Oath of Hexes Paladin
 ## Sebastian Crowe’s Guide to Drakkenheim

@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Enchanter Wizard
 ## Arcana Unleashed (AU):

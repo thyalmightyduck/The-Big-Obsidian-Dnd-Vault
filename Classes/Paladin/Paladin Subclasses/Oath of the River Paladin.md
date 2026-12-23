@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # WOP Oath of the River Paladin
 ## Obojima: Tales from the Tall Grass

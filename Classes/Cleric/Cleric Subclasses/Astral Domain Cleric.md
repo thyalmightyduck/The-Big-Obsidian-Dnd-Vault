@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Astral Domain Cleric
 ## The Griffon’s Saddlebag, Book 1 (2024)

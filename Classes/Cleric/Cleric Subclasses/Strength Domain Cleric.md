@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Strength Domain Cleric
 ## Plane Shift: Amonkhet

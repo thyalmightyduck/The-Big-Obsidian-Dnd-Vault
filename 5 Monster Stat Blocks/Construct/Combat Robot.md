@@ -5,6 +5,7 @@ tags:
   - CR6
   - QftIS
 picture: Combat Robot BGR PNG.png
+Progress: In Progress
 ---
 # Quests from the Infinite Staircase (QftIS):
 ___

@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Ocular Necrosis
 *Level 2 Necromancy*

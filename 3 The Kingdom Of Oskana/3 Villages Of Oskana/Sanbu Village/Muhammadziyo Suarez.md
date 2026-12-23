@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 Description: Old, Non-binary, [[Kithkin]], Long hair, Tall, Average build, They aren't wearing shoes
 Voice: Deep, Booming, Fast, Long pauses between words
 Mannerism: Always has a scowl on their face

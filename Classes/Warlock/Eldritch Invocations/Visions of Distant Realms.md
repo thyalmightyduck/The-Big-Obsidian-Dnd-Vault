@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Visions of Distant Realms
 
 Prerequisite: Level 9+  [[Warlock]]

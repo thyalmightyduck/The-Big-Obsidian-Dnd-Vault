@@ -3,6 +3,7 @@ picture: Disembodied BGR PNG.png
 tags:
   - Species
   - GHPG24
+Progress: In Progress
 ---
 # Grim Hallow: Player’s Guide 2024 (GHPG24)
 ## Traits

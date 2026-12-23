@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Sorcerous Burst
 *Evocation Cantrip*
 ___

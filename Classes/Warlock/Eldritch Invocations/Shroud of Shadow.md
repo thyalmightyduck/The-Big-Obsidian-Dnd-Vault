@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Shroud of Shadow
 
 Prerequisite: Level 15+

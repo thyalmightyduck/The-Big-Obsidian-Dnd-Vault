@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Hellspeaker Illrigger
 ## The Illrigger Revised

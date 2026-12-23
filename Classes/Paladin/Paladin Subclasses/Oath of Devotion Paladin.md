@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Oath of Devotion Paladin
 ## Player’s Handbook (2024)

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Sanguine Shield
 *Level 2 Abjuration (sangromancy)*
 ___

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 Owns: [[5 Napping Nymph Inn]] 
 Resides: [[Pinepass]]
 

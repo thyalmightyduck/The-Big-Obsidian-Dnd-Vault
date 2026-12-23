@@ -1,6 +1,7 @@
 ---
 tags:
   - backgrounds
+Progress: In Progress
 ---
 ## Lords' Alliance Vassal
 

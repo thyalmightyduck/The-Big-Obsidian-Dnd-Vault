@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Ride the Rifts
 *Level 3 Conjuration (contaminated)*

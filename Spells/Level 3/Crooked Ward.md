@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Crooked Ward
 *Level 3 Abjuration*

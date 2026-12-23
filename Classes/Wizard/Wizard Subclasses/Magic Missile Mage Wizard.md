@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Magic Missile Mage Wizard
 ## Valda’s Spire of Secrets: Player Pack 2:

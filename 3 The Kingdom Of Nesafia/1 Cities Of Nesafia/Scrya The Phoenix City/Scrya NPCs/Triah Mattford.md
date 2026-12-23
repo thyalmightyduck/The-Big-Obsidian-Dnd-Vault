@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 Resides: [[Scrya]]
 Owns: [[5 Elder's Musing Inn]]
 

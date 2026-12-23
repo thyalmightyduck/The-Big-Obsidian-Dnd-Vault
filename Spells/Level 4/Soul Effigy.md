@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Soul Effigy
 *Level 4 Necromancy*
 ___

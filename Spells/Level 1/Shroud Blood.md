@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Shroud Blood
 *Level 1 Illusion (sangromancy)*

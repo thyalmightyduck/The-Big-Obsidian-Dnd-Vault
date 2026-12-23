@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # College of Doomslayers Bard
 ## Sebastian Crowe’s Guide to Drakkenheim

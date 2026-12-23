@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 You radiate a protective, unseeable aura in a 10-foot [[Emanation]] that originates from you. The aura is inactive while you have the [[Incapacitated]] condition.
 You and your allies in the aura gain a bonus to saving throws equal to your Charisma modifier (minimum bonus of +1).

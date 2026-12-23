@@ -1,6 +1,7 @@
 ---
 aliases:
   - Anguished Condition
+Progress: In Progress
 ---
 ## Anguished
 

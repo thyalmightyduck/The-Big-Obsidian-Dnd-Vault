@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Power Word Stun
 *Level 8 Enchantment*

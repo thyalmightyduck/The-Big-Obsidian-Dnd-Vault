@@ -1,6 +1,7 @@
 ---
 aliases:
   - Bewildered Condition
+Progress: In Progress
 ---
 ## Bewildered
 

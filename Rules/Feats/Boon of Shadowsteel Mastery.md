@@ -2,6 +2,7 @@
 tags:
   - Feat
   - GHPG24
+Progress: In Progress
 ---
 ## Boon of Shadowsteel Mastery (GHPG24):
 

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Fist of Yog-Sothoth
 *Level 4 Conjuration*
 ___

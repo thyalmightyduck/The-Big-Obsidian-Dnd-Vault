@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Aura of Impurity
 *Level 4 Abjuration*
 ___

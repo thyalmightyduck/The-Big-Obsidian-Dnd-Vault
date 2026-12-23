@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Doom of Stacked Stones
 *Level 6 Transmutation*

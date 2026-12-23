@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Warrior's Way
 *Level 3 Divination*
 ___

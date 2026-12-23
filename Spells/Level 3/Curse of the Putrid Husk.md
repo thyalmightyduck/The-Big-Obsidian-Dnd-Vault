@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Curse of the Putrid Husk
 *Level 3 Illusion*
 ___

@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Dread Scarecrow
 *Level 4 Illusion (osteomancy)*

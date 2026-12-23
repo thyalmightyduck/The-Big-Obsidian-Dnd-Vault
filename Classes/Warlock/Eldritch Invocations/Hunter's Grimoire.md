@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Hunter's Grimoire
 
 Prerequisite: [[Pact of the Tome]]

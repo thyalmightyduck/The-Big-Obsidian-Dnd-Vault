@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Raulothim's Psychic Lance
 *Level 4 Enchantment*

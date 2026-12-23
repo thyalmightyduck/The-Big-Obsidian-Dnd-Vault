@@ -3,6 +3,7 @@ tags:
   - Species
   - HGtMH
 picture: Opteran BGR PNG.png
+Progress: In Progress
 ---
 # Heliana’s Guide to Monster Hunting (HGtMH):
 ## Opteran

@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Songal's Elemental Suffusion
 *Level 5 Transmutation*

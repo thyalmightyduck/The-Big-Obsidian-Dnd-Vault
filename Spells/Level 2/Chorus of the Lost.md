@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Chorus of the Lost
 *Level 2 Necromancy*

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
  Name: Theo Yusuf
 Description: Old, Non-binary, [[Umbral Human]], A pixy cut, Short, Stout build, They have tattoos on their hands
 Voice: Medium pitch, Soft-spoken, Slow, Speaks in a monotone

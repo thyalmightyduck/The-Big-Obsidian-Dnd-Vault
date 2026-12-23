@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Freyja's Grace
 *Level 1 Abjuration*

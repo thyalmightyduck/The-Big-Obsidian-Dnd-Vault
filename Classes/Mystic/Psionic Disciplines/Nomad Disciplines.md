@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 - [[Nomadic Arrow]]
 - [[Nomadic Chameleon]]

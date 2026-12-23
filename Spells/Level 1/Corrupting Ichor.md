@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Corrupting Ichor
 *Level 1 Necromancy*

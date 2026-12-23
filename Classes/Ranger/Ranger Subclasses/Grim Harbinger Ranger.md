@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Grim Harbinger Ranger
 ## The Crooked Moon (2024)

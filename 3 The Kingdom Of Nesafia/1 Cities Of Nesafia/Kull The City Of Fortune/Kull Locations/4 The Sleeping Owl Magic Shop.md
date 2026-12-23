@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 Owner: [[Simalon Taybush]] 
 
 Located In: [[Kull]] 

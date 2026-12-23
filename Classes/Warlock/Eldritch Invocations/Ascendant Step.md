@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Ascendant Step
 
 Prerequisite: Level 5+  [[Warlock]]

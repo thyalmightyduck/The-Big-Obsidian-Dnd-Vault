@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Fizban's Platinum Shield
 *Level 6 Abjuration*
 ___

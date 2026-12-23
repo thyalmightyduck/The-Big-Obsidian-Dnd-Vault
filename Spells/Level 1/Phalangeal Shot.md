@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Phalangeal Shot
 *Level 1 Evocation (osteomancy)*
 ___

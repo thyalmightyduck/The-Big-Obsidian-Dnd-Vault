@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 | Level | Proficiency Bonus | Features                                                                                 | Seals | Seal Damage | Interdict Boons | Infernal Conduit Dice |
 | ----- | ----------------- | ---------------------------------------------------------------------------------------- | ----- | ----------- | --------------- | --------------------- |

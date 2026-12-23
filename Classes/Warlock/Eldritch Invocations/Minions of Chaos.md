@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Minions of Chaos
 
 Prerequisite: Level 9+

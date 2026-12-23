@@ -1,6 +1,7 @@
 ---
 tags:
   - Feat
+Progress: In Progress
 ---
 ## Fortune of the Thaumaturge
 

@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 You exert your mind on the area around you, twisting the intraplanar pathways you perceive to allow instantaneous travel.
 

@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Chains of Beleth
 *Level 6 Conjuration*

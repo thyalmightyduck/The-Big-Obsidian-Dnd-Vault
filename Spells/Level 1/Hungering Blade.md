@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Hungering Blade
 *Level 1 Necromancy*
 ___

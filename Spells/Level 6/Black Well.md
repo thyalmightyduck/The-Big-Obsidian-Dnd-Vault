@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Black Well
 *Level 6 Necromancy*
 ___

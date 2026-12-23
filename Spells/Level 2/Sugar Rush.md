@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Sugar Rush
 *Level 2 Biomancy*

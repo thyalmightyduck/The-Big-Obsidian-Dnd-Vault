@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 An intrinsic hardiness marks you as one born for battle. Your Hit Point maximum increases by 1, and it increases by 1 each time you gain a level.
 
 **Extra Tough:** If you take this trait twice, your Hit Point maximum increases by 2 instead of 1, and it increases by 2 each time you gain a level.

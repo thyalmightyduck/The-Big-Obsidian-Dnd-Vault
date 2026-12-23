@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Relentless Hex
 
 Prerequisite: Level 7+; [[Hex]] spell or a [[Warlock]] feature that curses

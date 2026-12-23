@@ -3,6 +3,7 @@ tags:
   - Species
   - AAG
 picture: Astral Elf BGR PNG.png
+Progress: In Progress
 ---
 # Astral Adventurer's Guide
 ## Traits

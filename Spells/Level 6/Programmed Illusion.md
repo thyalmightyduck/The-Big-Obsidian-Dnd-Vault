@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Programmed Illusion
 *Level 6 Illusion*

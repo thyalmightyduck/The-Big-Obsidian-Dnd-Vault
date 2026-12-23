@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Rusting Grasp
 *Level 3 Transmutation*

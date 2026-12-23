@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 You have learned to harvest seeds of despair in a creature’s psyche, wracking it with self-doubt and inaction.
 

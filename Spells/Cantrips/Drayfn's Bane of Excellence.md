@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Drayfn's Bane of Excellence
 *Necromancy Cantrip*

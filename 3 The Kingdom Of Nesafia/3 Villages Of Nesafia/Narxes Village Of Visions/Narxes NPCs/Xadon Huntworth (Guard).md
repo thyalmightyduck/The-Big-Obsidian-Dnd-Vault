@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 # Xason Huntworth
 **Resides:** [[Narxes]]
 **Occupation:** Town Guard

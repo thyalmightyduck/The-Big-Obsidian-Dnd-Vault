@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Mind Domain Cleric
 ## Exploring Eberron (2024) 

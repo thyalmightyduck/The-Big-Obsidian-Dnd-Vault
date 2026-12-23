@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Hero of Fable
 *Level 5 Enchantment*

@@ -1,6 +1,7 @@
 ---
 aliases:
   - Frozen Condition
+Progress: In Progress
 ---
 ## Frozen
 

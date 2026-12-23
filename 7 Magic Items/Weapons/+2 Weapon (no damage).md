@@ -1,7 +1,7 @@
 ---
 tags:
   - MagicItem
-Progress:
+Progress: In Progress
 Rarity:
 ItemType:
 Price:

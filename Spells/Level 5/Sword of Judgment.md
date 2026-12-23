@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Sword of Judgment
 *Level 5 Conjuration*

@@ -2,6 +2,7 @@
 tags:
   - Feat
   - PHB24
+Progress: In Progress
 ---
 ## Archery (PHB24):
 _[[Fighting Style Feat]] (Prerequisite: Fighting Style Feature)_

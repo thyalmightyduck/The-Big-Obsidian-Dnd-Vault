@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Way of the Cobalt Soul Monk
 ## Tal’Dorei Campaign Setting Reborn

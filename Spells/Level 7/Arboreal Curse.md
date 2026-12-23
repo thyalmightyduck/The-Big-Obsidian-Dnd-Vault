@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Arboreal Curse
 *Level 7 Transmutation*

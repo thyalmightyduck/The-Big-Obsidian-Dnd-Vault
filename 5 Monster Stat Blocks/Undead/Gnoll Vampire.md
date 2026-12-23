@@ -6,6 +6,7 @@ tags:
   - CR8
   - IDRotF
 picture: Gnoll Vampire BGR PNG.png
+Progress: In Progress
 ---
 # Icewind Dale: Rime of the Frostmaiden (IDRotF):
 ___

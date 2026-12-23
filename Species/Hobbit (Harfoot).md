@@ -1,5 +1,5 @@
 ---
-{}
+Progress: In Progress
 ---
 ### Traits TLotRR
 - Ability Scores: Dexterity +2; Wisdom +1

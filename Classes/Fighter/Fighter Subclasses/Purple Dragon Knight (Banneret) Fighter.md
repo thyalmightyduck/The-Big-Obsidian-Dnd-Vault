@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Purple Dragon Knight (Banneret) Fighter
 ## Sword Coast Adventurer’s Guide

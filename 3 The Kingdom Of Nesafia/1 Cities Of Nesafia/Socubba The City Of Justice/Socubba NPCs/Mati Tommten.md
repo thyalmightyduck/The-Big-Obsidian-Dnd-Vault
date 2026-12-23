@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 Owns: [[New Dawn's Alloy Apothecary]]
 Resides: [[Soccuba]]
 

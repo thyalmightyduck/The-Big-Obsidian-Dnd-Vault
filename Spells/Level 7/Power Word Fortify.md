@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Power Word Fortify
 *Level 7 Enchantment*

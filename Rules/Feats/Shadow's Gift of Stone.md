@@ -1,6 +1,7 @@
 ---
 tags:
   - Feat
+Progress: In Progress
 ---
 ## Shadow's Gift of Stone
 

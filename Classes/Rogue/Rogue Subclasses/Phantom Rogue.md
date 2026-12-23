@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Phantom Rogue
 ## Tasha’s Cauldron of Everything

@@ -2,7 +2,7 @@
 tags:
   - MagicItem
   - Armor
-Progress:
+Progress: In Progress
 Rarity:
 ItemType: Armor
 Price:

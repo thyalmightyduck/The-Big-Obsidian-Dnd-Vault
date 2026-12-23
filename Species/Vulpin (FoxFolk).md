@@ -1,5 +1,5 @@
 ---
-{}
+Progress: In Progress
 ---
 ### Traits: HWCS
 - Ability Scores: Intelligence +2; Charisma +1

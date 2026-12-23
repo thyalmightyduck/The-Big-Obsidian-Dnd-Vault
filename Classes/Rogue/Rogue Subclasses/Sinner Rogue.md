@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Sinner Rogue
 ## The Crooked Moon (2024)

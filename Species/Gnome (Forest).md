@@ -1,5 +1,5 @@
 ---
-{}
+Progress: In Progress
 ---
 ### Traits PHB’14
 - Ability Scores: Intelligence +2; Dexterity +1

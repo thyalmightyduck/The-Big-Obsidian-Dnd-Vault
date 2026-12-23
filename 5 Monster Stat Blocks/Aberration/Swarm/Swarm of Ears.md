@@ -52,6 +52,7 @@ tags:
   - swarm
   - GHMG24
   - CR9
+Progress: In Progress
 ---
 
 # Grim Hallow: Monsters Grimoire 2024 (GHMG24)

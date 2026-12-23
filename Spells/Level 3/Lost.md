@@ -3,6 +3,7 @@ tags:
   - spells
   - BoET
   - enchantment
+Progress: In Progress
 ---
 ### Book of Ebon Tides (BoET)
 #### Lost

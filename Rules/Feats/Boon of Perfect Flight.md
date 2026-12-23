@@ -2,6 +2,7 @@
 tags:
   - Feat
   - GHPG24
+Progress: In Progress
 ---
 ## Boon of Perfect Flight (GHPG24):
 Epic Boon Feat (Prerequisite: Level 19+)

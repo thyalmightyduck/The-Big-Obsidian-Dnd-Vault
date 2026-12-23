@@ -2,6 +2,7 @@
 tags:
   - HGtMH
   - Feat
+Progress: In Progress
 ---
 ## Blade Barrier (HGtMH):
 _General Feat (Prerequisite: [[Proficiency]] with [[Twinblades]])_

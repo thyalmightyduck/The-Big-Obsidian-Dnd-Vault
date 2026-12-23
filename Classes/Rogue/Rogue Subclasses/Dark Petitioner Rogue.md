@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Dark Petitioner Rogue 
 ## Chronicles of Eberron

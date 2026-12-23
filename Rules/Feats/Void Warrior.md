@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Void Warrior
 
 Fighting Style Replacement (Ranger) (Prerequisite: When Gaining the Level 2 Demon Hunter "Fighting Style" Feature)

@@ -3,6 +3,7 @@ picture: Elf Sable BGR pNG.png
 tags:
   - BoET
   - Species
+Progress: In Progress
 ---
 # Book of Ebon Tides (BoET)
 ## Traits

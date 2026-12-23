@@ -2,6 +2,7 @@
 tags:
   - ExecutiveOutcomes
   - POI
+Progress: In Progress
 ---
 Name: Ariren Strongling
 Description: Old, Male, [[Shifter (Beasthide)]], Short ponytail, Average height, Athletic build, They wear a lot of makeup

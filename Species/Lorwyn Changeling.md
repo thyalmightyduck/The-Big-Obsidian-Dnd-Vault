@@ -1,5 +1,5 @@
 ---
-{}
+Progress: In Progress
 ---
 ### Species Traits: Lorwyn: First Light
 **Creature Type:** Fey

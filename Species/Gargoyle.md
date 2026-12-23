@@ -3,6 +3,7 @@ picture: Gargoyle BGR PNG.png
 tags:
   - Species
   - FoEQ
+Progress: In Progress
 ---
 # Frontiers of Eberron: Quickstone
 ## Traits

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Sanctum
 
 *Level 17 Bastion Facility*

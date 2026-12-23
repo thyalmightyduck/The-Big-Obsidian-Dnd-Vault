@@ -2,6 +2,7 @@
 tags:
   - Feat
   - FoEQ
+Progress: In Progress
 ---
 ## Ashbound Initiate (FoEQ):
 _General Feat (Prerequisite: Level 4+)_

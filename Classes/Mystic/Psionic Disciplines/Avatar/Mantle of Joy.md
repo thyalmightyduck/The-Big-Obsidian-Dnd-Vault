@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 You tap into the joy within you, radiating it outward in soothing, psychic energy that brings hope and comfort to creatures around you.
 

@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Piss and Vinegar Pugilist
 ## The Pugilist Class (2024)

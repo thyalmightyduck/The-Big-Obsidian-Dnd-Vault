@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Mordenkainen's Lucubration
 *Level 5 Divination*
 ___

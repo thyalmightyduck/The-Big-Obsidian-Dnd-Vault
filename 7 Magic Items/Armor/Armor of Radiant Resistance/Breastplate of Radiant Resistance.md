@@ -5,7 +5,7 @@ tags:
   - MediumArmor
   - Rare
   - Attunement
-Progress:
+Progress: In Progress
 Rarity:
 ItemType: Armor
 Price:

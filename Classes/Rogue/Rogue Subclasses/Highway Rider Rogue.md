@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Highway Rider Rogue
 ## Grim Hallow: Player’s Guide (2024)

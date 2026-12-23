@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Battle Familiar
 *Level 2 Conjuration*

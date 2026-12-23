@@ -2,7 +2,7 @@
 tags:
   - Items
   - Armor
-Progress:
+Progress: In Progress
 Rarity: Mundane
 ItemType: Armor
 Price:

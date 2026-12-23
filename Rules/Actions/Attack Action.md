@@ -1,6 +1,7 @@
 ---
 aliases:
   - Attack
+Progress: In Progress
 ---
 ## Attack
 

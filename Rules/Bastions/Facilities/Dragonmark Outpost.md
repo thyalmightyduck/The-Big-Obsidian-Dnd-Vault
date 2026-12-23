@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Dragonmark Outpost
 
 *Level 5 Bastion Facility*

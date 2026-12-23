@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Order of Scribes Wizard
 ## Tasha’s Cauldron of Everything

@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Shield-Maiden's Favor
 *Level 1 Abjuration*

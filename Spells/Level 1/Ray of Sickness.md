@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 # Player’s Handbook (2024)
 _Necromancy Level 1_

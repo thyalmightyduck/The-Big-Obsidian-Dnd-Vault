@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Doom of False Friends
 *Level 8 Enchantment*

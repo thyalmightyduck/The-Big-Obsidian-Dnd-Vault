@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Crusader's Mantle
 *Level 3 Evocation*
 ___

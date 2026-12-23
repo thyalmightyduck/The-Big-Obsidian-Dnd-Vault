@@ -1,6 +1,7 @@
 ---
 aliases:
   - Don or Doff a Shield
+Progress: In Progress
 ---
 ## Don or Doff a Shield
 

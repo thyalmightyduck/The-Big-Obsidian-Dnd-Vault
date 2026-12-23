@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Rebuke of the Talisman
 
 Prerequisite: Pact of the Talisman

@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 You create a screen of psychic power that distorts your appearance, allowing you to blend into the background or even turn invisible.
 

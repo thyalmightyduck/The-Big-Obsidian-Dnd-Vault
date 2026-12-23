@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Leader Tamer
 ## Heliana’s Guide to Monster Hunting

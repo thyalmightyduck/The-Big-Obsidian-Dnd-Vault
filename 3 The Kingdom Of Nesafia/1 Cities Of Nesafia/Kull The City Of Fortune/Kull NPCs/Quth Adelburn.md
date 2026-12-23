@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 Resides: [[Kull]]
 Owns [[2 Brass Blower Blacksmith]]
 

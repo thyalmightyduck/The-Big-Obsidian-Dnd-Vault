@@ -3,7 +3,7 @@ tags:
   - Item
   - Tool
   - PHB24
-Progress: Game Ready
+Progress: In Progress
 ItemType: Tool
 Price: 15 GP
 ItemDesc: |-

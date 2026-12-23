@@ -2,6 +2,7 @@
 tags:
   - Feat
   - PHB24
+Progress: In Progress
 ---
 # Crafter
 ## Player’s Handbook 2024 (PHB24):

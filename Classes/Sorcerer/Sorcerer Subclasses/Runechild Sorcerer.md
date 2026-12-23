@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # WOP Runechild Sorcerer
 ## Tal’Dorei Campaign Setting Reborn

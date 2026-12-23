@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Song of the Shield Wall
 *Level 4 Abjuration*

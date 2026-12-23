@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Philosophy Wizard
 ## The Crooked Moon (2014)

@@ -2,7 +2,7 @@
 tags:
   - Items
   - Mount
-Progress:
+Progress: In Progress
 Rarity: Mundane
 ItemType: Mount
 Price:

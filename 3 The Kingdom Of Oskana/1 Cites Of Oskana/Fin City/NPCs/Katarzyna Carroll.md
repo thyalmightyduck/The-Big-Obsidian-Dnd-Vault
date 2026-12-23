@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 Owns: [[The Novel Nook Library]]
 Name: Katarzyna Carroll
 Description: Middle-aged, Non-binary, Bearfolk (Shadowborn), A bowl cut, Short, Athletic build, They have rosy cheeks

@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Cloud of Daggers
 *Level 2 Conjuration*

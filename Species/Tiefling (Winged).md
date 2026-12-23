@@ -1,5 +1,5 @@
 ---
-{}
+Progress: In Progress
 ---
 ### Species Traits
 **Ability Scores:** Intelligence +1; Choose Dexterity or Charisma +2

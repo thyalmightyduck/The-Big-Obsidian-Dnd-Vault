@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 _Level 5 Necromancy_
 **Casting Time:** Action

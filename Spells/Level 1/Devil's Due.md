@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Devil's Due
 *Level 1 Necromancy*
 ___

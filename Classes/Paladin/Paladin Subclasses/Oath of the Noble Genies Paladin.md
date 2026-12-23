@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Oath of the Noble Genies Paladin
 ## Forgotten Realms: Heroes of Faurûn

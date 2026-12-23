@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 The more that magic threatens you, the more your resilience to it increases. Choose an ability score: Strength, Dexterity, Constitution, Intelligence, Wisdom, or Charisma. You have [[Advantage]] on saving throws using that ability score against spells and other magical effects.
 
 **Extended Fortification:** If you take this trait multiple times, you have [[Advantage]] on saving throws using a new ability score each time.

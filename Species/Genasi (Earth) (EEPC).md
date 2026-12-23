@@ -5,6 +5,7 @@ picture: Earth Genasi BGR PNG.png
 tags:
   - Species
   - EEPC
+Progress: In Progress
 ---
 # Elemental Evil Player’s Companion (EEPC)
 ## Traits

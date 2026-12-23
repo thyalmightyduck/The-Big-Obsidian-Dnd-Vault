@@ -1,6 +1,7 @@
 ---
 aliases:
   - Jinxed Condition
+Progress: In Progress
 ---
 ## Jinxed
 

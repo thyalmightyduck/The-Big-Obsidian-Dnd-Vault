@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Spirit of Death
 *Level 4 Necromancy*
 ___

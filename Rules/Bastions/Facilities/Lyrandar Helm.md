@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Lyrandar Helm
 
 *Level 13 Bastion Facility*

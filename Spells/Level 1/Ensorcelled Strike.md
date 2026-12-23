@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Ensorcelled Strike
 *Level 1 Evocation*
 ___

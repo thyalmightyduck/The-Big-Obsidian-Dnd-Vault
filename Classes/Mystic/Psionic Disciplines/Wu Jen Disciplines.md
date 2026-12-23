@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 - [[Mastery of Air]]
 - [[Mastery of Fire]]

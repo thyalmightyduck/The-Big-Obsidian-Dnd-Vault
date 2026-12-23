@@ -2,6 +2,7 @@
 tags:
   - Spell
   - PHB24
+Progress: In Progress
 ---
 ## Player’s Handbook 2024 (PHB24):
 _Level 8 Abjuration_

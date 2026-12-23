@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Cabinet of Curiosities
 
 *Level 9 Bastion Facility*

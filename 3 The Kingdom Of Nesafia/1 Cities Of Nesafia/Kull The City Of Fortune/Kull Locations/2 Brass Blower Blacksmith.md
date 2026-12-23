@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 Owner: [[Quth Adelburn]] 
 
 Located In: [[Kull]]

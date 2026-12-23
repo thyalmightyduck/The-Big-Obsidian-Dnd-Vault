@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 Owns: [[1 Golden Meadow General Store]] 
 Resides: [[Nanaia]]
 

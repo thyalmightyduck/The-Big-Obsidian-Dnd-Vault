@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Cosmic Patron Warlock
 ## Sebastian Crowe’s Guide to Drakkenheim

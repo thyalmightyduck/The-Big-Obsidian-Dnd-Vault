@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 Owns [[Corncucopia General Store]]
 Resides: [[Soccuba]]
 

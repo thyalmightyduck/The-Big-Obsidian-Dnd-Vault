@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ```leaflet  
 id: Tomb Of The Betraying Slaves ID ### Must be unique with no spaces  
 image: [[Tomb Of The Betraying Slaves.png]] ### Link to the map image file. Do not add a ! in front of the image  

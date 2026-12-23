@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Chaos Bolt
 *Level 1 Evocation*
 ___

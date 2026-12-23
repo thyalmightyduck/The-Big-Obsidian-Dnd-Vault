@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Linked Glyphs
 *Level 3 Abjuration*

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Lance of Lethargy
 
 Prerequisite: [[Eldritch Blast]] cantrip

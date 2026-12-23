@@ -2,6 +2,7 @@
 tags:
   - Feat
   - FRHoF
+Progress: In Progress
 ---
 ## Boon of Revelry (FRHoF):
 Epic Boon Feat (Prerequisite: Level 19+)

@@ -1,6 +1,7 @@
 ---
 aliases:
   - Operate Ship Weapon
+Progress: In Progress
 ---
 ## Operate Ship Weapon
 

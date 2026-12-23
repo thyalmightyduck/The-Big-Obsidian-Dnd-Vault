@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Architect of Ruin Illrigger
 ## The Illrigger Revised

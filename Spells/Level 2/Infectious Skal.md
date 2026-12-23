@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Infectious Skal
 *Level 2 Enchantment*

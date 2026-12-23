@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Devourer Guild Monster Hunter
 ## Grim Hallow: Player’s Guide (2024)

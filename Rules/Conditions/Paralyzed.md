@@ -1,6 +1,7 @@
 ---
 aliases:
   - Paralyzed Condition
+Progress: In Progress
 ---
 While you have the Paralyzed condition, you experience the following effects.
 

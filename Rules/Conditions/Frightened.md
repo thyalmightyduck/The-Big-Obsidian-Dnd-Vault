@@ -1,6 +1,7 @@
 ---
 aliases:
   - Frightened Condition
+Progress: In Progress
 ---
 While you have the Frightened condition, you experience the following effects.
 

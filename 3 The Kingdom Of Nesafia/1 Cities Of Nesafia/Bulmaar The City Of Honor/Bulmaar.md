@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 # Business
 ## General Stores
 - [[Harvest Treasure General Store]] 

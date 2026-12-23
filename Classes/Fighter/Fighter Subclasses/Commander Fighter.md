@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Commander Fighter
 ## Sebastian Crowe’s Guide to Drakkenheim 

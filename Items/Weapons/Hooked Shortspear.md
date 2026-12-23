@@ -7,7 +7,7 @@ tags:
   - PiercingDamage
   - LightProperty
   - OotA
-Progress: Game Ready
+Progress: In Progress
 ItemType: Weapon
 WeaponDamage: 1d4 Piercing
 Weapon Property:

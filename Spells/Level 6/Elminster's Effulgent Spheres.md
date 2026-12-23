@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Elminster's Effulgent Spheres
 *Level 6 Evocation*

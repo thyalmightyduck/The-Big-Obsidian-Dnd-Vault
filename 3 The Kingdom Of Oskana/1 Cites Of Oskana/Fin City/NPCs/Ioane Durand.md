@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 Name: Ioane Durand
 Description: Young, Non-binary, [[Etherean]], Bald, Tall, Stout build, They have bushy eyebrows
 Voice: Deep, Booming, Fast, Says "like" a lot

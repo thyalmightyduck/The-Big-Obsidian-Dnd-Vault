@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 Owns: [[Fruitful Harvest Apothecary]]
 
 Resides In: [[Bulmaar]]

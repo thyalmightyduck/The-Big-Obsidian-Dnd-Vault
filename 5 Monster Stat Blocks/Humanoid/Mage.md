@@ -5,6 +5,7 @@ tags:
   - MM25
   - CR6
 picture: Mage BGR PNG.png
+Progress: In Progress
 ---
 ## Monster Manuel 2025 (MM25)
 ___

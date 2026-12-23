@@ -3,6 +3,7 @@ tags:
   - Spell
 aliases:
   - Leomunds Tiny Hut
+Progress: In Progress
 ---
 _Evocation Level 3_
 

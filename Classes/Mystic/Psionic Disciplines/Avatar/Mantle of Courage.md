@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 You focus your mind on courage, radiating confidence and bravado to your allies.
 

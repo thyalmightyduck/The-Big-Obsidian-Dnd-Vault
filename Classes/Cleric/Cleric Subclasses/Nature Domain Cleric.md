@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Nature Domain Cleric
 ## Player’s Handbook (2014)

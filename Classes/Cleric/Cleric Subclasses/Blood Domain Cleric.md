@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Blood Domain Cleric
 ## Tal’Dorei Campaign Setting Reborn:

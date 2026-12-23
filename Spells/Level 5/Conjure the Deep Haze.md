@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Conjure the Deep Haze
 *Level 5 Conjuration (contaminated)*

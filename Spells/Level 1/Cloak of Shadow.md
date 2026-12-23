@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Cloak of Shadow
 *Level 1 Illusion*
 ___

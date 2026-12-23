@@ -2,6 +2,7 @@
 tags:
   - Feat
   - HWCS
+Progress: In Progress
 ---
 ## Bandit Cunning (HWCS):
 Your time as a bandit has granted you a sense for danger, and made you skilled at sizing up opponents. You gain the following benefits:

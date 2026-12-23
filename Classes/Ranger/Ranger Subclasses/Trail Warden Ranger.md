@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Trail Warden Ranger
 ## Cthulhu by Torchlight

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 Owns: [[1 Quality And Substance General Store]]
 Resides: [[Katai]]
 

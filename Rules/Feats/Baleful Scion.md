@@ -2,6 +2,7 @@
 tags:
   - Feat
   - SatO
+Progress: In Progress
 ---
 ## Baleful Scion (SatO):
 _Prerequisites: Level 4+, [[scion of the outer planes]] (evil outer plane)_

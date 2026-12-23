@@ -8,7 +8,7 @@ tags:
   - LightProperty
   - MasteryPush
   - TPC24
-Progress: Game Ready
+Progress: In Progress
 ItemType: Weapon
 WeaponDamage: 1d4 Bludgeoning
 Weapon Property:

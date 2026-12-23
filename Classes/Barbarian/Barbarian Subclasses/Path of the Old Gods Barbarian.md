@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Path of the Old Gods Barbarian
 ## Sebastian Crowe’s Guide to Drakkenheim

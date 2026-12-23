@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 Owner: [[Zacas Holtell]] 
 
 Located In: [[Kull]]

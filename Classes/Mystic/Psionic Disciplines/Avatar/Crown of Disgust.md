@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 You cause a creature to be flooded with emotions of disgust
 

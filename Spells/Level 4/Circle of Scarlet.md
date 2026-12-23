@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Circle of Scarlet
 *Level 4 Evocation (sangromancy)*
 ___

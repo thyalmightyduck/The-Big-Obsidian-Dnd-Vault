@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Stone Sovereign Patron Warlock
 ## Frontiers of Eberron: Quickstone

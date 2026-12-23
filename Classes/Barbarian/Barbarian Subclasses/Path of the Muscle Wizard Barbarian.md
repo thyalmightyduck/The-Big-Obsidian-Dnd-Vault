@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Path of the Muscle Wizard Barbarian
 ## Valda’s Spire of Secrets

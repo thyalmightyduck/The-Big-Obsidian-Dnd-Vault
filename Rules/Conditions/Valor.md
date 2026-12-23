@@ -1,6 +1,7 @@
 ---
 aliases:
   - Valor Condition
+Progress: In Progress
 ---
 ## Valor
 

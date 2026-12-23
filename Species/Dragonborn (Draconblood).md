@@ -3,6 +3,7 @@ picture: Dragonborn Draconblood BGR PNG.png
 tags:
   - Species
   - EGW
+Progress: In Progress
 ---
 # Explorer’s Guide to Wildemount (EGW)
 ## Traits

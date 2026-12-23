@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Mask of Many Faces
 
 Prerequisite: Level 2+  [[Warlock]]

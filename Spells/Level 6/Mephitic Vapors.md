@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Mephitic Vapors
 *Level 6 Conjuration*

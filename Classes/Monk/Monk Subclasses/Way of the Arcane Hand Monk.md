@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Way of the Arcane Hand Monk
 ## Sebastian Crowe’s Guide to Drakkenheim

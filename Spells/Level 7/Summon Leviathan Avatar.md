@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Summon Leviathan Avatar
 *Level 7 Conjuration*

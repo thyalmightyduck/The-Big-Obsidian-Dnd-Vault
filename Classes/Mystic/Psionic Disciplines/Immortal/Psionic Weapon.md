@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 You have learned how to channel psionic energy into your attacks, lending them devastating power.
 

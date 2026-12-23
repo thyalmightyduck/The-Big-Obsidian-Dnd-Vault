@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Winter Walker Ranger
 ## Forgotten Realms: Heroes of Faurûn 

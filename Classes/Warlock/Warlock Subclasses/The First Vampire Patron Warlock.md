@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # The First Vampire Patron Warlock
 ## Grim Hallow: Player’s Guide (2024)

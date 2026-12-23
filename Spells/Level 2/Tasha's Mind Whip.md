@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Tasha's Mind Whip
 *Level 2 Enchantment*
 ___

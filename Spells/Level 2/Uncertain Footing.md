@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Uncertain Footing
 *Level 2 Illusion*

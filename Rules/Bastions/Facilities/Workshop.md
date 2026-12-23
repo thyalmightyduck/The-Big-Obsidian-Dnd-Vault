@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Workshop
 
 *Level 5 Bastion Facility*

@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Summon Sea Spirit
 *Level 3 Conjuration*

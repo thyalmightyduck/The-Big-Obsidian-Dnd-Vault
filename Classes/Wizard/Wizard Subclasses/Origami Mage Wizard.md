@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # WOP Origami Mage Wizard
 ## Obojima: Tales from the Tall Grass

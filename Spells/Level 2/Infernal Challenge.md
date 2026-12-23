@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Infernal Challenge
 *Level 2 Enchantment*
 ___

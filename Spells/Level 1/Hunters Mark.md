@@ -3,6 +3,7 @@ aliases:
   - Hunter's Mark
 tags:
   - spells
+Progress: In Progress
 ---
 _Divination Level 1_
 

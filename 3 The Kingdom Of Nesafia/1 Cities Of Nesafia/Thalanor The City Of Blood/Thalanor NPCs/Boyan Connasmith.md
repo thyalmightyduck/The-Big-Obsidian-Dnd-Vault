@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 Owns: [[3 Budding Blossom Apothecary]] 
 Resides: [[Thalanor]]
 

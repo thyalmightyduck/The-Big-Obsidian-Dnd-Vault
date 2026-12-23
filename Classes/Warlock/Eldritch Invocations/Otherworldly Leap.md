@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Otherworldly Leap
 
 Prerequisite: Level 2+  [[Warlock]]

@@ -5,6 +5,7 @@ tags:
   - PHB24
   - Ritual
   - concentration
+Progress: In Progress
 ---
 ### Player’s Handbook 2024 (PHB24)
 #### Detect Poison and Disease

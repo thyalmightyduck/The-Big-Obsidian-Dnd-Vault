@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Dream of the Blue Veil
 *Level 7 Conjuration*

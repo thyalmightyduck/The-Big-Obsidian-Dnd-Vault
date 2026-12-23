@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Zhentarim Travel Station
 
 *Level 5 Bastion Facility*

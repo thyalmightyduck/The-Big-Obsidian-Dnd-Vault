@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Nemesis  Sorcery Sorcerer
 ## Frontiers of Eberron: Quickstone

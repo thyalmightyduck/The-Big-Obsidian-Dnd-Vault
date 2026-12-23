@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Bard: Forgotten Realms: Heroes of Faerûn 
 

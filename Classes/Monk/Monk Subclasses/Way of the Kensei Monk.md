@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Way of the Kensei Monk
 ## Xanathar’s Guide to Everything

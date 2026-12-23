@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Pub
 
 *Level 13 Bastion Facility*

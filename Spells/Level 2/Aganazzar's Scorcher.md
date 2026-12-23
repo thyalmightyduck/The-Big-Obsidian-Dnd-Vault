@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Aganazzar's Scorcher
 *Level 2 Evocation*
 ___

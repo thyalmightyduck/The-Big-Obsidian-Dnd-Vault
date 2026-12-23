@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 Owns: [[2 Get Hammered And Die Blacksmith]]
 Resides: [[Katai]]
 

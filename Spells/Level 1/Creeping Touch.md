@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Creeping Touch
 *Level 1 Transmutation*

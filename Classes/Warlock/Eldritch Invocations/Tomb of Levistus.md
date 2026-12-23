@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Tomb of Levistus
 
 Prerequisite: Level 5+

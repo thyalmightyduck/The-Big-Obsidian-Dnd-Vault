@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # The Parasite Warlock
 ## Heliana’s Guide to Monster Hunting

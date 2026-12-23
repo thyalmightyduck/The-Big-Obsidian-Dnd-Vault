@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 Librarian at [[Crossroad Library]]
 Name: Zina Petrosyan
 Description: Middle-aged, Female, Deepborn, A mullet, Tall, Muscular build, They have a tattoo on their neck

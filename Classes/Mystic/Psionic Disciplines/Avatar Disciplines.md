@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 - [[Crown of Despair]]
 - [[Crown of Disgust]]

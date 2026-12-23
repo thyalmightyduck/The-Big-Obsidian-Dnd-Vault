@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 Owns: [[Robed Refinements Tailor]]
 Resides: [[Thalanor]] 
 

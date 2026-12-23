@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Bone-Chilling Smite
 *Level 3 Necromancy*
 ___

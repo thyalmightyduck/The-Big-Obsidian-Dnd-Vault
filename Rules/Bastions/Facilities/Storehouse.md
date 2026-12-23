@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Storehouse
 
 *Level 5 Bastion Facility*

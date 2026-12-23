@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Blood Tide
 *Level 6 Conjuration (sangromancy)*

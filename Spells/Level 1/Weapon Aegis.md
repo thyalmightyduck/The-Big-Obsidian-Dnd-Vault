@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Weapon Aegis
 *Level 1 Abjuration*
 ___

@@ -1,6 +1,7 @@
 ---
 aliases:
   - Motivate
+Progress: In Progress
 ---
 ## Motivate
 

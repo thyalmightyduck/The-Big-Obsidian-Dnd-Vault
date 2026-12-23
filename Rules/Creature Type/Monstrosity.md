@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 _An owlbear sits in a sunny glade. This card represents something monstrous, including familiar things that turn strange and threatening._
 
 Upright Meaning.

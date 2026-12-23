@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Obscuring Prick
 *Illusion Cantrip*
 ___

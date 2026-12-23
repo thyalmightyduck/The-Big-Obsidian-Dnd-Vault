@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Invoke the Amaranthine
 *Level 3 Divination*

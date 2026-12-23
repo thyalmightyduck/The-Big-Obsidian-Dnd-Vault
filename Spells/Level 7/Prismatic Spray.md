@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Prismatic Spray
 *Level 7 Evocation*

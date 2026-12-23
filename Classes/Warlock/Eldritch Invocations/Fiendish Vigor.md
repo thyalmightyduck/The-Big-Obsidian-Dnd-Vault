@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Fiendish Vigor
 
 Prerequisite: Level 2+  [[Warlock]]

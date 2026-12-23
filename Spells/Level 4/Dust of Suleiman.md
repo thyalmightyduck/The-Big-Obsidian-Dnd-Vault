@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Dust of Suleiman
 *Level 4 Conjuration*

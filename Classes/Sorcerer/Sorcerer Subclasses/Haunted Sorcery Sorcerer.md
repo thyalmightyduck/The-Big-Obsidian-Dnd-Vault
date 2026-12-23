@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Haunted Sorcery Sorcerer
 # Grim Hallow: Player’s Guide (2024):

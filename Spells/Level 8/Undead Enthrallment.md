@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Undead Enthrallment
 *Level 8 Necromancy*

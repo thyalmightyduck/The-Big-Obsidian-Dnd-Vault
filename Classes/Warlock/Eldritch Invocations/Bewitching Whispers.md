@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Bewitching Whispers
 
 Prerequisite: Level 7+

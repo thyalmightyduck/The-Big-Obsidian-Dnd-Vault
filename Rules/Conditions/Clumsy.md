@@ -1,6 +1,7 @@
 ---
 aliases:
   - Clumsy Condition
+Progress: In Progress
 ---
 ## Clumsy
 

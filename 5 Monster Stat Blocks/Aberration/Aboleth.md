@@ -4,6 +4,7 @@ tags:
   - Aberration
   - CR10
   - MM25
+Progress: In Progress
 ---
 # Monster Manual 2025 (MM25)
 ___

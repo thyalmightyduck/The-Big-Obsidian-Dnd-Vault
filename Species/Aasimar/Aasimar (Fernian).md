@@ -2,6 +2,7 @@
 tags:
   - ExE24
 picture: Aasimar Fernian PNG.png
+Progress: In Progress
 ---
 # Species Traits
 ## Exploring Eberron (2024):

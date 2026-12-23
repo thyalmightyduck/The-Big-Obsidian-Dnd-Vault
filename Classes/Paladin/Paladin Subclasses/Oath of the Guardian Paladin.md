@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Oath of the Guardian Paladin
 ## Cthulhu by Torchlight

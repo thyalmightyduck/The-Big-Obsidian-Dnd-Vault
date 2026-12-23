@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # College of Wands Bard 
 ## Frontiers of Eberron: Quickstone

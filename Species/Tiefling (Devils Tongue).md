@@ -1,5 +1,5 @@
 ---
-{}
+Progress: In Progress
 ---
 ### Species Traits: Sword Coast Adventurer's Guide
 **Ability Scores:** Intelligence +1; Choose Dexterity or Charisma +2

@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Path of the Spell Scorner Barbarian: Cthulhu by Torchlight:
 

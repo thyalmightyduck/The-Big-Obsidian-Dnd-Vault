@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Observatory
 
 *Level 13 Bastion Facility*

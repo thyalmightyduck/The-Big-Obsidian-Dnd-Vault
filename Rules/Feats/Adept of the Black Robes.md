@@ -2,6 +2,7 @@
 tags:
   - Feat
   - DSotDQ
+Progress: In Progress
 ---
 ## Adept of the Black Robes (DSotDQ):
 _Prerequisites: Level 4+, [[Initiate of High Sorcery]] (Nuitari)_

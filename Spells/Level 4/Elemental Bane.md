@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Elemental Bane
 *Level 4 Transmutation*

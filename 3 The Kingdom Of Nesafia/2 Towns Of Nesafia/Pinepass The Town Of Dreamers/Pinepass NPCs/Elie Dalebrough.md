@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 Owns: [[4 The Dragon Seal Magic Shop]] 
 Resides: [[Pinepass]]
 

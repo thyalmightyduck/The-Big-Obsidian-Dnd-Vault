@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Devouring Blade
 
 Prerequisite: Level 12+  [[Warlock]], [[Thirsting Blade]]

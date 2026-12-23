@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Pact of the Tome
 
 Stitching together strands of shadow, you conjure forth a book in your hand at the end of a Short or [[Long Rest]]. This Book of Shadows (you determine its appearance) contains eldritch magic that only you can access, granting you the benefits below. The book disappears if you conjure another book with this feature or if you die.

@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Astral Griffon Warlock
 ## The Griffon’s Saddlebag, Book 1 (2024)

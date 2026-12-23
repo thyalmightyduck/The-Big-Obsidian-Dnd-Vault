@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 # Volo’s Guide to Monsters (VGM)
 ## Traits
 - **Ability Scores:** Charisma +2

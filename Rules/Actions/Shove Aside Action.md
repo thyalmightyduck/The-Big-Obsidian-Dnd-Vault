@@ -1,6 +1,7 @@
 ---
 aliases:
   - Shove Aside
+Progress: In Progress
 ---
 ## Shove Aside
 

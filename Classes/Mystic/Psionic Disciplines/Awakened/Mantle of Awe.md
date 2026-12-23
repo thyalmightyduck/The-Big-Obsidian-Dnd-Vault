@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 You learn to use psionic energy to manipulate others with a subtle combination of psi and your own, natural charm.
 

@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Homunculus Servant
 *Level 2 Conjuration*

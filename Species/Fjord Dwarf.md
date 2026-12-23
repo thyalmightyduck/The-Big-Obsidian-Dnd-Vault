@@ -3,6 +3,7 @@ picture: Fjord Dwarf BGR PNG.png
 tags:
   - Species
   - NWB
+Progress: In Progress
 ---
 # Northlands Worldbook (NWB)
 ## Traits

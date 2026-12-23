@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 
 # Path of the World Tree Barbarian: Player’s Handbook (2024):

@@ -5,7 +5,7 @@ tags:
   - WondrousItem
   - VeryRare
   - Attunement
-Progress:
+Progress: In Progress
 Rarity:
 ItemType:
 Price:

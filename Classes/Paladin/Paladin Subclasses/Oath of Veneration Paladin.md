@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Oath of Veneration Paladin
 ## Chronicles Of Eberron

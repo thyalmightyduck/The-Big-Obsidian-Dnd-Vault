@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Mandy's Marvelous Dress
 *Level 4 Conjuration*

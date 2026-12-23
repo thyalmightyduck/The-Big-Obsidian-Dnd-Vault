@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Nathair's Mischief
 *Level 2 Illusion*

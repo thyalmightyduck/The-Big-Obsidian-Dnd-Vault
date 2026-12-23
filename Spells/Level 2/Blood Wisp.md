@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Blood Wisp
 *Level 2 Evocation (sangromancy)*

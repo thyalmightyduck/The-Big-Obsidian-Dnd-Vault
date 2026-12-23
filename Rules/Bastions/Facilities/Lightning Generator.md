@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Lightning Generator
 
 *Level 13 Bastion Facility*

@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Rocborne Ranger
 ## The Griffon’s Saddlebag, Book 2

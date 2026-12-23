@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Blinding Smite
 *Level 3 Evocation*
 ___

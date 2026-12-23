@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Gift of Gab
 *Level 2 Enchantment*

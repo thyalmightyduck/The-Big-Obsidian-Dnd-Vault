@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Drayfn's Blunted Blade
 *Level 2 Transmutation*

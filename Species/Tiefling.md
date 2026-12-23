@@ -1,5 +1,5 @@
 ---
-{}
+Progress: In Progress
 ---
 ### Species Traits: Players Handbook 2014
 - Ability Scores: Charisma +2; Intelligence +1

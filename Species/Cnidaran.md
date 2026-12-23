@@ -3,6 +3,7 @@ picture: Cnidaran BGR PNG.png
 tags:
   - HGtMH
   - Species
+Progress: In Progress
 ---
 # Heliana’s Guide to Monster Hunting (HGtMH)
 ## Traits

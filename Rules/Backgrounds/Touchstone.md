@@ -2,6 +2,7 @@
 tags:
   - backgrounds
   - VtMBB
+Progress: In Progress
 ---
 # Vampire: The Masquerade - Bound by Blood (VtMBB)
 ## Touchstone

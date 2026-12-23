@@ -2,6 +2,7 @@
 tags:
   - Feat
   - NWB
+Progress: In Progress
 ---
 ## Blessing of the Snow Queen (NWB):
 General Feat (Prerequisite: Level 4+)

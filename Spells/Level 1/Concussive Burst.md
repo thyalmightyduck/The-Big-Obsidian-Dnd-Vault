@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Concussive Burst
 *Level 1 Evocation*
 ___

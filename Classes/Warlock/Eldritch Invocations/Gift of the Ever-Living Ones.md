@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Gift of the Ever-Living Ones
 
 Prerequisite: [[Pact of the Chain]]

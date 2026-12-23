@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 # The Crooked Moon (2024):
 _Necromancy Cantrip_

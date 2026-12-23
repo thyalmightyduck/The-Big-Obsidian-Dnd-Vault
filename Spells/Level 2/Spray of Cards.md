@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Spray of Cards
 *Level 2 Conjuration*

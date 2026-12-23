@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Way of the Sun Soul Monk
 ## Xanathar’s Guide to Everything

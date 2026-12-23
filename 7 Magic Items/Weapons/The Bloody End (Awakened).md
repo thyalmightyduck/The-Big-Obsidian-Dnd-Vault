@@ -10,7 +10,7 @@ tags:
   - Vestige
   - EGW
 Rarity: Artifact
-Progress:
+Progress: In Progress
 ItemType:
 Price:
 ItemDesc:

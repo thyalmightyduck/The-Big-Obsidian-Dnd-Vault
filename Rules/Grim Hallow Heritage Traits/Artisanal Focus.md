@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 You revere the crafting skill of ancestors long dead. Choose an [[Artisans Tools]]. You have proficiency with that tool.
 
 Artisanal Expertise. If you take this trait multiple times, you gain proficiency with a new tool each time.

@@ -1,5 +1,5 @@
 ---
-{}
+Progress: In Progress
 ---
 ## Goblin (Ixalan)
 

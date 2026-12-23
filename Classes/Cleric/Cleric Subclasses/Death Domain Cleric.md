@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Death Domain Cleric
 ## Dungeon Master’s Guide (2014)

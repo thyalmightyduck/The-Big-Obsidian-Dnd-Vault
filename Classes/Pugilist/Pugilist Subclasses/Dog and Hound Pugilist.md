@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Dog and Hound Pugilist
 ## The Pugilist Class (2024)

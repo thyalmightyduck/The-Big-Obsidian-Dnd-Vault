@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Awaken Ship Guardian
 *Level 8 Conjuration*

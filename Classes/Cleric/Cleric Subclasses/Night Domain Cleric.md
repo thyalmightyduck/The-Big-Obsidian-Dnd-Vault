@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Night Domain Cleric
 ## Humblewood Campaign Setting:

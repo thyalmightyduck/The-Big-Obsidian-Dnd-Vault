@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Warrior of the Open Hand Monk
 ## Player’s Handbook (2024)

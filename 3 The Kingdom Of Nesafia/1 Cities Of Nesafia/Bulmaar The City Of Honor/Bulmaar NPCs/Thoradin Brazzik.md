@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 Owns: [[Steady Hand Blacksmith]] 
 
 Resides: [[Bulmaar]]

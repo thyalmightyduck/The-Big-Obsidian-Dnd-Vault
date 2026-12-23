@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Death Armor
 *Level 2 Necromancy*
 ___

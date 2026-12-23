@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Leiloch's Interminable Yarn
 *Level 5 Enchantment*

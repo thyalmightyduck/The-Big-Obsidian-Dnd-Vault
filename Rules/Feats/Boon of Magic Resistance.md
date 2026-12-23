@@ -2,6 +2,7 @@
 tags:
   - Feat
   - GHPG24
+Progress: In Progress
 ---
 ## Boon of Magic Resistance (GHPG24):
 Epic Boon Feat (Prerequisite: Level 19+)

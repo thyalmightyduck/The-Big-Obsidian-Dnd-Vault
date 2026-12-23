@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 Owner [[Thoradin Brazzik]] 
 
 Located In: [[Bulmaar]] 

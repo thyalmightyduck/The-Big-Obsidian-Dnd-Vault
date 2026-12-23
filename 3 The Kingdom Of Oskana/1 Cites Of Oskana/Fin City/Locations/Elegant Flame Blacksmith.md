@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 Owner: [[Althea Diaz]]
 - Manacles, masterwork _(50 gp)_  
 - [[Ball Bearings]] (bag of 1,000) _(1 gp)_  

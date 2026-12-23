@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Arcane Study
 
 *Level 5 Bastion Facility*

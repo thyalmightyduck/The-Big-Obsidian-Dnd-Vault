@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Shadow Stalker Rogue
 ## Cthulhu by Torchlight

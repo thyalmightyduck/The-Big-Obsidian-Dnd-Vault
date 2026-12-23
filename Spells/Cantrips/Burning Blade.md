@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Burning Blade
 *Evocation Cantrip*
 ___

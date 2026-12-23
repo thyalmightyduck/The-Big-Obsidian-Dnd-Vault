@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Maddening Whispers
 *Level 2 Necromancy*
 ___

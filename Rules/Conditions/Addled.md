@@ -1,6 +1,7 @@
 ---
 aliases:
   - Addled Condition
+Progress: In Progress
 ---
 ## Addled
 

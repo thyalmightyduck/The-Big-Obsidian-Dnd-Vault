@@ -5,6 +5,7 @@ picture: Gnoll FoEQ BGR PNG.png
 tags:
   - Species
   - FoEQ
+Progress: In Progress
 ---
 # Frontiers of Eberron: Quickstone (FoEQ)
 ## Traits

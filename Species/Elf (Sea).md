@@ -2,6 +2,7 @@
 tags:
   - Species
   - MTF
+Progress: In Progress
 ---
 # Mordenkainen’s Tome of Foes (MTF)
 ## Traits

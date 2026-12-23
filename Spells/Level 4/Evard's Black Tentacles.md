@@ -3,6 +3,7 @@ tags:
   - Spell
 aliases:
   - Evards Black Tentacles
+Progress: In Progress
 ---
 _Level 4 Conjuration_
 

@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Order of the Nomad Mystic
 ## Unearthed Arcana: The Mystic Class

@@ -1,6 +1,7 @@
 ---
 aliases:
   - Restrained Condition
+Progress: In Progress
 ---
 While you have the Restrained condition, you experience the following effects.
 

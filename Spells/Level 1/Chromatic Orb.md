@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 *Evocation Level 1*
 **Casting Time:** Action

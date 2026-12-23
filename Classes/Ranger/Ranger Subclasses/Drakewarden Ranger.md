@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Drakewarden Ranger
 ## Fizban’s Treasury of Dragons

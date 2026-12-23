@@ -3,6 +3,7 @@ picture: Geleton BGR pNG.png
 tags:
   - Species
   - TGS2
+Progress: In Progress
 ---
 # The Griffon’s Saddlebag: Book 2 (TGS2)
 ## Traits 

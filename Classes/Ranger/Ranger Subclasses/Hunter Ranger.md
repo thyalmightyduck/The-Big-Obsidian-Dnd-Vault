@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Hunter Ranger
 ## Player’s Handbook (2024)

@@ -3,6 +3,7 @@ picture: Faerie PNG.png
 tags:
   - Species
   - LFL
+Progress: In Progress
 ---
 # Lorwyn: First Light
 ## Traits

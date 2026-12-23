@@ -1,5 +1,5 @@
 ---
-{}
+Progress: In Progress
 ---
 ### Traits BoET
 - Ability Scores: Intelligence +2; Wisdom +1

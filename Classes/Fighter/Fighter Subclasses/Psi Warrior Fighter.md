@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Psi Warrior Fighter
 ## Player’s Handbook (2024)

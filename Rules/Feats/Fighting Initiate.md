@@ -2,6 +2,7 @@
 tags:
   - Feat
   - TCE
+Progress: In Progress
 ---
 ## Tasha’s Cauldron of Everything (TCE):
 _Prerequisite: Proficiency with a martial weapon_

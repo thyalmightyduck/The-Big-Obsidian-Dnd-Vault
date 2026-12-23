@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Oath of Vengeance Paladin
 ## Player’s Handbook (2024)

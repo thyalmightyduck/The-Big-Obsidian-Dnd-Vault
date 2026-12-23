@@ -1,6 +1,7 @@
 ---
 aliases:
   - Write a Song
+Progress: In Progress
 ---
 ## Write a Song
 

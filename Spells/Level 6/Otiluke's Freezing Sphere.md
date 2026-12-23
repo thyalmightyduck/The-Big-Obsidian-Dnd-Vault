@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Otiluke's Freezing Sphere
 *Level 6 Evocation*
 ___

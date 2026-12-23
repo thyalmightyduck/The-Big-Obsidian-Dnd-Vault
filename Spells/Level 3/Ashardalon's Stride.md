@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Ashardalon's Stride
 *Level 3 Transmutation*

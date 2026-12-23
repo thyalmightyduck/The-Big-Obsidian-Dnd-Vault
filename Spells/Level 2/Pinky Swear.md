@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Pinky Swear
 *Level 2 Abjuration*

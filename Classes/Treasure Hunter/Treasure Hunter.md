@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Treasure Hunter: The Lord of the Rings Roleplaying: 
 

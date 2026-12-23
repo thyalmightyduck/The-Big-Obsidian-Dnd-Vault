@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Warrior of the Living Weapon Monk
 ## Exploring Eberron (2024)

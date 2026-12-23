@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # School of Biomancy Wizard
 ## Heliana’s Guide to Monster Hunter

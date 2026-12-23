@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Gift of the Depths
 
 Prerequisite: Level 5+  [[Warlock]]

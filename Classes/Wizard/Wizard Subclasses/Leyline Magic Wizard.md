@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Leyline Magic Wizard
 ## Humblewood Tales:

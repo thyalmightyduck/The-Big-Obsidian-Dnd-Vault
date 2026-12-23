@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Emerald Goblet
 *Level 1 Abjuration*

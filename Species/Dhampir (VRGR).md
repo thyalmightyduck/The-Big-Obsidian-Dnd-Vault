@@ -5,6 +5,7 @@ picture: Dhampir VRGR BGR PNG.png
 tags:
   - Species
   - VRGR
+Progress: In Progress
 ---
 # Van Richtne’s Guide to Ravenloft (VRGR)
 ## Traits

@@ -11,7 +11,7 @@ tags:
   - LoadingProperty
   - MasteryScatter
   - GHPG24
-Progress: Game Ready
+Progress: In Progress
 ItemType: Weapon
 WeaponDamage: 2d6 Piercing
 Weapon Property:

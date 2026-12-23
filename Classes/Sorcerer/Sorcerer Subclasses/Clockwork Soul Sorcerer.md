@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Clockwork Soul Sorcerer
 ## Tasha’s Cauldron of Everything

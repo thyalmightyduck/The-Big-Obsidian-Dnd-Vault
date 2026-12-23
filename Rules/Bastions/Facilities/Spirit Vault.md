@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Spirit Vault
 
 *Level 13 Bastion Facility*

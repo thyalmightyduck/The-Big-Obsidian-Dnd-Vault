@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Oath of the Harvest Paladin
 ## Heliana’s Guide to Monster Hunting

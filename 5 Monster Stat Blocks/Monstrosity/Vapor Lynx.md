@@ -5,6 +5,7 @@ tags:
   - CR5
   - TOB123
 picture: Vapor Lynx BGR PNG.png
+Progress: In Progress
 ---
 # Tome of Beasts 1 2023 Edition (ToB123)
 ___

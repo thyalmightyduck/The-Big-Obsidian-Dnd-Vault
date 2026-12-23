@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Primal Summoner
 
 Prerequisite: [[Pact of the Chain]]

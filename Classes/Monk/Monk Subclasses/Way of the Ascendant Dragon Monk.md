@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Way of the Ascendant Dragon Monk
 ## Fizban’s Treasury of Dragons

@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Illusionist Wizard
 ## Player’s Handbook (2024):

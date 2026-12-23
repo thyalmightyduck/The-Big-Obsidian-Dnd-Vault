@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Drummer's Cadence
 *Level 1 Enchantment*

@@ -1,5 +1,5 @@
 ---
-{}
+Progress: In Progress
 ---
 ### Species Traits: Mordenkainen's Tome of Foes 
 **Ability Scores:** Charisma +2; Dexterity +1

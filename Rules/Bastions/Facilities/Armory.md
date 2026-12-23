@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Armory
 
 *Level 5 Bastion Facility*

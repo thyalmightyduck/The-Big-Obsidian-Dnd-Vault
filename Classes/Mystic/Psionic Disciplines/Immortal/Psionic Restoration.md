@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 You wield psionic energy to cure wounds and restore health to yourself and others.
 

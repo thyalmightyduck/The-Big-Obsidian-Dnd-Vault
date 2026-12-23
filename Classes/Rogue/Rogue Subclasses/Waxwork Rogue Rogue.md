@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # WOP Waxwork Rogue Rogue
 ## Obojima: Tales from the Tall Grass

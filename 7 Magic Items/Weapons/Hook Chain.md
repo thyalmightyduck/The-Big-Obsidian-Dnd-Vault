@@ -7,7 +7,7 @@ tags:
   - Homebrew
 Rarity: Rare
 picture: Hook Chain BGR PNG.png
-Progress:
+Progress: In Progress
 ItemType:
 Price:
 ItemDesc:

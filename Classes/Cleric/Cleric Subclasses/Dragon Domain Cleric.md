@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Dragon Domain Cleric 
 ## Valda’s Spire of Secrets: Player Pack 2

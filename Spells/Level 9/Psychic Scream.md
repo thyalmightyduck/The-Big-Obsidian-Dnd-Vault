@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Psychic Scream
 *Level 9 Enchantment*

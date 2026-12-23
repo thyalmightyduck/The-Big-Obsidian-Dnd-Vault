@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Order of the Wu Jen Mystic
 ## Unearthed Arcana: The Mystic Class

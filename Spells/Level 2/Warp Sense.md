@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Warp Sense
 *Level 2 Divination*
 ___

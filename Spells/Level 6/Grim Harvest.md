@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Grim Harvest
 *Level 6 Necromancy*

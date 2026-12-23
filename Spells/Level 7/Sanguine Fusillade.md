@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Sanguine Fusillade
 *Level 7 Evocation (sangromancy)*
 ___

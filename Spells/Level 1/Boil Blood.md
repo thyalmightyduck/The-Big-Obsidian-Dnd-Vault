@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Boil Blood
 *Level 1 Transmutation (sangromancy)*

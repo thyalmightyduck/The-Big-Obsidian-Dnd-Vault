@@ -1,5 +1,5 @@
 ---
-{}
+Progress: In Progress
 ---
 ### Traits: GH:PG’24
 - Creature Type: Humanoid

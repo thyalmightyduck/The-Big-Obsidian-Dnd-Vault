@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # WOP
 # Bard: Grim Hallow: Player’s Guide (2024):

@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Vibrating Humors
 *Level 1 Evocation (sangromancy)*

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Arcane Invigoration
 *Level 2 Abjuration*
 ___

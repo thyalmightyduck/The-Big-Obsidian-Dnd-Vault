@@ -1,6 +1,7 @@
 ---
 aliases:
   - Grappled Condition
+Progress: In Progress
 ---
 While you have the Grappled condition, you experience the following effects.
 

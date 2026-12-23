@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Runetagger Rogue
 ## The Griffon’s Saddlebag, Book 1 (2024)

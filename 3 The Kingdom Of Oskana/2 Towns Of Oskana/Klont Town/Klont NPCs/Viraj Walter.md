@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 **Owns:** [[Penny Welder Blacksmith]]
 Name: Viraj Walter
 Description: Middle-aged, Non-binary, [[Tiefling (Baalzebul)]], A short braid, Short, Slim build, Lip piercing

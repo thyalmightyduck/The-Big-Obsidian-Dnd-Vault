@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Manifest Zone
 
 *Level 13 Bastion Facility*

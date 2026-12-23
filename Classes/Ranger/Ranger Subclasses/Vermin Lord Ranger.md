@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Vermin Lord Ranger 
 ## Grim Hallow: Player’s Guide (2024)

@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Contamination Immunity
 *Level 7 Abjuration*

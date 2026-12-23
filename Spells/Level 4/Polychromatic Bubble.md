@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Polychromatic Bubble
 *Level 4 Conjuration*

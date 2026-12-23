@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Commerce Domain Cleric
 ## Frontiers of Eberron: Quickstone

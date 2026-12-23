@@ -3,6 +3,7 @@ tags:
   - Species
   - AAG
 picture: Autognome.png
+Progress: In Progress
 ---
 # Astral Adventurer’s Guide
 ## Traits:

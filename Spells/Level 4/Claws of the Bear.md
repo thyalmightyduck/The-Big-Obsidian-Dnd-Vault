@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Claws of the Bear
 *Level 4 Transmutation*

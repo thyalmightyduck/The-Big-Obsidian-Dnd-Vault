@@ -3,6 +3,7 @@ tags:
   - Class
   - TMC24
   - subclass
+Progress: In Progress
 ---
 # The Magus Class 2024 (TMC24)
 

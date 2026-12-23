@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Oath of the Hearth Paladin
 ## The Griffon’s Saddlebag, Book 1 (2024)

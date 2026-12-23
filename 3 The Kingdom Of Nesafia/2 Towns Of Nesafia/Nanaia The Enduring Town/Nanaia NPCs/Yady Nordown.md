@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 Location: [[Nanaia]]
 Owns: [[2 Flying Iron Pig Blacksmith]] 
 

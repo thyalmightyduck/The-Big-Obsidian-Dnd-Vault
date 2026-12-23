@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 You imbue a ranged weapon with a strange semblance of sentience, allowing it to unerringly find its mark.
 

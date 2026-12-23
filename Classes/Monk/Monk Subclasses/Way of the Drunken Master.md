@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Way of the Drunken Master
 ## Xanathar’s Guide to Everything

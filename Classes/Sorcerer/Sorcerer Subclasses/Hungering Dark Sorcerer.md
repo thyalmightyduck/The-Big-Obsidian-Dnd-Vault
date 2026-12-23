@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Hungering Dark Sorcerer
 ## Cthulhu by Torchlight

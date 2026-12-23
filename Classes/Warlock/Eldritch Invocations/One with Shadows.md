@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## One with Shadows
 
 Prerequisite: Level 5+  [[Warlock]]

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Blade of Blood and Bone
 *Level 1 Necromancy*
 ___

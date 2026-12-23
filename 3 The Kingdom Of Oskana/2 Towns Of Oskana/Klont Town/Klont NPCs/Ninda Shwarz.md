@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 **Owns:** [[Green Mist Tavern]]
 Description: Young, Female, [[Kithkin]], A topknot, Tall, Athletic build, They are very beautiful
 Voice: Deep, Whispering, Slow, Says "like" a lot

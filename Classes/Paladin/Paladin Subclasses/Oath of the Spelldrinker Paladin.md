@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Oath of the Spelldrinker Paladin
 ## The Griffon’s Saddlebag, Book 2

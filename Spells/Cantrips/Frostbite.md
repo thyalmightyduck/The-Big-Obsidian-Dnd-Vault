@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 _Evocation Cantrip_
 **Casting Time:** Action

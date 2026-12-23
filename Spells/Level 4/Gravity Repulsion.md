@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Gravity Repulsion
 *Level 4 Evocation*
 ___

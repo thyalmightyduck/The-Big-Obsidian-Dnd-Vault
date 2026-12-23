@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 Lives In [[Katai]]
 Owns: [[4 Portable Potents Magic Shop]]
 

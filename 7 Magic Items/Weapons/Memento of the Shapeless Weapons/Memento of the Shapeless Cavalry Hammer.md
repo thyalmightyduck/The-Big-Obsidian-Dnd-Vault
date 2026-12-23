@@ -9,7 +9,7 @@ tags:
   - Momentum
 picture: Memento of the Shapeless BGR PNG.png
 Rarity: Legendary
-Progress:
+Progress: In Progress
 ItemType:
 Price:
 ItemDesc:

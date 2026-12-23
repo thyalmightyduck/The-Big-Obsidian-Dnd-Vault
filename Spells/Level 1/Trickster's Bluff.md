@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Trickster's Bluff
 *Level 1 Conjuration*

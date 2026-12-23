@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Mordenkainen's Sword
 *Level 7 Evocation*

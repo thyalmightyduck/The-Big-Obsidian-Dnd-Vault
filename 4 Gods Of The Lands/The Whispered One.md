@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 **Alignment:** Neutral Evil
 **Alternate Names:** Vecna
 **Category:** Betrayer Gods

@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Burst Forth
 *Level 7 Conjuration (sangromancy)*

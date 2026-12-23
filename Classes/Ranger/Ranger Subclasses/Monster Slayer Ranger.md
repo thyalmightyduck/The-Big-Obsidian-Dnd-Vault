@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Monster Slayer Ranger
 ## Xanathar’s Guide to Everything

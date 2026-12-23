@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Keeper's Vault
 *Level 2 Necromancy*

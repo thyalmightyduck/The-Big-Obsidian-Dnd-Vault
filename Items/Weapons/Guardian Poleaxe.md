@@ -9,7 +9,7 @@ tags:
   - ReachProperty
   - TwoHandedProperty
   - MasterySet
-Progress: Game Ready
+Progress: In Progress
 ItemType: Weapon
 WeaponDamage: 1d10 Slashing
 Weapon Property:

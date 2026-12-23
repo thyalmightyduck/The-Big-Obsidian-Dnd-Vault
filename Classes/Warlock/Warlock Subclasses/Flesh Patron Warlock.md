@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Flesh Patron Warlock
 ## Sebastian Crowe’s Guide to Drakkenheim

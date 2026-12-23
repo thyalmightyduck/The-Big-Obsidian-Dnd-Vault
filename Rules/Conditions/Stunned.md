@@ -1,6 +1,7 @@
 ---
 aliases:
   - Stunned Condition
+Progress: In Progress
 ---
 While you have the Stunned condition, you experience the following effects.
 

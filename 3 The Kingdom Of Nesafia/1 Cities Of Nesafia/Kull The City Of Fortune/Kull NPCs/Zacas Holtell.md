@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 Owns [[5 Raven's Roost Inn]]
 Resides In: [[Kull]]
 

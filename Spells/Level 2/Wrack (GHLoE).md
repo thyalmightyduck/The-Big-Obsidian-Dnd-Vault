@@ -5,6 +5,7 @@ tags:
   - Level2
   - concentration
   - GHLoE
+Progress: In Progress
 ---
 ## Grim Hallow: Lairs of Etharis (GHLoE)
 #### Wrack

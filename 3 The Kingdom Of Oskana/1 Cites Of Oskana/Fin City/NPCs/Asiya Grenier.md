@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 Name: Asiya Grenier
 Description: Old, Male, Kithkin, Curly hair, Short, Athletic build, They have a mustache
 Voice: High pitch, Booming, Fast, Speaks in a sing-song voice

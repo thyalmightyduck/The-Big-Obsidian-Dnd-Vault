@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Whispers of the Grave
 
 Prerequisite: Level 7+  [[Warlock]]

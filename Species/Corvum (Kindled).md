@@ -1,5 +1,5 @@
 ---
-{}
+Progress: In Progress
 ---
 # Humblewood Campaign Setting (HWCS)
 ## Traits:

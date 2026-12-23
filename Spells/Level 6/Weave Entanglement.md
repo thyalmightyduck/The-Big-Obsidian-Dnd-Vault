@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Weave Entanglement
 *Level 6 Abjuration*

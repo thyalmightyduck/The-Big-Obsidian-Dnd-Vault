@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Spellfire Sorcery Sorcerer
 ## Forgotten Realms: Heroes of Faurûn

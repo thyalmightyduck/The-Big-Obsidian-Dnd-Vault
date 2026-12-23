@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Ghostly Gaze
 
 Prerequisite: Level 7+

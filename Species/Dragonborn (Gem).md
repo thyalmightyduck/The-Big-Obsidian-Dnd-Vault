@@ -3,6 +3,7 @@ picture: Gem Dragonborn PNG.png
 tags:
   - Species
   - FTD
+Progress: In Progress
 ---
 # Fizban’s Treasury of Dragons
 ## Traits

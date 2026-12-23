@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Sanguine Secrets
 *Level 2 Divination*
 ___

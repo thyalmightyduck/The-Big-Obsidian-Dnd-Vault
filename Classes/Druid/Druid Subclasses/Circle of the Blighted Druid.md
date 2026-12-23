@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Circle of the Blighted Druid
 ## Tal’Dorei Campaign Setting Reborn:

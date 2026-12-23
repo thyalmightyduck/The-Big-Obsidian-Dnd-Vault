@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 - [[Aura Sight]]
 - [[Intellect Fortress]]

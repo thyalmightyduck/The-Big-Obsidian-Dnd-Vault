@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Horned King Patron Warlock
 ## The Crooked Moon (2024)

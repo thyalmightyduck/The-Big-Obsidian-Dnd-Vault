@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Jim's Glowing Coin
 *Level 2 Enchantment*
 ___

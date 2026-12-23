@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 Owns [[Steady Stag Inn]]
 
 Resides: [[Bulmaar]]

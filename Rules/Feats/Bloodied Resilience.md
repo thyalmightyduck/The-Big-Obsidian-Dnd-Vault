@@ -2,6 +2,7 @@
 tags:
   - Feat
   - NWB
+Progress: In Progress
 ---
 ## Bloodied Resilience (NWB):
 General Feat (Prerequisite: Level 4+)

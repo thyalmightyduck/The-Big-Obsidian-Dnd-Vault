@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 Resides: [[Scrya]]
 
 Description: Middle-aged, Male, [[Gnome]], A bowl cut, Short, Stout build, They wear a flower in their hair

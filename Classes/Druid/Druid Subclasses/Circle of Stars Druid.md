@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Circle of Stars Druid
 ## Tasha’s Cauldron of Everything

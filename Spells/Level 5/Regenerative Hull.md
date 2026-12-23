@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Regenerative Hull
 *Level 5 Abjuration*

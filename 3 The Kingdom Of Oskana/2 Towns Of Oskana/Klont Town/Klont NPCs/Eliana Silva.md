@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 Works At: [[Green Mist Tavern]]
 Name: Eliana Silva
 Description: Old, Female, Loxodon, Long frizzy hair, Tall, Muscular build, They have rosy cheeks

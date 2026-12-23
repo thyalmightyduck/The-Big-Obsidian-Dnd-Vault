@@ -22,7 +22,7 @@ Weapon Property:
   - Two Handed
 Mastery: Slow
 picture: Weapon of Showmanship BGR PNG.png
-Progress:
+Progress: In Progress
 ItemType:
 Price:
 ItemDesc:

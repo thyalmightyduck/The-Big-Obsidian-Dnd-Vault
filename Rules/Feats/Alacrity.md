@@ -2,6 +2,7 @@
 tags:
   - Feat
   - VtMBB
+Progress: In Progress
 ---
 ## Alacrity (VtMBB):
 _Kindred Feat (Prerequisite: Level 2+ Kindred)_

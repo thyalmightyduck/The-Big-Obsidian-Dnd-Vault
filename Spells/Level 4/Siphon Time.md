@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 # Sebastian Crowe’s Guide to Drakkenheim
 _Level 4 Transmutation (contaminated)_

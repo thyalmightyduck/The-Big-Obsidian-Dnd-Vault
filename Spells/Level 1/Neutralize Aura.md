@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Neutralize Aura
 *Level 1 Abjuration*

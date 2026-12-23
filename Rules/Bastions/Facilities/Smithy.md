@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 ## Smithy
 
 *Level 5 Bastion Facility*

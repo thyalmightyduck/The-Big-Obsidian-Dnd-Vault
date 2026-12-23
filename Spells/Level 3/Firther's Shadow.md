@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Firther's Shadow
 *Level 3 Enchantment*
 ___

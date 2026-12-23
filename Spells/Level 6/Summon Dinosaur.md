@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Summon Dinosaur
 *Level 6 Conjuration*

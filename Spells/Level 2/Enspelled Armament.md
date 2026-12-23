@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Enspelled Armament
 *Level 2 Conjuration*
 ___

@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Great Fool Patron Warlock
 ## The Crooked Moon (2024)

@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Living Crucible Fighter
 ## Grim Hallow: Player’s Guide (2024)

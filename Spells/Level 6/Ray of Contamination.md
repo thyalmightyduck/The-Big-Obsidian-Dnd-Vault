@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Ray of Contamination
 *Level 6 Necromancy (contaminated)*

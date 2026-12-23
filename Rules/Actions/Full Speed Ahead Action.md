@@ -1,6 +1,7 @@
 ---
 aliases:
   - Full Speed Ahead
+Progress: In Progress
 ---
 ## Full Speed Ahead
 

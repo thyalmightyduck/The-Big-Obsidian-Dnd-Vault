@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Gravity Spike
 *Transmutation Cantrip*

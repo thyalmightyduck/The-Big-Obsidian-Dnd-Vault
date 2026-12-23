@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Skinshifter Sorcerer
 ## Heliana’s Guide to Monster Hunting

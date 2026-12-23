@@ -1,6 +1,7 @@
 ---
 aliases:
   - Tumble
+Progress: In Progress
 ---
 ## Tumble
 

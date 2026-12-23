@@ -7,6 +7,7 @@ tags:
   - CR5
   - RoT
 picture: Ice Troll (RoT) BGR PNG.png
+Progress: In Progress
 ---
 # The Rise of Tiamat (RoT)
 ___

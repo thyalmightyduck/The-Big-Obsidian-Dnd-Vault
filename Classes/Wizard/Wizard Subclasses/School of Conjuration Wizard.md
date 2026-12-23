@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # School of Conjuration Wizard
 ## Player’s Handbook (2014):

@@ -21,7 +21,7 @@ WeaponType:
   - Martial
   - Melee
 Source: VtMBB
-Progress:
+Progress: In Progress
 ItemType:
 WeaponDamage:
 WeaponMastery:

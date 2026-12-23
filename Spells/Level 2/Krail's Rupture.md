@@ -1,6 +1,7 @@
 ---
 tags:
   - spells
+Progress: In Progress
 ---
 #### Krail's Rupture
 *Level 2 Necromancy*

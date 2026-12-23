@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 Owns: [[The Wise Sphinx Magic Shop]]
 
 Resides In [[Bulmaar]]

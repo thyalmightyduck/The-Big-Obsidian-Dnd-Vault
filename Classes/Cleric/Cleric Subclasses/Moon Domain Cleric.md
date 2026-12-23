@@ -1,6 +1,7 @@
 ---
 tags:
   - classes
+Progress: In Progress
 ---
 # Moon Domain Cleric
 ## Tal’Dorei Campaign Setting Reborn
