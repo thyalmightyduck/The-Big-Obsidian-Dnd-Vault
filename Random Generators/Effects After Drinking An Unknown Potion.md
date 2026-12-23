@@ -97,7 +97,7 @@
 | 93          | Your Voice Sounds Musical, As If Accompanies By A Harp For 1 Hour                                              |
 | 94          | Your Skin Shimmers Faintly, As Though Covered In Diamond Dust For 1 Hour                                       |
 | 95          | A Harmless Burst Of Confetti Sprays Out Whenever You Clap Your Hands For 10 Minutes                            |
-| 96          | Your Ears Glow Long And Pointed Like An [[Elf]]’s For 1 Hour (Or Short And Round If You Already Have Pointed Ears) |
+| 96          | Your Ears Glow Long And Pointed Like An [[Elf (WoW)]]’s For 1 Hour (Or Short And Round If You Already Have Pointed Ears) |
 | 97          | You Gain A Faint Aura Of Authority, Granting [[Advantage]] On *[[Persuasion]]* Checks For 1 Minute                     |
 | 98          | Your Shadow Becomes A Vivid Color, Such As Red or Green, For 10 Minutes                                        |
 | 99          | You Randomly Float 2 Feet Off The Ground And Hover For 10 Seconds                                              |

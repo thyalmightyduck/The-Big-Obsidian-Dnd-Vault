@@ -14,6 +14,6 @@ You launch a mote of light at one creature or object within range. Make a ranged
 
 **Classes:** [[Bard]], [[Druid]]
 **Subclasses:** [[Circle of the Land Druid]], [[Circle of the Moon Druid]], [[College of Lore Bard]], [[College of the Moon Bard]], [[Nature Domain Cleric]], [[Strength Domain Cleric]]
-**Species:** [[Elf]], [[Elf (Kaladesh Vahadar)]], [[Khoravar]], [[Merfolk (Ixalan Green)]], [[Merfolk (Zendikar Cosi Creed)]], [[Merfolk (Zendikar Emeria Creed)]]
+**Species:** [[Elf (WoW)]], [[Elf (Kaladesh Vahadar)]], [[Khoravar]], [[Merfolk (Ixalan Green)]], [[Merfolk (Zendikar Cosi Creed)]], [[Merfolk (Zendikar Emeria Creed)]]
 **Feats:** [[Druidic Warrior]], [[Magic Initiate]], [[Spell Sniper]], [[Wood Elf Magic]]
 **Other Options/Features:** [[Druidic Warrior]], [[Pact of the Tome]]

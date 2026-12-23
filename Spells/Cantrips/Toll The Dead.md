@@ -15,6 +15,6 @@ You point at one creature you can see within range, and the single chime of a do
 
 **Classes:** [[Cleric]], [[Warlock]], [[Wizard]]
 **Subclasses:** [[Arcana Domain Cleric]], [[Arcane Trickster Rogue]], [[College of Lore Bard]], [[Daemonologist Wizard]], [[Death Domain Cleric]], [[Divine Soul Sorcerer]], [[Eldritch Knight Fighter]], [[Occultist Guild Monster Hunter]], [[Sanguine Thief Rogue]], [[Sanguine Thief Rogue]]
-**Species:** [[Elf]], [[Elf (High)]], [[Half-Elf (Moon Or Sun Elf Descent)]], [[Khoravar]], [[Merefolk (Ixalan Blue)]], [[Merefolk (Zendikar Ula Creed)]]
+**Species:** [[Elf (WoW)]], [[Elf (High)]], [[Half-Elf (Moon Or Sun Elf Descent)]], [[Khoravar]], [[Merefolk (Ixalan Blue)]], [[Merefolk (Zendikar Ula Creed)]]
 **Feats:** [[Blessed Warrior]], [[Cold Caster]], [[Divinely Favored]], [[Initiate of Hight]], [[Light Bringer]], [[Magic Initiate]]
 **Other Options/Features:** [[Pact of the Tome]]

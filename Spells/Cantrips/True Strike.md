@@ -15,6 +15,6 @@ Cantrip Upgrade. Whether you deal Radiant damage or the weapon's normal [[damag
 
 **Classes:** [[Artificer]], [[Bard]], [[Sorcerer]], [[Warlock]], [[Wizard]]
 **Subclasses:** [[Arcana Domain Cleric]], [[Arcane Trickster Rogue]], [[Circle of the Unbroken Druid]], [[College of Lore Bard]], [[Dark Petitioner Rogue]], [[Diviner Wizard]], [[Eldritch Knight Fighter]], [[Hand of Dread Pugilist]], [[Occultist Guild Monster Hunter]], [[Sanguine Thief Rogue]], [[Spellslinger Gunslinger]], [[Way of the Arcane Hand Monk]]
-**Species:** [[Elf]], [[Elf (High)]], [[Half-Elf (Moon Or Sun Elf Descent)]], [[Khoravar]], [[Kobold]], [[Merfolk (Ixalan Blue)]], [[Merfolk (Zendikar Cosi Creed)]], [[Merfolk (Zendikar Ula Creed)]]
+**Species:** [[Elf (WoW)]], [[Elf (High)]], [[Half-Elf (Moon Or Sun Elf Descent)]], [[Khoravar]], [[Kobold]], [[Merfolk (Ixalan Blue)]], [[Merfolk (Zendikar Cosi Creed)]], [[Merfolk (Zendikar Ula Creed)]]
 **Feats:** [[Aberrant Dragonmark]], [[Aberrant Dragonmark]], [[Artificer Initiate]], [[Cold Caster]], [[Initiate of High Sorcery]], [[Magic Initiate]], [[Magic Initiate]]
 **Other Options/Features:** [[Pact of the Tome]]

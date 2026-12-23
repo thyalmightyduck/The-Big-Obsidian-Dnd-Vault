@@ -15,7 +15,7 @@ The spell ends early if the target takes damage or if you make an [[Attack Rolls
 
 **Classes:** [[Bard]], [[Sorcerer]], [[Warlock]], [[Wizard]]
 **Subclasses:** [[Arcana Domain Cleric]], [[Arcane Trickster Rogue]], [[College of Lore Bard]], [[Dark Petitioner Rogue]], [[Eldritch Knight Fighter]], [[Hand of Dread Pugilist]], [[Occultist Guild Monster Hunter]], [[Sanguine Thief Rogue]], [[Spellslinger Gunslinger]], [[Way of the Arcane Hand Monk]]
-**Species:** [[Elf]], [[Elf (High)]], [[Half-Elf (Moon Or Sun Elf Descent)]], [[Khoravar]], [[Kobold]], [[Merfolk (Ixalan Blue)]], [[Merfolk (Zendikar Cosi Creed)]], [[Merfolk (Zendikar Ula Creed)]], [[Siren]], [[Tiefling (Fierna)]]
+**Species:** [[Elf (WoW)]], [[Elf (High)]], [[Half-Elf (Moon Or Sun Elf Descent)]], [[Khoravar]], [[Kobold]], [[Merfolk (Ixalan Blue)]], [[Merfolk (Zendikar Cosi Creed)]], [[Merfolk (Zendikar Ula Creed)]], [[Siren]], [[Tiefling (Fierna)]]
 **Backgrounds:** [[Azorius Functionary]], [[Orzhov Representative]], [[Selesnya Initiate]]
 **Feats:** [[Aberrant Dragonmark]], [[Aberrant Dragonmark]], [[Cold Caster]], [[Initiate of High Sorcery]], [[Magic Initiate]], [[Magic Initiate]]
 **Other Options/Features:** [[Pact of the Tome]]

@@ -18,6 +18,6 @@ You exert control over the elements, creating one of the following effects withi
 
 **Classes:** [[Artificer]], [[Druid]], [[Sorcerer]], [[Wizard]]
 **Subclasses:** [[Arcana Domain Cleric]], [[Arcane Trickster Rogue]], [[Circle of the Land Druid]], [[College of Lore Bard]], [[College of the Moon Bard]], [[Eldritch Knight Fighter]], [[Nature Domain Cleric]], [[Oath of the Noble Genies Paladin]], [[Occultist Guild Monster Hunter]], [[Sanguine Thief Rogue]], [[Spellslinger Gunslinger]], [[Warrior of the Elements Monk]], [[Way of the Arcane Hand Monk]], [[Strength Domain Cleric]]
-**Species:** [[Elf]], [[Elf]], [[Elf (High)]], [[Elf (Kaladesh Vahadar)]], [[Half-Elf (Moon Or Sun Elf Descent)]], [[Khoravar]], [[Kobold]], [[Merfolk (Ixalan Blue)]], [[Merfolk (Ixalan Green)]], [[Merfolk (Zendikar Emeria Creed)]], [[Merfolk (Zendikar Ula Creed)]]
+**Species:** [[Elf (WoW)]], [[Elf (WoW)]], [[Elf (High)]], [[Elf (Kaladesh Vahadar)]], [[Half-Elf (Moon Or Sun Elf Descent)]], [[Khoravar]], [[Kobold]], [[Merfolk (Ixalan Blue)]], [[Merfolk (Ixalan Green)]], [[Merfolk (Zendikar Emeria Creed)]], [[Merfolk (Zendikar Ula Creed)]]
 **Feats:** [[Aberrant Dragonmark]], [[Aberrant Dragonmark]], [[Artificer Initiate]], [[Cold Caster]], [[Druidic Warrior]], [[Initiate of High Sorcery]], [[Magic Initiate]], [[Magic Initiate]], [[Wood Elf Magic]]
 **Other Options/Features:** [[Druidic Warrior]], [[Pact of the Tome]]

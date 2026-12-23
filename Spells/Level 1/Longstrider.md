@@ -15,5 +15,5 @@ Using a Higher-Level Spell Slot. You can target one additional creature for eac
 
 **Classes:** [[Artificer]], [[Bard]], [[Druid]], [[Ranger]], [[Tamer]], [[Wizard]]
 **Subclasses:** [[Arcane Trickster Rogue]], [[Astral Domain Cleric]], [[College of Lore Bard]], [[Eldritch Knight Fighter]], [[Hunt Domain Cleric]], [[Occultist Guild Monster Hunter]], [[Sanguine Thief Rogue]], [[School of Biomancy Wizard]], [[Spellslinger Gunslinger]], [[Way of the Arcane Hand Monk]]
-**Species:** [[Elf]], [[Half-Orc (Mark Of Finding)]], [[Human (Mark Of Finding)]]
+**Species:** [[Elf (WoW)]], [[Half-Orc (Mark Of Finding)]], [[Human (Mark Of Finding)]]
 **Feats:** [[Artificer Initiate]], [[Divinely Favored]], [[Initiate of High Sorcery]], [[Magic Initiate]], [[Magic Initiate]], [[Mark of Finding]], [[Rune Shaper]], [[Strixhaven Initiate]], [[Wood Elf Magic]]

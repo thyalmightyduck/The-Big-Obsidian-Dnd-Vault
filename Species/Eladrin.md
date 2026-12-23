@@ -14,7 +14,7 @@ tags:
 **Speed:** 30 feet
 
 _Choose your eladrin's season: autumn, winter, spring, or summer. When finishing a [[Long Rest]], you can change your season. See the "Info" tab for more information._
-**Creature Type** You are a [[Humanoid]]. You are also considered an [[Elf]] for any prerequisite or effect that requires you to be an [[Elf]].
+**Creature Type** You are a [[Humanoid]]. You are also considered an [[Elf (WoW)]] for any prerequisite or effect that requires you to be an [[Elf (WoW)]].
 **[[Darkvision]]:** You can see in [[dim light]] within 60 feet of you as if it were [[bright light]] and in darkness as if it were [[dim light]]. You discern colors in that darkness only as shades of gray.
 **Fey Ancestry:** You have [[Advantage]] on saving throws you make to avoid or end the [[charmed]] condition on yourself.
 **Fey Step:** As a [[bonus action]], you can magically teleport up to 30 feet to an unoccupied space you can see. You can use this trait a number of times equal to your [[proficiency bonus]], and you regain all expended uses when you finish a [[Long Rest]].

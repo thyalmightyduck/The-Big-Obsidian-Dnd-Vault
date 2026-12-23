@@ -25,6 +25,6 @@ You create a magical effect within range. Choose the effect from the options bel
 
 **Classes:** [[Artificer]], [[Bard]], [[Sorcerer]], [[Warlock]], [[Wizard]]
 **Subclasses:** [[Arcana Domain Cleric]], [[Arcane Archer Fighter]], [[Arcane Trickster Rogue]], [[College of Lore Bard]], [[Eldritch Knight Fighter]], [[Occultist Guild Monster Hunter]], [[Path of the Belly Brewer Barbarian]], [[Sanguine Thief Rogue]], [[Sinner Rogue]], [[Spellslinger Gunslinger]]
-**Species:** [[Elf]], [[Elf (High)]], [[Half-Elf (Moon Or Sun Elf Descent)]], [[Halfling (Mark Of Hospitality)]], [[Khoravar]], [[Kobold]], [[Merfolk (Ixalan Blue)]], [[Merfolk (Zendikar Cosi Creed)]], [[Merfolk (Zendikar Ula Creed)]]
+**Species:** [[Elf (WoW)]], [[Elf (High)]], [[Half-Elf (Moon Or Sun Elf Descent)]], [[Halfling (Mark Of Hospitality)]], [[Khoravar]], [[Kobold]], [[Merfolk (Ixalan Blue)]], [[Merfolk (Zendikar Cosi Creed)]], [[Merfolk (Zendikar Ula Creed)]]
 **Feats:** [[Aberrant Dragonmark]], [[Aberrant Dragonmark]], [[Artificer Initiate]], [[Cartomancer]], [[Cold Caster]], [[Initiate of High Sorcery]], [[Magic Initiate]], [[Strixhaven Initiate]]
 **Other Options/Features:** [[Pact of the Tome]]

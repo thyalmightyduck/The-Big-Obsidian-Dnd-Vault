@@ -9,7 +9,7 @@
 **Size:** Medium
 **Speed:** 30 feet, Swim equal to your walking speed
 
-**Creature Type:** You are a [[Humanoid]]. You are also considered an [[Elf]] for any prerequisite or effect that requires you to be an [[Elf]].
+**Creature Type:** You are a [[Humanoid]]. You are also considered an [[Elf (WoW)]] for any prerequisite or effect that requires you to be an [[Elf (WoW)]].
 **Speed:** Your walking speed is 30 feet, and you have a swimming speed equal to your walking speed.
 **Child of the Sea:** You can breathe air and water, and you have [[Resistance (Damage)]] to cold damage.
 **[[Darkvision]]:** You can see in dim light within 60 feet of you as if it were bright light and in darkness as if it were dim light. You discern colors in that darkness only as shades of gray.

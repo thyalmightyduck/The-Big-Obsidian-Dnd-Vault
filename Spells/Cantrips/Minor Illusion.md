@@ -19,6 +19,6 @@ If a creature takes a [[Study Action]] action to examine the sound or image, t
 
 **Classes:** [[Bard]], [[Sorcerer]], [[Warlock]], [[Wizard]]
 **Subclasses:** [[Arcana Domain Cleric]], [[Arcane Trickster Rogue]], [[Architect of Ruin Illrigger]], [[College of Lore Bard]], [[Eldritch Knight Fighter]], [[Hand of Dread Pugilist]], [[Illusionist Wizard]], [[Occultist Guild Monster Hunter]], [[Sanguine Thief Rogue]], [[Scion of the Three Rogue]], [[Shadow Domain Cleric]], [[Sinner Rogue]], [[Spellslinger Gunslinger]], [[The Coven Warlock]], [[Warrior of Shadow Monk]], [[Way of the Arcane Hand Monk]]
-**Species:** [[Elf]], [[Elf (High)]], [[Elf (Mark Of Shadow)]], [[Gnome (Forest)]], [[Half-Elf (Moon Or Sun Elf Descent)]], [[Khoravar]], [[Kobold]], [[Merfolk (Ixalan Blue)]], [[Merfolk (Zendikar Cosi Creed)]], [[Merfolk (Zendikar Ula Creed)]], [[Tiefling (Glasya)]]
+**Species:** [[Elf (WoW)]], [[Elf (High)]], [[Elf (Mark Of Shadow)]], [[Gnome (Forest)]], [[Half-Elf (Moon Or Sun Elf Descent)]], [[Khoravar]], [[Kobold]], [[Merfolk (Ixalan Blue)]], [[Merfolk (Zendikar Cosi Creed)]], [[Merfolk (Zendikar Ula Creed)]], [[Tiefling (Glasya)]]
 **Feats:** [[Aberrant Dragonmark]], [[Cold Caster]], [[Initiate of High Sorcery]], [[Magic Initiate]], [[Magic Initiate]], [[Mark of Shadow]], [[Scion of the Outer Planes]]
 **Other Options/Features:** [[Pact of the Tome]]

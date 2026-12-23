@@ -14,6 +14,6 @@ You touch one willing creature. Once before the spell ends, the target can roll 
 
 **Classes:** [[Apothecary]], [[Artificer]], [[Cleric]], [[Druid]], [[Tamer]]
 **Subclasses:** [[Circle of the Land Druid]], [[College of Lore Bard]], [[College of the Moon Bard]], [[Dark Petitioner Rogue]], [[Divine Soul Sorcerer]], [[Nature Domain Cleric]], [[Strength Domain Cleric]]
-**Species:** [[Elf]], [[Elf (Kaladesh Vahadar)]], [[Khoravar]], [[Merfolk (Ixalan Green)]], [[Merfolk (Zendikar Emeria Creed)]]
+**Species:** [[Elf (WoW)]], [[Elf (Kaladesh Vahadar)]], [[Khoravar]], [[Merfolk (Ixalan Green)]], [[Merfolk (Zendikar Emeria Creed)]]
 **Feats:** [[Artificer Initiate]], [[Blessed Warrior]], [[Divinely Favored]], [[Druidic Warrior]], [[Light Bringer]], [[Magic Initiate]], [[Magic Initiate]], [[Wood Elf Magic]]
 **Other Options/Features:** [[Blessed Warrior]], [[Druidic Warrior]], [[Pact of the Tome]]

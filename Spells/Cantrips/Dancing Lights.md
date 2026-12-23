@@ -15,7 +15,7 @@ As a [[bonus action]] on your turn, you can move the lights up to 60 feet to a n
 
 **Classes:** [[Artificer]], [[Bard]], [[Sorcerer]], [[Wizard]]
 **Subclasses:** [[Arcana Domain Cleric]], [[Arcane Trickster Rogue]], [[Architect of Ruin Illrigger]], [[College of Lore Bard]], [[Dark Petitioner Rogue]], [[Eldritch Knight Fighter]], [[Illusionist Wizard]], [[Occultist Guild Monster Hunter]], [[Sanguine Thief Rogue]], [[Sinner Rogue]], [[Spellslinger Gunslinger]], [[Waxwork Rogue Rogue]], [[Way of the Arcane Hand Monk]]
-**Species:** [[Astral Elf]], [[Elf]], [[Elf (Drow)]], [[Elf (High)]], [[Half-Elf (Drow Descent)]], [[Half-Elf (Moon Or Sun Elf Descent)]], [[Khoravar]], [[Kobold]], [[Merfolk (Ixalan Blue)]], [[Merfolk (Zendikar Cosi Creed)]], [[Merfolk (Zendikar Ula Creed)]]
+**Species:** [[Astral Elf]], [[Elf (WoW)]], [[Elf (Drow)]], [[Elf (High)]], [[Half-Elf (Drow Descent)]], [[Half-Elf (Moon Or Sun Elf Descent)]], [[Khoravar]], [[Kobold]], [[Merfolk (Ixalan Blue)]], [[Merfolk (Zendikar Cosi Creed)]], [[Merfolk (Zendikar Ula Creed)]]
 **Backgrounds:** [[Golgari Agent]]
 **Feats:** [[Aberrant Dragonmark]], [[Aberrant Dragonmark]], [[Artificer Initiate]], [[Cold Caster]], [[Initiate of High Sorcery]], [[Magic Initiate]], [[Magic Initiate]]
 **Other Options/Features:** [[Pact of the Tome]]

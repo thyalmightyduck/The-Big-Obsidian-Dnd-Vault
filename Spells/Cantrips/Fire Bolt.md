@@ -15,7 +15,7 @@ Cantrip Upgrade. The damage increases by 1d10 when you reach levels 5 (2d10),
 
 **Classes:** [[Artificer]], [[Sorcerer]], [[Wizard]]
 **Subclasses:** [[Arcana Domain Cleric]], [[Arcane Trickster Rogue]], [[Architect of Ruin Illrigger]], [[Chemist Apothecary]], [[Circle of the Land Druid]], [[College of Lore Bard]], [[Eldritch Knight Fighter]], [[Evoker Wizard]], [[Occultist Guild Monster Hunter]], [[Sanguine Thief Rogue]], [[Spellslinger Gunslinger]], [[Way of the Arcane Hand Monk]]
-**Species:** [[Elf]], [[Elf (High)]], [[Half-Elf (Moon Or Sun Elf Descent)]], [[Khoravar]], [[Kobold]], [[Merfolk (Ixalan Blue)]], [[Merfolk (Zendikar Ula Creed)]], [[Tiefling]]
+**Species:** [[Elf (WoW)]], [[Elf (High)]], [[Half-Elf (Moon Or Sun Elf Descent)]], [[Khoravar]], [[Kobold]], [[Merfolk (Ixalan Blue)]], [[Merfolk (Zendikar Ula Creed)]], [[Tiefling]]
 **Backgrounds:** [[Boros Legionnaire]], [[Gruul Anarch]], [[Rakdos Cultist]]
 **Feats:** [[Aberrant Dragonmark]], [[Aberrant Dragonmark]], [[Artificer Initiate]], [[Cold Caster]], [[Initiate of High Sorcery]], [[Magic Initiate]], [[Magic Initiate]], [[Spell Sniper]], [[Strixhaven Initiate]]
 **Other Options/Features:** [[Pact of the Tome]]

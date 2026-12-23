@@ -31,7 +31,7 @@ Extensive Adaptation. A hybrid's biological enhancements can change its appeara
 
 Hybrids are the product of Simic magic. It's not impossible for a hybrid to leave the Simic Combine and join another guild, but the Simic would consider the individual a deserter. And the new guild might never fully welcome a hybrid who could easily be a Simic spy.
 
-Simic Hybrid Names. A hybrid usually bears the name given by their [[Human]], [[Elf]], or [[Vedalken]] parents. Some hybrids assume a new name after their transformation—a name chosen personally or by those who transformed them.
+Simic Hybrid Names. A hybrid usually bears the name given by their [[Human]], [[Elf (WoW)]], or [[Vedalken]] parents. Some hybrids assume a new name after their transformation—a name chosen personally or by those who transformed them.
 
 ### Pictures
 #### GGR:

@@ -19,7 +19,7 @@ The hand can't attack, activate magic items, or carry more than 10 pounds.
 
 **Classes:** [[Artificer]], [[Bard]], [[Sorcerer]], [[Warlock]], [[Wizard]]
 **Subclasses:** [[Arcana Domain Cleric]], [[Arcane Trickster Rogue]], [[College of Lore Bard]], [[Eldritch Knight Fighter]], [[Hand of Dread Pugilist]], [[Occultist Guild Monster Hunter]], [[Sanguine Thief Rogue]], [[Sinner Rogue]], [[Spellslinger Gunslinger]], [[Way of the Arcane Hand Monk]], [[Way of the Leaden Crown Monk]]
-**Species:** [[Elf]], [[Elf (High)]], [[Gith (Githyanki)]], [[Gith (Githzerai)]], [[Githyanki]], [[Githzerai]], [[Half-Elf (Moon Or Sun Elf Descent)]], [[Khoravar]], [[Kobold]], [[Merfolk (Ixalan Blue)]], [[Merfolk (Zendikar Cosi Creed)]], [[Merfolk (Zendikar Ula Creed)]], [[Tiefling (Mammon)]], [[Tiefling (Mephistopheles)]]
+**Species:** [[Elf (WoW)]], [[Elf (High)]], [[Gith (Githyanki)]], [[Gith (Githzerai)]], [[Githyanki]], [[Githzerai]], [[Half-Elf (Moon Or Sun Elf Descent)]], [[Khoravar]], [[Kobold]], [[Merfolk (Ixalan Blue)]], [[Merfolk (Zendikar Cosi Creed)]], [[Merfolk (Zendikar Ula Creed)]], [[Tiefling (Mammon)]], [[Tiefling (Mephistopheles)]]
 **Backgrounds:** [[Dimir Operative]]
 **Feats:**[[Aberrant Dragonmark]], [[Artificer Initiate]], [[Cold Caster]], [[Initiate of High Sorcery]], [[Living Shadow]], [[Magic Initiate]], [[Magic Initiate]], [[Scion of the Outer Planes]], [[Strixhaven Initiate]], [[Telekinetic]], [[Telekinetic]]
 **Other Options/Features:** [[Pact of the Tome]]

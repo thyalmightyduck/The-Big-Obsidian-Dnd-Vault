@@ -17,6 +17,6 @@ The spell’s damage increases by 1d8 when you reach 5th level (2d8), 11th level
 
 **Subclasses:** [[Arcana Domain Cleric]], [[Arcane Trickster Rogue]], [[Circle of the Land Druid]], [[College of Lore Bard]], [[College of the Moon Bard]], [[Eldritch Knight Fighter]], [[Nature Domain Cleric]], [[Strength Domain Cleric]]
 **Optional/Variant Classes:** [[Artificer]], [[Druid]], [[Sorcerer]], [[Warlock]], [[Wizard]]
-**Species:** [[Elf]], [[Elf]], [[Elf (High)]], [[Elf (Kaladesh Vahadar)]], [[Half-Elf (Moon Or Sun Elf Descent)]], [[Khoravar]], [[Kobold]], [[Merfolk (Ixalan Blue)]], [[Merfolk (Ixalan Green)]], [[Merfolk (Zendikar Emeria Creed)]], [[Merfolk (Zendikar Ula Creed)]]
+**Species:** [[Elf (WoW)]], [[Elf (WoW)]], [[Elf (High)]], [[Elf (Kaladesh Vahadar)]], [[Half-Elf (Moon Or Sun Elf Descent)]], [[Khoravar]], [[Kobold]], [[Merfolk (Ixalan Blue)]], [[Merfolk (Ixalan Green)]], [[Merfolk (Zendikar Emeria Creed)]], [[Merfolk (Zendikar Ula Creed)]]
 **Feats:** [[Aberrant Dragonmark]], [[Aberrant Dragonmark]], [[Artificer Initiate]], [[Cold Caster]], [[Druidic Warrior]], [[Initiate of High Sorcery]], [[Magic Initiate]], [[Magic Initiate]], [[Wood Elf Magic]]
 **Other Options/Features:** [[ruidic Warrior]], [[Pact of the Tome]],

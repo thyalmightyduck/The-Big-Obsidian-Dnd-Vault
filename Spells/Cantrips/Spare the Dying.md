@@ -28,7 +28,7 @@ You touch a living creature that has 0 hit points. The creature becomes stable. 
 
 **Classes:** [[Apothecary]], [[Artificer]], [[Cleric]], [[Druid]], [[Tamer]]
 **Subclasses:** [[Circle of the Land Druid]], [[College of Lore Bard]], [[College of the Moon Bard]], [[Dark Petitioner Rogue]], [[Death Domain Cleric]], [[Divine Soul Sorcerer]], [[Grave Domain Cleric]], [[Nature Domain Cleric]], [[Reanimator Artificer]], [[The Undying Warlock]], [[Strength Domain Cleric]]
-**Species:** [[Elf]], [[Elf (Kaladesh Vahadar)]], [[Khoravar]], [[Merfolk (Ixalan Green)]], [[Merfolk (Zendikar Emeria Creed)]]
+**Species:** [[Elf (WoW)]], [[Elf (Kaladesh Vahadar)]], [[Khoravar]], [[Merfolk (Ixalan Green)]], [[Merfolk (Zendikar Emeria Creed)]]
 **Backgrounds:** [[Golgari Agent]]
 **Feats:** [[Artificer Initiate]], [[Blessed Warrior]], [[Divinely Favored]], [[Druidic Warrior]], [[Light Bringer]], [[Magic Initiate]], [[Magic Initiate]], [[Strixhaven Initiate]], [[Wood Elf Magic]]
 **Other Options/Features:** [[Blessed Warrior]], [[Druidic Warrior]], [[Pact of the Tome]]

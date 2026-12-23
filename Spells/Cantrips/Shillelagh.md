@@ -15,6 +15,6 @@ The spell ends early if you cast it again or if you let go of the weapon.
 
 **Classes:** [[Druid]]
 **Subclasses:** [[Circle of the Land Druid]], [[Circle of the Old Ways Druid]], [[College of Lore Bard]], [[College of the Moon Bard]], [[Nature Domain Cleric]], [[Strength Domain Cleric]]
-**Species:** [[Elf]], [[Elf (Kaladesh Vahadar)]], [[Khoravar]], [[Merfolk (Ixalan Green)]], [[Merfolk (Zendikar Emeria Creed)]]
+**Species:** [[Elf (WoW)]], [[Elf (Kaladesh Vahadar)]], [[Khoravar]], [[Merfolk (Ixalan Green)]], [[Merfolk (Zendikar Emeria Creed)]]
 **Feats:** [[Druidic Warrior]], [[Magic Initiate]], [[Wood Elf Magic]]
 **Other Options/Features:** [[Pact of the Tome]]

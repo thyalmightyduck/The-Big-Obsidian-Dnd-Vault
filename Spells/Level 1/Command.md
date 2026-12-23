@@ -19,6 +19,6 @@ You speak a one-word command to a creature you can see within range. The target 
 
 **Classes:** [[Bard]], [[Cleric]], [[Paladin]]
 **Subclasses:** [[Architect of Ruin Illrigger]], [[College of Glamour Bard]], [[College of Lore Bard]], [[Divine Soul Sorcerer]], [[Draconic Sorcery Sorcerer]], [[Dragon Domain Cleric]], [[Fiend Patron Warlock]], [[Knowledge Domain Cleric]], [[Mind Domain Cleric]], [[Oath of Conquest Paladin]], [[Oath of the Crown Paladin]], [[Order Domain Cleric]], [[The Fiend Warlock]], [[The First Vampire Patron Warlock]]
-**Species:** [[Elf]]
+**Species:** [[Elf (WoW)]]
 **Backgrounds:** [[Azorius Functionary]], [[Orzhov Representative]]
 **Feats:** [[Divinely Favored]], [[Fey Touched]], [[Fey-Touched]], [[Magic Initiate]], [[Mark of Handling]], [[Mark of Scribing]], [[Rune Shaper]], [[Strixhaven Initiate]], [[Vampire Touched]]

@@ -18,7 +18,7 @@
 ## Magic Shop
 - [[Darkness And Lightness Magic Shop]] - [[Habiba Vega]], Middle-Aged, Female, [[Raptor]]
 - [[The Dusty Tome Magic Shop]] - [[Riley Tan]], Old, Male, [[Raptor]] owned by ninda
-- [[The Hour Glass Magic Shop]] - [[Sophia Popescu]], Young, Female, [[Elf]] owned by ninda
+- [[The Hour Glass Magic Shop]] - [[Sophia Popescu]], Young, Female, [[Elf (WoW)]] owned by ninda
 ## Other Shops
 - [[Crossroad Library]]
 - [[Duty Holding Company]]

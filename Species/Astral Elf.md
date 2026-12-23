@@ -13,7 +13,7 @@ picture: Astral Elf BGR PNG.png
 **Size:** Medium
 **[[Speed]]:** 30 Feet
 
-**Creature Type:** You are a [[Humanoid]]. You are also considered an [[Elf]] for any prerequisite or effect that requires you to be an [[Elf]]
+**Creature Type:** You are a [[Humanoid]]. You are also considered an [[Elf (WoW)]] for any prerequisite or effect that requires you to be an [[Elf (WoW)]]
 **Astral Fire:** You know one of the following cantrips of your choice: [[Dancing Lights]], [[Light]], or [[Sacred Flame]]. Intelligence, Wisdom, or Charisma is your spellcasting ability for it (choose when you select this race).
 **[[Darkvision]]:** You can see in [[dim light]] within 60 feet of yourself as if it were [[bright light]], and in [[darkness]] as if it were [[dim light]]. You discern colors in that [[darkness]] only as shades of gray.
 **Fey Ancestry:** You have [[Advantage]] on [[Saving Throw|saving throws]] you make to avoid or end the [[charmed]] [[condition]] on yourself. 

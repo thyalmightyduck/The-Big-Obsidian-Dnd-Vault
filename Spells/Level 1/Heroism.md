@@ -16,7 +16,7 @@ A willing creature you touch is imbued with bravery. Until the spell ends, the c
 
 **Classes:** [[Bard]], [[Paladin]]
 **Subclasses:** [[Battle Smith Artificer]], [[Heroic Sorcery Sorcerer]], [[Oath of Glory Paladin]], [[Oath of the Harvest Paladin]], [[Order Domain Cleric]], [[Peace Domain Cleric]], [[The Parasite Warlock]]
-**Species:** [[Elf]] 
+**Species:** [[Elf (WoW)]] 
 **Backgrounds:** [[Boros Legionnaire]]
 **Feats:** [[Fey Touched]], [[Fey-Touched]], [[Magic Initiate]], [[Strixhaven Initiate]], [[Vampire Touched]]
 
