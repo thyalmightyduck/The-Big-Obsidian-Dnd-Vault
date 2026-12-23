@@ -1,0 +1,95 @@
+{
+	"name": "Frostmourne",
+	"source": "WoW",
+	"page": 109,
+	"baseItem": "greatsword|xphb",
+	"type": "M|XPHB",
+	"rarity": "artifact",
+	"reqAttune": true,
+	"weight": 6,
+	"weaponCategory": "martial",
+	"property": [
+		"H|XPHB",
+		"2H|XPHB"
+	],
+	"mastery": [
+		"Graze|XPHB"
+	],
+	"dmg1": "2d6",
+	"dmgType": "S",
+	"bonusWeapon": "+3",
+	"entries": [
+		"Runes of domination adorn this icy mourneblade. The Jailer—one of the rulers of the Shadowlands—originally sought to use Frostmourne to subjugate Azeroth, and that cruel intention forever lingers in the form of a prophecy: \"Whosoever takes up this blade shall wield power eternal. Just as the blade rends flesh, so must power scar the spirit.\" Arthas Menethil was the first to discover the prophecy's true meaning when he lost his soul by wielding the sword, ultimately becoming the {@creature Lich King Arthas|WoW|Lich King}.",
+		{
+			"type": "entries",
+			"name": "Magic Weapon",
+			"entries": [
+				"You gain a +3 bonus to attack rolls and damage rolls made with this magic weapon. It deals an extra {@damage 2d12} Cold damage on a hit. Whenever you use Frostmourne to reduce a creature to 0 {@variantrule Hit Points|XPHB}, the creature dies, and its soul is trapped in the sword. The target can't be raised from the dead until Frostmourne is destroyed."
+			]
+		},
+		{
+			"type": "entries",
+			"name": "Pawn of the Lich King",
+			"entries": [
+				"While you're attuned to Frostmourne, the Lich King can see through your eyes, hear through your ears, and communicate with you telepathically over any distance, even across planes."
+			]
+		},
+		{
+			"type": "entries",
+			"name": "Prophecy of Frostmourne",
+			"entries": [
+				"When you attune to Frostmourne, your creature type becomes Undead, and your alignment becomes Neutral Evil. These changes remain even if your {@variantrule Attunement|XPHB} ends."
+			]
+		},
+		{
+			"type": "entries",
+			"name": "Twisted Aura",
+			"entries": [
+				"If you are a Paladin, you also gain the following benefits while attuned to Frostmourne:",
+				{
+					"type": "list",
+					"style": "list-hang-notitle",
+					"items": [
+						{
+							"type": "item",
+							"name": "Marshal Undead",
+							"entries": [
+								"Undead creatures of your choice (excluding you) in your {@classFeature Aura of Protection|Paladin|XPHB|6|XPHB} have {@variantrule Advantage|XPHB} on attack rolls and saving throws."
+							]
+						},
+						{
+							"type": "item",
+							"name": "Numb to Cold",
+							"entries": [
+								"Allies in your {@classFeature Aura of Protection|Paladin|XPHB|6|XPHB} have {@variantrule Immunity|XPHB} to Cold damage."
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"type": "entries",
+			"name": "Random Properties",
+			"entries": [
+				"Frostmourne has the following random properties:",
+				{
+					"type": "list",
+					"items": [
+						"1 {@table Artifact Properties; Major Beneficial Properties|XDMG|major beneficial} property",
+						"1 {@table Artifact Properties; Minor Detrimental Properties|XDMG|minor detrimental} property",
+						"1 {@table Artifact Properties; Major Detrimental Properties|XDMG|major detrimental} property"
+					]
+				}
+			]
+		},
+		{
+			"type": "entries",
+			"name": "Destroying Frostmourne",
+			"entries": [
+				"Frostmourne shatters if its wielder is slain by the legendary sword {@item Ashbringer|WoW}. Only the Runecarver, who forged the weapon at the Jailer's command, can reforge Frostmourne from the resulting fragments."
+			]
+		}
+	],
+	"hasFluffImages": true
+}

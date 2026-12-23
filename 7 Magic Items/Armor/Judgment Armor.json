@@ -1,0 +1,21 @@
+{
+	"name": "Judgment Armor",
+	"source": "WoW",
+	"page": 110,
+	"baseItem": "plate armor|xphb",
+	"type": "HA|XPHB",
+	"rarity": "legendary",
+	"weight": 65,
+	"ac": 18,
+	"strength": "15",
+	"stealth": true,
+	"entries": [
+		"While wearing this armor, you are under the effects of the {@spell Detect Evil and Good|XPHB} and {@spell Protection from Evil and Good|XPHB} spells (no {@status Concentration|XPHB} required). If you are a Paladin, the effects of {@spell Protection from Evil and Good|XPHB} extend to creatures of your choice in your {@classFeature Aura of Protection|Paladin|XPHB|6|XPHB}."
+	],
+	"attachedSpells": {
+		"other": [
+			"detect evil and good|xphb",
+			"protection from evil and good|xphb"
+		]
+	}
+}

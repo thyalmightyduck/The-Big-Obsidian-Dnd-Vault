@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Ashbringer (True State)
 
 Weapon (*Greatsword*), Artifact (Requires Attunement By a Paladin), Martial Weapon, Melee Weapon, 6 lb.
