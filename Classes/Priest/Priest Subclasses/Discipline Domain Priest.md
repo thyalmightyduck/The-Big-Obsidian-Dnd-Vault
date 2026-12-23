@@ -1,4 +1,4 @@
-## Priest
+## Discipline Domain Priest
 ### D&D: World of Warcraft (WoW)
 
 | Level | Proficiency Bonus | Features                                                                                    | Channel Divinity | Cantrips | Prepared Spells | 1   | 2   | 3   | 4   | 5   | 6   | 7   | 8   | 9   |
