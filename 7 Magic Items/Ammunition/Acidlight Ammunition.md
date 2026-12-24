@@ -15,6 +15,7 @@ ItemWeight: "~"
 Source: The Griffon’s Saddlebag, Book 1 2024 (TGS124)
 Store:
   - Magic Shop
+WeaponDamage:
 ---
 #### Acidlight Ammunition
 ***Ammunition, Generic Variant, Rare***

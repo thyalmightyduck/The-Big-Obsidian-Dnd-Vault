@@ -6,10 +6,8 @@ views:
         - file.path.startsWith("7 Magic Items")
         - file.path.startsWith("Items")
     groupBy:
-      property: Progress
+      property: picture
       direction: ASC
-    groupOrder:
-      - - Game Ready
     order:
       - file.name
       - Rarity
