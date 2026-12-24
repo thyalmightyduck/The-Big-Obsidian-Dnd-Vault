@@ -30,7 +30,7 @@
   "sound": {
     "musicDb": 0,
     "ambienceDb": -6,
-    "masterDb": 6,
+    "masterDb": -15.5,
     "fadeSeconds": 4,
     "crossfadeSeconds": 4,
     "followScenes": true
