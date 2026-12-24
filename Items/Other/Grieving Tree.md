@@ -1,13 +1,16 @@
 ---
 tags:
-  - 
-Progress: In Progress
+  - Items
+  - Other
+  - ExE24
+Progress:
+  - Game Ready
 Rarity: Mundane
 ItemType: Other
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+Price: "~"
+ItemDesc: A Grieving Tree is a giant skeletal tree made of the purest white marble, weighing thousands of pounds. One of the greatest inventions of the daashor Taruuzh, a Grieving Tree is part execution device and part torture device; a nearly inescapable prison that sustains victims on the very edge of death. The secrets to the tree's construction were lost with Taruuzh's death, as was the art of controlling them. To attune to a Grieving Tree, a character will have to rediscover these forgotten techniques.
+ItemWeight: "~"
+Source: Exploring Eberron 2024 (ExE24)
 picture:
 Store:
 ---
