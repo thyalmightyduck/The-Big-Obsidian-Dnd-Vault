@@ -1,13 +1,16 @@
 ---
 tags:
-  - 
-Progress: In Progress
+  - Items
+  - Poison
+  - IMR
+Progress:
+  - Game Ready
 Rarity: Mundane
-ItemType:
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+ItemType: Poison
+Price: "~"
+ItemDesc: This poison is created from blood harvested from a dead or incapacitated lycanthrope in its animal or hybrid form. A creature subjected to this poison must succeed on a DC 12 Constitution saving throw or be cursed with lycanthropy (see the Monster Manual). The curse lasts until removed by the *remove curse* spell or similar magic.
+ItemWeight: "~"
+Source: Infernal Machine Rebuild (IMR)
 picture:
 Store:
 ---
