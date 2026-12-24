@@ -9,7 +9,7 @@ ItemType: Adventuring Gear
 Price: 30 GP
 ItemDesc: Zephyr & Co. sells garments designed by well-known tailors throughout the Wood. Each outfit costs 30 gp, twice as much as a normal set of fine clothes, and is guaranteed to allow anyone who wears it to look the part of a high-society perch dweller. Players can select which brand they would like to buy from those listed on the Designer Fashions table, or you can roll randomly to see what Zephyr & Co. has in stock.
 ItemWeight: 6 lb.
-Source: Humblewood Tales
+Source: Humblewood Tales (HWT)
 picture:
 Store:
   - General Store

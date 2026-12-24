@@ -36,7 +36,7 @@ Progress: In Progress
 
 **Weapon Proficiencies:** [[Simple Weapons]], [[Shortsword]]s, and [[Hand Crossbow]]s
 
-**Tool Proficiencies:** any tool proficiency, plus another of your choice from the following: [[Poisoner's Kit 1]], [[Herbalism Kit]], or [[Alchemists Supplies]].
+**Tool Proficiencies:** any tool proficiency, plus another of your choice from the following: [[Poisoner's Kit]], [[Herbalism Kit]], or [[Alchemists Supplies]].
 
 **Armor Training:** [[Light Armor]] and [[Medium Armor]]
 

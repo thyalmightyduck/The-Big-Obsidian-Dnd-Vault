@@ -1,15 +1,25 @@
 ---
 tags:
-  - 
-Progress: In Progress
-ItemType:
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+  - Items
+  - Tool
+  - PHB24
+Progress:
+  - Game Ready
+ItemType: Tool
+Price: 5 GP
+ItemDesc: |-
+  - **Ability:** Intelligence
+  - **Utilize:** Identify a plant (DC 10)
+  - **Craft:** *Antitoxin*, *Candle*, *Healer's Kit*, *Potion of Healing*
+
+  ***Tool.*** If you have proficiency with a tool, add your Proficiency Bonus to any ability check you make that uses the tool. If you have proficiency in a skill that's used with that check, you have Advantage on the check too.
+ItemWeight: 3 lb.
+Source: Player's Handbook 2024 (PHB24)
 picture:
 Rarity: Mundane
 Store:
+  - General Store
+  - Herbalist
 ---
 #### Herbalism Kit
 

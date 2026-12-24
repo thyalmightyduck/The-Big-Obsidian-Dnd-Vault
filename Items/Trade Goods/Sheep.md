@@ -2,6 +2,15 @@
 Rarity: Mundane
 Store:
 Progress: In Progress
+tags:
+  - Items
+  - TradeGoods
+ItemType: Trade Goods
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
 ---
 #### Sheep
 

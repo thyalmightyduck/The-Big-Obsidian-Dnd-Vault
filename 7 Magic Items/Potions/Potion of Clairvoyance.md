@@ -13,7 +13,7 @@ ItemDesc: |-
 
   An eyeball bobs in this potion's yellowish liquid but vanishes when the potion is opened.
 ItemWeight: 1/2 lb.
-Source: Dungeon Master’s Guide (DMG24)
+Source: Dungeon Master's Guide 2024 (DMG24)
 picture: Potion of Clairoyance BGR PNG.png
 Store:
   - Herbalist

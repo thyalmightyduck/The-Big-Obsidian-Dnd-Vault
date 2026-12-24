@@ -13,7 +13,7 @@ ItemDesc: |-
 
   This potion's liquid is a clear concoction with bits of salt and soot swirling in it.
 ItemWeight: 1/2 lb.
-Source: Dungeon Master’s Guide (DMG24)
+Source: Dungeon Master's Guide 2024 (DMG24)
 picture: Potion of Comprehension BGR PNG.png
 Store:
   - Herbalist

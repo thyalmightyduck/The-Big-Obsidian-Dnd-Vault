@@ -8,7 +8,7 @@ tags:
 Progress: Game Ready
 Rarity: Very Rare
 ItemType: Armor
-Price: 40,400
+Price: 40,400 GP
 ItemDesc: |-
   You have Resistance to Psychic damage while you wear this armor.
 

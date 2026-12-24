@@ -12,7 +12,7 @@ ItemType: Other
 Price: "~"
 ItemDesc: The carving, notorious among hunters and commonly dubbed the "Brand of Death" is a harbinger of an early demise for those burdened with its curse. Nevertheless, Steinhardt and Martyr Tulio—valiant souls undaunted by fear—carved the eldritch sigil into their own skin willingly. By bearing the ominous symbol, they sought to lure the beasts closer to them during the Hunt, granting their brothers-in-arms moments of respite amidst the chaos.
 ItemWeight: "~"
-Source: Steinhardt's Guide to Eldritch Hunt Player Pack
+Source: Steinhardt's Guide to Eldritch Hunt Player Pack (SGEHPP)
 picture: Sacrificial Brand Dawn BGR PNG.png
 Store:
 ---

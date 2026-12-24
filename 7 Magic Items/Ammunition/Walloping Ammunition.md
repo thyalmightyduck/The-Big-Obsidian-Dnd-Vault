@@ -11,7 +11,7 @@ ItemType: Ammunition
 Price: 50 GP
 ItemDesc: A creature hit by this ammunition must succeed on a DC 10 Strength saving throw or have the Prone condition.
 ItemWeight: "~"
-Source: Dungeon Master’s Guide (DMG24)
+Source: Dungeon Master's Guide 2024 (DMG24)
 picture: Walloping Ammunition BGR PNG.png
 Store:
   - Magic Shop

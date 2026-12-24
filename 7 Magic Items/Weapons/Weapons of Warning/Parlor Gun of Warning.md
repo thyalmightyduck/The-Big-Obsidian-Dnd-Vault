@@ -27,7 +27,7 @@ ItemDesc: |-
 
   **Supernatural Readiness:** Each subject has [[Advantage]] on its [[Initiative]] rolls.
 ItemWeight: 1 lb.
-Source: Dungeon Master’s Guide (DMG24)
+Source: Dungeon Master's Guide 2024 (DMG24)
 picture: Weapon of Warning BGR PNG.png
 Weapon Property:
   - Ammunition

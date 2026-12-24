@@ -13,7 +13,7 @@ ItemDesc: |-
 
   As a Magic action, a creature within 5 feet of the Emanation can attempt to overcome it, which forces the creature to make a DC 15 Charisma saving throw. On a successful save, the creature ceases to be affected by the Emanation.
 ItemWeight: "~"
-Source: Dungeon Master’s Guide (DMG24)
+Source: Dungeon Master's Guide 2024 (DMG24)
 picture: Scroll of Protection (Aberrations) BGR PNG.png
 Store:
   - Magic Shop

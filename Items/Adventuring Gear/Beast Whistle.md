@@ -9,7 +9,7 @@ ItemType: Adventuring Gear
 Price: 20 GP
 ItemDesc: When you blow this whistle, any beast within 100 feet of you that hears it can discern its distance from and direction to you.
 ItemWeight: "~"
-Source: Humblewood Tales
+Source: Humblewood Tales (HWT)
 picture:
 Store:
   - General Store

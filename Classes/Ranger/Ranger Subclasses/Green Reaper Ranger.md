@@ -105,7 +105,7 @@ You can use this feature a number of times equal to your Wisdom modifier (minimu
 At Ranger level 11, the extra Poison damage increases to 2d4, and you regain all expended uses when you finish a [[Short Rest]] or [[Long Rest]].
 
 ### Level 3: Toxic Tradecraft
-You gain a [[Poisoner's Kit 1]], and you have proficiency with it. In addition, your [[Proficiency Bonus]] is doubled for ability checks with a [[Poisoner's Kit 1]]. If you lose the kit, you can harvest toxic flora and venomous fauna for 1 hour to magically create a replacement. This harvest can be performed during a [[Short Rest]] or [[Long Rest]], and it destroys the previous [[Poisoner's Kit 1]].
+You gain a [[Poisoner's Kit]], and you have proficiency with it. In addition, your [[Proficiency Bonus]] is doubled for ability checks with a [[Poisoner's Kit]]. If you lose the kit, you can harvest toxic flora and venomous fauna for 1 hour to magically create a replacement. This harvest can be performed during a [[Short Rest]] or [[Long Rest]], and it destroys the previous [[Poisoner's Kit]].
 Once per turn when you deal Poison damage to a creature with a weapon attack, you can expend a spell slot (no action required). The attack deals an extra 1d6 Poison damage and the target gains the [[Poisoned]] condition until the end of your next turn. You may also add a Toxin Effect, chosen from the appropriate list below. All Toxin Effects last until the end of your next turn, unless its description states otherwise.
 
 #### Level 1 Spell Slot Effects
