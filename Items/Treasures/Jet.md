@@ -5,7 +5,7 @@ tags:
   - Gemstone
   - DMG24
 Progress: In Progress
-ItemType:
+ItemType: Treasures
 Price:
 ItemDesc:
 ItemWeight:

@@ -4,7 +4,7 @@ aliases:
 tags:
   - 
 Progress: In Progress
-ItemType:
+ItemType: Treasures
 Price:
 ItemDesc:
 ItemWeight:

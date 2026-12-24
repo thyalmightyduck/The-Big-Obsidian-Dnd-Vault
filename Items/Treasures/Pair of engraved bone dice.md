@@ -6,7 +6,7 @@ tags:
   - ArtObject
 Rarity: Mundane
 Progress: In Progress
-ItemType:
+ItemType: Treasures
 Price:
 ItemDesc:
 ItemWeight:
