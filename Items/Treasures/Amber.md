@@ -3,6 +3,7 @@ tags:
   - Items
   - Treasure
   - DMG24
+  - Gemstone
 Progress:
   - Game Ready
 ItemType: Treasures

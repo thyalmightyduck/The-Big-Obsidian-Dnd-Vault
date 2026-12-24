@@ -1,15 +1,20 @@
 ---
 tags:
-  - 
-Progress: In Progress
+  - Items
+  - Treasure
+  - ArtObject
+  - PSX
+Progress:
+  - Game Ready
 ItemType: Treasures
-Price:
+Price: 750 GP
 ItemDesc:
-ItemWeight:
-Source:
+ItemWeight: "~"
+Source: "Plane Shift: Ixalan (PSX)"
 picture:
 Rarity: Mundane
 Store:
+  - General Store
 ---
 #### Ceremonial silver dagger with gold pommel and black pearl (Legion of Dusk)
 
