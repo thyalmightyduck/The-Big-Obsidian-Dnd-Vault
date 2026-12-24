@@ -1,6 +1,6 @@
 ---
 tags:
-  - Item
+  - Items
   - Mount
   - WoW
 Progress: In Progress

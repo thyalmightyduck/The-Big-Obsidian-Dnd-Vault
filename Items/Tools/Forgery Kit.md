@@ -1,6 +1,6 @@
 ---
 tags:
-  - Item
+  - Items
   - Tool
   - PHB24
 Progress: In Progress

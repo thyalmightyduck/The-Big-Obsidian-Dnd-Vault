@@ -1,6 +1,6 @@
 ---
 tags:
-  - Item
+  - Items
   - Instruments
   - TLotRR
 Progress: Game Ready

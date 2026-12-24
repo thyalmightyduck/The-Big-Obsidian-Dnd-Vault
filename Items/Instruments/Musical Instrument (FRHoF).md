@@ -1,6 +1,6 @@
 ---
 tags:
-  - Item
+  - Items
   - Instruments
   - FRHoF
 Progress: Game Ready

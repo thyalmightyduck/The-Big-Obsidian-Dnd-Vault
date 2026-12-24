@@ -1,6 +1,6 @@
 ---
 tags:
-  - Item
+  - Items
   - AdventuringGear
   - WoW
 Progress: Game Ready

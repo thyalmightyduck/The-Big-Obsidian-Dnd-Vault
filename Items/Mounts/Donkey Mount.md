@@ -2,13 +2,14 @@
 tags:
   - Items
   - Mount
-Progress: In Progress
+  - PHB14
+Progress: Game Ready
 Rarity: Mundane
 ItemType: Mount
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+Price: 8 GP
+ItemDesc: "Speed: 40, Carrying Capacity: 420 lb."
+ItemWeight: "~"
+Source: Player's Handbook 2014 (PHB14)
 picture:
 Store: Stable
 ---

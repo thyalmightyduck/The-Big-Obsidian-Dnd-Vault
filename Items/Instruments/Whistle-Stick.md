@@ -1,6 +1,6 @@
 ---
 tags:
-  - Item
+  - Items
   - Instruments
   - OGA
 Progress: Game Ready

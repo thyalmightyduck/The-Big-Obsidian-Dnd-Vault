@@ -2,15 +2,18 @@
 tags:
   - Items
   - Mount
-Progress: In Progress
+  - NWB
+Progress:
+  - Game Ready
 Rarity: Mundane
 ItemType: Mount
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+Price: "~"
+ItemDesc: "Speed: 50, Carrying Capacity: 935 lb."
+ItemWeight: "~"
+Source: Northlands Worldbook (NWB)
 picture:
-Store: Stable
+Store:
+  - Stable
 ---
 #### Sea Serpent
 
@@ -20,4 +23,4 @@ Speed: 50, Carrying Capacity: 935 lb.
 
 ---
 
-**Cannot render "statblock"—entity was not preloaded (Reindeer)!**
+![[Reindeer]]

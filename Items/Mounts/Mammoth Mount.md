@@ -2,13 +2,15 @@
 tags:
   - Items
   - Mount
-Progress: In Progress
+  - WoW
+Progress:
+  - Game Ready
 Rarity: Mundane
 ItemType: Mount
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+Price: 1,000 GP
+ItemDesc: "Speed: 50, Carrying Capacity: 2240 lb."
+ItemWeight: "~"
+Source: Northlands Worldbook (NWB)
 picture:
 Store: Stable
 ---
@@ -20,4 +22,4 @@ Speed: 50, Carrying Capacity: 2240 lb.
 
 ---
 
-**Cannot render "statblock"—entity was not preloaded (Mammoth)!**
+![[Mammoth]]

@@ -1,6 +1,6 @@
 ---
 tags:
-  - Item
+  - Items
   - Weapon
   - AdvancedWeapon
   - MeleeWeapon

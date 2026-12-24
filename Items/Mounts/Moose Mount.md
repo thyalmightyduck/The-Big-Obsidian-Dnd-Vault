@@ -2,13 +2,15 @@
 tags:
   - Items
   - Mount
-Progress: In Progress
+  - NWB
+Progress:
+  - Game Ready
 Rarity: Mundane
 ItemType: Mount
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+Price: 75 GP
+ItemDesc: "Speed: 40, Carrying Capacity: 520 lb."
+ItemWeight: "~"
+Source: Northlands Worldbook (NWB)
 picture:
 Store: Stable
 ---
@@ -20,4 +22,4 @@ Speed: 40, Carrying Capacity: 520 lb.
 
 ---
 
-**Cannot render "statblock"—entity was not preloaded (Moose)!**
+![[Moose]]

@@ -1,9 +1,9 @@
 ---
 tags:
   - Mount
-  - Item
+  - Items
   - WoW
-Progress: In Progress
+Progress: Game Ready
 ItemType: Mount
 Price: 2,000 GP
 ItemDesc: |-

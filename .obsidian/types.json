@@ -9,6 +9,7 @@
     "WeaponType": "multitext",
     "Store": "multitext",
     "ItemDesc": "text",
-    "Requires Attunement": "checkbox"
+    "Requires Attunement": "checkbox",
+    "Progress": "multitext"
   }
 }

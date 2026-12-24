@@ -1,9 +1,9 @@
 ---
 tags:
-  - Item
+  - Items
   - Mount
   - WoW
-Progress: In Progress
+Progress: Game Ready
 ItemType: Mount
 Price: 400 GP
 ItemDesc: |-
@@ -12,7 +12,7 @@ ItemDesc: |-
   Use the **Giant Goat** stat block.
 
   **Prerequisite:** Renown 10+ with the *Exodar*.
-ItemWeight:
+ItemWeight: "~"
 Source: "D&D: World of Warcraft (WoW)"
 picture:
 Rarity: Mundane

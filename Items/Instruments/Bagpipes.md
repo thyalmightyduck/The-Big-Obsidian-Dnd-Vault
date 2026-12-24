@@ -1,6 +1,6 @@
 ---
 tags:
-  - Item
+  - Items
   - Instruments
   - PHB24
 Progress: Game Ready

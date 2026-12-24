@@ -1,6 +1,6 @@
 ---
 tags:
-  - Item
+  - Items
   - Instruments
   - SCAG
 Progress: Game Ready

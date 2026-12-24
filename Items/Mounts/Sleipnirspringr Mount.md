@@ -2,13 +2,15 @@
 tags:
   - Items
   - Mount
-Progress: In Progress
+  - NWB
+Progress:
+  - Game Ready
 Rarity: Mundane
 ItemType: Mount
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+Price: "~"
+ItemDesc: "Speed: 60, Carrying Capacity: 610 lb."
+ItemWeight: "~"
+Source: Northlands Worldbook (NWB)
 picture:
 Store: Stable
 ---
@@ -20,4 +22,4 @@ Speed: 60, Carrying Capacity: 610 lb.
 
 ---
 
-**Cannot render "statblock"—entity was not preloaded (Sleipnirspringr)!**
+![[Sleipnirspringr]]
