@@ -4,9 +4,10 @@ tags:
   - SpellcastingFocus
   - PHB24
   - Mundane
-Progress: In Progress
+Progress:
+  - Game Ready
 Rarity: Mundane
-ItemType: Adventuring Gear
+ItemType: Spellcasting Focus
 ItemDesc: |-
   A Druidic Focus takes a specific form and is carved, tied with ribbon, or painted to channel primal magic. A Druid or Ranger can use such an object as a Spellcasting Focus.
 
@@ -16,10 +17,12 @@ ItemDesc: |-
   - *Wooden staff*
   - *Yew wand*
 Source: Player's Handbook 2024 (PHB24)
-Price:
-ItemWeight:
+Price: "~"
+ItemWeight: "~"
 picture:
 Store:
+  - General Store
+  - Magic Shop
 ---
 #### Druidic Focus
 

@@ -1,15 +1,19 @@
 ---
 tags:
-  - 
-Progress: In Progress
+  - Items
+  - TackAndHarnesses
+  - PHB14
+Progress:
+  - Game Ready
 Rarity: Mundane
-ItemType:
-Price:
+ItemType: Tack and Harnesses
+Price: 2 GP
 ItemDesc:
-ItemWeight:
-Source:
+ItemWeight: 1 lb.
+Source: Player's Handbook 2014 (PHB14)
 picture:
 Store:
+  - Stable
 ---
 #### Bit and bridle
 

@@ -1,15 +1,19 @@
 ---
 tags:
-  - 
-Progress: In Progress
+  - Items
+  - TackAndHarnesses
+  - PHB14
+Progress:
+  - Game Ready
 Rarity: Mundane
-ItemType:
-Price:
+ItemType: Tack and Harnesses
+Price: 4 GP
 ItemDesc:
-ItemWeight:
-Source:
+ItemWeight: 8 lb.
+Source: Player's Handbook 2024 (PHB24)
 picture:
 Store:
+  - Stable
 ---
 #### Saddlebags
 
