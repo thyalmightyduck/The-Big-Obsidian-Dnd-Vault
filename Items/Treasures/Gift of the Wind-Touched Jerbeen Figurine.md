@@ -1,15 +1,20 @@
 ---
 tags:
-  - 
-Progress: In Progress
+  - Items
+  - Treasure
+  - ArtObject
+  - HWT
+Progress:
+  - Game Ready
 ItemType: Treasures
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+Price: 10 GP
+ItemDesc: A figurine carved from a single piece of wood, it appears hastily made, but it does vaguely resemble a jerbeen. Said to be carved from wood from the Greenkeeper farmstead.
+ItemWeight: "~"
+Source: Humblewood Tales (HWT)
 picture:
 Rarity: Mundane
 Store:
+  - General Store
 ---
 #### Gift of the Wind-Touched Jerbeen Figurine
 

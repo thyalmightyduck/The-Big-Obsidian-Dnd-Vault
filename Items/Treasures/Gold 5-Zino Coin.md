@@ -1,15 +1,20 @@
 ---
 tags:
-  - 
-Progress: In Progress
+  - Items
+  - Treasure
+  - Coinage
+  - GGR
+Progress:
+  - Game Ready
 ItemType: Treasures
-Price:
+Price: 5 GP
 ItemDesc:
-ItemWeight:
-Source:
+ItemWeight: "~"
+Source: Guildmasters' Guide to Ravnica (GGR)
 picture:
 Rarity: Mundane
 Store:
+  - General Store
 ---
 #### Gold 5-Zino Coin
 

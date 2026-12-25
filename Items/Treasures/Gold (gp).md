@@ -1,15 +1,20 @@
 ---
 tags:
-  - 
-Progress: In Progress
+  - Items
+  - Treasure
+  - Coinage
+  - PHB24
+Progress:
+  - Game Ready
 ItemType: Treasures
-Price:
-ItemDesc:
-ItemWeight:
+Price: 1 GP
+ItemDesc: Common coins come in several different denominations based on the relative worth of the metal from which they are made. The three most common coins are the gold piece (gp), the silver piece (sp), and the copper piece (cp).
+ItemWeight: 0.32 oz.
 Source:
-picture:
+picture: Gold (gp) BGR PNG.png
 Rarity: Mundane
 Store:
+  - General Store
 ---
 #### Gold (gp)
 

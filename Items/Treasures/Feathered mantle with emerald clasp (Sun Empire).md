@@ -1,15 +1,20 @@
 ---
 tags:
-  - 
-Progress: In Progress
+  - Items
+  - Treasure
+  - ArtObject
+  - PSX
+Progress:
+  - Game Ready
 ItemType: Treasures
-Price:
+Price: 2,500 GP
 ItemDesc:
-ItemWeight:
-Source:
+ItemWeight: "~"
+Source: Dungeon Master's Guide 2024 (DMG24)
 picture:
 Rarity: Mundane
 Store:
+  - General Store
 ---
 #### Feathered mantle with emerald clasp (Sun Empire)
 

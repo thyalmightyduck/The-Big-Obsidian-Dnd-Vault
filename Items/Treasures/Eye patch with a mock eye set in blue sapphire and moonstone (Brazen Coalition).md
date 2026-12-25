@@ -1,15 +1,20 @@
 ---
 tags:
-  - 
-Progress: In Progress
+  - Items
+  - Treasure
+  - ArtObject
+  - PSX
+Progress:
+  - Game Ready
 ItemType: Treasures
-Price:
+Price: 2,500 GP
 ItemDesc:
-ItemWeight:
-Source:
+ItemWeight: "~"
+Source: "Plane Shift: Ixalan (PSX)"
 picture:
 Rarity: Mundane
 Store:
+  - General Store
 ---
 #### Eye patch with a mock eye set in blue sapphire and moonstone (Brazen Coalition)
 
