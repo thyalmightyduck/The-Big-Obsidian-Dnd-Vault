@@ -1,15 +1,20 @@
 ---
 tags:
-  - 
-Progress: In Progress
+  - Items
+  - Treasure
+  - ArtObject
+  - PSX
+Progress:
+  - Game Ready
 ItemType: Treasures
-Price:
+Price: 25 GP
 ItemDesc:
-ItemWeight:
+ItemWeight: "~"
 Source:
 picture:
 Rarity: Mundane
 Store:
+  - General Store
 ---
 #### Copper stein with silver filigree (Brazen Coalition)
 

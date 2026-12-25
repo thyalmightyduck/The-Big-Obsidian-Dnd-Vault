@@ -1,12 +1,15 @@
 ---
 tags:
-  - 
+  - Items
+  - Treasure
+  - Coinage
+  - GGR
 Progress: In Progress
 ItemType: Treasures
-Price:
+Price: 1 CP
 ItemDesc:
-ItemWeight:
-Source:
+ItemWeight: "~"
+Source: Guildmasters' Guide to Ravnica (GGR)
 picture:
 Rarity: Mundane
 Store:

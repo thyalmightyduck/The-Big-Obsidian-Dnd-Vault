@@ -2,16 +2,21 @@
 aliases:
   - Dragon
 tags:
-  - 
-Progress: In Progress
+  - Items
+  - Treasure
+  - Coinage
+  - WDH
+Progress:
+  - Game Ready
 ItemType: Treasures
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+Price: 1 GP
+ItemDesc: "[[Gold]] coin, half again as large as a *nib* (1 dragon = 100 *nibs*)"
+ItemWeight: "~"
+Source: "Waterdeep: Dragon Heist (WDH)"
 picture:
 Rarity: Mundane
 Store:
+  - General Store
 ---
 #### Dragon
 
