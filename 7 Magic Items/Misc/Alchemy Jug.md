@@ -21,6 +21,8 @@ You can take a [[Magic action]] and name one liquid from the _Alchemy Jug_ L
 
 Once the jug starts producing a liquid, it can't produce a different one, or more of one that has reached its maximum, until the next dawn.
 
+# Table
+ 
 **Alchemy Jug Liquids:**
 
 |Liquid|Max. Amount|
