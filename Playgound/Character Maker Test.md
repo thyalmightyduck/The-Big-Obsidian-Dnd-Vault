@@ -36,4 +36,3 @@ actions:
     openIfAlreadyExists: false
 
 ```
-
