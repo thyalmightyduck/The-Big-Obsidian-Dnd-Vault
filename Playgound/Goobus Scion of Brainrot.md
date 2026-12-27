@@ -157,4 +157,25 @@ spellcasting:
       Guided by a flash of magical insight, you make one attack with the weapon used in the spell’s casting. The attack uses your spellcasting ability for the attack and damage rolls instead of using Strength or Dexterity. If the attack deals damage, it can be Radiant damage or the weapon’s normal damage type (your choice).
 
       Cantrip Upgrade. Whether you deal Radiant damage or the weapon’s normal damage type, the attack deals extra Radiant damage when you reach levels 5 (1d6), 11 (2d6), and 17 (3d6).
+tab_2_2:
+  - name: Chromatic Orb
+    spell_atk_bonus: "+7"
+    damage: 3d8
+    range: 90 ft.
+    casting_time: Action
+    componenets: Vocal, Semantic, Material
+    material_com: a diamond worth 50+ GP
+    duration: Instantaneous
+    school: Evocation
+    desc: |-
+      You hurl an orb of energy at a target within range. Choose Acid, Cold, Fire, Lightning, Poison, or Thunder for the type of orb you create, and then make a ranged spell attack against the target. On a hit, the target takes 3d8 damage of the chosen type.
+
+      If you roll the same number on two or more of the d8s, the orb leaps to a different target of your choice within 30 feet of the target. Make an attack roll against the new target, and make a new damage roll. The orb can’t leap again unless you cast the spell with a level 2+ spell slot.
+
+      Using a Higher-Level Spell Slot. The damage increases by 1d8 for each spell slot level above 1. The orb can leap a maximum number of times equal to the level of the slot expended, and a creature can be targeted only once by each casting of this spell.
+  - name: Command
+    spell_save_dc: WIS 15
+    effects: Prone
+    range: 60 ft.
+    casting_time: Action
 ---
