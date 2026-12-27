@@ -7,13 +7,14 @@ tags:
 Progress:
   - Game Ready
 ItemType: Treasures
-Price: "~"
+Price: 7,500 GP
 ItemDesc:
-ItemWeight:
-Source:
+ItemWeight: "~"
+Source: "Plane Shift: Ixalan (PSX)"
 picture:
 Rarity: Mundane
 Store:
+  - General Store
 ---
 #### Jade breastplate (River Heralds)
 

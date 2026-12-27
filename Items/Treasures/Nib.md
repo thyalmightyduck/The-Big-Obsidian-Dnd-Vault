@@ -1,15 +1,20 @@
 ---
 tags:
-  - 
-Progress: In Progress
+  - Items
+  - Treasure
+  - Coinage
+  - WDH
+Progress:
+  - Game Ready
 ItemType: Treasures
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+Price: 1 CP
+ItemDesc: Copper coin about the size of a thumbnail (1 nib = 1 common copper coin)
+ItemWeight: "~"
+Source: "Waterdeep: Dragon Heist (WDH)"
 picture:
 Rarity: Mundane
 Store:
+  - General Store
 ---
 #### Nib
 

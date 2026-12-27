@@ -4,17 +4,18 @@ tags:
   - Treasure
   - Gemstone
   - DMG24
-Progress: In Progress
+Progress:
+  - Game Ready
 ItemType: Treasures
-Price:
+Price: 100 GP
 ItemDesc:
-ItemWeight:
-Source:
+ItemWeight: "~"
+Source: Dungeon Master's Guide 2024 (DMG24)
 picture:
 Rarity: Mundane
 Store:
+  - General Store
 ---
-# Dungeon Master’s Guide 2024 (DMG24)
 #### Jet
 ***Treasure (Gemstone), 100 GP***
 
