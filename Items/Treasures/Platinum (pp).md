@@ -1,15 +1,20 @@
 ---
 tags:
-  - 
-Progress: In Progress
+  - Items
+  - Treasure
+  - Coinage
+  - PHB14
+Progress:
+  - Game Ready
 ItemType: Treasures
-Price:
-ItemDesc:
-ItemWeight:
-Source:
-picture:
+Price: 10 GP
+ItemDesc: Common coins come in several different denominations based on the relative worth of the metal from which they are made. The three most common coins are the gold piece (gp), the silver piece (sp), and the copper piece (cp).
+ItemWeight: "~"
+Source: Player's Handbook 2014 (PHB14)
+picture: Platinum (pp).png
 Rarity: Mundane
 Store:
+  - General Store
 ---
 #### Platinum (pp)
 
