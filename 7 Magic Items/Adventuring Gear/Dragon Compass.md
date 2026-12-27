@@ -1,5 +1,5 @@
 ---
-picture: Dragon Compass BGR PNG.png
+picture: "[[Dragon Compass#Card]]"
 tags:
   - WEL
   - MagicItem

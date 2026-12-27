@@ -1,0 +1,4 @@
+views:
+  - type: cards
+    name: View
+    image: note.picture
