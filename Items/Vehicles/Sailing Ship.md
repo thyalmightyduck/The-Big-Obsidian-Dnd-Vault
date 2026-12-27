@@ -1,13 +1,19 @@
 ---
 tags:
-  - 
-Progress: In Progress
+  - Items
+  - Vehicle
+  - PHB24
+Progress:
+  - Game Ready
 Rarity: Mundane
-ItemType:
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+ItemType: Vehicle
+Price: 10,000 GP
+ItemDesc: |-
+  Speed: 2 mph
+  Carrying Capacity: 100 tons cargo, 20 passengers
+  Crew 20, AC 15, HP 300, Damage Threshold 15
+ItemWeight: "~"
+Source: Player's Handbook 2024 (PHB24)
 picture:
 Store:
 ---

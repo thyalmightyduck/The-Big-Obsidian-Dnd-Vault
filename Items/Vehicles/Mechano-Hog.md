@@ -1,13 +1,19 @@
 ---
-Progress: In Progress
+Progress:
+  - Game Ready
 tags:
-  - 
-Rarity:
-ItemType:
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+  - Items
+  - Vehicle
+  - WoW
+Rarity: Mundane
+ItemType: Vehicle
+Price: 4,000 GP
+ItemDesc: |-
+  Speed: 4 mph
+  Carrying Capacity: 2/5 ton cargo, 1 passenger
+  Crew 1, AC 19, HP 27
+ItemWeight: "~"
+Source: "D&D: World of Warcraft (WoW)"
 picture:
 Store:
 ---
