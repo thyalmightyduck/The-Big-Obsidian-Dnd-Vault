@@ -462,4 +462,104 @@ tab_6:
       Downdraft. You cause a sustained blast of strong wind to blow downward from the top of the cube. Ranged weapon attacks that pass through the cube or that are made against targets within it have disadvantage on their attack rolls. A creature must make a Strength saving throw if it flies into the cube for the first time on a turn or starts its turn there flying. On a failed save, the creature is knocked prone.
 
       Updraft. You cause a sustained updraft within the cube, rising upward from the cube’s bottom side. Creatures that end a fall within the cube take only half damage from the fall. When a creature in the cube makes a vertical jump, the creature can jump up to 10 feet higher than normal.
+  - name: Legend Lore
+    effects: Utility
+    range: Self
+    casting_time: 10 Minutes
+    componenets: Vocal, Semantic, Material
+    material_com: incense worth 250+ GP, which the spell consumes, and four ivory strips worth 50+ GP each
+    duration: Instantaneous
+    school: Divination
+    desc: |-
+      Name or describe a famous person, place, or object. The spell brings to your mind a brief summary of the significant lore about that famous thing, as described by the DM.
+
+      The lore might consist of important details, amusing revelations, or even secret lore that has never been widely known. The more information you already know about the thing, the more precise and detailed the information you receive is. That information is accurate but might be couched in figurative language or poetry, as determined by the DM.
+
+      If the famous thing you chose isn’t actually famous, you hear sad musical notes played on a trombone, and the spell fails.
+  - name: Summon Dragon
+    effects: Summon
+    range: 60 ft.
+    casting_time: Action
+    componenets: Vocal, Semantic, Material
+    material_com: an object with the image of a dragon engraved on it worth 500+ GP
+    duration: Concentration, up to 1 hour
+    school: Conjuration
+    desc: |-
+      You call forth a Dragon spirit. It manifests in an unoccupied space that you can see within range and uses the Draconic Spirit stat block. The creature disappears when it drops to 0 Hit Points or when the spell ends.
+
+      The creature is an ally to you and your allies. In combat, the creature shares your Initiative count, but it takes its turn immediately after yours. It obeys your verbal commands (no action required by you). If you don’t issue any, it takes the Dodge action and uses its movement to avoid danger.
+
+      Using a Higher-Level Spell Slot. Use the spell slot’s level for the spell’s level in the stat block.
+
+      **Draconic Spirit:**
+      Large Dragon, Neutral
+
+      AC 14 + the spell’s level
+
+      HP 50 + 10 for each spell level above 5
+
+      Speed 30 ft., Fly 60 ft., Swim 30 ft.
+
+       	 	Mod	Save
+      STR	19	+4	+4
+      DEX	14	+2	+2
+      CON	17	+3	+3
+       	 	Mod	Save
+      INT	10	+0	+0
+      WIS	14	+2	+2
+      CHA	14	+2	+2
+      Resistances Acid, Cold, Fire, Lightning, Poison
+
+      Immunities Charmed, Frightened, Poisoned
+
+      Senses Blindsight 30 ft., Darkvision 60 ft.; Passive Perception 12
+
+      Languages Draconic, understands the languages you know
+
+      CR None (XP 0; PB equals your Proficiency Bonus)
+
+      Traits
+
+      Shared Resistances. When you summon the spirit, choose one of its Resistances. You have Resistance to the chosen damage type until the spell ends.
+
+      Actions
+
+      Multiattack. The spirit makes a number of Rend attacks equal to half the spell’s level (round down), and it uses Breath Weapon.
+
+      Rend. Melee Attack Roll: Bonus equals your spell attack modifier, reach 10 feet. Hit:1d6 + 4 + the spell’s level Piercing damage.
+
+      Breath Weapon. Dexterity Saving Throw: DC equals your spell save DC, each creature in a 30-foot Cone. Failure: 2d6 damage of a type this spirit has Resistance to (your choice when you cast the spell). Success: Half damage.
+  - name: Telekinesis
+    effects: Control
+    range: 60 ft.
+    casting_time: Action
+    componenets: Vocal, Semantic
+    duration: Concentration, up to 10 minutes
+    school: Transmutation
+    desc: |-
+      You gain the ability to move or manipulate creatures or objects by thought. When you cast the spell and as a Magic action on your later turns before the spell ends, you can exert your will on one creature or object that you can see within range, causing the appropriate effect below. You can affect the same target round after round or choose a new one at any time. If you switch targets, the prior target is no longer affected by the spell.
+
+      Creature. You can try to move a Huge or smaller creature. The target must succeed on a Strength saving throw, or you move it up to 30 feet in any direction within the spell’s range. Until the end of your next turn, the creature has the Restrained condition, and if you lift it into the air, it is suspended there. It falls at the end of your next turn unless you use this option on it again and it fails the save.
+
+      Object. You can try to move a Huge or smaller object. If the object isn’t being worn or carried, you automatically move it up to 30 feet in any direction within the spell’s range.
+
+      If the object is worn or carried by a creature, that creature must succeed on a Strength saving throw, or you pull the object away and move it up to 30 feet in any direction within the spell’s range.
+
+      You can exert fine control on objects with your telekinetic grip, such as manipulating a simple tool, opening a door or a container, stowing or retrieving an item from an open container, or pouring the contents from a vial.
+traits:
+  - name: Innate sorcery
+    uses: 9
+    max_uses: 9
+    desc: |-
+      An event in your past left an indelible mark on you, infusing you with simmering magic. As a Bonus Action, you can unleash that magic for 1 minute, during which you gain the following benefits:
+
+      The spell save DC of your Sorcerer spells increases by 1.
+      You have Advantage on the attack rolls of Sorcerer spells you cast.
+      You can use this feature twice, and you regain all expended uses of it when you finish a Long Rest.
+
+      No Choice Made
+      Innate Sorcery: 1 Bonus Action
+      Uses:
+      /
+      Long Rest
 ---
