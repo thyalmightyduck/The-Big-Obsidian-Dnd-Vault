@@ -1,5 +1,0 @@
-views:
-  - type: cards
-    name: View
-    image: file.file
-    imageFit: contain

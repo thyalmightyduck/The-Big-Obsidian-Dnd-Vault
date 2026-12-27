@@ -12,6 +12,7 @@ ItemDesc: This brass compass has been calibrated not to point north, but to poin
 ItemWeight: "~"
 Source: "Where Evil Lives: The MCDM Book of Boss Battles (WEL)"
 Store:
+itemcard:
 ---
 #### Dragon Compass
 ***Adventuring Gear***
