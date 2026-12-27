@@ -1310,6 +1310,7 @@
         "field": "stats",
         "orientation": "table",
         "perLine": 3,
+        "display": "signed",
         "columns": [
           {
             "label": "Mod",
@@ -1322,7 +1323,8 @@
             "formula": "floor((value - 10) / 2)",
             "display": "signed"
           }
-        ]
+        ],
+        "rollable": true
       },
       {
         "id": "b5skill0",
