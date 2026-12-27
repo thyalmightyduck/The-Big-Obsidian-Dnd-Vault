@@ -225,4 +225,78 @@ tab_2_2:
     duration: 1 minute
     school: Transmutation
     desc: Choose up to five falling creatures within range. A falling creature’s rate of descent slows to 60 feet per round until the spell ends. If a creature lands before the spell ends, the creature takes no damage from the fall, and the spell ends for that creature.
+  - name: Healing Word
+    damage: 2d4+3 Healing
+    effects: Healing
+    range: 60 ft.
+    casting_time: Bonus Action
+    componenets: Vocal
+    duration: Instantaneous
+    school: Abjuration
+    desc: |-
+      A creature of your choice that you can see within range regains Hit Points equal to 2d4 plus your spellcasting ability modifier.
+
+      Using a Higher-Level Spell Slot. The healing increases by 2d4 for each spell slot level above 1.
+  - name: Sleep
+    spell_save_dc: WIS 15
+    effects: Incapacitated
+    range: 60 ft. 5 ft. Sphere
+    casting_time: Action
+    duration: Concentration, up to 1 minute
+    school: Enchantment
+    desc: |-
+      Each creature of your choice in a 5-foot-radius Sphere centered on a point within range must succeed on a Wisdom saving throw or have the Incapacitated condition until the end of its next turn, at which point it must repeat the save. If the target fails the second save, the target has the Unconscious condition for the duration. The spell ends on a target if it takes damage or someone within 5 feet of it takes an action to shake it out of the spell’s effect.
+
+      Creatures that don’t sleep, such as elves, or that have Immunity to the Exhaustion condition automatically succeed on saves against this spell.
+tab_3:
+  - name: Alter Self
+    effects: Shapechanging
+    range: Self
+    casting_time: Action
+    componenets: Vocal, Semantic
+    duration: Concentration, up to 1 hour
+    school: Transmutation
+    desc: |-
+      You alter your physical form. Choose one of the following options. Its effects last for the duration, during which you can take a Magic action to replace the option you chose with a different one.
+
+      Aquatic Adaptation. You sprout gills and grow webs between your fingers. You can breathe underwater and gain a Swim Speed equal to your Speed.
+
+      Change Appearance. You alter your appearance. You decide what you look like, including your height, weight, facial features, sound of your voice, hair length, coloration, and other distinguishing characteristics. You can make yourself appear as a member of another species, though none of your statistics change. You can’t appear as a creature of a different size, and your basic shape stays the same; if you’re bipedal, you can’t use this spell to become quadrupedal, for instance. For the duration, you can take a Magic action to change your appearance in this way again.
+
+      Natural Weapons. You grow claws (Slashing), fangs (Piercing), horns (Piercing), or hooves (Bludgeoning). When you use your Unarmed Strike to deal damage with that new growth, it deals 1d6 damage of the type in parentheses instead of dealing the normal damage for your Unarmed Strike, and you use your spellcasting ability modifier for the attack and damage rolls rather than using Strength.
+  - name: Dragon's Breath
+    spell_save_dc: DEX 15
+    damage: 3d6
+    range: Touch 15 ft. Cone
+    casting_time: Bonus Action
+    componenets: Vocal, Semantic, Material
+    material_com: a hot pepper
+    duration: Concentration, up to 1 minute
+    school: Transmutation
+    desc: |-
+      You touch one willing creature, and choose Acid, Cold, Fire, Lightning, or Poison. Until the spell ends, the target can take a Magic action to exhale a 15-foot Cone. Each creature in that area makes a Dexterity saving throw, taking 3d6 damage of the chosen type on a failed save or half as much damage on a successful one.
+
+      Using a Higher-Level Spell Slot. The damage increases by 1d6 for each spell slot level above 2.
+  - name: Invisibility
+    effects: Invisible
+    range: Touch
+    casting_time: Action
+    componenets: Vocal, Semantic, Material
+    material_com: an eyelash in gum arabic
+    duration: Concentration, up to 1 hour
+    school: Illusion
+    desc: |-
+      A creature you touch has the Invisible condition until the spell ends. The spell ends early immediately after the target makes an attack roll, deals damage, or casts a spell.
+
+      Using a Higher-Level Spell Slot. You can target one additional creature for each spell slot level above 2.
+tab_4:
+  - name: Counter Spell
+    desc: You attempt to interrupt a creature in the process of casting a spell. The creature makes a Constitution saving throw. On a failed save, the spell dissipates with no effect, and the action, Bonus Action, or Reaction used to cast it is wasted. If that spell was cast with a spell slot, the slot isn’t expended.
+    casting_time: 1 reaction, which you take when you see a creature within 60 feet of yourself casting a spell with Verbal, Somatic, or Material components
+    spell_save_dc: CON 15
+    effects: Negation
+    range: 60 ft.
+    componenets: Semantic
+    duration: Instantaneous
+    school: Abjuration
 ---
