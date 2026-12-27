@@ -377,4 +377,47 @@ tab_5:
       You create an Invisible, invulnerable eye within range that hovers for the duration. You mentally receive visual information from the eye, which can see in every direction. It also has Darkvision with a range of 30 feet.
 
       As a Bonus Action, you can move the eye up to 30 feet in any direction. A solid barrier blocks the eye’s movement, but the eye can pass through an opening as small as 1 inch in diameter.
+  - name: Banishment
+    spell_save_dc: CHA 5
+    effects: Control
+    range: 30 ft.
+    casting_time: Action
+    componenets: Vocal, Semantic, Material
+    material_com: a pentacle
+    duration: Concentration, up to 1 minute
+    school: Abjuration
+    desc: |-
+      One creature that you can see within range must succeed on a Charisma saving throw or be transported to a harmless demiplane for the duration. While there, the target has the Incapacitated condition. When the spell ends, the target reappears in the space it left or in the nearest unoccupied space if that space is occupied.
+
+      If the target is an Aberration, a Celestial, an Elemental, a Fey, or a Fiend, the target doesn’t return if the spell lasts for 1 minute. The target is instead transported to a random location on a plane (DM’s choice) associated with its creature type.
+
+      Using a Higher-Level Spell Slot. You can target one additional creature for each spell slot level above 4.
+  - name: Charm Monster
+    spell_atk_bonus: WIS 15
+    effects: Charmed
+    range: 30 ft.
+    casting_time: Action
+    componenets: Vocal, Semantic
+    duration: 1 hour
+    school: Enchantment
+    desc: |-
+      One creature you can see within range makes a Wisdom saving throw. It does so with Advantage if you or your allies are fighting it. On a failed save, the target has the Charmed condition until the spell ends or until you or your allies damage it. The Charmed creature is Friendly to you. When the spell ends, the target knows it was Charmed by you.
+
+      Using a Higher-Level Spell Slot. You can target one additional creature for each spell slot level above 4.
+  - name: Dominate Beast
+    spell_save_dc: WIS 15
+    effects: Charmed
+    range: 60 ft.
+    casting_time: Action
+    componenets: Vocal, Semantic
+    duration: Concentration, up to 1 minute
+    school: Enchantment
+    desc: |-
+      One Beast you can see within range must succeed on a Wisdom saving throw or have the Charmed condition for the duration. The target has Advantage on the save if you or your allies are fighting it. Whenever the target takes damage, it repeats the save, ending the spell on itself on a success.
+
+      You have a telepathic link with the Charmed target while the two of you are on the same plane of existence. On your turn, you can use this link to issue commands to the target (no action required), such as “Attack that creature,” “Move over there,” or “Fetch that object.” The target does its best to obey on its turn. If it completes an order and doesn’t receive further direction from you, it acts and moves as it likes, focusing on protecting itself.
+
+      You can command the target to take a Reaction but must take your own Reaction to do so.
+
+      Using a Higher-Level Spell Slot. Your Concentration can last longer with a spell slot of level 5 (up to 10 minutes), 6 (up to 1 hour), or 7+ (up to 8 hours).
 ---
