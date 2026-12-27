@@ -216,4 +216,13 @@ tab_2_2:
       A creature you touch regains a number of Hit Points equal to 2d8 plus your spellcasting ability modifier.
 
       Using a Higher-Level Spell Slot. The healing increases by 2d8 for each spell slot level above 1.
+  - name: Feather Fall
+    effects: Utility
+    range: 60 ft.
+    casting_time: Reaction, which you take when you or a creature you can see within 60 feet of you falls
+    componenets: Vocal, Material
+    material_com: a small feather or piece of down
+    duration: 1 minute
+    school: Transmutation
+    desc: Choose up to five falling creatures within range. A falling creature’s rate of descent slows to 60 feet per round until the spell ends. If a creature lands before the spell ends, the creature takes no damage from the fall, and the spell ends for that creature.
 ---
