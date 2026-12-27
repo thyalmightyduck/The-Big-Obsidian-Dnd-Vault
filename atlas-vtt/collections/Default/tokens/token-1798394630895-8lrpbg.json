@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "showRing": false,
+    "name": "Flamewrath",
+    "imagePath": "atlas-vtt/assets/Flamewrath_1798394630663_704w86.png",
+    "size": 1,
+    "statblockPath": "5 Monster Stat Blocks/Humanoid/Flamewrath.md",
+    "collection": "Default",
+    "tags": [],
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Flamewrath_1798394630663_704w86-16438057.webp",
+    "id": "token-1798394630895-8lrpbg",
+    "createdAt": 1798394630895,
+    "modifiedAt": 1798394630895
+  }
+}

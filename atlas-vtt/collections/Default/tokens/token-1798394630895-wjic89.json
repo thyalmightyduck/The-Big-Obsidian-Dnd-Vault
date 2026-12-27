@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "showRing": true,
+    "name": "Morwunax Kromphujarod",
+    "imagePath": "atlas-vtt/assets/Morwunax_Kromphujarod_1798394630724_hyzdo1.webp",
+    "size": 1,
+    "statblockPath": "2 Characters/Executive Outcomes/Morwunax Kromphujarod.md",
+    "collection": "Default",
+    "tags": [],
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Morwunax_Kromphujarod_1798394630724_hyzdo1-dc4ec8a6.webp",
+    "id": "token-1798394630895-wjic89",
+    "createdAt": 1798394630895,
+    "modifiedAt": 1798394630895
+  }
+}

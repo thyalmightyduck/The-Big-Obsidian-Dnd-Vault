@@ -1,0 +1,17 @@
+{
+  "atlasRecord": {
+    "format": 1,
+    "type": "token",
+    "showRing": true,
+    "name": "Wormomancer",
+    "imagePath": "atlas-vtt/assets/Wormomancer_1798394630824_ur82z7.webp",
+    "size": 1,
+    "statblockPath": "2 Characters/Executive Outcomes/Wormomancer.md",
+    "collection": "Default",
+    "tags": [],
+    "thumbnailPath": "atlas-vtt/assets/thumbnails/Wormomancer_1798394630824_ur82z7-99ca2b98.webp",
+    "id": "token-1798394630895-basxqs",
+    "createdAt": 1798394630895,
+    "modifiedAt": 1798394630895
+  }
+}
