@@ -340,4 +340,41 @@ tab_4:
       The target can’t talk or manipulate objects, and any objects it was carrying or holding can’t be dropped, used, or otherwise interacted with. Finally, the target can’t attack or cast spells.
 
       Using a Higher-Level Spell Slot. You can target one additional creature for each spell slot level above 3.
+  - name: Vampiric Touch
+    spell_atk_bonus: "+7"
+    damage: 3d6 Necrotic
+    range: Self
+    casting_time: Action
+    componenets: Vocal, Semantic
+    duration: Concentration, up to 1 minute
+    school: Necromancy
+    desc: |-
+      The touch of your shadow-wreathed hand can siphon life force from others to heal your wounds. Make a melee spell attack against one creature within reach. On a hit, the target takes 3d6 Necrotic damage, and you regain Hit Points equal to half the amount of Necrotic damage dealt.
+
+      Until the spell ends, you can make the attack again on each of your turns as a Magic action, targeting the same creature or a different one.
+
+      Using a Higher-Level Spell Slot. The damage increases by 1d6 for each spell slot level above 3.
+  - name: Water Breathing
+    effects: Buff
+    range: 30 ft.
+    casting_time: Action
+    ritual: "Yes"
+    componenets: Vocal, Semantic, Material
+    material_com: a short reed
+    duration: 24 hours
+    school: Transmutation
+    desc: This spell grants up to ten willing creatures of your choice within range the ability to breathe underwater until the spell ends. Affected creatures also retain their normal mode of respiration.
+tab_5:
+  - name: Arcane Eye
+    effects: Detection
+    range: 30 ft.
+    casting_time: Action
+    componenets: Vocal, Semantic, Material
+    material_com: a bit of bat fur
+    duration: Concentration, up to 1 hour
+    school: Divination
+    desc: |-
+      You create an Invisible, invulnerable eye within range that hovers for the duration. You mentally receive visual information from the eye, which can see in every direction. It also has Darkvision with a range of 30 feet.
+
+      As a Bonus Action, you can move the eye up to 30 feet in any direction. A solid barrier blocks the eye’s movement, but the eye can pass through an opening as small as 1 inch in diameter.
 ---
