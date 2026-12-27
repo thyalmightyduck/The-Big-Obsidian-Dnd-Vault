@@ -29,14 +29,14 @@ languages: [[Common]], [[Ignan]]
 cr: 6
 spells:
   - The flamewrath is a 7th-level spellcaster. Its spellcasting ability is Charisma (spell save DC 14, +6 to hit with spell attacks). It knows the following sorcerer spells:
-  - Cantrips (at will): Control Flames, Fire Bolt, [[Friends]], Light, [[Minor Illusion]]
-  - 1st Level ( 4 Slots): Burning Hands, [[Color Spray]], Mage Armor
+  - Cantrips (at will): [[Control Flames]], [[Fire Bolt]], [[Friends]], [[Light]], [[Minor Illusion]]
+  - 1st Level ( 4 Slots): [[Burning Hands]], [[Color Spray]], [[Mage Armor]]
   - 2nd Level (3 Slots): [[Scorching Ray]], [[Suggestion]]
-  - 3rd Level (3 Slots): Fireball, [[Hypnotic Pattern]]
+  - 3rd Level (3 Slots): [[Fireball]], [[Hypnotic Pattern]]
   - 4th Level (1 Slot): [[Fire Shield]] (See Wreathed In Flames)
 traits:
   - name: "Wreathed in Flame"
-    desc: "For The Flamewrath, The Warm Version Of The [[Fire Shield]] Spell Has A Duration Of *Until Dispelled*, The [[FIre Shield]] Burns For 10 Minutes After The Flamewrath Dies, Sonsuming Its Body"
+    desc: "For The Flamewrath, The Warm Version Of The [[Fire Shield]] Spell Has A Duration Of *Until Dispelled*, The [[Fire Shield]] Burns For 10 Minutes After The Flamewrath Dies, Sonsuming Its Body"
 actions:
   - name: "[[Dagger]]"
     desc: "_Melee or Ranged Weapon Attack:_ +5 to hit, reach 5 ft. or range 20/60 ft., one target. _Hit:_ 4 (1d4 + 2) piercing damage."
