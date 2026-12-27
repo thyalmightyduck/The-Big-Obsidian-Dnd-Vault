@@ -36,7 +36,7 @@ spells:
   - 4th Level (1 Slot): [[Fire Shield]] (See Wreathed In Flames)
 traits:
   - name: "Wreathed in Flame"
-    desc: "For The Flamewrath, The Warm Version Of The [[Fire Shield]] Spell Has A Duration Of *Until Dispelled*, The [[Fire Shield]] Burns For 10 Minutes After The Flamewrath Dies, Sonsuming Its Body"
+    desc: "For The Flamewrath, The Warm Version Of The [[Fire Shield]] Spell Has A Duration Of *Until Dispelled*, The [[Fire Shield]] Burns For 10 Minutes After The Flamewrath Dies, Consuming Its Body"
 actions:
   - name: "[[Dagger]]"
     desc: "_Melee or Ranged Weapon Attack:_ +5 to hit, reach 5 ft. or range 20/60 ft., one target. _Hit:_ 4 (1d4 + 2) piercing damage."
