@@ -299,4 +299,45 @@ tab_4:
     componenets: Semantic
     duration: Instantaneous
     school: Abjuration
+  - name: Fear
+    spell_save_dc: WIS 15
+    effects: Frightened
+    range: Self
+    casting_time: Action
+    componenets: Vocal, Semantic, Material
+    material_com: a white feather
+    duration: Concentration, up to 1 hour
+    school: Illusion
+    desc: |-
+      Each creature in a 30-foot Cone must succeed on a Wisdom saving throw or drop whatever it is holding and have the Frightened condition for the duration.
+
+      A Frightened creature takes the Dash action and moves away from you by the safest route on each of its turns unless there is nowhere to move. If the creature ends its turn in a space where it doesn’t have line of sight to you, the creature makes a Wisdom saving throw. On a successful save, the spell ends on that creature.
+  - name: You touch a willing creature. For the duration, the target gains a Fly Speed of 60 feet and can hover. When the spell ends, the target falls if it is still aloft unless it can stop the fall.  Using a Higher-Level Spell Slot. You can target one additional creature for each spell slot level above 3.
+    effects: Movement
+    range: Touch
+    casting_time: Action
+    componenets: Vocal, Semantic, Material
+    material_com: a feather
+    duration: Concentration, up to 10 minutes
+    school: Transmutation
+    desc: |-
+      You touch a willing creature. For the duration, the target gains a Fly Speed of 60 feet and can hover. When the spell ends, the target falls if it is still aloft unless it can stop the fall.
+
+      Using a Higher-Level Spell Slot. You can target one additional creature for each spell slot level above 3.
+  - name: Gaseous Form
+    effects: Buff
+    range: Touch
+    casting_time: Action
+    componenets: Vocal, Semantic, Material
+    material_com: a bit of gauze
+    duration: Concentration, up to 1 hour
+    school: Transmutation
+    desc: |-
+      A willing creature you touch shape-shifts, along with everything it’s wearing and carrying, into a misty cloud for the duration. The spell ends on the target if it drops to 0 Hit Points or if it takes a Magic action to end the spell on itself.
+
+      While in this form, the target’s only method of movement is a Fly Speed of 10 feet, and it can hover. The target can enter and occupy the space of another creature. The target has Resistance to Bludgeoning, Piercing, and Slashing damage; it has Immunity to the Prone condition; and it has Advantage on Strength, Dexterity, and Constitution saving throws. The target can pass through narrow openings, but it treats liquids as though they were solid surfaces.
+
+      The target can’t talk or manipulate objects, and any objects it was carrying or holding can’t be dropped, used, or otherwise interacted with. Finally, the target can’t attack or cast spells.
+
+      Using a Higher-Level Spell Slot. You can target one additional creature for each spell slot level above 3.
 ---
