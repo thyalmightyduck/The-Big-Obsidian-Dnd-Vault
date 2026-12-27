@@ -1,13 +1,16 @@
 ---
 tags:
-  - 
-Progress: In Progress
+  - Items
+  - Treasure
+  - IDRotF
+Progress:
+  - Game Ready
 Rarity: Mundane
-ItemType:
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+ItemType: Vehicle
+Price: 20 GP
+ItemDesc: An empty sled costs 20 gp, weighs 300 pounds, and has room at the back for one driver.
+ItemWeight: 300 lb.
+Source: "Icewind Dale: Rime of the Frostmaiden (IDRotF)"
 picture:
 Store:
 ---

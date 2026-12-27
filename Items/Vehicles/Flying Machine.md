@@ -1,5 +1,16 @@
 ---
-Progress: In Progress
+Progress:
+  - Game Ready
+tags:
+  - Items
+Rarity:
+ItemType:
+Price:
+ItemDesc:
+ItemWeight:
+Source:
+picture:
+Store:
 ---
 #### Flying Machine
 
