@@ -117,6 +117,19 @@ spellcasting:
       Lightning springs from you to a creature that you try to touch. Make a melee spell attack against the target. On a hit, the target takes 1d8 Lightning damage, and it can't make Opportunity Attacks until the start of its next turn.
 
       Cantrip Upgrade. The damage increases by 1d8 when you reach levels 5 (2d8), 11 (3d8), and 17 (4d8).
+  - name: Friends
+    spell_save_dc: WIS +8
+    effects: Charm
+    range: 10 ft.
+    casting_time: Action
+    componenets: Semantic, Material
+    material_com: some makeup
+    duration: Concentration, up to 1 minute
+    school: Enchantment
+    desc: |-
+      You magically emanate a sense of friendship toward one creature you can see within range. The target must succeed on a Wisdom saving throw or have the [[Charmed]] condition for the duration. The target succeeds automatically if it isn't a [[Humanoid]], if you're fighting it, or if you have cast this spell on it within the past 24 hours.
+
+      The spell ends early if the target takes damage or if you make an [[Attack Rolls]], deal damage, or force anyone to make a saving throw. When the spell ends, the target knows it was [[Charmed]] by you.
 tab_2_2:
   - name: Alarm
     effects: Audible Alarm or Mental Alarm
