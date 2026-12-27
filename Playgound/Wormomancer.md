@@ -227,6 +227,21 @@ tab_2_2:
     school: Abjuration
   - name: Witch Bolt
     spell_atk_bonus: "+8"
+    damage: 2d12/1d12 Lightning
+    range: 60 ft.
+    casting_time: Action
+    componenets: Vocal, Semantic, Material
+    material_com: a twig struck by lightning
+    duration: 1 minute
+    school: Evocation
+    desc: |-
+      A beam of crackling energy lances toward a creature within range, forming a sustained arc of lightning between you and the target. Make a ranged spell attack against it. On a hit, the target takes 2d12 Lightning damage.
+
+      On each of your subsequent turns, you can take a [[Bonus Action]] to deal 1d12 Lightning damage to the target automatically, even if the first attack missed.
+
+      The spell ends if the target is ever outside the spell's range or if it has Total Cover from you.
+
+      **Using a Higher-Level Spell Slot:** The initial damage increases by 1d12 for each spell slot level above 1.
 tab_3:
   - name: Arcane Lock
     effects: its a lock but magic
@@ -238,7 +253,7 @@ tab_3:
     school: Abjuration
     desc: You touch a closed door, window, gate, container, or hatch and magically lock it for the duration. This lock can't be unlocked by any nonmagical means. You and any creatures you designate when you cast the spell can open and close the object despite the lock. You can also set a password that, when spoken within 5 feet of the object, unlocks it for 1 minute.
   - name: Phantasmal Force
-    spell_save_dc: Int 14
+    spell_save_dc: Int 16
     damage: 2d8
     effects: Mind Fuck
     range: 60 ft.
@@ -257,7 +272,7 @@ tab_3:
       An affected target can even take damage from the illusion if the phantasm represents a dangerous creature or hazard. On each of your turns, such a phantasm can deal 2d8 Psychic damage to the target if it is in the phantasm's area or within 5 feet of the phantasm. The target perceives the damage as a type appropriate to the illusion.
 tab_4:
   - name: Fireball
-    spell_save_dc: Dex 14
+    spell_save_dc: Dex 16
     damage: 8d6 Fire
     effects: flammable objects burn
     range: 150 ft.
@@ -302,7 +317,7 @@ tab_4:
 
       The spell ends early if you leave the Emanation or if you cast it again.
   - name: Stinking Cloud
-    spell_save_dc: Con 14
+    spell_save_dc: Con 16
     effects: Heavily Obscured & Poisoned
     range: 90 ft.
     casting_time: Action
@@ -331,7 +346,7 @@ tab_5:
 
       In addition, whenever a creature within 5 feet of you hits you with a melee attack roll, the shield erupts with flame. The attacker takes 2d8 Fire damage from a warm shield or 2d8 Cold damage from a chill shield.
   - name: Phantasmal Killer
-    spell_save_dc: Wis 14
+    spell_save_dc: Wis 16
     damage: 4d10
     effects: Dis on ability checks & attk
     range: 120 ft.
@@ -346,7 +361,7 @@ tab_5:
 
       Using a Higher-Level Spell Slot. The damage increases by 1d10 for each spell slot level above 4.
   - name: Polymorph
-    spell_save_dc: Wis 14
+    spell_save_dc: Wis 16
     range: 60 ft.
     casting_time: Action
     componenets: Vocal, Semantic, Material
@@ -362,7 +377,7 @@ tab_5:
 
       The target's gear melds into the new form. The creature can't use or otherwise benefit from any of that equipment.
   - name: Vitriolic Sphere
-    spell_save_dc: Dex 14
+    spell_save_dc: Dex 16
     damage: 10d4 Acid
     range: 150 ft.
     casting_time: Action
