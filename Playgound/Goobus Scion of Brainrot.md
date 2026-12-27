@@ -420,4 +420,46 @@ tab_5:
       You can command the target to take a Reaction but must take your own Reaction to do so.
 
       Using a Higher-Level Spell Slot. Your Concentration can last longer with a spell slot of level 5 (up to 10 minutes), 6 (up to 1 hour), or 7+ (up to 8 hours).
+  - name: Greater Invisibility
+    effects: Invisible
+    range: Touch
+    casting_time: Action
+    componenets: Vocal, Semantic
+    duration: Concentration, up to 1 minute
+    school: Illusion
+    desc: A creature you touch has the Invisible condition until the spell ends.
+  - name: Wall of Fire
+    spell_atk_bonus: DEX 15
+    damage: 5d8 Fire
+    range: 120 ft.
+    casting_time: Action
+    componenets: Vocal, Semantic, Material
+    material_com: a piece of charcoal
+    duration: Concentration, up to 1 minute
+    school: Evocation
+    desc: |-
+      You create a wall of fire on a solid surface within range. You can make the wall up to 60 feet long, 20 feet high, and 1 foot thick, or a ringed wall up to 20 feet in diameter, 20 feet high, and 1 foot thick. The wall is opaque and lasts for the duration.
+
+      When the wall appears, each creature in its area makes a Dexterity saving throw, taking 5d8 Fire damage on a failed save or half as much damage on a successful one.
+
+      One side of the wall, selected by you when you cast this spell, deals 5d8 Fire damage to each creature that ends its turn within 10 feet of that side or inside the wall. A creature takes the same damage when it enters the wall for the first time on a turn or ends its turn there. The other side of the wall deals no damage.
+
+      Using a Higher-Level Spell Slot. The damage increases by 1d8 for each spell slot level above 4.
+tab_6:
+  - name: Control Winds
+    spell_save_dc: STR 15
+    effects: Prone
+    range: 300 ft. 100 ft. Cube
+    casting_time: Action
+    componenets: Vocal, Semantic
+    duration: Concentration, up to 1 hour
+    school: Transmutation
+    desc: |-
+      You take control of the air in a 100-foot cube that you can see within range. Choose one of the following effects when you cast the spell. The effect lasts for the spell’s duration, unless you use your action on a later turn to switch to a different effect. You can also use your action to temporarily halt the effect or to restart one you’ve halted.
+
+      Gusts. A wind picks up within the cube, continually blowing in a horizontal direction you designate. You choose the intensity of the wind: calm, moderate, or strong. If the wind is moderate or strong, ranged weapon attacks that enter or leave the cube or pass through it have disadvantage on their attack rolls. If the wind is strong, any creature moving against the wind must spend 1 extra foot of movement for each foot moved.
+
+      Downdraft. You cause a sustained blast of strong wind to blow downward from the top of the cube. Ranged weapon attacks that pass through the cube or that are made against targets within it have disadvantage on their attack rolls. A creature must make a Strength saving throw if it flies into the cube for the first time on a turn or starts its turn there flying. On a failed save, the creature is knocked prone.
+
+      Updraft. You cause a sustained updraft within the cube, rising upward from the cube’s bottom side. Creatures that end a fall within the cube take only half damage from the fall. When a creature in the cube makes a vertical jump, the creature can jump up to 10 feet higher than normal.
 ---
