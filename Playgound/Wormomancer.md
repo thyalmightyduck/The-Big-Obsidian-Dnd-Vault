@@ -130,6 +130,40 @@ spellcasting:
       You magically emanate a sense of friendship toward one creature you can see within range. The target must succeed on a Wisdom saving throw or have the [[Charmed]] condition for the duration. The target succeeds automatically if it isn't a [[Humanoid]], if you're fighting it, or if you have cast this spell on it within the past 24 hours.
 
       The spell ends early if the target takes damage or if you make an [[Attack Rolls]], deal damage, or force anyone to make a saving throw. When the spell ends, the target knows it was [[Charmed]] by you.
+  - name: Mage Hand
+    range: 30 ft.
+    casting_time: Action
+    componenets: Vocal, Semantic
+    duration: 1 minute
+    school: Conjuration
+    desc: |-
+      A spectral, floating hand appears at a point you choose within range. The hand lasts for the duration. The hand vanishes if it is ever more than 30 feet away from you or if you cast this spell again.
+
+      When you cast the spell, you can use the hand to manipulate an object, open an unlocked door or container, stow or retrieve an item from an open container, or pour the contents out of a vial.
+
+      As a Magic action on your later turns, you can control the hand thus again. As part of that action, you can move the hand up to 30 feet.
+
+      The hand can't attack, activate magic items, or carry more than 10 pounds.
+  - name: Prestidigitation
+    range: 10 ft.
+    casting_time: Action
+    componenets: Vocal, Semantic
+    duration: 1 hour
+    school: Transmutation
+    desc: |-
+      You create a magical effect within range. Choose the effect from the options below. If you cast this spell multiple times, you can have up to three of its non-instantaneous effects active at a time.
+
+      **Sensory Effect:** You create an instantaneous, harmless sensory effect, such as a shower of sparks, a puff of wind, faint musical notes, or an odd odor.
+
+      **Fire Play:** You instantaneously light or snuff out a candle, a torch, or a small campfire.
+
+      **Clean or Soil:** You instantaneously clean or soil an object no larger than 1 cubic foot.
+
+      **Minor Sensation:** You chill, warm, or flavor up to 1 cubic foot of nonliving material for 1 hour.
+
+      **Magic Mark:** You make a color, a small mark, or a symbol appear on an object or a surface for 1 hour.
+
+      **Minor Creation:** You create a nonmagical trinket or an illusory image that can fit in your hand. It lasts until the end of your next turn. A trinket can deal no damage and has no monetary worth.
 tab_2_2:
   - name: Alarm
     effects: Audible Alarm or Mental Alarm
@@ -160,7 +194,7 @@ tab_2_2:
 
       Using a Higher-Level Spell Slot. The Temporary Hit Points and the Cold damage both increase by 5 for each spell slot level above 1.
   - name: Burning Hands
-    spell_save_dc: Dex 14
+    spell_save_dc: Dex 16
     damage: 3d6 Fire
     effects: Non carried item burning
     range: Self
@@ -191,6 +225,8 @@ tab_2_2:
     componenets: Vocal, Semantic
     duration: 1 round
     school: Abjuration
+  - name: Witch Bolt
+    spell_atk_bonus: "+8"
 tab_3:
   - name: Arcane Lock
     effects: its a lock but magic
