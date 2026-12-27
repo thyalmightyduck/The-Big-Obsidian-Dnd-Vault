@@ -1,15 +1,20 @@
 ---
 tags:
-  - 
-Progress: In Progress
+  - Items
+  - Treasure
+  - Coinage
+  - WDH
+Progress:
+  - Game Ready
 ItemType: Treasures
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+Price: 1 SP
+ItemDesc: Silver coin, slightly smaller than the nib (1 shard = 10 *nibs*)
+ItemWeight: "~"
+Source: "Waterdeep: Dragon Heist (WDH)"
 picture:
 Rarity: Mundane
 Store:
+  - General Store
 ---
 #### Shard
 
