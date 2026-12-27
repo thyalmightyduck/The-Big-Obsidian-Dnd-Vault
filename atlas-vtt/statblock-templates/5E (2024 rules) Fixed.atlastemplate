@@ -1256,6 +1256,34 @@
           "max": 1
         }
       ]
+    },
+    {
+      "key": "stats_2",
+      "label": "Abilities",
+      "type": "scores",
+      "slots": [
+        "Str",
+        "Dex",
+        "Con",
+        "Int",
+        "Wis",
+        "Cha"
+      ],
+      "slotKeys": [
+        "strength",
+        "dexterity",
+        "constitution",
+        "intelligence",
+        "wisdom",
+        "charisma"
+      ],
+      "addRows": false,
+      "addColumns": false
+    },
+    {
+      "key": "saves_4",
+      "label": "Saving Throws",
+      "type": "pairs"
     }
   ],
   "layout": {
@@ -1329,6 +1357,12 @@
         "type": "pairs",
         "field": "skillsaves",
         "label": "Skills",
+        "display": "signed"
+      },
+      {
+        "id": "12fwsi8t",
+        "type": "pairs",
+        "field": "saves_4",
         "display": "signed"
       },
       {

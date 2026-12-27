@@ -19,18 +19,18 @@ stats:
   - 8
 skillsaves:
   - Athletics: -1
-  - Acrobatics: 5
+  - Acrobatics: 6
   - Sleight of Hand: 2
   - Stealth: 2
-  - Acrana: 6
-  - History: 3
-  - Investigation: 3
-  - Nature: 6
-  - Religion: 3
-  - Animal Handling: 4
+  - Acrana: 8
+  - History: 4
+  - Investigation: 4
+  - Nature: 8
+  - Religion: 4
+  - Animal Handling: 5
   - Insight: 1
   - Medicine: 1
-  - Perception: 4
+  - Perception: 5
   - Survival: 1
   - Deception: -1
   - Intimidation: -1
@@ -358,4 +358,9 @@ spell_slots:
     max: 1
     used: 0
     templateMax: 1
+saves_4:
+  - Strength: 3
+  - Constitution: 4
+senses: Darkvision 60 ft., Passive Perception 15, Passive Insight 11, Passive Stealth 12
+languages: Common, Dwarvish
 ---
