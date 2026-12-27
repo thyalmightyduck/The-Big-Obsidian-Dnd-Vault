@@ -1,4 +1,5 @@
 views:
   - type: cards
     name: View
-    image: note.picture
+    image: file.file
+    imageFit: contain
