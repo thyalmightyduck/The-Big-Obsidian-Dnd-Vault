@@ -60,4 +60,101 @@ spellcasting:
 
       Fire Play. You light or snuff out a candle, a torch, or a campfire.
   - name: Fire Bolt
+    spell_atk_bonus: "+7"
+    damage: 2d10 Fire
+    range: 120 ft.
+    casting_time: Action
+    componenets: Vocal, Semantic
+    duration: Instantaneous
+    school: Evocation
+    desc: |-
+      You hurl a mote of fire at a creature or an object within range. Make a ranged spell attack against the target. On a hit, the target takes 1d10 Fire damage. A flammable object hit by this spell starts burning if it isn’t being worn or carried.
+
+      Cantrip Upgrade. The damage increases by 1d10 when you reach levels 5 (2d10), 11 (3d10), and 17 (4d10).
+  - name: Frostbite
+    spell_save_dc: CON 15
+    damage: 2d6 Cold
+    range: 60 ft.
+    casting_time: Action
+    componenets: Vocal, Semantic
+    duration: Instantaneous
+    school: Evocation
+    desc: |-
+      You cause numbing frost to form on one creature that you can see within range. The target must make a Constitution saving throw. On a failed save, the target takes 1d6 cold damage, and it has disadvantage on the next weapon attack roll it makes before the end of its next turn.
+
+      The spell’s damage increases by 1d6 when you reach 5th level (2d6), 11th level (3d6), and 17th level (4d6).
+  - name: Light
+    effects: Creation
+    range: Touch
+    casting_time: Action
+    componenets: Vocal, Material
+    material_com: a firefly of phosphorescent moss
+    duration: 1 hour
+    school: Evocation
+    desc: |-
+      You touch one Large or smaller object that isn’t being worn or carried by someone else. Until the spell ends, the object sheds Bright Light in a 20-foot radius and Dim Light for an additional 20 feet. The light can be colored as you like.
+
+      Covering the object with something opaque blocks the light. The spell ends if you cast it again.
+  - name: Mage Hand
+    effects: Utility
+    range: 30 ft.
+    casting_time: Action
+    componenets: Vocal, Semantic
+    duration: 1 Minute
+    school: Conjuration
+    desc: |-
+      A spectral, floating hand appears at a point you choose within range. The hand lasts for the duration. The hand vanishes if it is ever more than 30 feet away from you or if you cast this spell again.
+
+      When you cast the spell, you can use the hand to manipulate an object, open an unlocked door or container, stow or retrieve an item from an open container, or pour the contents out of a vial.
+
+      As a Magic action on your later turns, you can control the hand thus again. As part of that action, you can move the hand up to 30 feet.
+
+      The hand can’t attack, activate magic items, or carry more than 10 pounds.
+  - name: Mending
+    effects: Utility
+    range: Touch
+    casting_time: 1 minute
+    componenets: Vocal, Semantic, Material
+    material_com: two lodestones
+    duration: Instantaneous
+    school: Transmutation
+    desc: |-
+      This spell repairs a single break or tear in an object you touch, such as a broken chain link, two halves of a broken key, a torn cloak, or a leaking wineskin. As long as the break or tear is no larger than 1 foot in any dimension, you mend it, leaving no trace of the former damage.
+
+      This spell can physically repair a magic item, but it can’t restore magic to such an object.
+  - name: Sacred Flame
+    spell_save_dc: DEX 15
+    damage: 2d8 Radiant
+    range: 60 ft.
+    casting_time: Action
+    componenets: Vocal, Semantic
+    duration: Instantaneous
+    school: Evocation
+    desc: |-
+      Flame-like radiance descends on a creature that you can see within range. The target must succeed on a Dexterity saving throw or take 1d8 Radiant damage. The target gains no benefit from Half Cover or Three-Quarters Cover for this save.
+
+      Cantrip Upgrade. The damage increases by 1d8 when you reach levels 5 (2d8), 11 (3d8), and 17 (4d8).
+  - name: Spare the Dying
+    effects: Healing
+    range: 15 ft.
+    casting_time: Action
+    componenets: Vocal, Semantic
+    duration: Instantaneous
+    school: Necromancy
+    desc: |-
+      Choose a creature within range that has 0 Hit Points and isn’t dead. The creature becomes Stable.
+
+      Cantrip Upgrade. The range doubles when you reach levels 5 (30 feet), 11 (60 feet), and 17 (120 feet).
+  - name: True Strike
+    damage: 1d6+3 Radiant
+    range: Self
+    casting_time: Aciton
+    componenets: Semantic, Material
+    material_com: a weapon with which you have proficiency and that is worth 1+ CP
+    duration: Instantaneous
+    school: Divination
+    desc: |-
+      Guided by a flash of magical insight, you make one attack with the weapon used in the spell’s casting. The attack uses your spellcasting ability for the attack and damage rolls instead of using Strength or Dexterity. If the attack deals damage, it can be Radiant damage or the weapon’s normal damage type (your choice).
+
+      Cantrip Upgrade. Whether you deal Radiant damage or the weapon’s normal damage type, the attack deals extra Radiant damage when you reach levels 5 (1d6), 11 (2d6), and 17 (3d6).
 ---
