@@ -1,9 +1,13 @@
 ---
 tags:
-  - 
-Progress: In Progress
+  - Items
+  - Treasure
+  - ArtObject
+  - PSX
+Progress:
+  - Game Ready
 ItemType: Treasures
-Price:
+Price: "~"
 ItemDesc:
 ItemWeight:
 Source:

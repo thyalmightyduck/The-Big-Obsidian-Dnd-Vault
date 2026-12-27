@@ -1,7 +1,7 @@
 
 # Characters
-- [[Goobus Scion Of Brainrot]]
-- [[Ibrahim Canoo]]
+- [[2 Characters/Executive Outcomes/Goobus Scion Of Brainrot]]
+- [[2 Characters/Executive Outcomes/Ibrahim Canoo]]
 - [[Morwunax Kromphujarod]]
 - [[Wormomancer]]
 - [[Yohn Mclovin]]

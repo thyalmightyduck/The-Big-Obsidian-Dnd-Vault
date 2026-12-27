@@ -2,10 +2,10 @@ views:
   - type: table
     name: View
     groupBy:
-      property: Source
+      property: Progress
       direction: ASC
     groupOrder:
-      - Humblewood Tales
+      - In Progress
     order:
       - file.name
       - Progress
