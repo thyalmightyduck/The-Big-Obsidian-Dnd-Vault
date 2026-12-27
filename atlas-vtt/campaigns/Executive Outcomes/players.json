@@ -13,9 +13,7 @@
     "lmsoyqpc2xgmnas24t6q": {
       "name": "Duck",
       "code": "352889",
-      "characters": [
-        "token-1796590335815-1vl1ze"
-      ],
+      "characters": [],
       "addedAt": 1797455896798
     }
   },
@@ -26,7 +24,8 @@
       "tok_1797028907221_yftnjcv5l": true,
       "tok_1797045333752_gtcnygmce": true,
       "tok_1797047230931_5xfp61ymk": true,
-      "tok_1797110978444_bb2hcu40k": true
+      "tok_1797110978444_bb2hcu40k": true,
+      "tok_1798398308445_hvjsaqdn6": true
     },
     "atlas-vtt/collections/Default/scenes/Circus Tent   Carnival   Night   32x44.atlasmap": {
       "tok_1796935930080_8bdu06uny": true
