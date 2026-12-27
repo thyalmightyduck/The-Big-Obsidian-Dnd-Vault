@@ -8,13 +8,14 @@ Price:
 ItemDesc:
 ItemWeight:
 Source:
-picture:
+picture: +1 Weapon BGR PNG.png
 Weapon Property:
 WeaponDamage:
 WeaponMastery:
 WeaponType:
 Store:
 ---
+#### +1 Antimatter Rifle
 *Weapon ([[Antimatter Rifle]]), Uncommon*
 **Weapon:** 6d8 Necrotic Futuristic, Martial Weapon, Ranged Weapon, Firearm
 **Properties:** Ammunition (120/360 ft.; Energy Cell), Reload (2 shots), Two‑Handed
@@ -32,3 +33,5 @@ You have a +1 bonus to attack and damage rolls made with this magic weapon.
 **Two-Handed.** A Two-Handed weapon requires two hands when you attack with it.
 
 **Mastery: Sap.** If you hit a creature with this weapon, that creature has [[Disadvantage]] on its next attack roll before the start of your next turn.
+
+![[+1 Weapon BGR PNG.png]]
