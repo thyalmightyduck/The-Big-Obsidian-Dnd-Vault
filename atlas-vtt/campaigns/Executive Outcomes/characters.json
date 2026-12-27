@@ -65,6 +65,22 @@
           "max": 16
         }
       }
+    },
+    "token-1797806471556-ojxxj1": {
+      "resources": {
+        "hp": {
+          "current": 65,
+          "max": 65
+        }
+      }
+    },
+    "token-1797807226419-6ojvog": {
+      "resources": {
+        "hp": {
+          "current": 57,
+          "max": 57
+        }
+      }
     }
   }
 }
