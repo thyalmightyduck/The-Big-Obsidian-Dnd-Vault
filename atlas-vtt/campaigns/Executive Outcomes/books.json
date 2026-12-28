@@ -249,77 +249,6 @@
         }
       ]
     },
-    "token-1797806471556-ojxxj1": {
-      "items": [
-        {
-          "id": "52a00d5fb513c2eb64c4f252",
-          "name": "Riptide Crossbow",
-          "type": "Weapon",
-          "rarity": "Rare",
-          "tone": "rare",
-          "price": "4,050 GP",
-          "description": null,
-          "properties": [
-            {
-              "label": "WeaponDamage",
-              "value": "1d10 Piercing"
-            }
-          ],
-          "at": 1798432474075
-        },
-        {
-          "id": "3336cb29a698dc00996e82d8",
-          "name": "Ring of Water Walking",
-          "type": "Ring",
-          "rarity": "Uncommon",
-          "tone": "uncommon",
-          "price": "200 GP",
-          "description": null,
-          "properties": [
-            {
-              "label": "ItemDesc",
-              "value": "While wearing this ring, you cast *Water Walk* from it, targeting only yourself."
-            }
-          ],
-          "at": 1798432811458
-        }
-      ],
-      "notes": [],
-      "pins": [],
-      "purse": [
-        {
-          "name": "Gold",
-          "amount": 18632
-        },
-        {
-          "name": "Silver",
-          "amount": 16
-        },
-        {
-          "name": "Copper",
-          "amount": 99
-        }
-      ],
-      "slots": {
-        "hidden": [],
-        "own": [
-          {
-            "id": "a0cf0a57e3b2f0091f9ead37",
-            "name": "Main hand"
-          }
-        ]
-      },
-      "equipped": [
-        {
-          "slot": "main-hand",
-          "item": "52a00d5fb513c2eb64c4f252"
-        },
-        {
-          "slot": "ring-1",
-          "item": "3336cb29a698dc00996e82d8"
-        }
-      ]
-    },
     "player:qnmlxcfilivljxmft4xq": {
       "items": [],
       "notes": [
@@ -421,6 +350,97 @@
         "own": []
       },
       "equipped": []
+    },
+    "token-1797806471556-ojxxj1": {
+      "items": [
+        {
+          "id": "52a00d5fb513c2eb64c4f252",
+          "name": "Riptide Crossbow",
+          "type": "Weapon",
+          "rarity": "Rare",
+          "tone": "rare",
+          "price": "4,050 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "WeaponDamage",
+              "value": "1d10 Piercing"
+            }
+          ],
+          "at": 1798432474075
+        },
+        {
+          "id": "3336cb29a698dc00996e82d8",
+          "name": "Ring of Water Walking",
+          "type": "Ring",
+          "rarity": "Uncommon",
+          "tone": "uncommon",
+          "price": "200 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "While wearing this ring, you cast *Water Walk* from it, targeting only yourself."
+            }
+          ],
+          "at": 1798432811458
+        },
+        {
+          "id": "f03ef856d12d467f536a5773",
+          "name": "Boots Of Elvenkind",
+          "type": "Wondrous Item",
+          "rarity": "Uncommon",
+          "tone": "uncommon",
+          "price": "400 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "While you wear these boots, your steps make no sound, regardless of the surface you are moving across. You also have [[Advantage]] on Dexterity ([[Stealth]]) checks."
+            },
+            {
+              "label": "ItemWeight",
+              "value": "~"
+            }
+          ],
+          "at": 1798489605269
+        }
+      ],
+      "notes": [],
+      "pins": [],
+      "purse": [
+        {
+          "name": "Gold",
+          "amount": 18632
+        },
+        {
+          "name": "Silver",
+          "amount": 16
+        },
+        {
+          "name": "Copper",
+          "amount": 99
+        }
+      ],
+      "slots": {
+        "hidden": [],
+        "own": [
+          {
+            "id": "a0cf0a57e3b2f0091f9ead37",
+            "name": "Main hand"
+          }
+        ]
+      },
+      "equipped": [
+        {
+          "slot": "main-hand",
+          "item": "52a00d5fb513c2eb64c4f252"
+        },
+        {
+          "slot": "ring-1",
+          "item": "3336cb29a698dc00996e82d8"
+        }
+      ]
     }
   }
 }
