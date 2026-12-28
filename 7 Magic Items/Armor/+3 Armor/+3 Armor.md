@@ -28,7 +28,7 @@ You have a +3 bonus to AC while wearing this armor.
 - *Chain Mail* (*+3 Chain Mail*)
 - *Chain Shirt* (*+3 Chain Shirt*)
 - *Double Mail* (*+3 Double Mail*)
-- *Half Plate Armor* (*+3 Half Plate Armor*)
+- *[[Half Plate Armor]]* (*[[+3 Half Plate Armor]]*)
 - *Hardened Mail Shirt* (*+3 Hardened Mail Shirt*)
 - *Hide Armor* (*+3 Hide Armor*)
 - *Leather Armor* (*+3 Leather Armor*)

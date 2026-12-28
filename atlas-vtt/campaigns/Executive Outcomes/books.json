@@ -1257,6 +1257,70 @@
             }
           ],
           "at": 1798494380765
+        },
+        {
+          "id": "b3893314bf637436bfc2e8c9",
+          "name": "Maxim Devinctio",
+          "type": "Weapon",
+          "rarity": "Very Rare",
+          "tone": "epic",
+          "price": "40,000 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "WeaponDamage",
+              "value": "2d6 Bludgeoning (2d8 or 3d8 Radiant)"
+            },
+            {
+              "label": "ItemDesc",
+              "value": "This enormous wooden stake is carved from an ancient heartwood tree and bound with iron bands etched in binding runes You gain a +2 bonus to attack and damage rolls made with this magic weapon **Bindi"
+            },
+            {
+              "label": "ItemWeight",
+              "value": "10 lb."
+            }
+          ],
+          "at": 1798495663539
+        },
+        {
+          "id": "3b9eadd05829150c1aa48c99",
+          "name": "Chthonian Chains",
+          "type": "Armor",
+          "rarity": "Legendary",
+          "tone": "legendary",
+          "price": "200,000 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "The Ever Burning Plate Armor Depicts Three Canine Heads With Serpentine Chains Draping From Their Maws Covering The Wearer’s Arms. While Wearing This Armor You Gain A +3 Bonus To Your AC And You Have"
+            },
+            {
+              "label": "ItemWeight",
+              "value": "~"
+            }
+          ],
+          "at": 1798496395788
+        },
+        {
+          "id": "61314d4854dd5f6faa0e277c",
+          "name": "Iron Pot",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "2 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "An Iron Pot holds up to 1 gallon."
+            },
+            {
+              "label": "ItemWeight",
+              "value": "10 lb."
+            }
+          ],
+          "at": 1798496482048
         }
       ],
       "notes": [],
