@@ -391,21 +391,17 @@ tab_5:
       Using a Higher-Level Spell Slot. The initial damage increases by 2d4 for each spell slot level above 4.
 spell_slots:
   - name: 1st Level
-    max: 1
+    max: 4
     used: 0
-    templateMax: 1
   - name: 2nd Level
-    max: 1
+    max: 3
     used: 0
-    templateMax: 1
   - name: 3rd Level
-    max: 1
+    max: 3
     used: 0
-    templateMax: 1
   - name: 4th Level
-    max: 1
+    max: 2
     used: 0
-    templateMax: 1
   - name: 5th Level
     max: 1
     used: 0

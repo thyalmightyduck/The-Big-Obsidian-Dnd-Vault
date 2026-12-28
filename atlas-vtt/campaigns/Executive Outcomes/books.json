@@ -198,6 +198,30 @@
         "own": []
       },
       "equipped": []
+    },
+    "player:t62agbxzn5vw46ss3mcq": {
+      "items": [],
+      "notes": [
+        {
+          "id": "b8caa37749bbd8adac4dc617",
+          "title": "Cocky talky",
+          "body": "",
+          "at": 1798422712760
+        },
+        {
+          "id": "91ea5b0ceee4b0440ae74d83",
+          "title": "Watch of borrowed time",
+          "body": "4 charges, once per round on turn expend charge and steal fragment of time from creature within 60ft the target must make con saving throw based on action type being stoled. action, bonus action, reaction.",
+          "at": 1798422729955
+        }
+      ],
+      "pins": [],
+      "purse": [],
+      "slots": {
+        "hidden": [],
+        "own": []
+      },
+      "equipped": []
     }
   }
 }
