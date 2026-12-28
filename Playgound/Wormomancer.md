@@ -4,8 +4,8 @@ atlas-template: 5e-2024-rules-fixed-j4zhwk
 name: Wormomancer
 image: atlas-vtt/assets/Wormomancer_1792266772116_spy44u.webp
 type: Worm
-cr: Wizard/Fighter Lvl 8
-hp: 86
+cr: Wizard/Fighter Lvl 9
+hp: 96
 size: Small
 ac: 20
 initiative: 2
