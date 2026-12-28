@@ -10,12 +10,6 @@
       ],
       "addedAt": 1797028770154
     },
-    "lmsoyqpc2xgmnas24t6q": {
-      "name": "Duck",
-      "code": "352889",
-      "characters": [],
-      "addedAt": 1797455896798
-    },
     "kfgsha3tamuhbo6o7j6q": {
       "name": "JinHoq",
       "code": "524118",
@@ -39,6 +33,14 @@
         "token-1797024019286-0ul25e"
       ],
       "addedAt": 1798422754242
+    },
+    "qnmlxcfilivljxmft4xq": {
+      "name": "Goobus",
+      "code": "458560",
+      "characters": [
+        "token-1797806471556-ojxxj1"
+      ],
+      "addedAt": 1798423196428
     }
   },
   "link": "ddbbbtquyvhzgjfp4n2pigxn6q",
