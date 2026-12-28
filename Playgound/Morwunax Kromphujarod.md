@@ -122,15 +122,7 @@ tab_2_3:
     atk_bonus_dc: 1D20 + 4 + 4 + 2 + 3
     damage: 1D8 + 3 + 4
     range: 150 / 600 ft
-  - name: +3 Longbow Attack Hunter's Mark
-    atk_bonus_dc: 1D20 + 4 + 4 + 2 + 3
-    damage: 1D8 + 1D6 + 3 + 4
-    range: 150 / 600 ft
-  - name: +3 Longbow Attack Dreadful Strike
-    atk_bonus_dc: 1D20 + 4 + 4 + 2 + 3
-    damage: 1D8 + 1D4 + 3 + 4
-  - name: +3 Longbow Attack Hunter's Mark + Dreadful Strike
-    atk_bonus_dc: 1D20 + 4 + 4 + 2 + 3
-    damage: 1D8 + 1D6 + 1D4 + 3 + 4
-    range: 150 / 600 ft
+    desc: |-
+      Hunter's Mark Target Takes an Additional 1D6 Force Damage.
+      1 Attack per turn can be a Dreadful Strike (1D4 Psychic Damage).
 ---
