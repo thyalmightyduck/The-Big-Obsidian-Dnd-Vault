@@ -1,5 +1,22 @@
 ---
-Progress: In Progress
+Progress:
+  - Game Ready
+tags:
+  - Items
+  - Vehicle
+  - WoW
+Rarity: Mundane
+ItemType: Vehicle
+Price: "~"
+ItemDesc: |-
+  Speed: 4 mph
+  Carrying Capacity: 3/20 ton cargo
+  Crew 1, AC 19, HP 27
+ItemWeight: "~"
+Source: "D&D: World of Warcraft (WoW)"
+picture:
+Store:
+  - General Store
 ---
 #### Flying Machine
 

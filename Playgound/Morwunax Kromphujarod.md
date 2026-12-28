@@ -7,7 +7,7 @@ cr: Level 8
 type: Brass Dragonborn
 hp: 64
 size: Medium
-ac: 16
+ac: 19
 initiative: 4
 speed: "40"
 stats:
@@ -63,6 +63,20 @@ tab_2_2:
 
       Using a Higher-Level Spell Slot. Your Concentration can last longer with a spell slot of level 3-4 (up to 8 hours) or 5+ (up to 24 hours).
   - name: "Charm Person"
+  - name: Cure Wounds
+    damage: 2D8 + 2
+    effects: Regain Hitpoints
+    range: Touch
+    casting_time: Action
+    componenets:
+      - Vocal
+      - Semantic
+    duration: Instantanious
+    school: Abjuration
+    desc: |-
+      A creature you touch regains a number of Hit Points equal to 2d8 plus your spellcasting ability modifier.
+
+      Using a Higher-Level Spell Slot. The healing increases by 2d8 for each spell slot level above 1.
 spellcasting: []
 spell_slots:
   - name: 1st Level
@@ -103,4 +117,12 @@ hit_dice: "8d8"
 spellcasting_4: []
 saving_throw_proficiencies:
   - STR: "2"
+tab_2_3:
+  - name: +3 Longbow Attack
+    atk_bonus_dc: 1D20 + 4 + 4 + 2 + 3
+    damage: 1D8 + 3 + 4
+    range: 150 / 600 ft
+    desc: |-
+      Hunter's Mark Target Takes an Additional 1D6 Force Damage.
+      1 Attack per turn can be a Dreadful Strike (1D4 Psychic Damage).
 ---

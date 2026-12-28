@@ -1,13 +1,19 @@
 ---
 tags:
-  - 
-Progress: In Progress
+  - Items
+  - Vehicle
+  - FRAiF
+Progress:
+  - Game Ready
 Rarity: Mundane
-ItemType:
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+ItemType: Vehicle
+Price: 20,000 GP
+ItemDesc: |-
+  Speed: 2 mph
+  Carrying Capacity: 100 tons cargo, 20 passengers
+  Crew 20, AC 15, HP 400, Damage Threshold 20
+ItemWeight: "~"
+Source: "Forgotten Realms: Adventures in Faerûn (FRAiF)"
 picture:
 Store:
 ---

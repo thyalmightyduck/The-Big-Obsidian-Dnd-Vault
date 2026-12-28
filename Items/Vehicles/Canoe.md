@@ -1,13 +1,21 @@
 ---
 tags:
-  - 
-Progress: In Progress
+  - Items
+  - Vehicle
+  - ToA
+Progress:
+  - Game Ready
 Rarity: Mundane
-ItemType:
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+ItemType: Vehicle
+Price: 50 GP
+ItemDesc: |-
+  Vehicle (Water), 50 GP, 100 lb.
+
+  Speed: 2 mph
+  Carrying Capacity: 6 passengers
+  Crew 1, AC 11, HP 50
+ItemWeight: "~"
+Source: Tomb of Annihilation (ToA)
 picture:
 Store:
 ---

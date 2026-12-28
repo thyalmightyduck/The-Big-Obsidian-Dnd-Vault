@@ -7,14 +7,14 @@ tags:
 Rarity: Mundane
 Progress: In Progress
 ItemType: Treasures
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+Price: 25 GP
+ItemDesc: "***Treasure (Art Object).*** Idols cast of solid gold, necklaces studded with precious stones, paintings of ancient kings, bejeweled dishes—art objects include all these and more."
+ItemWeight: "~"
+Source: Dungeon Master's Guide 2024 (DMG24)
 picture:
 Store:
+  - General Store
 ---
-# Dungeon Master’s Guide 2024 (DMG24)
 #### Pair of engraved bone dice
 ***Treasure (Art Object), 25 GP***
 

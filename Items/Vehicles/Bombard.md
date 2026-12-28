@@ -1,15 +1,24 @@
 ---
 tags:
-  - 
-Progress: In Progress
+  - Items
+  - Vehicle
+  - AAG
+Progress:
+  - Game Ready
 Rarity: Mundane
-ItemType:
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+ItemType: Vehicle
+Price: 50,000 GP
+ItemDesc: |-
+  Vehicle (Space), 50,000 GP
+
+  Speed: 4 mph
+  Carrying Capacity: 150 tons cargo
+  Crew 12, AC 15, HP 300, Damage Threshold 20
+ItemWeight: "~"
+Source: Astral Adventurer's Guide (AAG)
 picture:
 Store:
+  - General Store
 ---
 #### Bombard
 

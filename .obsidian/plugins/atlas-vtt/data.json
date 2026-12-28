@@ -30,7 +30,7 @@
   "sound": {
     "musicDb": 0,
     "ambienceDb": -6,
-    "masterDb": -15.5,
+    "masterDb": 6,
     "fadeSeconds": 4,
     "crossfadeSeconds": 4,
     "followScenes": true
@@ -45,7 +45,7 @@
   "diceFont": "medieval",
   "initiativeDock": "bottom",
   "initiativeBanner": true,
-  "initiativeMovesOnTurn": false,
+  "initiativeMovesOnTurn": true,
   "experimental": {
     "dynamicLighting": true,
     "statblockEditor": true,
@@ -81,7 +81,7 @@
     "showTokenNameplates": true,
     "showNotePreviews": false,
     "showWidgets": true,
-    "showInitiative": false,
+    "showInitiative": true,
     "showDiceRolls": true,
     "showCommandPalette": false,
     "showCursors": false,

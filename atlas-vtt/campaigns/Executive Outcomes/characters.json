@@ -5,8 +5,8 @@
     "token-1792266772407-vopjx6": {
       "resources": {
         "hp": {
-          "current": 86,
-          "max": 86
+          "current": 61,
+          "max": 96
         },
         "ac": {
           "current": 20,
@@ -33,7 +33,7 @@
     "token-1792266772407-2ld5mc": {
       "resources": {
         "hp": {
-          "current": 63,
+          "current": 27,
           "max": 64
         },
         "ac": {
@@ -71,6 +71,10 @@
         "hp": {
           "current": 65,
           "max": 65
+        },
+        "ac": {
+          "current": 14,
+          "max": 14
         }
       }
     },
@@ -79,6 +83,10 @@
         "hp": {
           "current": 57,
           "max": 57
+        },
+        "ac": {
+          "current": 14,
+          "max": 14
         }
       }
     }

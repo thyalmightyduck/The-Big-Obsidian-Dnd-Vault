@@ -1,15 +1,22 @@
 ---
 tags:
-  - 
-Progress: In Progress
+  - Items
+  - Vehicle
+  - PHB24
+Progress:
+  - Game Ready
 Rarity: Mundane
-ItemType:
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+ItemType: Vehicle
+Price: 3,000 GP
+ItemDesc: |-
+  Speed: 1 mph
+  Carrying Capacity: 1/2 ton cargo, 6 passengers
+  Crew 1, AC 15, HP 100, Damage Threshold 10
+ItemWeight: "~"
+Source: Player's Handbook 2024 (PHB24)
 picture:
 Store:
+  - General Store
 ---
 #### Keelboat
 
