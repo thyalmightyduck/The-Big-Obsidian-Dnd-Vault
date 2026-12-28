@@ -1321,6 +1321,161 @@
             }
           ],
           "at": 1798496482048
+        },
+        {
+          "id": "c710152111711d9f0f912d4f",
+          "name": "Potion Of Healing",
+          "type": "Potion",
+          "rarity": "Common",
+          "tone": "common",
+          "price": "50 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "WeaponDamage",
+              "value": "2d4+2 Healing"
+            },
+            {
+              "label": "ItemDesc",
+              "value": "This potion is a magic item. As a Bonus Action, you can drink it or administer it to another creature within 5 feet of yourself. The creature that drinks the magical red fluid in this vial regains 2d4"
+            },
+            {
+              "label": "ItemWeight",
+              "value": "1/2 lb."
+            }
+          ],
+          "at": 1798496935940
+        },
+        {
+          "id": "f10af40527561cbe2eebbf3c",
+          "name": "Shovel",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "2 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "Working for 1 hour, you can use a Shovel to dig a hole that is 5 feet on each side in soil or similar material."
+            },
+            {
+              "label": "ItemWeight",
+              "value": "5 lb."
+            }
+          ],
+          "at": 1798496953282
+        },
+        {
+          "id": "a2127c6ece2a298cae6e6d2f",
+          "name": "Woodcarver's Tools",
+          "type": "Artisan's Tools",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "1 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "- **Ability:** Dexterity - **Utilize:** Carve a pattern in wood (DC 10) - **Craft:** *Club*, *Greatclub*, *Quarterstaff*, Ranged weapons (except *Pistol*, *Musket*, and *Sling*), *Arcane Focus*, *Arro"
+            },
+            {
+              "label": "ItemWeight",
+              "value": "5 lb."
+            }
+          ],
+          "at": 1798496959694
+        },
+        {
+          "id": "02b1cdc703fd10a782cdaa08",
+          "name": "Snowshoes",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "35 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "While wearing snowshoes, you can ignore Difficult Terrain from deep snow. You have Disadvantage on Dexterity saves and checks while wearing snowshoes."
+            },
+            {
+              "label": "ItemWeight",
+              "value": "4 lb."
+            }
+          ],
+          "at": 1798496986017
+        },
+        {
+          "id": "98aed582a2382fd5398c058e",
+          "name": "Clothing, cold weather",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "10 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "This outfit consists of a heavy fur coat or cloak over layers of wool clothing, as well as a fur-lined hat or hood, goggles, and fur-lined leather boots and gloves. As long as cold weather clothing re"
+            },
+            {
+              "label": "ItemWeight",
+              "value": "5 lb."
+            }
+          ],
+          "at": 1798497033289
+        },
+        {
+          "id": "34fac09fd8f6e6aea999c0b2",
+          "name": "Warm Ring",
+          "type": null,
+          "rarity": null,
+          "tone": null,
+          "price": null,
+          "description": null,
+          "properties": [],
+          "at": 1798497147943
+        },
+        {
+          "id": "0a4118fbd7e919e54aac60da",
+          "name": "Bedroll",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "1 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "A Bedroll sleeps one Small or Medium creature. While in a Bedroll, you automatically succeed on [[saving throws]] against [[extreme cold]]"
+            },
+            {
+              "label": "ItemWeight",
+              "value": "7 lb."
+            }
+          ],
+          "at": 1798497162025
+        },
+        {
+          "id": "bedf5d69294bc53e19fcc8a8",
+          "name": "Mess Kit",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "2 SP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "This tin box contains a cup and simple cutlery. The box clamps together, and one side can be used as a cooking pan and the other as a plate or shallow bowl."
+            },
+            {
+              "label": "ItemWeight",
+              "value": "1 lb."
+            }
+          ],
+          "at": 1798497843287
         }
       ],
       "notes": [],

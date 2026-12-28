@@ -13,7 +13,7 @@ ItemDesc: This potion is a magic item. As a Bonus Action, you can drink it or ad
 ItemWeight: 1/2 lb.
 Source: Dungeon Master's Guide 2024 (DMG24)
 picture: Potion Of Healing BGR PNG.png
-Rarity: Uncommon
+Rarity: Common
 Store:
   - Herbalist
 Requires Attunement: true
