@@ -948,6 +948,137 @@
             }
           ],
           "at": 1798492119395
+        },
+        {
+          "id": "834a2e92025fd050626d52c7",
+          "name": "Oil",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "1 SP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "You can douse a creature, object, or space with Oil or use it as fuel, as detailed below."
+            },
+            {
+              "label": "ItemWeight",
+              "value": "1 lb."
+            }
+          ],
+          "at": 1798493159610
+        },
+        {
+          "id": "bb7b7dd0ff3c331dea05ba2c",
+          "name": "Rations",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "5 SP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "Rations consist of travel-ready food, including jerky, dried fruit, hardtack, and nuts. See \"Malnutrition\" for the risks of not eating."
+            },
+            {
+              "label": "ItemWeight",
+              "value": "2 lb."
+            }
+          ],
+          "at": 1798493164042
+        },
+        {
+          "id": "f361e61732d413b6fb8892a2",
+          "name": "Rope",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "1 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "As a Utilize action, you can tie a knot with Rope if you succeed on a DC 10 Dexterity (Sleight of Hand) check. The Rope can be burst with a successful DC 20 Strength (Athletics) check."
+            },
+            {
+              "label": "ItemWeight",
+              "value": "5 lb."
+            }
+          ],
+          "at": 1798493168714
+        },
+        {
+          "id": "82a0d442f306ca5a5e03197a",
+          "name": "Tinderbox",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "5 SP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "A Tinderbox is a small container holding flint, fire steel, and tinder (usually dry cloth soaked in light oil) used to kindle a fire. Using it to light a *Candle*, *Lamp*, *Lantern*, or *Torch*—or any"
+            },
+            {
+              "label": "ItemWeight",
+              "value": "1 lb."
+            }
+          ],
+          "at": 1798493173196
+        },
+        {
+          "id": "f3b37936b1f88504b3e8f340",
+          "name": "Torch",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "1 CP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "A Torch burns for 1 hour, casting Bright Light in a 20-foot radius and Dim Light for an additional 20 feet. When you take the Attack action, you can attack with the Torch, using it as a Simple Melee w"
+            },
+            {
+              "label": "ItemWeight",
+              "value": "1 lb."
+            }
+          ],
+          "at": 1798493177978
+        },
+        {
+          "id": "2e0a392e3d35554e7a4f857b",
+          "name": "Waterskin",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "2 SP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "A Waterskin holds up to 4 pints. If you don't drink sufficient water, you risk dehydration."
+            },
+            {
+              "label": "ItemWeight",
+              "value": "5 lb. (full)"
+            }
+          ],
+          "at": 1798493182000
+        },
+        {
+          "id": "d4db0285b03b2fce0aa4df50",
+          "name": "Key to Door 15 - Crypt",
+          "type": null,
+          "rarity": null,
+          "tone": null,
+          "price": null,
+          "description": null,
+          "properties": [],
+          "at": 1798493213898
         }
       ],
       "notes": [],
@@ -989,6 +1120,153 @@
           "item": "f03ef856d12d467f536a5773"
         }
       ]
+    },
+    "token-1797024019286-0ul25e": {
+      "items": [
+        {
+          "id": "df4d0e66962b36db62728dec",
+          "name": "Bloodrage Greataxe",
+          "type": "Weapon",
+          "rarity": "Uncommon",
+          "tone": "uncommon",
+          "price": "400 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "WeaponDamage",
+              "value": "1d12 Slashing"
+            },
+            {
+              "label": "ItemDesc",
+              "value": "You gain a +2 bonus to attack and damage rolls made with this magic greataxe while you have half your hit points or fewer. ***Heavy.*** Creatures that are Small or Tiny have disadvantage on attack rol"
+            },
+            {
+              "label": "ItemWeight",
+              "value": "7 lb."
+            }
+          ],
+          "at": 1798493545980
+        },
+        {
+          "id": "9ad844464de1888a09bd86da",
+          "name": "Potion of Greater Healing",
+          "type": "Potion",
+          "rarity": "Uncommon",
+          "tone": "uncommon",
+          "price": "200 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "You regain 4d4 + 4 Hit Points when you drink this potion. The potion's red liquid glimmers when agitated."
+            },
+            {
+              "label": "ItemWeight",
+              "value": "1/2 lb."
+            }
+          ],
+          "at": 1798493908475
+        },
+        {
+          "id": "dc94288f64daf862095176c6",
+          "name": "5 Brap Coins",
+          "type": null,
+          "rarity": null,
+          "tone": null,
+          "price": null,
+          "description": null,
+          "properties": [],
+          "at": 1798493932575
+        },
+        {
+          "id": "79c5b5e40fa0d71626793870",
+          "name": "Alchemist's Supplies",
+          "type": "Artisan's Tools",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "50 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "- **Ability:** Intelligence - **Utilize:** Identify a substance (DC 15), or start a fire (DC 15) - **Craft:** *Acid*, *Alchemist's Fire*, *Component Pouch*, *Oil*, *Paper*, *Perfume* ***Artisan's Tool"
+            },
+            {
+              "label": "ItemWeight",
+              "value": "8 lb."
+            }
+          ],
+          "at": 1798493951273
+        },
+        {
+          "id": "584df9c973ff2411d12e5e6c",
+          "name": "Common Clothes",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "5 SP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemWeight",
+              "value": "3 lb."
+            }
+          ],
+          "at": 1798493966331
+        },
+        {
+          "id": "e986d05face8aeff85cd43f3",
+          "name": "Bolts (20)",
+          "type": "Ammunition",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "1 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "Crossbow bolts are used with a weapon that has the ammunition property to make a ranged attack. Each time you attack with the weapon, you expend one piece of ammunition. Drawing the ammunition from a"
+            },
+            {
+              "label": "ItemWeight",
+              "value": "1/2 lb."
+            }
+          ],
+          "at": 1798494045265
+        },
+        {
+          "id": "644fff7c23f548c2483ca617",
+          "name": "Light Crossbow",
+          "type": "Weapon",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "25 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "WeaponDamage",
+              "value": "1d8 Piercing"
+            },
+            {
+              "label": "ItemDesc",
+              "value": "***Range.*** A Range weapon has a range in parentheses after the Ammunition or Thrown property. The range lists two numbers. The first is the weapon's normal range in feet, and the second is the weapo"
+            },
+            {
+              "label": "ItemWeight",
+              "value": "5 lb."
+            }
+          ],
+          "at": 1798494380765
+        }
+      ],
+      "notes": [],
+      "pins": [],
+      "purse": [],
+      "slots": {
+        "hidden": [],
+        "own": []
+      },
+      "equipped": []
     }
   }
 }
