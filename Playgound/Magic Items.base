@@ -4,9 +4,18 @@ views:
     filters:
       and:
         - file.path.startsWith("7 Magic Items")
+        - and:
+            - file.tags.contains("Uncommon")
     groupBy:
       property: Progress
       direction: ASC
     order:
       - file.name
+      - WeaponDamage
+      - ItemDesc
+      - ItemType
+      - Requires Attunement
+      - Weapon Property
+      - WeaponMastery
+      - WeaponType
     image: note.picture

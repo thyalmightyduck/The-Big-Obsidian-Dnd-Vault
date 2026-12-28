@@ -91,108 +91,6 @@
       },
       "equipped": []
     },
-    "player:qnmlxcfilivljxmft4xq": {
-      "items": [],
-      "notes": [
-        {
-          "id": "838d291db2c24bc48921c4c1",
-          "title": "Boots of eleven kind",
-          "body": "While you wear these boots, your steps make no sound, regardless of the surface you are moving across. You also have Advantage on Dexterity (Stealth) checks.",
-          "at": 1798425721368
-        },
-        {
-          "id": "0fa2f207ad18b8293dec4789",
-          "title": "Armblade (Trident)",
-          "body": "An armblade is a magic weapon that attaches to your arm, becoming inseparable from you as long as you're attuned to it. To attune to this item, you must hold it against your forearm for the entire attunement period.\n\nAs a bonus action, you can retract the armblade into your forearm or extend it from there. While it is extended, you can use the weapon as if you were holding it, and you can't use that hand for other purposes.",
-          "at": 1798425766906
-        },
-        {
-          "id": "bbdb8de3790f13ec0560fc38",
-          "title": "Crowbar (2)",
-          "body": "Using a Crowbar gives you Advantage on Strength checks where the Crowbar’s leverage can be applied",
-          "at": 1798425803523
-        },
-        {
-          "id": "0b891180f4a95e35b110fb2b",
-          "title": "Crystal (2)",
-          "body": "An Arcane Focus is bejeweled or carved to channel arcane magic. A Sorcerer, Warlock, or Wizard can use such an item as a Spellcasting Focus",
-          "at": 1798425825201
-        },
-        {
-          "id": "e2237940d2166b3dce5b05da",
-          "title": "Dagger (13)",
-          "body": "Proficiency with a Dagger allows you to add your proficiency bonus to the attack roll for any attack you make with it.\n\nThis weapon has the following mastery property. To use this property, you must have a feature that lets you use it.\n\nNick. When you make the extra attack of the Light property, you can make it as part of the Attack action instead of as a Bonus Action. You can make this extra attack only once per turn.",
-          "at": 1798425866558
-        },
-        {
-          "id": "5a252786f93ae881696692e0",
-          "title": "Spear",
-          "body": "Proficiency with a Spear allows you to add your proficiency bonus to the attack roll for any attack you make with it.\n\nThis weapon has the following mastery property. To use this property, you must have a feature that lets you use it.\n\nSap. If you hit a creature with this weapon, that creature has Disadvantage on its next attack roll before the start of your next turn.",
-          "at": 1798425885979
-        },
-        {
-          "id": "4b627bff419894c3c964047c",
-          "title": "Thieves tools (2)",
-          "body": "Ability: Dexterity\nUtilize: Pick a lock (DC 15), or disarm a trap (DC 15)\n\nIf you have proficiency with a tool, add your Proficiency Bonus to any ability check you make that uses the tool. If you have proficiency in a skill that’s used with that check, you have Advantage on the check too",
-          "at": 1798425915469
-        },
-        {
-          "id": "02eeaf66ad409ffb340783f6",
-          "title": "Travelers clothes (2)",
-          "body": "Traveler’s Clothes are resilient garments designed for travel in various environments",
-          "at": 1798425938034
-        },
-        {
-          "id": "3871f2f6d4e805ef68a910c5",
-          "title": "Festering blade",
-          "body": "Gain A +2 to damage and attacking. three times per day can make a creature make a DC 17 Constitution saving throw. On a failed saving throw creature takes 1d6 necrotic damage",
-          "at": 1798425972338
-        },
-        {
-          "id": "8866bbfd61c522412f1b5a37",
-          "title": "Handmade dragon trinkets",
-          "body": "a bunch of handmade trinkets, usually carved from wood, rocks or other such material",
-          "at": 1798426001281
-        },
-        {
-          "id": "0ba1586d32144c0180ac0be4",
-          "title": "Blue candy rocks (5)",
-          "body": "a blue candy rock of minor enchantments \"magic ready to hold secrets",
-          "at": 1798426034776
-        },
-        {
-          "id": "efb909180903fa42c972e063",
-          "title": "Shiney rock",
-          "body": "a shiney desert rock",
-          "at": 1798426065780
-        },
-        {
-          "id": "e9c3398f26636a2a984f9e04",
-          "title": "Thermal cube",
-          "body": "keeps things warm in a fifteen foot radius",
-          "at": 1798426084987
-        },
-        {
-          "id": "edcbc18db09dfdaed736247d",
-          "title": "Backpacks (2)",
-          "body": "two backpacks",
-          "at": 1798426125480
-        },
-        {
-          "id": "749a9a6fb68f5d53590cc34b",
-          "title": "Pouches (4)",
-          "body": "a bunch of pouches",
-          "at": 1798426140134
-        }
-      ],
-      "pins": [],
-      "purse": [],
-      "slots": {
-        "hidden": [],
-        "own": []
-      },
-      "equipped": []
-    },
     "token-1792266772407-2ld5mc": {
       "items": [
         {
@@ -338,27 +236,60 @@
       },
       "equipped": [
         {
-          "slot": "main-hand",
-          "item": "8670347ea34ac8e383b42a15"
-        },
-        {
           "slot": "armour",
           "item": "78ea57dfeb98bfb79060252d"
         },
         {
           "slot": "ammunition",
           "item": "09465f892ae844fd6cd1ab44"
+        },
+        {
+          "slot": "main-hand",
+          "item": "8670347ea34ac8e383b42a15"
         }
       ]
     },
     "token-1797806471556-ojxxj1": {
-      "items": [],
+      "items": [
+        {
+          "id": "52a00d5fb513c2eb64c4f252",
+          "name": "Riptide Crossbow",
+          "type": "Weapon",
+          "rarity": "Rare",
+          "tone": "rare",
+          "price": "4,050 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "WeaponDamage",
+              "value": "1d10 Piercing"
+            }
+          ],
+          "at": 1798432474075
+        },
+        {
+          "id": "3336cb29a698dc00996e82d8",
+          "name": "Ring of Water Walking",
+          "type": "Ring",
+          "rarity": "Uncommon",
+          "tone": "uncommon",
+          "price": "200 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "While wearing this ring, you cast *Water Walk* from it, targeting only yourself."
+            }
+          ],
+          "at": 1798432811458
+        }
+      ],
       "notes": [],
       "pins": [],
       "purse": [
         {
           "name": "Gold",
-          "amount": 22882
+          "amount": 18632
         },
         {
           "name": "Silver",
@@ -377,6 +308,117 @@
             "name": "Main hand"
           }
         ]
+      },
+      "equipped": [
+        {
+          "slot": "main-hand",
+          "item": "52a00d5fb513c2eb64c4f252"
+        },
+        {
+          "slot": "ring-1",
+          "item": "3336cb29a698dc00996e82d8"
+        }
+      ]
+    },
+    "player:qnmlxcfilivljxmft4xq": {
+      "items": [],
+      "notes": [
+        {
+          "id": "838d291db2c24bc48921c4c1",
+          "title": "Boots of eleven kind",
+          "body": "While you wear these boots, your steps make no sound, regardless of the surface you are moving across. You also have Advantage on Dexterity (Stealth) checks.",
+          "at": 1798425721368
+        },
+        {
+          "id": "0fa2f207ad18b8293dec4789",
+          "title": "Armblade (Trident)",
+          "body": "An armblade is a magic weapon that attaches to your arm, becoming inseparable from you as long as you're attuned to it. To attune to this item, you must hold it against your forearm for the entire attunement period.\n\nAs a bonus action, you can retract the armblade into your forearm or extend it from there. While it is extended, you can use the weapon as if you were holding it, and you can't use that hand for other purposes.",
+          "at": 1798425766906
+        },
+        {
+          "id": "bbdb8de3790f13ec0560fc38",
+          "title": "Crowbar (2)",
+          "body": "Using a Crowbar gives you Advantage on Strength checks where the Crowbar’s leverage can be applied",
+          "at": 1798425803523
+        },
+        {
+          "id": "0b891180f4a95e35b110fb2b",
+          "title": "Crystal (2)",
+          "body": "An Arcane Focus is bejeweled or carved to channel arcane magic. A Sorcerer, Warlock, or Wizard can use such an item as a Spellcasting Focus",
+          "at": 1798425825201
+        },
+        {
+          "id": "e2237940d2166b3dce5b05da",
+          "title": "Dagger (13)",
+          "body": "Proficiency with a Dagger allows you to add your proficiency bonus to the attack roll for any attack you make with it.\n\nThis weapon has the following mastery property. To use this property, you must have a feature that lets you use it.\n\nNick. When you make the extra attack of the Light property, you can make it as part of the Attack action instead of as a Bonus Action. You can make this extra attack only once per turn.",
+          "at": 1798425866558
+        },
+        {
+          "id": "5a252786f93ae881696692e0",
+          "title": "Spear",
+          "body": "Proficiency with a Spear allows you to add your proficiency bonus to the attack roll for any attack you make with it.\n\nThis weapon has the following mastery property. To use this property, you must have a feature that lets you use it.\n\nSap. If you hit a creature with this weapon, that creature has Disadvantage on its next attack roll before the start of your next turn.",
+          "at": 1798425885979
+        },
+        {
+          "id": "4b627bff419894c3c964047c",
+          "title": "Thieves tools (2)",
+          "body": "Ability: Dexterity\nUtilize: Pick a lock (DC 15), or disarm a trap (DC 15)\n\nIf you have proficiency with a tool, add your Proficiency Bonus to any ability check you make that uses the tool. If you have proficiency in a skill that’s used with that check, you have Advantage on the check too",
+          "at": 1798425915469
+        },
+        {
+          "id": "02eeaf66ad409ffb340783f6",
+          "title": "Travelers clothes (2)",
+          "body": "Traveler’s Clothes are resilient garments designed for travel in various environments",
+          "at": 1798425938034
+        },
+        {
+          "id": "3871f2f6d4e805ef68a910c5",
+          "title": "Festering blade",
+          "body": "Gain A +2 to damage and attacking. three times per day can make a creature make a DC 17 Constitution saving throw. On a failed saving throw creature takes 1d6 necrotic damage",
+          "at": 1798425972338
+        },
+        {
+          "id": "8866bbfd61c522412f1b5a37",
+          "title": "Handmade dragon trinkets",
+          "body": "a bunch of handmade trinkets, usually carved from wood, rocks or other such material",
+          "at": 1798426001281
+        },
+        {
+          "id": "0ba1586d32144c0180ac0be4",
+          "title": "Blue candy rocks (5)",
+          "body": "a blue candy rock of minor enchantments \"magic ready to hold secrets",
+          "at": 1798426034776
+        },
+        {
+          "id": "efb909180903fa42c972e063",
+          "title": "Shiney rock",
+          "body": "a shiney desert rock",
+          "at": 1798426065780
+        },
+        {
+          "id": "e9c3398f26636a2a984f9e04",
+          "title": "Thermal cube",
+          "body": "keeps things warm in a fifteen foot radius",
+          "at": 1798426084987
+        },
+        {
+          "id": "edcbc18db09dfdaed736247d",
+          "title": "Backpacks (2)",
+          "body": "two backpacks",
+          "at": 1798426125480
+        },
+        {
+          "id": "749a9a6fb68f5d53590cc34b",
+          "title": "Pouches (4)",
+          "body": "a bunch of pouches",
+          "at": 1798426140134
+        }
+      ],
+      "pins": [],
+      "purse": [],
+      "slots": {
+        "hidden": [],
+        "own": []
       },
       "equipped": []
     }
