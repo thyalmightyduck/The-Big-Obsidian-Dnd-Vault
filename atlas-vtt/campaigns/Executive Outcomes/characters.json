@@ -71,6 +71,10 @@
         "hp": {
           "current": 65,
           "max": 65
+        },
+        "ac": {
+          "current": 14,
+          "max": 14
         }
       }
     },
@@ -79,6 +83,10 @@
         "hp": {
           "current": 57,
           "max": 57
+        },
+        "ac": {
+          "current": 14,
+          "max": 14
         }
       }
     }

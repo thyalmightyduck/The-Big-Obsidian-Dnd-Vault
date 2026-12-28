@@ -222,6 +222,22 @@
         "own": []
       },
       "equipped": []
+    },
+    "token-1797806471556-ojxxj1": {
+      "items": [],
+      "notes": [],
+      "pins": [],
+      "purse": [],
+      "slots": {
+        "hidden": [],
+        "own": [
+          {
+            "id": "a0cf0a57e3b2f0091f9ead37",
+            "name": "Main hand"
+          }
+        ]
+      },
+      "equipped": []
     }
   }
 }
