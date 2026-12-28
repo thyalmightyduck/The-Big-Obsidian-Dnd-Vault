@@ -6,11 +6,13 @@
       "resources": {
         "hp": {
           "current": 61,
-          "max": 96
+          "max": 96,
+          "reading": "drains:hp"
         },
         "ac": {
           "current": 20,
-          "max": 20
+          "max": 20,
+          "reading": "drains:ac"
         }
       }
     },
@@ -18,7 +20,8 @@
       "resources": {
         "hp": {
           "current": 110,
-          "max": 110
+          "max": 110,
+          "reading": "drains:hp"
         }
       }
     },
@@ -26,7 +29,8 @@
       "resources": {
         "hp": {
           "current": 71,
-          "max": 71
+          "max": 71,
+          "reading": "drains:hp"
         }
       }
     },
@@ -34,11 +38,13 @@
       "resources": {
         "hp": {
           "current": 27,
-          "max": 64
+          "max": 64,
+          "reading": "drains:hp"
         },
         "ac": {
           "current": 16,
-          "max": 16
+          "max": 16,
+          "reading": "drains:ac"
         }
       }
     },
@@ -46,11 +52,13 @@
       "resources": {
         "hp": {
           "current": 76,
-          "max": 76
+          "max": 76,
+          "reading": "drains:hp"
         },
         "ac": {
           "current": 19,
-          "max": 19
+          "max": 19,
+          "reading": "drains:ac"
         }
       }
     },
@@ -58,11 +66,13 @@
       "resources": {
         "hp": {
           "current": 30,
-          "max": 30
+          "max": 30,
+          "reading": "drains:hp"
         },
         "ac": {
           "current": 16,
-          "max": 16
+          "max": 16,
+          "reading": "drains:ac"
         }
       }
     },
@@ -70,11 +80,13 @@
       "resources": {
         "hp": {
           "current": 65,
-          "max": 65
+          "max": 65,
+          "reading": "drains:hp"
         },
         "ac": {
           "current": 14,
-          "max": 14
+          "max": 14,
+          "reading": "drains:ac"
         }
       }
     },
@@ -82,11 +94,13 @@
       "resources": {
         "hp": {
           "current": 57,
-          "max": 57
+          "max": 57,
+          "reading": "drains:hp"
         },
         "ac": {
           "current": 14,
-          "max": 14
+          "max": 14,
+          "reading": "drains:ac"
         }
       }
     }
