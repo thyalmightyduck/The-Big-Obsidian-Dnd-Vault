@@ -63,6 +63,20 @@ tab_2_2:
 
       Using a Higher-Level Spell Slot. Your Concentration can last longer with a spell slot of level 3-4 (up to 8 hours) or 5+ (up to 24 hours).
   - name: "Charm Person"
+  - name: Cure Wounds
+    damage: 2D8 + 2
+    effects: Regain Hitpoints
+    range: Touch
+    casting_time: Action
+    componenets:
+      - Vocal
+      - Semantic
+    duration: Instantanious
+    school: Abjuration
+    desc: |-
+      A creature you touch regains a number of Hit Points equal to 2d8 plus your spellcasting ability modifier.
+
+      Using a Higher-Level Spell Slot. The healing increases by 2d8 for each spell slot level above 1.
 spellcasting: []
 spell_slots:
   - name: 1st Level
