@@ -427,4 +427,5 @@ saves_4:
   - Constitution: 4
 senses: Darkvision 60 ft., Passive Perception 15, Passive Insight 11, Passive Stealth 12
 languages: Common, Dwarvish
+description: 25 temp hp
 ---
