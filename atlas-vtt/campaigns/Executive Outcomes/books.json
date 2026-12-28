@@ -796,6 +796,158 @@
             }
           ],
           "at": 1798490819225
+        },
+        {
+          "id": "a7a9f38f16848286b0c5a742",
+          "name": "Festering Blade",
+          "type": "Weapon",
+          "rarity": "Very Rare",
+          "tone": "epic",
+          "price": "40,000 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "WeaponDamage",
+              "value": "1d4+2 Piercing/ 1d6 Necrotic"
+            },
+            {
+              "label": "ItemDesc",
+              "value": "You Gain A +2 To Attack And Damage Rolls Made With This [[Dagger]]. Additionally, 3 Times Per Day, When You Use It To Hit A Creature , You Can Force The Target To Make A *DC 17 Constitution Saving Thr"
+            },
+            {
+              "label": "ItemWeight",
+              "value": "~"
+            }
+          ],
+          "at": 1798491457962
+        },
+        {
+          "id": "030f396321c6b074ab114deb",
+          "name": "Handmade Dragon Trinkets",
+          "type": null,
+          "rarity": null,
+          "tone": null,
+          "price": null,
+          "description": "a bunch of handmade trinkets, usually carved from wood, rocks or other such material.",
+          "properties": [],
+          "at": 1798491499370
+        },
+        {
+          "id": "6410d828c5bf25796f67f23a",
+          "name": "Spear",
+          "type": "Weapon",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "1 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "WeaponDamage",
+              "value": "1d6 Piercing (1d8 Piercing)"
+            },
+            {
+              "label": "ItemDesc",
+              "value": "***Thrown.*** If a weapon has the Thrown property, you can throw the weapon to make a ranged attack, and you can draw that weapon as part of the [[Attack Action|attack]]. If the weapon is a [[Melee We"
+            },
+            {
+              "label": "ItemWeight",
+              "value": "3 lb."
+            }
+          ],
+          "at": 1798491776642
+        },
+        {
+          "id": "4377f7bd62767a8aaee583e1",
+          "name": "Thieves' Tools",
+          "type": "Tool",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "25 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "- **Ability:** Dexterity - **Utilize:** Pick a lock (DC 15), or disarm a trap (DC 15) ***Tool.*** If you have proficiency with a tool, add your Proficiency Bonus to any ability check you make that use"
+            },
+            {
+              "label": "ItemWeight",
+              "value": "1 lb."
+            }
+          ],
+          "at": 1798491791350
+        },
+        {
+          "id": "8ab2ae636801ec36db6168a4",
+          "name": "Traveler's Clothes",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "2 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "Traveler's Clothes are resilient garments designed for travel in various environments."
+            },
+            {
+              "label": "ItemWeight",
+              "value": "4 lb."
+            }
+          ],
+          "at": 1798491797792
+        },
+        {
+          "id": "510cf4ff14c08c0cd6e2e0c2",
+          "name": "a muvafugin coin",
+          "type": null,
+          "rarity": null,
+          "tone": null,
+          "price": null,
+          "description": "worth nothing but it's a coin",
+          "properties": [],
+          "at": 1798491828140
+        },
+        {
+          "id": "72bd119b0f213eb68b38a9ca",
+          "name": "Blue Candy Rocks",
+          "type": null,
+          "rarity": null,
+          "tone": null,
+          "price": null,
+          "description": "a blue candy rock of minor enchantments \"magic ready to hold secrets\"",
+          "properties": [],
+          "at": 1798491882038
+        },
+        {
+          "id": "0c943fabf9cfbdc93b03eb07",
+          "name": "Shiny Rock",
+          "type": null,
+          "rarity": null,
+          "tone": null,
+          "price": null,
+          "description": "a shiny desert rock",
+          "properties": [],
+          "at": 1798491909133
+        },
+        {
+          "id": "12c573c0cd3fc3ca58f1bbe6",
+          "name": "Thermal Cube",
+          "type": "Wondrous Item",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "100 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "This 3-inch cube of solid brimstone generates enough dry heat to keep the temperature within 15 feet of it at 95 degrees Fahrenheit (35 degrees Celsius)."
+            },
+            {
+              "label": "ItemWeight",
+              "value": "~"
+            }
+          ],
+          "at": 1798492119395
         }
       ],
       "notes": [],
