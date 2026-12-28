@@ -45,7 +45,7 @@
   "diceFont": "medieval",
   "initiativeDock": "bottom",
   "initiativeBanner": true,
-  "initiativeMovesOnTurn": false,
+  "initiativeMovesOnTurn": true,
   "experimental": {
     "dynamicLighting": true,
     "statblockEditor": true,
