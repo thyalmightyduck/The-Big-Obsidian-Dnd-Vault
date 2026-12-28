@@ -404,6 +404,30 @@
             }
           ],
           "at": 1798489605269
+        },
+        {
+          "id": "8a5d0ac324656a105b095d92",
+          "name": "Armblade (Trident)",
+          "type": "Weapon",
+          "rarity": "Common",
+          "tone": "common",
+          "price": "100 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "WeaponDamage",
+              "value": "1d8 Piercing/ 1d10 Piercing"
+            },
+            {
+              "label": "ItemDesc",
+              "value": "An armblade is a magic weapon that attaches to your arm, becoming inseparable from you as long as you're attuned to it. To attune to this item, you must hold it against your forearm for the entire att"
+            },
+            {
+              "label": "ItemWeight",
+              "value": "4 lb."
+            }
+          ],
+          "at": 1798490194738
         }
       ],
       "notes": [],
