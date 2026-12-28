@@ -7,7 +7,7 @@ cr: Level 8
 type: Brass Dragonborn
 hp: 64
 size: Medium
-ac: 16
+ac: 19
 initiative: 4
 speed: "40"
 stats:
