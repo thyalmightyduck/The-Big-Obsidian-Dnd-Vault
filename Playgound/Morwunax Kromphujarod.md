@@ -87,31 +87,31 @@ spell_slots:
     used: 0
   - name: 3rd Level
     max: 1
-    used: 0
+    used: 1
     templateMax: 1
   - name: 4th Level
     max: 1
-    used: 0
+    used: 1
     templateMax: 1
   - name: 5th Level
     max: 1
-    used: 0
+    used: 1
     templateMax: 1
   - name: 6th Level
     max: 1
-    used: 0
+    used: 1
     templateMax: 1
   - name: 7th Level
     max: 1
-    used: 0
+    used: 1
     templateMax: 1
   - name: 8th Level
     max: 1
-    used: 0
+    used: 1
     templateMax: 1
   - name: 9th Level
     max: 1
-    used: 0
+    used: 1
     templateMax: 1
 hit_dice: "8d8"
 spellcasting_4: []
