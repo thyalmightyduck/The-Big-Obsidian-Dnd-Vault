@@ -115,4 +115,8 @@ tab_2_3:
   - name: +3 Longbow Attack Dreadful Strike
     atk_bonus_dc: 1D20 + 4 + 4 + 2 + 3
     damage: 1D8 + 1D4 + 3 + 4
+  - name: +3 Longbow Attack Hunter's Mark + Dreadful Strike
+    atk_bonus_dc: 1D20 + 4 + 4 + 2 + 3
+    damage: 1D8 + 1D6 + 1D4 + 3 + 4
+    range: 150 / 600 ft
 ---
