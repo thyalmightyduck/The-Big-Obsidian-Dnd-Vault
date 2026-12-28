@@ -103,4 +103,16 @@ hit_dice: "8d8"
 spellcasting_4: []
 saving_throw_proficiencies:
   - STR: "2"
+tab_2_3:
+  - name: +3 Longbow Attack
+    atk_bonus_dc: 1D20 + 4 + 4 + 2 + 3
+    damage: 1D8 + 3 + 4
+    range: 150 / 600 ft
+  - name: +3 Longbow Attack Hunter's Mark
+    atk_bonus_dc: 1D20 + 4 + 4 + 2 + 3
+    damage: 1D8 + 1D6 + 3 + 4
+    range: 150 / 600 ft
+  - name: +3 Longbow Attack Dreadful Strike
+    atk_bonus_dc: 1D20 + 4 + 4 + 2 + 3
+    damage: 1D8 + 1D4 + 3 + 4
 ---
