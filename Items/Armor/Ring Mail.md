@@ -24,3 +24,5 @@ AC 14
 ---
 
 The wearer has Disadvantage on Dexterity (Stealth) checks.
+
+![[Ring Mail BGR PNG.png]]
