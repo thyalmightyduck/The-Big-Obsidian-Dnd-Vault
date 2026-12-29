@@ -2587,6 +2587,26 @@
             }
           ],
           "at": 1798579404827
+        },
+        {
+          "id": "e24500b28767a7bad8b4ff38",
+          "name": "Time Stealer Watch",
+          "type": "Wondrous Item",
+          "rarity": "Legendary",
+          "tone": "legendary",
+          "price": "200,000 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "Time is a precious and in limited supply. So why not take what you can get. This magical watch has 12 charges indicated by the time shown. The Watch regains 1d12 charges at sunrise. **Quick Reactions:"
+            },
+            {
+              "label": "ItemWeight",
+              "value": "~"
+            }
+          ],
+          "at": 1798581332198
         }
       ],
       "notes": [],
@@ -2595,6 +2615,71 @@
         {
           "name": "Gold",
           "amount": 115
+        }
+      ],
+      "slots": {
+        "hidden": [],
+        "own": []
+      },
+      "equipped": []
+    },
+    "token-1797807226419-6ojvog": {
+      "items": [
+        {
+          "id": "f53372b73d7ef683bf3ba09e",
+          "name": "Dagger",
+          "type": "Weapon",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "2 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "WeaponDamage",
+              "value": "1d4 Piercing"
+            },
+            {
+              "label": "ItemDesc",
+              "value": "***Finesse.*** When making an attack with a Finesse weapon, use your choice of your Strength or Dexterity modifier for the attack and damage rolls. You must use the same modifier for both rolls. ***Li"
+            },
+            {
+              "label": "ItemWeight",
+              "value": "1 lb."
+            }
+          ],
+          "at": 1798581467194
+        },
+        {
+          "id": "aba40cb7cd45b43fc1dfedae",
+          "name": "Maul",
+          "type": "Weapon",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "10 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "WeaponDamage",
+              "value": "2d6 Bludgeoning"
+            },
+            {
+              "label": "ItemDesc",
+              "value": "***Heavy.*** You have Disadvantage on attack rolls with a Heavy weapon if it's a Melee weapon and your Strength score isn't at least 13 or if it's a Ranged weapon and your Dexterity score isn't at lea"
+            },
+            {
+              "label": "ItemWeight",
+              "value": "10 lb."
+            }
+          ],
+          "at": 1798581688623
+        }
+      ],
+      "notes": [],
+      "pins": [],
+      "purse": [
+        {
+          "name": "Gold",
+          "amount": 5
         }
       ],
       "slots": {
