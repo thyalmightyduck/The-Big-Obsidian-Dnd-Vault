@@ -60,6 +60,21 @@
       "aspect": 1.4147662714929234,
       "provider": "atlas-books",
       "modifiedAt": 1798574918053
+    },
+    {
+      "id": "dfc11adfe8707e9cb0bc3c5367b7238f941802d7c2fb2e79881240acd111f69f",
+      "type": "book",
+      "customName": null,
+      "tags": [],
+      "createdAt": 1798580803834,
+      "name": "Time Stealer Watch",
+      "collection": "Default",
+      "collectionUid": "01dd9c67-4f48-4239-9fff-dd995c059ad2",
+      "coverPath": ".obsidian/plugins/atlas-books/covers/dfc11adfe8707e9cb0bc3c5367b7238f941802d7c2fb2e79881240acd111f69f.png",
+      "pdfPath": "PDFs/Magic Items/Time Stealer Watch.pdf",
+      "aspect": 0.7727272727272727,
+      "provider": "atlas-books",
+      "modifiedAt": 1798580803846
     }
   ]
 }
