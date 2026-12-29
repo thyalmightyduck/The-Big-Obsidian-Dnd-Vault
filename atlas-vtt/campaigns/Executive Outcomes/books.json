@@ -2672,6 +2672,546 @@
             }
           ],
           "at": 1798581688623
+        },
+        {
+          "id": "4c11a7bc09d7a30838caa1c2",
+          "name": "Robe",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "1 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "A Robe has vocational or ceremonial significance. Some events and locations admit only people wearing a Robe bearing certain colors or symbols."
+            },
+            {
+              "label": "ItemWeight",
+              "value": "4 lb."
+            }
+          ],
+          "at": 1798582027251
+        },
+        {
+          "id": "61c6e9043206997628e60980",
+          "name": "Spellbook",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "50 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "Essential for wizards, a spellbook is a leather-bound tome with 100 blank vellum pages suitable for recording spells."
+            },
+            {
+              "label": "ItemWeight",
+              "value": "3 lb."
+            }
+          ],
+          "at": 1798582036869
+        },
+        {
+          "id": "bcecfdfdc972ebdf4563d97d",
+          "name": "Backpack",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "2 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "A Backpack holds up to 30 pounds within 1 cubic foot. It can also serve as a saddlebag."
+            },
+            {
+              "label": "ItemWeight",
+              "value": "5 lb."
+            }
+          ],
+          "at": 1798582044941
+        },
+        {
+          "id": "90f26386aa9e44224dd189d0",
+          "name": "Ink",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "10 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "Ink comes in a 1-ounce bottle, which provides enough ink to write about 500 pages."
+            },
+            {
+              "label": "ItemWeight",
+              "value": "~"
+            }
+          ],
+          "at": 1798582048083
+        },
+        {
+          "id": "b97e456e7c5440660cde38d7",
+          "name": "Ink Pen",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "2 CP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "Using *Ink*, an Ink Pen is used to write or draw."
+            },
+            {
+              "label": "ItemWeight",
+              "value": "~"
+            }
+          ],
+          "at": 1798582051995
+        },
+        {
+          "id": "c61404be36668a81d8bad767",
+          "name": "Lamp",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "5 SP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "A Lamp burns *Oil* as fuel to cast Bright Light in a 15-foot radius and Dim Light for an additional 30 feet."
+            },
+            {
+              "label": "ItemWeight",
+              "value": "1 lb."
+            }
+          ],
+          "at": 1798582056567
+        },
+        {
+          "id": "147f374e90b5576a232a179e",
+          "name": "Oil",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "1 SP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "You can douse a creature, object, or space with Oil or use it as fuel, as detailed below."
+            },
+            {
+              "label": "ItemWeight",
+              "value": "1 lb."
+            }
+          ],
+          "at": 1798582060099
+        },
+        {
+          "id": "5a895ae8f9571738340eef5a",
+          "name": "Parchment",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "1 SP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "One sheet of Parchment can hold about 250 handwritten words."
+            },
+            {
+              "label": "ItemWeight",
+              "value": "~"
+            }
+          ],
+          "at": 1798582063491
+        },
+        {
+          "id": "63f36d64f6731f041fed9c20",
+          "name": "Tinderbox",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "5 SP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "A Tinderbox is a small container holding flint, fire steel, and tinder (usually dry cloth soaked in light oil) used to kindle a fire. Using it to light a *Candle*, *Lamp*, *Lantern*, or *Torch*—or any"
+            },
+            {
+              "label": "ItemWeight",
+              "value": "1 lb."
+            }
+          ],
+          "at": 1798582068133
+        },
+        {
+          "id": "40ada39ab04c6e1e057be7e8",
+          "name": "Oil",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "1 SP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "You can douse a creature, object, or space with Oil or use it as fuel, as detailed below."
+            },
+            {
+              "label": "ItemWeight",
+              "value": "1 lb."
+            }
+          ],
+          "at": 1798582084711
+        },
+        {
+          "id": "d40851225ca79751998679fb",
+          "name": "Oil",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "1 SP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "You can douse a creature, object, or space with Oil or use it as fuel, as detailed below."
+            },
+            {
+              "label": "ItemWeight",
+              "value": "1 lb."
+            }
+          ],
+          "at": 1798582084882
+        },
+        {
+          "id": "c68b86d83bf0e6b1dd4483f3",
+          "name": "Oil",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "1 SP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "You can douse a creature, object, or space with Oil or use it as fuel, as detailed below."
+            },
+            {
+              "label": "ItemWeight",
+              "value": "1 lb."
+            }
+          ],
+          "at": 1798582085035
+        },
+        {
+          "id": "d817445ea4fd6d3a92d674e2",
+          "name": "Oil",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "1 SP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "You can douse a creature, object, or space with Oil or use it as fuel, as detailed below."
+            },
+            {
+              "label": "ItemWeight",
+              "value": "1 lb."
+            }
+          ],
+          "at": 1798582085197
+        },
+        {
+          "id": "f8dceabfe8d89fa8e79eb947",
+          "name": "Oil",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "1 SP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "You can douse a creature, object, or space with Oil or use it as fuel, as detailed below."
+            },
+            {
+              "label": "ItemWeight",
+              "value": "1 lb."
+            }
+          ],
+          "at": 1798582085379
+        },
+        {
+          "id": "22c57d178070d4700e9e8d7a",
+          "name": "Oil",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "1 SP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "You can douse a creature, object, or space with Oil or use it as fuel, as detailed below."
+            },
+            {
+              "label": "ItemWeight",
+              "value": "1 lb."
+            }
+          ],
+          "at": 1798582085540
+        },
+        {
+          "id": "967909ae475aa4d56c70bed8",
+          "name": "Oil",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "1 SP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "You can douse a creature, object, or space with Oil or use it as fuel, as detailed below."
+            },
+            {
+              "label": "ItemWeight",
+              "value": "1 lb."
+            }
+          ],
+          "at": 1798582085703
+        },
+        {
+          "id": "f4a3866b7523ce4805d65116",
+          "name": "Oil",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "1 SP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "You can douse a creature, object, or space with Oil or use it as fuel, as detailed below."
+            },
+            {
+              "label": "ItemWeight",
+              "value": "1 lb."
+            }
+          ],
+          "at": 1798582086124
+        },
+        {
+          "id": "1de91fb756f049392736d689",
+          "name": "Oil",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "1 SP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "You can douse a creature, object, or space with Oil or use it as fuel, as detailed below."
+            },
+            {
+              "label": "ItemWeight",
+              "value": "1 lb."
+            }
+          ],
+          "at": 1798582086347
+        },
+        {
+          "id": "aa9b33d1ece6e7a51642624b",
+          "name": "Parchment",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "1 SP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "One sheet of Parchment can hold about 250 handwritten words."
+            },
+            {
+              "label": "ItemWeight",
+              "value": "~"
+            }
+          ],
+          "at": 1798582091036
+        },
+        {
+          "id": "25ac73f23e225af80aab4137",
+          "name": "Parchment",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "1 SP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "One sheet of Parchment can hold about 250 handwritten words."
+            },
+            {
+              "label": "ItemWeight",
+              "value": "~"
+            }
+          ],
+          "at": 1798582091194
+        },
+        {
+          "id": "a0755005186cc9933f79a19c",
+          "name": "Parchment",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "1 SP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "One sheet of Parchment can hold about 250 handwritten words."
+            },
+            {
+              "label": "ItemWeight",
+              "value": "~"
+            }
+          ],
+          "at": 1798582091367
+        },
+        {
+          "id": "b09e40ef410dff47377359cd",
+          "name": "Parchment",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "1 SP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "One sheet of Parchment can hold about 250 handwritten words."
+            },
+            {
+              "label": "ItemWeight",
+              "value": "~"
+            }
+          ],
+          "at": 1798582091509
+        },
+        {
+          "id": "4185936dc5967a8e87f9eecd",
+          "name": "Parchment",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "1 SP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "One sheet of Parchment can hold about 250 handwritten words."
+            },
+            {
+              "label": "ItemWeight",
+              "value": "~"
+            }
+          ],
+          "at": 1798582091661
+        },
+        {
+          "id": "baa9171419e873262ee3a110",
+          "name": "Parchment",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "1 SP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "One sheet of Parchment can hold about 250 handwritten words."
+            },
+            {
+              "label": "ItemWeight",
+              "value": "~"
+            }
+          ],
+          "at": 1798582091823
+        },
+        {
+          "id": "d62caabaceb7095a0fbe0b3d",
+          "name": "Parchment",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "1 SP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "One sheet of Parchment can hold about 250 handwritten words."
+            },
+            {
+              "label": "ItemWeight",
+              "value": "~"
+            }
+          ],
+          "at": 1798582091984
+        },
+        {
+          "id": "a4ba51e5ec500ed2dfc7f0f6",
+          "name": "Parchment",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "1 SP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "One sheet of Parchment can hold about 250 handwritten words."
+            },
+            {
+              "label": "ItemWeight",
+              "value": "~"
+            }
+          ],
+          "at": 1798582092116
+        },
+        {
+          "id": "89ef554440a2371574025880",
+          "name": "Parchment",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "1 SP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "One sheet of Parchment can hold about 250 handwritten words."
+            },
+            {
+              "label": "ItemWeight",
+              "value": "~"
+            }
+          ],
+          "at": 1798582092269
         }
       ],
       "notes": [],
