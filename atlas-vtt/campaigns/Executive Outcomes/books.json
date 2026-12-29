@@ -1587,6 +1587,26 @@
           "description": null,
           "properties": [],
           "at": 1798574823019
+        },
+        {
+          "id": "0ba4cf95409b131e6192c283",
+          "name": "Sending Stones",
+          "type": "Wondrous Item",
+          "rarity": "Uncommon",
+          "tone": "uncommon",
+          "price": "400 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "Sending Stones come in pairs, with each stone carved to match the other so the pairing is easily recognized. While you touch one stone, you can cast *[[Sending]]* from it. The target is the bearer of"
+            },
+            {
+              "label": "ItemWeight",
+              "value": "~"
+            }
+          ],
+          "at": 1798577707143
         }
       ],
       "notes": [],
