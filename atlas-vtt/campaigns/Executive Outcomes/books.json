@@ -351,776 +351,6 @@
       },
       "equipped": []
     },
-    "token-1797806471556-ojxxj1": {
-      "items": [
-        {
-          "id": "52a00d5fb513c2eb64c4f252",
-          "name": "Riptide Crossbow",
-          "type": "Weapon",
-          "rarity": "Rare",
-          "tone": "rare",
-          "price": "4,050 GP",
-          "description": null,
-          "properties": [
-            {
-              "label": "WeaponDamage",
-              "value": "1d10 Piercing"
-            }
-          ],
-          "at": 1798432474075
-        },
-        {
-          "id": "3336cb29a698dc00996e82d8",
-          "name": "Ring of Water Walking",
-          "type": "Ring",
-          "rarity": "Uncommon",
-          "tone": "uncommon",
-          "price": "200 GP",
-          "description": null,
-          "properties": [
-            {
-              "label": "ItemDesc",
-              "value": "While wearing this ring, you cast *Water Walk* from it, targeting only yourself."
-            }
-          ],
-          "at": 1798432811458
-        },
-        {
-          "id": "f03ef856d12d467f536a5773",
-          "name": "Boots Of Elvenkind",
-          "type": "Wondrous Item",
-          "rarity": "Uncommon",
-          "tone": "uncommon",
-          "price": "400 GP",
-          "description": null,
-          "properties": [
-            {
-              "label": "ItemDesc",
-              "value": "While you wear these boots, your steps make no sound, regardless of the surface you are moving across. You also have [[Advantage]] on Dexterity ([[Stealth]]) checks."
-            },
-            {
-              "label": "ItemWeight",
-              "value": "~"
-            }
-          ],
-          "at": 1798489605269
-        },
-        {
-          "id": "8a5d0ac324656a105b095d92",
-          "name": "Armblade (Trident)",
-          "type": "Weapon",
-          "rarity": "Common",
-          "tone": "common",
-          "price": "100 GP",
-          "description": null,
-          "properties": [
-            {
-              "label": "WeaponDamage",
-              "value": "1d8 Piercing/ 1d10 Piercing"
-            },
-            {
-              "label": "ItemDesc",
-              "value": "An armblade is a magic weapon that attaches to your arm, becoming inseparable from you as long as you're attuned to it. To attune to this item, you must hold it against your forearm for the entire att"
-            },
-            {
-              "label": "ItemWeight",
-              "value": "4 lb."
-            }
-          ],
-          "at": 1798490194738
-        },
-        {
-          "id": "cd7e11ca7ba523340ec2d1e9",
-          "name": "Piton",
-          "type": "Adventuring Gear",
-          "rarity": "Mundane",
-          "tone": "common",
-          "price": "5 CP",
-          "description": null,
-          "properties": [
-            {
-              "label": "ItemWeight",
-              "value": "1/4 lb."
-            }
-          ],
-          "at": 1798490361538
-        },
-        {
-          "id": "aedc8beebba58cb88e91bbdd",
-          "name": "Crowbar",
-          "type": "Adventuring Gear",
-          "rarity": "Mundane",
-          "tone": "common",
-          "price": "2 GP",
-          "description": null,
-          "properties": [
-            {
-              "label": "ItemDesc",
-              "value": "Using a Crowbar gives you Advantage on Strength checks where the Crowbar's leverage can be applied."
-            },
-            {
-              "label": "ItemWeight",
-              "value": "5 lb."
-            }
-          ],
-          "at": 1798490374214
-        },
-        {
-          "id": "1f0d5a3934c2c37486e741c4",
-          "name": "Crystal",
-          "type": "Spellcasting Focus",
-          "rarity": "Mundane",
-          "tone": "common",
-          "price": "10 GP",
-          "description": null,
-          "properties": [
-            {
-              "label": "ItemDesc",
-              "value": "An Arcane Focus takes a specific form and is bejeweled or carved to channel arcane magic. A Sorcerer, Warlock, or Wizard can use such an item as a Spellcasting Focus."
-            },
-            {
-              "label": "ItemWeight",
-              "value": "1 lb."
-            }
-          ],
-          "at": 1798490382336
-        },
-        {
-          "id": "5e00a772f5847ca1322c5de1",
-          "name": "Dagger",
-          "type": "Weapon",
-          "rarity": "Mundane",
-          "tone": "common",
-          "price": "2 GP",
-          "description": null,
-          "properties": [
-            {
-              "label": "WeaponDamage",
-              "value": "1d4 Piercing"
-            },
-            {
-              "label": "ItemDesc",
-              "value": "***Finesse.*** When making an attack with a Finesse weapon, use your choice of your Strength or Dexterity modifier for the attack and damage rolls. You must use the same modifier for both rolls. ***Li"
-            },
-            {
-              "label": "ItemWeight",
-              "value": "1 lb."
-            }
-          ],
-          "at": 1798490819225
-        },
-        {
-          "id": "03d97375f9058835817c9e20",
-          "name": "Dagger",
-          "type": "Weapon",
-          "rarity": "Mundane",
-          "tone": "common",
-          "price": "2 GP",
-          "description": null,
-          "properties": [
-            {
-              "label": "WeaponDamage",
-              "value": "1d4 Piercing"
-            },
-            {
-              "label": "ItemDesc",
-              "value": "***Finesse.*** When making an attack with a Finesse weapon, use your choice of your Strength or Dexterity modifier for the attack and damage rolls. You must use the same modifier for both rolls. ***Li"
-            },
-            {
-              "label": "ItemWeight",
-              "value": "1 lb."
-            }
-          ],
-          "at": 1798490819225
-        },
-        {
-          "id": "7334542b5055d783df357811",
-          "name": "Dagger",
-          "type": "Weapon",
-          "rarity": "Mundane",
-          "tone": "common",
-          "price": "2 GP",
-          "description": null,
-          "properties": [
-            {
-              "label": "WeaponDamage",
-              "value": "1d4 Piercing"
-            },
-            {
-              "label": "ItemDesc",
-              "value": "***Finesse.*** When making an attack with a Finesse weapon, use your choice of your Strength or Dexterity modifier for the attack and damage rolls. You must use the same modifier for both rolls. ***Li"
-            },
-            {
-              "label": "ItemWeight",
-              "value": "1 lb."
-            }
-          ],
-          "at": 1798490819225
-        },
-        {
-          "id": "6b3d607fbbeab6069117b14d",
-          "name": "Dagger",
-          "type": "Weapon",
-          "rarity": "Mundane",
-          "tone": "common",
-          "price": "2 GP",
-          "description": null,
-          "properties": [
-            {
-              "label": "WeaponDamage",
-              "value": "1d4 Piercing"
-            },
-            {
-              "label": "ItemDesc",
-              "value": "***Finesse.*** When making an attack with a Finesse weapon, use your choice of your Strength or Dexterity modifier for the attack and damage rolls. You must use the same modifier for both rolls. ***Li"
-            },
-            {
-              "label": "ItemWeight",
-              "value": "1 lb."
-            }
-          ],
-          "at": 1798490819225
-        },
-        {
-          "id": "82132e8ca9cffdb78d3aad15",
-          "name": "Dagger",
-          "type": "Weapon",
-          "rarity": "Mundane",
-          "tone": "common",
-          "price": "2 GP",
-          "description": null,
-          "properties": [
-            {
-              "label": "WeaponDamage",
-              "value": "1d4 Piercing"
-            },
-            {
-              "label": "ItemDesc",
-              "value": "***Finesse.*** When making an attack with a Finesse weapon, use your choice of your Strength or Dexterity modifier for the attack and damage rolls. You must use the same modifier for both rolls. ***Li"
-            },
-            {
-              "label": "ItemWeight",
-              "value": "1 lb."
-            }
-          ],
-          "at": 1798490819225
-        },
-        {
-          "id": "4c4d4f0884a0c639fdf1503b",
-          "name": "Dagger",
-          "type": "Weapon",
-          "rarity": "Mundane",
-          "tone": "common",
-          "price": "2 GP",
-          "description": null,
-          "properties": [
-            {
-              "label": "WeaponDamage",
-              "value": "1d4 Piercing"
-            },
-            {
-              "label": "ItemDesc",
-              "value": "***Finesse.*** When making an attack with a Finesse weapon, use your choice of your Strength or Dexterity modifier for the attack and damage rolls. You must use the same modifier for both rolls. ***Li"
-            },
-            {
-              "label": "ItemWeight",
-              "value": "1 lb."
-            }
-          ],
-          "at": 1798490819225
-        },
-        {
-          "id": "bf12ff5ac5c975556d522f9f",
-          "name": "Dagger",
-          "type": "Weapon",
-          "rarity": "Mundane",
-          "tone": "common",
-          "price": "2 GP",
-          "description": null,
-          "properties": [
-            {
-              "label": "WeaponDamage",
-              "value": "1d4 Piercing"
-            },
-            {
-              "label": "ItemDesc",
-              "value": "***Finesse.*** When making an attack with a Finesse weapon, use your choice of your Strength or Dexterity modifier for the attack and damage rolls. You must use the same modifier for both rolls. ***Li"
-            },
-            {
-              "label": "ItemWeight",
-              "value": "1 lb."
-            }
-          ],
-          "at": 1798490819225
-        },
-        {
-          "id": "882a85b113dc00c830086c10",
-          "name": "Dagger",
-          "type": "Weapon",
-          "rarity": "Mundane",
-          "tone": "common",
-          "price": "2 GP",
-          "description": null,
-          "properties": [
-            {
-              "label": "WeaponDamage",
-              "value": "1d4 Piercing"
-            },
-            {
-              "label": "ItemDesc",
-              "value": "***Finesse.*** When making an attack with a Finesse weapon, use your choice of your Strength or Dexterity modifier for the attack and damage rolls. You must use the same modifier for both rolls. ***Li"
-            },
-            {
-              "label": "ItemWeight",
-              "value": "1 lb."
-            }
-          ],
-          "at": 1798490819225
-        },
-        {
-          "id": "24fbaa4d34d3aa1ec1d10bba",
-          "name": "Dagger",
-          "type": "Weapon",
-          "rarity": "Mundane",
-          "tone": "common",
-          "price": "2 GP",
-          "description": null,
-          "properties": [
-            {
-              "label": "WeaponDamage",
-              "value": "1d4 Piercing"
-            },
-            {
-              "label": "ItemDesc",
-              "value": "***Finesse.*** When making an attack with a Finesse weapon, use your choice of your Strength or Dexterity modifier for the attack and damage rolls. You must use the same modifier for both rolls. ***Li"
-            },
-            {
-              "label": "ItemWeight",
-              "value": "1 lb."
-            }
-          ],
-          "at": 1798490819225
-        },
-        {
-          "id": "d8b80cfe61c3836fb4e02bb9",
-          "name": "Dagger",
-          "type": "Weapon",
-          "rarity": "Mundane",
-          "tone": "common",
-          "price": "2 GP",
-          "description": null,
-          "properties": [
-            {
-              "label": "WeaponDamage",
-              "value": "1d4 Piercing"
-            },
-            {
-              "label": "ItemDesc",
-              "value": "***Finesse.*** When making an attack with a Finesse weapon, use your choice of your Strength or Dexterity modifier for the attack and damage rolls. You must use the same modifier for both rolls. ***Li"
-            },
-            {
-              "label": "ItemWeight",
-              "value": "1 lb."
-            }
-          ],
-          "at": 1798490819225
-        },
-        {
-          "id": "5ad7e03fd1adcc8907604d6a",
-          "name": "Dagger",
-          "type": "Weapon",
-          "rarity": "Mundane",
-          "tone": "common",
-          "price": "2 GP",
-          "description": null,
-          "properties": [
-            {
-              "label": "WeaponDamage",
-              "value": "1d4 Piercing"
-            },
-            {
-              "label": "ItemDesc",
-              "value": "***Finesse.*** When making an attack with a Finesse weapon, use your choice of your Strength or Dexterity modifier for the attack and damage rolls. You must use the same modifier for both rolls. ***Li"
-            },
-            {
-              "label": "ItemWeight",
-              "value": "1 lb."
-            }
-          ],
-          "at": 1798490819225
-        },
-        {
-          "id": "2c8f9be2d4ba34475c561612",
-          "name": "Dagger",
-          "type": "Weapon",
-          "rarity": "Mundane",
-          "tone": "common",
-          "price": "2 GP",
-          "description": null,
-          "properties": [
-            {
-              "label": "WeaponDamage",
-              "value": "1d4 Piercing"
-            },
-            {
-              "label": "ItemDesc",
-              "value": "***Finesse.*** When making an attack with a Finesse weapon, use your choice of your Strength or Dexterity modifier for the attack and damage rolls. You must use the same modifier for both rolls. ***Li"
-            },
-            {
-              "label": "ItemWeight",
-              "value": "1 lb."
-            }
-          ],
-          "at": 1798490819225
-        },
-        {
-          "id": "d8d570d7ac31da2122151932",
-          "name": "Dagger",
-          "type": "Weapon",
-          "rarity": "Mundane",
-          "tone": "common",
-          "price": "2 GP",
-          "description": null,
-          "properties": [
-            {
-              "label": "WeaponDamage",
-              "value": "1d4 Piercing"
-            },
-            {
-              "label": "ItemDesc",
-              "value": "***Finesse.*** When making an attack with a Finesse weapon, use your choice of your Strength or Dexterity modifier for the attack and damage rolls. You must use the same modifier for both rolls. ***Li"
-            },
-            {
-              "label": "ItemWeight",
-              "value": "1 lb."
-            }
-          ],
-          "at": 1798490819225
-        },
-        {
-          "id": "a7a9f38f16848286b0c5a742",
-          "name": "Festering Blade",
-          "type": "Weapon",
-          "rarity": "Very Rare",
-          "tone": "epic",
-          "price": "40,000 GP",
-          "description": null,
-          "properties": [
-            {
-              "label": "WeaponDamage",
-              "value": "1d4+2 Piercing/ 1d6 Necrotic"
-            },
-            {
-              "label": "ItemDesc",
-              "value": "You Gain A +2 To Attack And Damage Rolls Made With This [[Dagger]]. Additionally, 3 Times Per Day, When You Use It To Hit A Creature , You Can Force The Target To Make A *DC 17 Constitution Saving Thr"
-            },
-            {
-              "label": "ItemWeight",
-              "value": "~"
-            }
-          ],
-          "at": 1798491457962
-        },
-        {
-          "id": "030f396321c6b074ab114deb",
-          "name": "Handmade Dragon Trinkets",
-          "type": null,
-          "rarity": null,
-          "tone": null,
-          "price": null,
-          "description": "a bunch of handmade trinkets, usually carved from wood, rocks or other such material.",
-          "properties": [],
-          "at": 1798491499370
-        },
-        {
-          "id": "6410d828c5bf25796f67f23a",
-          "name": "Spear",
-          "type": "Weapon",
-          "rarity": "Mundane",
-          "tone": "common",
-          "price": "1 GP",
-          "description": null,
-          "properties": [
-            {
-              "label": "WeaponDamage",
-              "value": "1d6 Piercing (1d8 Piercing)"
-            },
-            {
-              "label": "ItemDesc",
-              "value": "***Thrown.*** If a weapon has the Thrown property, you can throw the weapon to make a ranged attack, and you can draw that weapon as part of the [[Attack Action|attack]]. If the weapon is a [[Melee We"
-            },
-            {
-              "label": "ItemWeight",
-              "value": "3 lb."
-            }
-          ],
-          "at": 1798491776642
-        },
-        {
-          "id": "4377f7bd62767a8aaee583e1",
-          "name": "Thieves' Tools",
-          "type": "Tool",
-          "rarity": "Mundane",
-          "tone": "common",
-          "price": "25 GP",
-          "description": null,
-          "properties": [
-            {
-              "label": "ItemDesc",
-              "value": "- **Ability:** Dexterity - **Utilize:** Pick a lock (DC 15), or disarm a trap (DC 15) ***Tool.*** If you have proficiency with a tool, add your Proficiency Bonus to any ability check you make that use"
-            },
-            {
-              "label": "ItemWeight",
-              "value": "1 lb."
-            }
-          ],
-          "at": 1798491791350
-        },
-        {
-          "id": "8ab2ae636801ec36db6168a4",
-          "name": "Traveler's Clothes",
-          "type": "Adventuring Gear",
-          "rarity": "Mundane",
-          "tone": "common",
-          "price": "2 GP",
-          "description": null,
-          "properties": [
-            {
-              "label": "ItemDesc",
-              "value": "Traveler's Clothes are resilient garments designed for travel in various environments."
-            },
-            {
-              "label": "ItemWeight",
-              "value": "4 lb."
-            }
-          ],
-          "at": 1798491797792
-        },
-        {
-          "id": "510cf4ff14c08c0cd6e2e0c2",
-          "name": "a muvafugin coin",
-          "type": null,
-          "rarity": null,
-          "tone": null,
-          "price": null,
-          "description": "worth nothing but it's a coin",
-          "properties": [],
-          "at": 1798491828140
-        },
-        {
-          "id": "72bd119b0f213eb68b38a9ca",
-          "name": "Blue Candy Rocks",
-          "type": null,
-          "rarity": null,
-          "tone": null,
-          "price": null,
-          "description": "a blue candy rock of minor enchantments \"magic ready to hold secrets\"",
-          "properties": [],
-          "at": 1798491882038
-        },
-        {
-          "id": "0c943fabf9cfbdc93b03eb07",
-          "name": "Shiny Rock",
-          "type": null,
-          "rarity": null,
-          "tone": null,
-          "price": null,
-          "description": "a shiny desert rock",
-          "properties": [],
-          "at": 1798491909133
-        },
-        {
-          "id": "12c573c0cd3fc3ca58f1bbe6",
-          "name": "Thermal Cube",
-          "type": "Wondrous Item",
-          "rarity": "Mundane",
-          "tone": "common",
-          "price": "100 GP",
-          "description": null,
-          "properties": [
-            {
-              "label": "ItemDesc",
-              "value": "This 3-inch cube of solid brimstone generates enough dry heat to keep the temperature within 15 feet of it at 95 degrees Fahrenheit (35 degrees Celsius)."
-            },
-            {
-              "label": "ItemWeight",
-              "value": "~"
-            }
-          ],
-          "at": 1798492119395
-        },
-        {
-          "id": "834a2e92025fd050626d52c7",
-          "name": "Oil",
-          "type": "Adventuring Gear",
-          "rarity": "Mundane",
-          "tone": "common",
-          "price": "1 SP",
-          "description": null,
-          "properties": [
-            {
-              "label": "ItemDesc",
-              "value": "You can douse a creature, object, or space with Oil or use it as fuel, as detailed below."
-            },
-            {
-              "label": "ItemWeight",
-              "value": "1 lb."
-            }
-          ],
-          "at": 1798493159610
-        },
-        {
-          "id": "bb7b7dd0ff3c331dea05ba2c",
-          "name": "Rations",
-          "type": "Adventuring Gear",
-          "rarity": "Mundane",
-          "tone": "common",
-          "price": "5 SP",
-          "description": null,
-          "properties": [
-            {
-              "label": "ItemDesc",
-              "value": "Rations consist of travel-ready food, including jerky, dried fruit, hardtack, and nuts. See \"Malnutrition\" for the risks of not eating."
-            },
-            {
-              "label": "ItemWeight",
-              "value": "2 lb."
-            }
-          ],
-          "at": 1798493164042
-        },
-        {
-          "id": "f361e61732d413b6fb8892a2",
-          "name": "Rope",
-          "type": "Adventuring Gear",
-          "rarity": "Mundane",
-          "tone": "common",
-          "price": "1 GP",
-          "description": null,
-          "properties": [
-            {
-              "label": "ItemDesc",
-              "value": "As a Utilize action, you can tie a knot with Rope if you succeed on a DC 10 Dexterity (Sleight of Hand) check. The Rope can be burst with a successful DC 20 Strength (Athletics) check."
-            },
-            {
-              "label": "ItemWeight",
-              "value": "5 lb."
-            }
-          ],
-          "at": 1798493168714
-        },
-        {
-          "id": "82a0d442f306ca5a5e03197a",
-          "name": "Tinderbox",
-          "type": "Adventuring Gear",
-          "rarity": "Mundane",
-          "tone": "common",
-          "price": "5 SP",
-          "description": null,
-          "properties": [
-            {
-              "label": "ItemDesc",
-              "value": "A Tinderbox is a small container holding flint, fire steel, and tinder (usually dry cloth soaked in light oil) used to kindle a fire. Using it to light a *Candle*, *Lamp*, *Lantern*, or *Torch*—or any"
-            },
-            {
-              "label": "ItemWeight",
-              "value": "1 lb."
-            }
-          ],
-          "at": 1798493173196
-        },
-        {
-          "id": "f3b37936b1f88504b3e8f340",
-          "name": "Torch",
-          "type": "Adventuring Gear",
-          "rarity": "Mundane",
-          "tone": "common",
-          "price": "1 CP",
-          "description": null,
-          "properties": [
-            {
-              "label": "ItemDesc",
-              "value": "A Torch burns for 1 hour, casting Bright Light in a 20-foot radius and Dim Light for an additional 20 feet. When you take the Attack action, you can attack with the Torch, using it as a Simple Melee w"
-            },
-            {
-              "label": "ItemWeight",
-              "value": "1 lb."
-            }
-          ],
-          "at": 1798493177978
-        },
-        {
-          "id": "2e0a392e3d35554e7a4f857b",
-          "name": "Waterskin",
-          "type": "Adventuring Gear",
-          "rarity": "Mundane",
-          "tone": "common",
-          "price": "2 SP",
-          "description": null,
-          "properties": [
-            {
-              "label": "ItemDesc",
-              "value": "A Waterskin holds up to 4 pints. If you don't drink sufficient water, you risk dehydration."
-            },
-            {
-              "label": "ItemWeight",
-              "value": "5 lb. (full)"
-            }
-          ],
-          "at": 1798493182000
-        },
-        {
-          "id": "d4db0285b03b2fce0aa4df50",
-          "name": "Key to Door 15 - Crypt",
-          "type": null,
-          "rarity": null,
-          "tone": null,
-          "price": null,
-          "description": null,
-          "properties": [],
-          "at": 1798493213898
-        }
-      ],
-      "notes": [],
-      "pins": [],
-      "purse": [
-        {
-          "name": "Gold",
-          "amount": 18632
-        },
-        {
-          "name": "Silver",
-          "amount": 16
-        },
-        {
-          "name": "Copper",
-          "amount": 99
-        }
-      ],
-      "slots": {
-        "hidden": [],
-        "own": [
-          {
-            "id": "a0cf0a57e3b2f0091f9ead37",
-            "name": "Main hand"
-          }
-        ]
-      },
-      "equipped": [
-        {
-          "slot": "main-hand",
-          "item": "52a00d5fb513c2eb64c4f252"
-        },
-        {
-          "slot": "ring-1",
-          "item": "3336cb29a698dc00996e82d8"
-        },
-        {
-          "slot": "feet",
-          "item": "f03ef856d12d467f536a5773"
-        }
-      ]
-    },
     "token-1797024019286-0ul25e": {
       "items": [
         {
@@ -2030,6 +1260,1296 @@
         "own": []
       },
       "equipped": []
+    },
+    "token-1797806471556-ojxxj1": {
+      "items": [
+        {
+          "id": "52a00d5fb513c2eb64c4f252",
+          "name": "Riptide Crossbow",
+          "type": "Weapon",
+          "rarity": "Rare",
+          "tone": "rare",
+          "price": "4,050 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "WeaponDamage",
+              "value": "1d10 Piercing"
+            }
+          ],
+          "at": 1798432474075
+        },
+        {
+          "id": "3336cb29a698dc00996e82d8",
+          "name": "Ring of Water Walking",
+          "type": "Ring",
+          "rarity": "Uncommon",
+          "tone": "uncommon",
+          "price": "200 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "While wearing this ring, you cast *Water Walk* from it, targeting only yourself."
+            }
+          ],
+          "at": 1798432811458
+        },
+        {
+          "id": "f03ef856d12d467f536a5773",
+          "name": "Boots Of Elvenkind",
+          "type": "Wondrous Item",
+          "rarity": "Uncommon",
+          "tone": "uncommon",
+          "price": "400 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "While you wear these boots, your steps make no sound, regardless of the surface you are moving across. You also have [[Advantage]] on Dexterity ([[Stealth]]) checks."
+            },
+            {
+              "label": "ItemWeight",
+              "value": "~"
+            }
+          ],
+          "at": 1798489605269
+        },
+        {
+          "id": "8a5d0ac324656a105b095d92",
+          "name": "Armblade (Trident)",
+          "type": "Weapon",
+          "rarity": "Common",
+          "tone": "common",
+          "price": "100 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "WeaponDamage",
+              "value": "1d8 Piercing/ 1d10 Piercing"
+            },
+            {
+              "label": "ItemDesc",
+              "value": "An armblade is a magic weapon that attaches to your arm, becoming inseparable from you as long as you're attuned to it. To attune to this item, you must hold it against your forearm for the entire att"
+            },
+            {
+              "label": "ItemWeight",
+              "value": "4 lb."
+            }
+          ],
+          "at": 1798490194738
+        },
+        {
+          "id": "cd7e11ca7ba523340ec2d1e9",
+          "name": "Piton",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "5 CP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemWeight",
+              "value": "1/4 lb."
+            }
+          ],
+          "at": 1798490361538
+        },
+        {
+          "id": "aedc8beebba58cb88e91bbdd",
+          "name": "Crowbar",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "2 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "Using a Crowbar gives you Advantage on Strength checks where the Crowbar's leverage can be applied."
+            },
+            {
+              "label": "ItemWeight",
+              "value": "5 lb."
+            }
+          ],
+          "at": 1798490374214
+        },
+        {
+          "id": "1f0d5a3934c2c37486e741c4",
+          "name": "Crystal",
+          "type": "Spellcasting Focus",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "10 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "An Arcane Focus takes a specific form and is bejeweled or carved to channel arcane magic. A Sorcerer, Warlock, or Wizard can use such an item as a Spellcasting Focus."
+            },
+            {
+              "label": "ItemWeight",
+              "value": "1 lb."
+            }
+          ],
+          "at": 1798490382336
+        },
+        {
+          "id": "5e00a772f5847ca1322c5de1",
+          "name": "Dagger",
+          "type": "Weapon",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "2 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "WeaponDamage",
+              "value": "1d4 Piercing"
+            },
+            {
+              "label": "ItemDesc",
+              "value": "***Finesse.*** When making an attack with a Finesse weapon, use your choice of your Strength or Dexterity modifier for the attack and damage rolls. You must use the same modifier for both rolls. ***Li"
+            },
+            {
+              "label": "ItemWeight",
+              "value": "1 lb."
+            }
+          ],
+          "at": 1798490819225
+        },
+        {
+          "id": "03d97375f9058835817c9e20",
+          "name": "Dagger",
+          "type": "Weapon",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "2 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "WeaponDamage",
+              "value": "1d4 Piercing"
+            },
+            {
+              "label": "ItemDesc",
+              "value": "***Finesse.*** When making an attack with a Finesse weapon, use your choice of your Strength or Dexterity modifier for the attack and damage rolls. You must use the same modifier for both rolls. ***Li"
+            },
+            {
+              "label": "ItemWeight",
+              "value": "1 lb."
+            }
+          ],
+          "at": 1798490819225
+        },
+        {
+          "id": "7334542b5055d783df357811",
+          "name": "Dagger",
+          "type": "Weapon",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "2 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "WeaponDamage",
+              "value": "1d4 Piercing"
+            },
+            {
+              "label": "ItemDesc",
+              "value": "***Finesse.*** When making an attack with a Finesse weapon, use your choice of your Strength or Dexterity modifier for the attack and damage rolls. You must use the same modifier for both rolls. ***Li"
+            },
+            {
+              "label": "ItemWeight",
+              "value": "1 lb."
+            }
+          ],
+          "at": 1798490819225
+        },
+        {
+          "id": "6b3d607fbbeab6069117b14d",
+          "name": "Dagger",
+          "type": "Weapon",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "2 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "WeaponDamage",
+              "value": "1d4 Piercing"
+            },
+            {
+              "label": "ItemDesc",
+              "value": "***Finesse.*** When making an attack with a Finesse weapon, use your choice of your Strength or Dexterity modifier for the attack and damage rolls. You must use the same modifier for both rolls. ***Li"
+            },
+            {
+              "label": "ItemWeight",
+              "value": "1 lb."
+            }
+          ],
+          "at": 1798490819225
+        },
+        {
+          "id": "82132e8ca9cffdb78d3aad15",
+          "name": "Dagger",
+          "type": "Weapon",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "2 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "WeaponDamage",
+              "value": "1d4 Piercing"
+            },
+            {
+              "label": "ItemDesc",
+              "value": "***Finesse.*** When making an attack with a Finesse weapon, use your choice of your Strength or Dexterity modifier for the attack and damage rolls. You must use the same modifier for both rolls. ***Li"
+            },
+            {
+              "label": "ItemWeight",
+              "value": "1 lb."
+            }
+          ],
+          "at": 1798490819225
+        },
+        {
+          "id": "4c4d4f0884a0c639fdf1503b",
+          "name": "Dagger",
+          "type": "Weapon",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "2 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "WeaponDamage",
+              "value": "1d4 Piercing"
+            },
+            {
+              "label": "ItemDesc",
+              "value": "***Finesse.*** When making an attack with a Finesse weapon, use your choice of your Strength or Dexterity modifier for the attack and damage rolls. You must use the same modifier for both rolls. ***Li"
+            },
+            {
+              "label": "ItemWeight",
+              "value": "1 lb."
+            }
+          ],
+          "at": 1798490819225
+        },
+        {
+          "id": "bf12ff5ac5c975556d522f9f",
+          "name": "Dagger",
+          "type": "Weapon",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "2 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "WeaponDamage",
+              "value": "1d4 Piercing"
+            },
+            {
+              "label": "ItemDesc",
+              "value": "***Finesse.*** When making an attack with a Finesse weapon, use your choice of your Strength or Dexterity modifier for the attack and damage rolls. You must use the same modifier for both rolls. ***Li"
+            },
+            {
+              "label": "ItemWeight",
+              "value": "1 lb."
+            }
+          ],
+          "at": 1798490819225
+        },
+        {
+          "id": "882a85b113dc00c830086c10",
+          "name": "Dagger",
+          "type": "Weapon",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "2 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "WeaponDamage",
+              "value": "1d4 Piercing"
+            },
+            {
+              "label": "ItemDesc",
+              "value": "***Finesse.*** When making an attack with a Finesse weapon, use your choice of your Strength or Dexterity modifier for the attack and damage rolls. You must use the same modifier for both rolls. ***Li"
+            },
+            {
+              "label": "ItemWeight",
+              "value": "1 lb."
+            }
+          ],
+          "at": 1798490819225
+        },
+        {
+          "id": "24fbaa4d34d3aa1ec1d10bba",
+          "name": "Dagger",
+          "type": "Weapon",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "2 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "WeaponDamage",
+              "value": "1d4 Piercing"
+            },
+            {
+              "label": "ItemDesc",
+              "value": "***Finesse.*** When making an attack with a Finesse weapon, use your choice of your Strength or Dexterity modifier for the attack and damage rolls. You must use the same modifier for both rolls. ***Li"
+            },
+            {
+              "label": "ItemWeight",
+              "value": "1 lb."
+            }
+          ],
+          "at": 1798490819225
+        },
+        {
+          "id": "d8b80cfe61c3836fb4e02bb9",
+          "name": "Dagger",
+          "type": "Weapon",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "2 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "WeaponDamage",
+              "value": "1d4 Piercing"
+            },
+            {
+              "label": "ItemDesc",
+              "value": "***Finesse.*** When making an attack with a Finesse weapon, use your choice of your Strength or Dexterity modifier for the attack and damage rolls. You must use the same modifier for both rolls. ***Li"
+            },
+            {
+              "label": "ItemWeight",
+              "value": "1 lb."
+            }
+          ],
+          "at": 1798490819225
+        },
+        {
+          "id": "5ad7e03fd1adcc8907604d6a",
+          "name": "Dagger",
+          "type": "Weapon",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "2 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "WeaponDamage",
+              "value": "1d4 Piercing"
+            },
+            {
+              "label": "ItemDesc",
+              "value": "***Finesse.*** When making an attack with a Finesse weapon, use your choice of your Strength or Dexterity modifier for the attack and damage rolls. You must use the same modifier for both rolls. ***Li"
+            },
+            {
+              "label": "ItemWeight",
+              "value": "1 lb."
+            }
+          ],
+          "at": 1798490819225
+        },
+        {
+          "id": "2c8f9be2d4ba34475c561612",
+          "name": "Dagger",
+          "type": "Weapon",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "2 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "WeaponDamage",
+              "value": "1d4 Piercing"
+            },
+            {
+              "label": "ItemDesc",
+              "value": "***Finesse.*** When making an attack with a Finesse weapon, use your choice of your Strength or Dexterity modifier for the attack and damage rolls. You must use the same modifier for both rolls. ***Li"
+            },
+            {
+              "label": "ItemWeight",
+              "value": "1 lb."
+            }
+          ],
+          "at": 1798490819225
+        },
+        {
+          "id": "d8d570d7ac31da2122151932",
+          "name": "Dagger",
+          "type": "Weapon",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "2 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "WeaponDamage",
+              "value": "1d4 Piercing"
+            },
+            {
+              "label": "ItemDesc",
+              "value": "***Finesse.*** When making an attack with a Finesse weapon, use your choice of your Strength or Dexterity modifier for the attack and damage rolls. You must use the same modifier for both rolls. ***Li"
+            },
+            {
+              "label": "ItemWeight",
+              "value": "1 lb."
+            }
+          ],
+          "at": 1798490819225
+        },
+        {
+          "id": "a7a9f38f16848286b0c5a742",
+          "name": "Festering Blade",
+          "type": "Weapon",
+          "rarity": "Very Rare",
+          "tone": "epic",
+          "price": "40,000 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "WeaponDamage",
+              "value": "1d4+2 Piercing/ 1d6 Necrotic"
+            },
+            {
+              "label": "ItemDesc",
+              "value": "You Gain A +2 To Attack And Damage Rolls Made With This [[Dagger]]. Additionally, 3 Times Per Day, When You Use It To Hit A Creature , You Can Force The Target To Make A *DC 17 Constitution Saving Thr"
+            },
+            {
+              "label": "ItemWeight",
+              "value": "~"
+            }
+          ],
+          "at": 1798491457962
+        },
+        {
+          "id": "030f396321c6b074ab114deb",
+          "name": "Handmade Dragon Trinkets",
+          "type": null,
+          "rarity": null,
+          "tone": null,
+          "price": null,
+          "description": "a bunch of handmade trinkets, usually carved from wood, rocks or other such material.",
+          "properties": [],
+          "at": 1798491499370
+        },
+        {
+          "id": "6410d828c5bf25796f67f23a",
+          "name": "Spear",
+          "type": "Weapon",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "1 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "WeaponDamage",
+              "value": "1d6 Piercing (1d8 Piercing)"
+            },
+            {
+              "label": "ItemDesc",
+              "value": "***Thrown.*** If a weapon has the Thrown property, you can throw the weapon to make a ranged attack, and you can draw that weapon as part of the [[Attack Action|attack]]. If the weapon is a [[Melee We"
+            },
+            {
+              "label": "ItemWeight",
+              "value": "3 lb."
+            }
+          ],
+          "at": 1798491776642
+        },
+        {
+          "id": "4377f7bd62767a8aaee583e1",
+          "name": "Thieves' Tools",
+          "type": "Tool",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "25 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "- **Ability:** Dexterity - **Utilize:** Pick a lock (DC 15), or disarm a trap (DC 15) ***Tool.*** If you have proficiency with a tool, add your Proficiency Bonus to any ability check you make that use"
+            },
+            {
+              "label": "ItemWeight",
+              "value": "1 lb."
+            }
+          ],
+          "at": 1798491791350
+        },
+        {
+          "id": "8ab2ae636801ec36db6168a4",
+          "name": "Traveler's Clothes",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "2 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "Traveler's Clothes are resilient garments designed for travel in various environments."
+            },
+            {
+              "label": "ItemWeight",
+              "value": "4 lb."
+            }
+          ],
+          "at": 1798491797792
+        },
+        {
+          "id": "510cf4ff14c08c0cd6e2e0c2",
+          "name": "a muvafugin coin",
+          "type": null,
+          "rarity": null,
+          "tone": null,
+          "price": null,
+          "description": "worth nothing but it's a coin",
+          "properties": [],
+          "at": 1798491828140
+        },
+        {
+          "id": "72bd119b0f213eb68b38a9ca",
+          "name": "Blue Candy Rocks",
+          "type": null,
+          "rarity": null,
+          "tone": null,
+          "price": null,
+          "description": "a blue candy rock of minor enchantments \"magic ready to hold secrets\"",
+          "properties": [],
+          "at": 1798491882038
+        },
+        {
+          "id": "0c943fabf9cfbdc93b03eb07",
+          "name": "Shiny Rock",
+          "type": null,
+          "rarity": null,
+          "tone": null,
+          "price": null,
+          "description": "a shiny desert rock",
+          "properties": [],
+          "at": 1798491909133
+        },
+        {
+          "id": "12c573c0cd3fc3ca58f1bbe6",
+          "name": "Thermal Cube",
+          "type": "Wondrous Item",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "100 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "This 3-inch cube of solid brimstone generates enough dry heat to keep the temperature within 15 feet of it at 95 degrees Fahrenheit (35 degrees Celsius)."
+            },
+            {
+              "label": "ItemWeight",
+              "value": "~"
+            }
+          ],
+          "at": 1798492119395
+        },
+        {
+          "id": "834a2e92025fd050626d52c7",
+          "name": "Oil",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "1 SP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "You can douse a creature, object, or space with Oil or use it as fuel, as detailed below."
+            },
+            {
+              "label": "ItemWeight",
+              "value": "1 lb."
+            }
+          ],
+          "at": 1798493159610
+        },
+        {
+          "id": "bb7b7dd0ff3c331dea05ba2c",
+          "name": "Rations",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "5 SP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "Rations consist of travel-ready food, including jerky, dried fruit, hardtack, and nuts. See \"Malnutrition\" for the risks of not eating."
+            },
+            {
+              "label": "ItemWeight",
+              "value": "2 lb."
+            }
+          ],
+          "at": 1798493164042
+        },
+        {
+          "id": "f361e61732d413b6fb8892a2",
+          "name": "Rope",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "1 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "As a Utilize action, you can tie a knot with Rope if you succeed on a DC 10 Dexterity (Sleight of Hand) check. The Rope can be burst with a successful DC 20 Strength (Athletics) check."
+            },
+            {
+              "label": "ItemWeight",
+              "value": "5 lb."
+            }
+          ],
+          "at": 1798493168714
+        },
+        {
+          "id": "82a0d442f306ca5a5e03197a",
+          "name": "Tinderbox",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "5 SP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "A Tinderbox is a small container holding flint, fire steel, and tinder (usually dry cloth soaked in light oil) used to kindle a fire. Using it to light a *Candle*, *Lamp*, *Lantern*, or *Torch*—or any"
+            },
+            {
+              "label": "ItemWeight",
+              "value": "1 lb."
+            }
+          ],
+          "at": 1798493173196
+        },
+        {
+          "id": "f3b37936b1f88504b3e8f340",
+          "name": "Torch",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "1 CP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "A Torch burns for 1 hour, casting Bright Light in a 20-foot radius and Dim Light for an additional 20 feet. When you take the Attack action, you can attack with the Torch, using it as a Simple Melee w"
+            },
+            {
+              "label": "ItemWeight",
+              "value": "1 lb."
+            }
+          ],
+          "at": 1798493177978
+        },
+        {
+          "id": "2e0a392e3d35554e7a4f857b",
+          "name": "Waterskin",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "2 SP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "A Waterskin holds up to 4 pints. If you don't drink sufficient water, you risk dehydration."
+            },
+            {
+              "label": "ItemWeight",
+              "value": "5 lb. (full)"
+            }
+          ],
+          "at": 1798493182000
+        },
+        {
+          "id": "d4db0285b03b2fce0aa4df50",
+          "name": "Key to Door 15 - Crypt",
+          "type": null,
+          "rarity": null,
+          "tone": null,
+          "price": null,
+          "description": null,
+          "properties": [],
+          "at": 1798493213898
+        },
+        {
+          "id": "d3a960993fd480e872cabae8",
+          "name": "Caltrops",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "1 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "As a Utilize action, you can spread Caltrops from their bag to cover a 5-foot-square area within 5 feet of yourself. A creature that enters this area for the first time on a turn must succeed on a DC"
+            },
+            {
+              "label": "ItemWeight",
+              "value": "2 lb."
+            }
+          ],
+          "at": 1798579008967
+        },
+        {
+          "id": "3db4d78a3d219791d7b6a454",
+          "name": "Oil",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "1 SP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "You can douse a creature, object, or space with Oil or use it as fuel, as detailed below."
+            },
+            {
+              "label": "ItemWeight",
+              "value": "1 lb."
+            }
+          ],
+          "at": 1798579039117
+        },
+        {
+          "id": "fdca838214af25e16f1b21ad",
+          "name": "Rations",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "5 SP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "Rations consist of travel-ready food, including jerky, dried fruit, hardtack, and nuts. See \"Malnutrition\" for the risks of not eating."
+            },
+            {
+              "label": "ItemWeight",
+              "value": "2 lb."
+            }
+          ],
+          "at": 1798579052183
+        },
+        {
+          "id": "9a4b18dcc9c0c62b98e0ce60",
+          "name": "Rations",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "5 SP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "Rations consist of travel-ready food, including jerky, dried fruit, hardtack, and nuts. See \"Malnutrition\" for the risks of not eating."
+            },
+            {
+              "label": "ItemWeight",
+              "value": "2 lb."
+            }
+          ],
+          "at": 1798579052345
+        },
+        {
+          "id": "80ef41aae652fd512c1aeb32",
+          "name": "Rations",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "5 SP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "Rations consist of travel-ready food, including jerky, dried fruit, hardtack, and nuts. See \"Malnutrition\" for the risks of not eating."
+            },
+            {
+              "label": "ItemWeight",
+              "value": "2 lb."
+            }
+          ],
+          "at": 1798579052627
+        },
+        {
+          "id": "b2364f24a5436ac66062defa",
+          "name": "Rations",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "5 SP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "Rations consist of travel-ready food, including jerky, dried fruit, hardtack, and nuts. See \"Malnutrition\" for the risks of not eating."
+            },
+            {
+              "label": "ItemWeight",
+              "value": "2 lb."
+            }
+          ],
+          "at": 1798579052809
+        },
+        {
+          "id": "19516ada33b76c29d121e128",
+          "name": "Rations",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "5 SP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "Rations consist of travel-ready food, including jerky, dried fruit, hardtack, and nuts. See \"Malnutrition\" for the risks of not eating."
+            },
+            {
+              "label": "ItemWeight",
+              "value": "2 lb."
+            }
+          ],
+          "at": 1798579052971
+        },
+        {
+          "id": "399b1624993c9b265320ef84",
+          "name": "Rations",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "5 SP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "Rations consist of travel-ready food, including jerky, dried fruit, hardtack, and nuts. See \"Malnutrition\" for the risks of not eating."
+            },
+            {
+              "label": "ItemWeight",
+              "value": "2 lb."
+            }
+          ],
+          "at": 1798579053143
+        },
+        {
+          "id": "047c1419d5d93b637ce73730",
+          "name": "Rations",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "5 SP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "Rations consist of travel-ready food, including jerky, dried fruit, hardtack, and nuts. See \"Malnutrition\" for the risks of not eating."
+            },
+            {
+              "label": "ItemWeight",
+              "value": "2 lb."
+            }
+          ],
+          "at": 1798579053325
+        },
+        {
+          "id": "b183f1157bab42e2785f6039",
+          "name": "Rations",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "5 SP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "Rations consist of travel-ready food, including jerky, dried fruit, hardtack, and nuts. See \"Malnutrition\" for the risks of not eating."
+            },
+            {
+              "label": "ItemWeight",
+              "value": "2 lb."
+            }
+          ],
+          "at": 1798579053533
+        },
+        {
+          "id": "a2f715bf0ca44e5154e4f163",
+          "name": "Rations",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "5 SP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "Rations consist of travel-ready food, including jerky, dried fruit, hardtack, and nuts. See \"Malnutrition\" for the risks of not eating."
+            },
+            {
+              "label": "ItemWeight",
+              "value": "2 lb."
+            }
+          ],
+          "at": 1798579054009
+        },
+        {
+          "id": "2f2ac5b0321126b316c32e06",
+          "name": "Torch",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "1 CP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "A Torch burns for 1 hour, casting Bright Light in a 20-foot radius and Dim Light for an additional 20 feet. When you take the Attack action, you can attack with the Torch, using it as a Simple Melee w"
+            },
+            {
+              "label": "ItemWeight",
+              "value": "1 lb."
+            }
+          ],
+          "at": 1798579070926
+        },
+        {
+          "id": "a504ca6be10545850e157de3",
+          "name": "Torch",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "1 CP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "A Torch burns for 1 hour, casting Bright Light in a 20-foot radius and Dim Light for an additional 20 feet. When you take the Attack action, you can attack with the Torch, using it as a Simple Melee w"
+            },
+            {
+              "label": "ItemWeight",
+              "value": "1 lb."
+            }
+          ],
+          "at": 1798579071097
+        },
+        {
+          "id": "b0094a98362b91859b6d492b",
+          "name": "Torch",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "1 CP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "A Torch burns for 1 hour, casting Bright Light in a 20-foot radius and Dim Light for an additional 20 feet. When you take the Attack action, you can attack with the Torch, using it as a Simple Melee w"
+            },
+            {
+              "label": "ItemWeight",
+              "value": "1 lb."
+            }
+          ],
+          "at": 1798579071259
+        },
+        {
+          "id": "03b02fba6f7cd24a8f586def",
+          "name": "Torch",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "1 CP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "A Torch burns for 1 hour, casting Bright Light in a 20-foot radius and Dim Light for an additional 20 feet. When you take the Attack action, you can attack with the Torch, using it as a Simple Melee w"
+            },
+            {
+              "label": "ItemWeight",
+              "value": "1 lb."
+            }
+          ],
+          "at": 1798579071431
+        },
+        {
+          "id": "d130a6e05dfa4a1df66de8d9",
+          "name": "Torch",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "1 CP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "A Torch burns for 1 hour, casting Bright Light in a 20-foot radius and Dim Light for an additional 20 feet. When you take the Attack action, you can attack with the Torch, using it as a Simple Melee w"
+            },
+            {
+              "label": "ItemWeight",
+              "value": "1 lb."
+            }
+          ],
+          "at": 1798579071613
+        },
+        {
+          "id": "e1123c1a3408a7d4eeef84dc",
+          "name": "Torch",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "1 CP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "A Torch burns for 1 hour, casting Bright Light in a 20-foot radius and Dim Light for an additional 20 feet. When you take the Attack action, you can attack with the Torch, using it as a Simple Melee w"
+            },
+            {
+              "label": "ItemWeight",
+              "value": "1 lb."
+            }
+          ],
+          "at": 1798579071934
+        },
+        {
+          "id": "f39fc4722ceb9c33aa49fa1d",
+          "name": "Torch",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "1 CP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "A Torch burns for 1 hour, casting Bright Light in a 20-foot radius and Dim Light for an additional 20 feet. When you take the Attack action, you can attack with the Torch, using it as a Simple Melee w"
+            },
+            {
+              "label": "ItemWeight",
+              "value": "1 lb."
+            }
+          ],
+          "at": 1798579072276
+        },
+        {
+          "id": "954e804eefddf330b1b594e8",
+          "name": "Torch",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "1 CP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "A Torch burns for 1 hour, casting Bright Light in a 20-foot radius and Dim Light for an additional 20 feet. When you take the Attack action, you can attack with the Torch, using it as a Simple Melee w"
+            },
+            {
+              "label": "ItemWeight",
+              "value": "1 lb."
+            }
+          ],
+          "at": 1798579072618
+        },
+        {
+          "id": "64905c101eeaa624b36980e2",
+          "name": "Torch",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "1 CP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "A Torch burns for 1 hour, casting Bright Light in a 20-foot radius and Dim Light for an additional 20 feet. When you take the Attack action, you can attack with the Torch, using it as a Simple Melee w"
+            },
+            {
+              "label": "ItemWeight",
+              "value": "1 lb."
+            }
+          ],
+          "at": 1798579073750
+        },
+        {
+          "id": "464b64572df3cbcdbbb1a2bb",
+          "name": "Pouch",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "5 SP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "A Pouch holds up to 6 pounds within one-fifth of a cubic foot."
+            },
+            {
+              "label": "ItemWeight",
+              "value": "1 lb."
+            }
+          ],
+          "at": 1798579092731
+        },
+        {
+          "id": "bad8f88983805715a097e5ac",
+          "name": "Backpack",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "2 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "A Backpack holds up to 30 pounds within 1 cubic foot. It can also serve as a saddlebag."
+            },
+            {
+              "label": "ItemWeight",
+              "value": "5 lb."
+            }
+          ],
+          "at": 1798579104931
+        },
+        {
+          "id": "da879af7e56b0bf78fe5df96",
+          "name": "Backpack",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "2 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "A Backpack holds up to 30 pounds within 1 cubic foot. It can also serve as a saddlebag."
+            },
+            {
+              "label": "ItemWeight",
+              "value": "5 lb."
+            }
+          ],
+          "at": 1798579128108
+        },
+        {
+          "id": "9668e098436e95b07aec5377",
+          "name": "Pouch",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "5 SP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "A Pouch holds up to 6 pounds within one-fifth of a cubic foot."
+            },
+            {
+              "label": "ItemWeight",
+              "value": "1 lb."
+            }
+          ],
+          "at": 1798579139035
+        },
+        {
+          "id": "27a52ef2405f6ec3132715ab",
+          "name": "Pouch",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "5 SP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "A Pouch holds up to 6 pounds within one-fifth of a cubic foot."
+            },
+            {
+              "label": "ItemWeight",
+              "value": "1 lb."
+            }
+          ],
+          "at": 1798579139244
+        },
+        {
+          "id": "c1d8819da1c3458c89e40905",
+          "name": "Pouch",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "5 SP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "A Pouch holds up to 6 pounds within one-fifth of a cubic foot."
+            },
+            {
+              "label": "ItemWeight",
+              "value": "1 lb."
+            }
+          ],
+          "at": 1798579139574
+        }
+      ],
+      "notes": [],
+      "pins": [],
+      "purse": [
+        {
+          "name": "Gold",
+          "amount": 18632
+        },
+        {
+          "name": "Silver",
+          "amount": 16
+        },
+        {
+          "name": "Copper",
+          "amount": 99
+        }
+      ],
+      "slots": {
+        "hidden": [],
+        "own": [
+          {
+            "id": "a0cf0a57e3b2f0091f9ead37",
+            "name": "Main hand"
+          }
+        ]
+      },
+      "equipped": [
+        {
+          "slot": "main-hand",
+          "item": "52a00d5fb513c2eb64c4f252"
+        },
+        {
+          "slot": "ring-1",
+          "item": "3336cb29a698dc00996e82d8"
+        },
+        {
+          "slot": "feet",
+          "item": "f03ef856d12d467f536a5773"
+        }
+      ]
     }
   }
 }
