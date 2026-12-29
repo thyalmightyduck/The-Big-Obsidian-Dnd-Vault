@@ -96,7 +96,15 @@
         "ac": {
           "current": 16,
           "max": 16,
-          "reading": "drains:ac"
+          "reading": "untracked"
+        }
+      },
+      "readings": {
+        "ac": {
+          "drains:ac": {
+            "current": 16,
+            "max": 16
+          }
         }
       }
     },
@@ -110,7 +118,15 @@
         "ac": {
           "current": 14,
           "max": 14,
-          "reading": "drains:ac"
+          "reading": "untracked"
+        }
+      },
+      "readings": {
+        "ac": {
+          "drains:ac": {
+            "current": 14,
+            "max": 14
+          }
         }
       }
     },
