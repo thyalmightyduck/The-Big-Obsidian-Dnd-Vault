@@ -2,71 +2,6 @@
   "format": 1,
   "campaignId": "2b98dfe4-a0a9-4a87-a337-9cf705febb91",
   "books": {
-    "token-1792266772407-vopjx6": {
-      "items": [
-        {
-          "id": "5b0dcdb44180f1c2908c388a",
-          "name": "Splint Armor",
-          "type": "Heavy Armor",
-          "rarity": "Mundane",
-          "tone": "common",
-          "price": "200 GP",
-          "description": null,
-          "properties": [
-            {
-              "label": "Progress",
-              "value": "Game Ready"
-            },
-            {
-              "label": "ItemDesc",
-              "value": "AC 17. The wearer has Disadvantage on Dexterity (Stealth) checks. If the wearer has a Strength score lower than 15, their speed is reduced by 10 feet."
-            },
-            {
-              "label": "ItemWeight",
-              "value": "60 lb."
-            }
-          ],
-          "at": 1797110339207
-        },
-        {
-          "id": "4228dbe1fc4181c9ffda0a80",
-          "name": "Shield",
-          "type": "Armor",
-          "rarity": "Mundane",
-          "tone": "common",
-          "price": "10 GP",
-          "description": null,
-          "properties": [
-            {
-              "label": "Progress",
-              "value": "Game Ready"
-            },
-            {
-              "label": "ItemDesc",
-              "value": "AC +2"
-            },
-            {
-              "label": "ItemWeight",
-              "value": "6 lb."
-            }
-          ],
-          "at": 1797110542318
-        }
-      ],
-      "notes": [],
-      "pins": [],
-      "purse": [
-        {
-          "name": "GP",
-          "amount": 115
-        }
-      ],
-      "slots": {
-        "hidden": [],
-        "own": []
-      },
-      "equipped": []
-    },
     "player:t62agbxzn5vw46ss3mcq": {
       "items": [],
       "notes": [
@@ -2550,6 +2485,123 @@
           "item": "f03ef856d12d467f536a5773"
         }
       ]
+    },
+    "token-1792266772407-vopjx6": {
+      "items": [
+        {
+          "id": "0614a02b0d36fac2ed55308b",
+          "name": "Sending Stones",
+          "type": "Wondrous Item",
+          "rarity": "Uncommon",
+          "tone": "uncommon",
+          "price": "400 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "Sending Stones come in pairs, with each stone carved to match the other so the pairing is easily recognized. While you touch one stone, you can cast *[[Sending]]* from it. The target is the bearer of"
+            },
+            {
+              "label": "ItemWeight",
+              "value": "~"
+            }
+          ],
+          "at": 1798579313417
+        },
+        {
+          "id": "adff68b02e98590fdcd5e745",
+          "name": "Shield",
+          "type": "Armor",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "10 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "AC +2"
+            },
+            {
+              "label": "ItemWeight",
+              "value": "6 lb."
+            }
+          ],
+          "at": 1798579337108
+        },
+        {
+          "id": "08bf92eb7a7b5b65b6418965",
+          "name": "Splint Armor",
+          "type": "Heavy Armor",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "200 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "AC 17. The wearer has Disadvantage on Dexterity (Stealth) checks. If the wearer has a Strength score lower than 15, their speed is reduced by 10 feet."
+            },
+            {
+              "label": "ItemWeight",
+              "value": "60 lb."
+            }
+          ],
+          "at": 1798579344624
+        },
+        {
+          "id": "3729e628b73ba2da3c6dfa5a",
+          "name": "Clothing, cold weather",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "10 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "This outfit consists of a heavy fur coat or cloak over layers of wool clothing, as well as a fur-lined hat or hood, goggles, and fur-lined leather boots and gloves. As long as cold weather clothing re"
+            },
+            {
+              "label": "ItemWeight",
+              "value": "5 lb."
+            }
+          ],
+          "at": 1798579396350
+        },
+        {
+          "id": "90c9758549fefeb29d4220c3",
+          "name": "Clothing, cold weather",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "10 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "This outfit consists of a heavy fur coat or cloak over layers of wool clothing, as well as a fur-lined hat or hood, goggles, and fur-lined leather boots and gloves. As long as cold weather clothing re"
+            },
+            {
+              "label": "ItemWeight",
+              "value": "5 lb."
+            }
+          ],
+          "at": 1798579404827
+        }
+      ],
+      "notes": [],
+      "pins": [],
+      "purse": [
+        {
+          "name": "Gold",
+          "amount": 115
+        }
+      ],
+      "slots": {
+        "hidden": [],
+        "own": []
+      },
+      "equipped": []
     }
   }
 }
