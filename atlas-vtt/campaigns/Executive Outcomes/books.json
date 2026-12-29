@@ -1607,6 +1607,406 @@
             }
           ],
           "at": 1798577707143
+        },
+        {
+          "id": "5aa2ec3cd514aac745326add",
+          "name": "Rations",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "5 SP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "Rations consist of travel-ready food, including jerky, dried fruit, hardtack, and nuts. See \"Malnutrition\" for the risks of not eating."
+            },
+            {
+              "label": "ItemWeight",
+              "value": "2 lb."
+            }
+          ],
+          "at": 1798577873343
+        },
+        {
+          "id": "a39478eae646dc0a07f758cb",
+          "name": "Potion of Greater Healing",
+          "type": "Potion",
+          "rarity": "Uncommon",
+          "tone": "uncommon",
+          "price": "200 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "You regain 4d4 + 4 Hit Points when you drink this potion. The potion's red liquid glimmers when agitated."
+            },
+            {
+              "label": "ItemWeight",
+              "value": "1/2 lb."
+            }
+          ],
+          "at": 1798577922620
+        },
+        {
+          "id": "c877c35b76b2ee2d3e0b70e8",
+          "name": "Potion of Greater Healing",
+          "type": "Potion",
+          "rarity": "Uncommon",
+          "tone": "uncommon",
+          "price": "200 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "You regain 4d4 + 4 Hit Points when you drink this potion. The potion's red liquid glimmers when agitated."
+            },
+            {
+              "label": "ItemWeight",
+              "value": "1/2 lb."
+            }
+          ],
+          "at": 1798577922991
+        },
+        {
+          "id": "c24586378c1cc54a3b3f75c5",
+          "name": "Rations",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "5 SP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "Rations consist of travel-ready food, including jerky, dried fruit, hardtack, and nuts. See \"Malnutrition\" for the risks of not eating."
+            },
+            {
+              "label": "ItemWeight",
+              "value": "2 lb."
+            }
+          ],
+          "at": 1798577937743
+        },
+        {
+          "id": "0ecfd4bbb7d382cc3a948dfd",
+          "name": "Rations",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "5 SP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "Rations consist of travel-ready food, including jerky, dried fruit, hardtack, and nuts. See \"Malnutrition\" for the risks of not eating."
+            },
+            {
+              "label": "ItemWeight",
+              "value": "2 lb."
+            }
+          ],
+          "at": 1798577937906
+        },
+        {
+          "id": "a7155ed92ece457dc7531ad8",
+          "name": "Rations",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "5 SP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "Rations consist of travel-ready food, including jerky, dried fruit, hardtack, and nuts. See \"Malnutrition\" for the risks of not eating."
+            },
+            {
+              "label": "ItemWeight",
+              "value": "2 lb."
+            }
+          ],
+          "at": 1798577938057
+        },
+        {
+          "id": "70e6005844227502333bc1c6",
+          "name": "Rations",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "5 SP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "Rations consist of travel-ready food, including jerky, dried fruit, hardtack, and nuts. See \"Malnutrition\" for the risks of not eating."
+            },
+            {
+              "label": "ItemWeight",
+              "value": "2 lb."
+            }
+          ],
+          "at": 1798577938220
+        },
+        {
+          "id": "886b117a6d89a9683a6c67ec",
+          "name": "Rations",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "5 SP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "Rations consist of travel-ready food, including jerky, dried fruit, hardtack, and nuts. See \"Malnutrition\" for the risks of not eating."
+            },
+            {
+              "label": "ItemWeight",
+              "value": "2 lb."
+            }
+          ],
+          "at": 1798577938401
+        },
+        {
+          "id": "19d95a1d54853d2f95cf5b6f",
+          "name": "Rations",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "5 SP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "Rations consist of travel-ready food, including jerky, dried fruit, hardtack, and nuts. See \"Malnutrition\" for the risks of not eating."
+            },
+            {
+              "label": "ItemWeight",
+              "value": "2 lb."
+            }
+          ],
+          "at": 1798577938615
+        },
+        {
+          "id": "d84c92709777f64fc0451e26",
+          "name": "Rations",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "5 SP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "Rations consist of travel-ready food, including jerky, dried fruit, hardtack, and nuts. See \"Malnutrition\" for the risks of not eating."
+            },
+            {
+              "label": "ItemWeight",
+              "value": "2 lb."
+            }
+          ],
+          "at": 1798577938876
+        },
+        {
+          "id": "6277de3b329c079478f982c1",
+          "name": "Rations",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "5 SP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "Rations consist of travel-ready food, including jerky, dried fruit, hardtack, and nuts. See \"Malnutrition\" for the risks of not eating."
+            },
+            {
+              "label": "ItemWeight",
+              "value": "2 lb."
+            }
+          ],
+          "at": 1798577939547
+        },
+        {
+          "id": "06e945fd14283b5f0abe0a6a",
+          "name": "Torch",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "1 CP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "A Torch burns for 1 hour, casting Bright Light in a 20-foot radius and Dim Light for an additional 20 feet. When you take the Attack action, you can attack with the Torch, using it as a Simple Melee w"
+            },
+            {
+              "label": "ItemWeight",
+              "value": "1 lb."
+            }
+          ],
+          "at": 1798577953359
+        },
+        {
+          "id": "a8174de17fe615588037d8ef",
+          "name": "Torch",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "1 CP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "A Torch burns for 1 hour, casting Bright Light in a 20-foot radius and Dim Light for an additional 20 feet. When you take the Attack action, you can attack with the Torch, using it as a Simple Melee w"
+            },
+            {
+              "label": "ItemWeight",
+              "value": "1 lb."
+            }
+          ],
+          "at": 1798577953601
+        },
+        {
+          "id": "ea3aa0fd025120cb13e21aa3",
+          "name": "Torch",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "1 CP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "A Torch burns for 1 hour, casting Bright Light in a 20-foot radius and Dim Light for an additional 20 feet. When you take the Attack action, you can attack with the Torch, using it as a Simple Melee w"
+            },
+            {
+              "label": "ItemWeight",
+              "value": "1 lb."
+            }
+          ],
+          "at": 1798577953763
+        },
+        {
+          "id": "e28d53cd0f175f517c1da05c",
+          "name": "Torch",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "1 CP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "A Torch burns for 1 hour, casting Bright Light in a 20-foot radius and Dim Light for an additional 20 feet. When you take the Attack action, you can attack with the Torch, using it as a Simple Melee w"
+            },
+            {
+              "label": "ItemWeight",
+              "value": "1 lb."
+            }
+          ],
+          "at": 1798577953936
+        },
+        {
+          "id": "d8fcf4308a5c98f5b8f3d810",
+          "name": "Torch",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "1 CP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "A Torch burns for 1 hour, casting Bright Light in a 20-foot radius and Dim Light for an additional 20 feet. When you take the Attack action, you can attack with the Torch, using it as a Simple Melee w"
+            },
+            {
+              "label": "ItemWeight",
+              "value": "1 lb."
+            }
+          ],
+          "at": 1798577954138
+        },
+        {
+          "id": "bd699396215cf00d8d6b50cc",
+          "name": "Torch",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "1 CP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "A Torch burns for 1 hour, casting Bright Light in a 20-foot radius and Dim Light for an additional 20 feet. When you take the Attack action, you can attack with the Torch, using it as a Simple Melee w"
+            },
+            {
+              "label": "ItemWeight",
+              "value": "1 lb."
+            }
+          ],
+          "at": 1798577954379
+        },
+        {
+          "id": "5eceec8bc769daf58fe68c3a",
+          "name": "Torch",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "1 CP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "A Torch burns for 1 hour, casting Bright Light in a 20-foot radius and Dim Light for an additional 20 feet. When you take the Attack action, you can attack with the Torch, using it as a Simple Melee w"
+            },
+            {
+              "label": "ItemWeight",
+              "value": "1 lb."
+            }
+          ],
+          "at": 1798577954771
+        },
+        {
+          "id": "09d1b8d1c0a62934d1c295b7",
+          "name": "Torch",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "1 CP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "A Torch burns for 1 hour, casting Bright Light in a 20-foot radius and Dim Light for an additional 20 feet. When you take the Attack action, you can attack with the Torch, using it as a Simple Melee w"
+            },
+            {
+              "label": "ItemWeight",
+              "value": "1 lb."
+            }
+          ],
+          "at": 1798577955103
+        },
+        {
+          "id": "38b060430f3d33e57ef05c15",
+          "name": "Torch",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "1 CP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "A Torch burns for 1 hour, casting Bright Light in a 20-foot radius and Dim Light for an additional 20 feet. When you take the Attack action, you can attack with the Torch, using it as a Simple Melee w"
+            },
+            {
+              "label": "ItemWeight",
+              "value": "1 lb."
+            }
+          ],
+          "at": 1798577955555
         }
       ],
       "notes": [],
