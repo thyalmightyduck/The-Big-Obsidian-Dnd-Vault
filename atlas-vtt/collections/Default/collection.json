@@ -211,7 +211,8 @@
         "id": "dnd5e-blinded",
         "name": "Blinded",
         "color": "#475569",
-        "icon": "blindfold"
+        "icon": "blindfold",
+        "effect": "blinded"
       },
       {
         "id": "dnd5e-charmed",
@@ -254,7 +255,8 @@
         "id": "dnd5e-invisible",
         "name": "Invisible",
         "color": "#c7d2fe",
-        "icon": "invisible"
+        "icon": "invisible",
+        "effect": "invisible"
       },
       {
         "id": "dnd5e-paralyzed",
@@ -297,18 +299,26 @@
         "name": "Unconscious",
         "color": "#1e3a8a",
         "icon": "sleepy"
+      },
+      {
+        "id": "d71b5a14-ccf9-4ac8-8937-a8548b616f24",
+        "name": "Player Debuf",
+        "color": "#9cd9f6"
       }
     ],
     "gridDefaults": {
-      "unitType": "custom",
+      "unitType": "feet",
       "unitDistance": 5,
       "measurementMode": "metric",
       "diagonalRule": "equidistant",
+      "difficultTerrain": "double",
+      "coneAngle": 53.13,
+      "areaCellRule": "half",
       "abstractRangeBands": []
     },
     "defaultWidgets": {
       "hpBar": true,
-      "initiativeTracker": true
+      "stressBar": false
     },
     "customCreatureFilters": [
       {
@@ -381,64 +391,7 @@
         "direction": "drains",
         "color": "#22c55e",
         "defeatedWhenSpent": true,
-        "visibleToPlayers": false,
-        "slot": 0
-      },
-      {
-        "key": "ac",
-        "name": "AC",
-        "field": "ac",
-        "direction": "drains",
-        "color": "#3b82f6",
-        "visibleToPlayers": false,
-        "slot": 4
-      }
-    ],
-    "defaultTokenVision": {
-      "range": 5
-    },
-    "initiative": {
-      "mode": "turn-order",
-      "roll": "1d20",
-      "modifier": {
-        "field": "initiative",
-        "abilityScore": true
-      },
-      "modifierFallback": {
-        "field": "stats.1",
-        "abilityScore": true
-      },
-      "firstSide": "players",
-      "rollHitPoints": true
-    },
-    "itemRarities": [
-      {
-        "name": "Mundane",
-        "tone": null
-      },
-      {
-        "name": "Common",
-        "tone": "common"
-      },
-      {
-        "name": "Uncommon",
-        "tone": "uncommon"
-      },
-      {
-        "name": "Rare",
-        "tone": "rare"
-      },
-      {
-        "name": "Very rare",
-        "tone": "epic"
-      },
-      {
-        "name": "Legendary",
-        "tone": "legendary"
-      },
-      {
-        "name": "Artifact",
-        "tone": "legendary"
+        "visibleToPlayers": false
       }
     ],
     "party": [
@@ -447,8 +400,9 @@
         "name": "Wormomancer",
         "imagePath": "Pictures/Characters/Wormomancer-removebg-preview.png"
       }
-    ]
+    ],
+    "diceSetId": "builtin:d20"
   },
   "createdAt": 1790659852594,
-  "modifiedAt": 1797806030121
+  "modifiedAt": 1798576082457
 }
