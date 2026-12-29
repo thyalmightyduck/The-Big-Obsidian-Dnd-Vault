@@ -1476,11 +1476,135 @@
             }
           ],
           "at": 1798497843287
+        },
+        {
+          "id": "abee986a0a94105159b7ea2b",
+          "name": "Rations",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "5 SP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "Rations consist of travel-ready food, including jerky, dried fruit, hardtack, and nuts. See \"Malnutrition\" for the risks of not eating."
+            },
+            {
+              "label": "ItemWeight",
+              "value": "2 lb."
+            }
+          ],
+          "at": 1798574772947
+        },
+        {
+          "id": "74e8b43a5fddda0dba39222c",
+          "name": "Rope",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "1 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "As a Utilize action, you can tie a knot with Rope if you succeed on a DC 10 Dexterity (Sleight of Hand) check. The Rope can be burst with a successful DC 20 Strength (Athletics) check."
+            },
+            {
+              "label": "ItemWeight",
+              "value": "5 lb."
+            }
+          ],
+          "at": 1798574788268
+        },
+        {
+          "id": "0eb61c6eeffc81fdadcd0d81",
+          "name": "Tinderbox",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "5 SP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "A Tinderbox is a small container holding flint, fire steel, and tinder (usually dry cloth soaked in light oil) used to kindle a fire. Using it to light a *Candle*, *Lamp*, *Lantern*, or *Torch*—or any"
+            },
+            {
+              "label": "ItemWeight",
+              "value": "1 lb."
+            }
+          ],
+          "at": 1798574794320
+        },
+        {
+          "id": "16054f2f5208871827765d10",
+          "name": "Torch",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "1 CP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "A Torch burns for 1 hour, casting Bright Light in a 20-foot radius and Dim Light for an additional 20 feet. When you take the Attack action, you can attack with the Torch, using it as a Simple Melee w"
+            },
+            {
+              "label": "ItemWeight",
+              "value": "1 lb."
+            }
+          ],
+          "at": 1798574800022
+        },
+        {
+          "id": "ae627de92eb3d46f0104664a",
+          "name": "Waterskin",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "2 SP",
+          "description": null,
+          "properties": [
+            {
+              "label": "ItemDesc",
+              "value": "A Waterskin holds up to 4 pints. If you don't drink sufficient water, you risk dehydration."
+            },
+            {
+              "label": "ItemWeight",
+              "value": "5 lb. (full)"
+            }
+          ],
+          "at": 1798574805405
+        },
+        {
+          "id": "21f489c5724eda459fbaa495",
+          "name": "Basilisk Head",
+          "type": null,
+          "rarity": null,
+          "tone": null,
+          "price": null,
+          "description": null,
+          "properties": [],
+          "at": 1798574823019
         }
       ],
       "notes": [],
       "pins": [],
-      "purse": [],
+      "purse": [
+        {
+          "name": "Gold",
+          "amount": 4512
+        },
+        {
+          "name": "Silver",
+          "amount": 5
+        },
+        {
+          "name": "Copper",
+          "amount": 2
+        }
+      ],
       "slots": {
         "hidden": [],
         "own": []
