@@ -35,7 +35,7 @@ As long as this weapon is within your reach and you are attuned to it, you and a
 - [[Battleaxe]] ([[Battleaxe of Warning]])
 - [[Bearded Axe]] ([[Bearded Axe of Warning]])
 - [[Blowgun]] ([[Blowgun of Warning]])
-- [[Blunderbuss]] ([[Blunderbuss of Warning]])
+- [[Blunderbuss (GHPG24)]] ([[Blunderbuss of Warning]])
 - [[Brass Knuckles]] ([[Brass Knuckles of Warning]])
 - [[Breidox]] ([[Breidox of Warning]])
 - [[Bryntroll]] ([[Bryntroll of Warning]])

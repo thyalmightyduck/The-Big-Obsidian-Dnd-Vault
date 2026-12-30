@@ -26,7 +26,7 @@ If the weapon lacks ammunition, it produces its own, automatically creating one 
 
 - [[Assault Rifle]] ([[Repeating Assault Rifle]])
 - [[Blowgun]] ([[Repeating Blowgun]])
-- [[Blunderbuss]] ([[Repeating Blunderbuss]])
+- [[Blunderbuss (GHPG24)]] ([[Repeating Blunderbuss]])
 - [[Cannon]] ([[Repeating Cannon]])
 - [[Double-Barrel Shotgun]] ([[Repeating Double-Barrel Shotgun]])
 - [[Flare Gun]] ([[Repeating Flare Gun]])

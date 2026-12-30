@@ -37,7 +37,7 @@ When you reduce a Small or larger creature to 0 Hit Points or score a Critical H
 - *[[Battleaxe, Silver]]* (*[[Battleaxe, Silver of Showmanship]]*)
 - *[[Bearded Axe]]* (*[[Bearded Axe of Showmanship]]*)
 - *[[Blowgun]]* (*[[Blowgun of Showmanship]]*)
-- *[[Blunderbuss]]* (*[[Blunderbuss of Showmanship]]*)
+- *[[Blunderbuss (GHPG24)]]* (*[[Blunderbuss of Showmanship]]*)
 - *[[Brass Knuckles]]* (*[[Brass Knuckles of Showmanship]]*)
 - *[[Breidox]]* (*[[Breidox of Showmanship]]*)
 - *[[Bryntroll]]* (*[[Bryntroll of Showmanship]]*)
