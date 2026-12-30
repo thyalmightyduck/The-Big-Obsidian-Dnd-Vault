@@ -1,0 +1,7 @@
+#### Silver Coin of Duvra
+
+Wondrous Item, Common (Requires Attunement), Minor Tier
+
+---
+
+This silver coin is embossed with the trickster dragon Duvra on one side (heads), and a sailing ship on the other (tails). Whenever you or another creature you can see flips this coin, you can control whether it lands heads, tails, or on its side.
