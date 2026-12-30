@@ -1,0 +1,11 @@
+#### Broodslinger (uncommon)
+
+Wondrous Item, Uncommon (Requires Attunement)
+
+---
+
+This magic item can hold a maximum of **10 charges**. Whenever you finish a short or long rest, you can expend any number of Hit Dice to charge the broodslinger. For each Hit Die spent in this way, roll each die and add your Constitution modifier. The broodslinger regains a number of charges equal to the total.
+
+**Spikes.** Your unarmed strikes deal 1 additional piercing damage on a hit.
+**Mucous Spit.** As an action, you can cause the broodslinger to spit a globule of acidic mucous at a target within **60 feet** of you. Make a ranged spell attack (+5 to hit). On a hit, the target takes 2d6 acid damage. You can expend charges immediately before making the attack roll to enhance the mucous in the following way (no action required):
+  **Splashing Mucous (1 Charge).** Hit or miss, acid splashes onto adjacent creatures. The target, and each creature within **5 feet** of the target, must succeed on a DC 13 Dexterity saving throw or take 1d4 acid damage.
