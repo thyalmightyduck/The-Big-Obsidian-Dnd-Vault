@@ -1,0 +1,17 @@
+#### Lantern of the Chained Reaper (Rare)
+
+Wondrous Item, Rare (Requires Attunement)
+
+Fabled Heirloom
+
+---
+
+This ornate Hooded Lantern was once a weapon in the hands of the Chained Reaper, filled with ghastly balefire. Able to pierce the veil, the lantern reveals a glimpse at things hidden from mortal eyes.
+
+While you hold the lantern and it is lit, you gain a +1 bonus to Intelligence (Investigation) and Wisdom (Perception) checks determined by the lantern's rarity, and you can use the following properties.
+
+***Ghostly Flame (Rare+).*** The lantern doesn't require fuel, and it sheds blue-green light. It casts Bright Light in a 30-foot radius and Dim Light for an additional 30 feet. You can snuff or ignite its light as a Bonus Action while you are within 30 feet of it.
+
+***Revealing Flame (Rare+).*** Creatures in the Border Ethereal within the area of the lantern's Bright Light are visible to creatures on the Material Plane. When a creature within the lantern's Bright Light is possessed or affected by the *Magic Jar* spell, the creature in control appears overlaid on the body in a spectral form.
+
+***Fabled Heirloom.*** Each Fabled Heirloom is a magic item that grows in strength as its attuned owner gains power. The rarity of each heirloom increases as the character grows in level, as shown on the Heirloom Rarity table. An heirloom's description details the properties it always has, as well as the properties it gains as it increases in rarity. The heirloom has all the properties of its rarity and lower.
