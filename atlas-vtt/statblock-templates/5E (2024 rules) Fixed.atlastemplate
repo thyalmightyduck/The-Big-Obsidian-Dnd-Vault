@@ -171,16 +171,12 @@
       "entry": {
         "extras": [
           {
-            "key": "uses",
-            "label": "Uses",
-            "type": "number"
-          },
-          {
             "key": "max_uses",
             "label": "Max Uses",
             "type": "number"
           }
-        ]
+        ],
+        "counters": true
       }
     },
     {
@@ -224,16 +220,12 @@
       "entry": {
         "extras": [
           {
-            "key": "uses",
-            "label": "Uses",
-            "type": "number"
-          },
-          {
             "key": "max_uses",
             "label": "Max Uses",
             "type": "number"
           }
-        ]
+        ],
+        "counters": true
       }
     },
     {
@@ -243,16 +235,12 @@
       "entry": {
         "extras": [
           {
-            "key": "uses",
-            "label": "Uses",
-            "type": "number"
-          },
-          {
             "key": "max_uses",
             "label": "Max Uses",
             "type": "number"
           }
-        ]
+        ],
+        "counters": true
       }
     },
     {
@@ -1192,16 +1180,12 @@
             "type": "text"
           },
           {
-            "key": "cost",
-            "label": "Uses",
-            "type": "number"
-          },
-          {
             "key": "uses",
             "label": "Max Uses",
             "type": "number"
           }
-        ]
+        ],
+        "counters": true
       }
     },
     {
