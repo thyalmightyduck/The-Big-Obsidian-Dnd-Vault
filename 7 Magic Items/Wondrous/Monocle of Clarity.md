@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Monocle of Clarity
 
 Wondrous Item, Rare

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Badge of the Savant (Divination)
 
 Wondrous Item, Uncommon, Major Tier

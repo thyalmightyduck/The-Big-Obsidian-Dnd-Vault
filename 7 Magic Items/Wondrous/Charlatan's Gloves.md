@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Charlatan's Gloves
 
 Wondrous Item, Common

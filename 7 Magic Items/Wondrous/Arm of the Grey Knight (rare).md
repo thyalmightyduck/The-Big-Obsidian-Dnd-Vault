@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Arm of the Grey Knight (rare)
 
 Wondrous Item, Rare (Requires Attunement)

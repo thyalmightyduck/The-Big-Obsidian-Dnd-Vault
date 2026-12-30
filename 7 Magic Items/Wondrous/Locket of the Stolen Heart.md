@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Locket of the Stolen Heart
 
 Wondrous Item, Uncommon (Requires Attunement), Major Tier

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Necrolace
 
 Wondrous Item, Rare (Requires Attunement By a Spellcaster)

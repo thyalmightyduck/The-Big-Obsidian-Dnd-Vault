@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Indigo Painted Stone
 
 Wondrous Item, Uncommon

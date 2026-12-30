@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Headdress of the Serpent King
 
 Wondrous Item, Uncommon (Requires Attunement), Major Tier

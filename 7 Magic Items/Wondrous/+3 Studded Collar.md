@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### +3 Studded Collar
 
 Wondrous Item, Very Rare

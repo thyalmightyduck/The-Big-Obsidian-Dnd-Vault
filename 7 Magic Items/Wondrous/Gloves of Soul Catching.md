@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Gloves of Soul Catching
 
 Wondrous Item, Legendary (Requires Attunement)

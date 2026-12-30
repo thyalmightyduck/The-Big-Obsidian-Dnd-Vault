@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Horn of Valhalla, Bronze
 
 Wondrous Item, Instrument (*Horn*), Very Rare

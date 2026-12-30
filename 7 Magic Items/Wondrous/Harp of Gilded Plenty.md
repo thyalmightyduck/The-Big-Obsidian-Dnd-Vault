@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Harp of Gilded Plenty
 
 Wondrous Item, Instrument, Legendary (Requires Attunement)

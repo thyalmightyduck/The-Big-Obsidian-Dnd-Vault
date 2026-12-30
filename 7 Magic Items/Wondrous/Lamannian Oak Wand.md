@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Lamannian Oak Wand
 
 Wondrous Item, Spellcasting Focus (*Wand*), Common (Requires Attunement), 1 lb.

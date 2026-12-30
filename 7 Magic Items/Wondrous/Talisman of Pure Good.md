@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Talisman of Pure Good
 
 Wondrous Item, Legendary (Requires Attunement By a Cleric or Paladin), 1 lb.

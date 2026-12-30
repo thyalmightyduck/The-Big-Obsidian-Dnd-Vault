@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Clockwork Amulet
 
 Wondrous Item, Common

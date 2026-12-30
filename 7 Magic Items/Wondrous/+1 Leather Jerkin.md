@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### +1 Leather Jerkin
 
 Wondrous Item, Rare

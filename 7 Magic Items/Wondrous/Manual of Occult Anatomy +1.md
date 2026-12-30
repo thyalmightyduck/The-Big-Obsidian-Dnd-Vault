@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Manual of Occult Anatomy +1
 
 Wondrous Item, Rare (Requires Attunement By an Apothecary or Warlock)

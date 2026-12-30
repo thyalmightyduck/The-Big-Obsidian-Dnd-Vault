@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Spellwrought Tattoo (Cantrip)
 
 Wondrous Item (Tattoo), Common

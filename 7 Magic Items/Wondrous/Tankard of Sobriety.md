@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Tankard of Sobriety
 
 Wondrous Item, Common

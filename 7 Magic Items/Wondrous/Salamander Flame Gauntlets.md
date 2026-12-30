@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Salamander Flame Gauntlets
 
 Wondrous Item, Rare (Requires Attunement), Major Tier

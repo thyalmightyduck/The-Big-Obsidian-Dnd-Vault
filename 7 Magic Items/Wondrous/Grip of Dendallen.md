@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Grip of Dendallen
 
 Wondrous Item, Very Rare (Requires Attunement)

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Scarab of Protection
 
 Wondrous Item, Legendary (Requires Attunement), 1 lb.

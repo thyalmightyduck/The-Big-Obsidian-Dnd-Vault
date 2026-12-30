@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Imbued Wood (Fernian Ash)
 
 Wondrous Item, Generic Variant, Common (Requires Attunement)

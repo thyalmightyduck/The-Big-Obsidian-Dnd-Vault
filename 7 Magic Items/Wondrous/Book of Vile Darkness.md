@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Book of Vile Darkness
 
 Wondrous Item, Artifact (Requires Attunement), 5 lb.

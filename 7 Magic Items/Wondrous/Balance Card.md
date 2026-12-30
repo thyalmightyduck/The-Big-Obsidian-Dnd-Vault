@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Balance Card
 
 Wondrous Item, Legendary

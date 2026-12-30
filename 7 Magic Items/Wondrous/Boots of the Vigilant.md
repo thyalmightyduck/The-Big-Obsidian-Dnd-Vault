@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Boots of the Vigilant
 
 Wondrous Item, Uncommon

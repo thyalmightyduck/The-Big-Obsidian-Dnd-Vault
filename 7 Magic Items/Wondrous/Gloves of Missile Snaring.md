@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Gloves of Missile Snaring
 
 Wondrous Item, Uncommon (Requires Attunement)

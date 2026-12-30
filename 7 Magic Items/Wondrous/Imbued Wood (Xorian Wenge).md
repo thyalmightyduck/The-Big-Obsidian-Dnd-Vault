@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Imbued Wood (Xorian Wenge)
 
 Wondrous Item, Generic Variant, Common (Requires Attunement)

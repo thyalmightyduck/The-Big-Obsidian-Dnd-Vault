@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Helm of the Chromatic Dragon
 
 Wondrous Item, Very Rare (Requires Attunement By a Dragonborn of Evil Alignment), Major Tier

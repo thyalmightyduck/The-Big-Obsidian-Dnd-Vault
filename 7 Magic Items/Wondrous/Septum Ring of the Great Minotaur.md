@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Septum Ring of the Great Minotaur
 
 Wondrous Item, Very Rare (Requires Attunement)

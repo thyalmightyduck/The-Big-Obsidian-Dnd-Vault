@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Helm of the Platinum Dragon
 
 Wondrous Item, Very Rare (Requires Attunement By a Dragonborn of Good Alignment), Major Tier

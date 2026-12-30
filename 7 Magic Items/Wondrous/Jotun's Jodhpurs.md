@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Jotun's Jodhpurs
 
 Wondrous Item, Rare

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Cloak of the Mausgeist
 
 Wondrous Item, Very Rare (Requires Attunement)

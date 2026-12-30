@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Cabal's Ruin (Awakened)
 
 Wondrous Item, Legendary (Requires Attunement)

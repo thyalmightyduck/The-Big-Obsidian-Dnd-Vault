@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Devastation Orb of Earth
 
 Wondrous Item, Very Rare

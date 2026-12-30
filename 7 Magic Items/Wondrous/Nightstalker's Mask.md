@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Nightstalker's Mask
 
 Wondrous Item, Rare (Requires Attunement), Major Tier

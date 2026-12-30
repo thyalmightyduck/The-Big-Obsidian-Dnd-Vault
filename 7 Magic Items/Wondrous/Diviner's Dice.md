@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Diviner's Dice
 
 Wondrous Item, Rare (Requires Attunement), Major Tier

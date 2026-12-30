@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Leather Jerkin
 
 Wondrous Item

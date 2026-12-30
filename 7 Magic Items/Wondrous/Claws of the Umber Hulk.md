@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Claws of the Umber Hulk
 
 Wondrous Item, Rare (Requires Attunement)

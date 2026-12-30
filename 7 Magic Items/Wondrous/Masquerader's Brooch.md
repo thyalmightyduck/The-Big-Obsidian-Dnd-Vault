@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Masquerader's Brooch
 
 Wondrous Item, Rare (Requires Attunement)

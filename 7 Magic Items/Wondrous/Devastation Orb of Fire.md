@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Devastation Orb of Fire
 
 Wondrous Item, Very Rare

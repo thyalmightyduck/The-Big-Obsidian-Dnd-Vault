@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Combined Mirror Shards
 
 Wondrous Item, Legendary

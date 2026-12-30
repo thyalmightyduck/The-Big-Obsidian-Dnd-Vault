@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Hourglass of Slumber
 
 Wondrous Item, Very Rare, Major Tier

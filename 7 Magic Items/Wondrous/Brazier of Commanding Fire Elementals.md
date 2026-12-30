@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Brazier of Commanding Fire Elementals
 
 Wondrous Item, Rare

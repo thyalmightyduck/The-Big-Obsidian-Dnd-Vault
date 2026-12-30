@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Chimeric Collar
 
 Wondrous Item, Rare, Major Tier

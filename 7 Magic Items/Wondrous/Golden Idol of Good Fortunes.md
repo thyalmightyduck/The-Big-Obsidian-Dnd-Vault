@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Golden Idol of Good Fortunes
 
 Wondrous Item, Very Rare (Requires Attunement)

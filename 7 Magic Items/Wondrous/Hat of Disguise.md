@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Hat of Disguise
 
 Wondrous Item, Uncommon (Requires Attunement)

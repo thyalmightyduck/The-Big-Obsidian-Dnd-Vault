@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Manual of Bodily Health
 
 Wondrous Item, Very Rare, 5 lb.

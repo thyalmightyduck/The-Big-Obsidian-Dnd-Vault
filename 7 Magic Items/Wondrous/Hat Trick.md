@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Hat Trick
 
 Wondrous Item, Uncommon

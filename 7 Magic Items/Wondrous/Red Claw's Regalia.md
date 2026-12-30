@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Red Claw's Regalia
 
 Wondrous Item, Legendary (Requires Attunement)

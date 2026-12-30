@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Dramus's Dancing Shoes
 
 Wondrous Item, Uncommon (Requires Attunement By a Bard), Minor Tier

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Ehagan's Moving Ladder
 
 Wondrous Item, Uncommon, Minor Tier

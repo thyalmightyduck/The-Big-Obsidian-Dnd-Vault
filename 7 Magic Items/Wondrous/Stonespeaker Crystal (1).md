@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Stonespeaker Crystal
 
 Wondrous Item, Rare (Requires Attunement)

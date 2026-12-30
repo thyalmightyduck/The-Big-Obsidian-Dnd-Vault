@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Arm Ring of Self-Sacrifice
 
 Wondrous Item, Rare (Requires Attunement)

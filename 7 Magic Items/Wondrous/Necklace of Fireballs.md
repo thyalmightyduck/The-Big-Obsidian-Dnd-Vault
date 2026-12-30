@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Necklace of Fireballs
 
 Wondrous Item, Rare, 1 lb.

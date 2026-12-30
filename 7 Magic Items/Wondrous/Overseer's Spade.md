@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Overseer's Spade
 
 Wondrous Item, Uncommon (Requires Attunement), Minor Tier

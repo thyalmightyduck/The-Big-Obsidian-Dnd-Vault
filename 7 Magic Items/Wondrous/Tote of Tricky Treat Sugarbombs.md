@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Tote of Tricky Treat Sugarbombs
 
 Wondrous Item, Common

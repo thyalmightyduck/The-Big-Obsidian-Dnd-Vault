@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Performer's Puppet
 
 Wondrous Item, Common, Minor Tier

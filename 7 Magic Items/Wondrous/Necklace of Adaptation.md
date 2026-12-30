@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Necklace of Adaptation
 
 Wondrous Item, Uncommon (Requires Attunement), 1 lb.

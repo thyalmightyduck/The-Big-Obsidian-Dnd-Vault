@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Viscous Symbiote (legendary)
 
 Wondrous Item, Legendary (Requires Attunement)

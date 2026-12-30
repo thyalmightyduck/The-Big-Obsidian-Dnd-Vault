@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Broodslinger (rare)
 
 Wondrous Item, Rare (Requires Attunement)

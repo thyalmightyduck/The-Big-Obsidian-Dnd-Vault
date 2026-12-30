@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### +3 Amulet of the Devout
 
 Wondrous Item, Very Rare (Requires Attunement By a Cleric or Paladin), 1 lb.

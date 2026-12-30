@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Crystal Ball of Telepathy
 
 Wondrous Item, Legendary (Requires Attunement), 3 lb.

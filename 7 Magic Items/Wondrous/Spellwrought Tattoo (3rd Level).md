@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Spellwrought Tattoo (3rd Level)
 
 Wondrous Item (Tattoo), Uncommon

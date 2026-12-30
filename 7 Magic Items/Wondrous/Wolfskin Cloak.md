@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Wolfskin Cloak
 
 Wondrous Item, Uncommon (Requires Attunement)

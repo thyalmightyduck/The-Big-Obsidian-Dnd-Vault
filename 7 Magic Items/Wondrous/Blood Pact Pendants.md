@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Blood Pact Pendants
 
 Wondrous Item, Very Rare

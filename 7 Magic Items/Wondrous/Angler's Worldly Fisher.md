@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Angler's Worldly Fisher
 
 Wondrous Item, Uncommon, Minor Tier

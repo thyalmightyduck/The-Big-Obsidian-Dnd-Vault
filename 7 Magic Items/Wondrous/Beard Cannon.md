@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Beard Cannon
 
 Wondrous Item, Uncommon (Requires Attunement), Major Tier, 1 lb.

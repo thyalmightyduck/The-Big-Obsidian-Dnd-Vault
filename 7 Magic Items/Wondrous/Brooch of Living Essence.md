@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Brooch of Living Essence
 
 Wondrous Item, Uncommon (Requires Attunement)

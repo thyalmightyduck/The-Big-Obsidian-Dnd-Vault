@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Cauldron of the Vermintoll Coven (Legendary)
 
 Wondrous Item, Legendary (Requires Attunement), 1 lb.

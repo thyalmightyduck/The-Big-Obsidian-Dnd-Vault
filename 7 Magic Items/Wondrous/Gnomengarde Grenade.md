@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Gnomengarde Grenade
 
 Wondrous Item

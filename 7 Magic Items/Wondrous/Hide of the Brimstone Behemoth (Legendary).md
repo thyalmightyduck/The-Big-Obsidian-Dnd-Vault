@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Hide of the Brimstone Behemoth (Legendary)
 
 Wondrous Item, Legendary (Requires Attunement)

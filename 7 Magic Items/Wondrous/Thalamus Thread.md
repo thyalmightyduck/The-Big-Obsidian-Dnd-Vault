@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Thalamus Thread
 
 Wondrous Item, Rare, Major Tier

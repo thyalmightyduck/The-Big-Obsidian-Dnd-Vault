@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Rod of Mercurial Form
 
 Wondrous Item, Uncommon

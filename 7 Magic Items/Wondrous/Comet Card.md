@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Comet Card
 
 Wondrous Item, Legendary

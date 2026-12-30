@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Gloves of Mimicry
 
 Wondrous Item, Very Rare (Requires Attunement By a Bard), Major Tier

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Cube of Summoning
 
 Wondrous Item, Rare

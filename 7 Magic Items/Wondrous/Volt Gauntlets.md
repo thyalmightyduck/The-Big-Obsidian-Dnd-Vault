@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Volt Gauntlets
 
 Wondrous Item, Rare

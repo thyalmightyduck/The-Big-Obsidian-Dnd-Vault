@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Amulet of the Lycanthrope
 
 Wondrous Item, Rare (Requires Attunement), Major Tier

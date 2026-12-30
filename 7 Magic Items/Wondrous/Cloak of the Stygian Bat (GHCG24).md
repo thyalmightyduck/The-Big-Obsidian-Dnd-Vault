@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Cloak of the Stygian Bat
 
 Wondrous Item, Rare (Requires Attunement)

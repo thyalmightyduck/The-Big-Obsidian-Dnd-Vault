@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Bloodscryer Oculus
 
 Wondrous Item, Legendary (Requires Attunement By a Ranger)

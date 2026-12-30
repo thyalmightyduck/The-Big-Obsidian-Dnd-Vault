@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Amulet of Incineration
 
 Wondrous Item, Rare

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Nolzur's Marvelous Pigments
 
 Wondrous Item, Very Rare

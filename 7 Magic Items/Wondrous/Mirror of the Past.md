@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Mirror of the Past
 
 Wondrous Item, Rare, 1 lb.

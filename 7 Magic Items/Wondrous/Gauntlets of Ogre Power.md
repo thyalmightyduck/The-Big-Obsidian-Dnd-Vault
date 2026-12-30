@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Gauntlets of Ogre Power
 
 Wondrous Item, Uncommon (Requires Attunement)

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Crown of Majesty
 
 Wondrous Item, Very Rare (Requires Attunement)

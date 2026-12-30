@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Tiny Mithril Hammer
 
 Wondrous Item, Uncommon

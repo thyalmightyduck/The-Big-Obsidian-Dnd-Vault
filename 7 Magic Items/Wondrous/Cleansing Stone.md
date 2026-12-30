@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Cleansing Stone
 
 Wondrous Item, Common

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Helm of the Ruby Dragon
 
 Wondrous Item, Very Rare (Requires Attunement By a Dragonborn of Neutral Alignment), Major Tier

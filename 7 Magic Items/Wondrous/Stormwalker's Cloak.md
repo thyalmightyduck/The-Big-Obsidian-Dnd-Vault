@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Stormwalker's Cloak
 
 Wondrous Item, Rare (Requires Attunement)

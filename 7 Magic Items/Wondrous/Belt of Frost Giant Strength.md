@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Belt of Frost Giant Strength
 
 Wondrous Item, Very Rare (Requires Attunement)

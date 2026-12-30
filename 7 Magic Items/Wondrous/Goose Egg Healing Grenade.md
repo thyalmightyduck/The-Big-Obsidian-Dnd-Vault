@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Goose Egg Healing Grenade
 
 Wondrous Item, Rare

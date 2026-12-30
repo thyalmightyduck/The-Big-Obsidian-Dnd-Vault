@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Bearskin Cloak
 
 Wondrous Item, Rare (Requires Attunement By a Barbarian, Druid, or Ranger)

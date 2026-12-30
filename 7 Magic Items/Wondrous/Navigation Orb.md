@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Navigation Orb
 
 Wondrous Item, Very Rare (Requires Attunement)

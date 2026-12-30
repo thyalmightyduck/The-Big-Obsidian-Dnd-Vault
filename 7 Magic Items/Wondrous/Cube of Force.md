@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Cube of Force
 
 Wondrous Item, Rare (Requires Attunement)

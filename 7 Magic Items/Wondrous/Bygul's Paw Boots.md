@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Bygul's Paw Boots
 
 Wondrous Item, Uncommon

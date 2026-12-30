@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Cloak of the Boundless Spirit
 
 Wondrous Item, Rare (Requires Attunement)

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Mantle of the Pack Lord
 
 Wondrous Item, Rare

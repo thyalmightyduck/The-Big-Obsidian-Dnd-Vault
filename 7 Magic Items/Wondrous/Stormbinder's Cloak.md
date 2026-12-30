@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Stormbinder's Cloak
 
 Wondrous Item, Legendary (Requires Attunement)

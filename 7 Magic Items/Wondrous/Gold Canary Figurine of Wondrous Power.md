@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Gold Canary Figurine of Wondrous Power
 
 Wondrous Item, Legendary

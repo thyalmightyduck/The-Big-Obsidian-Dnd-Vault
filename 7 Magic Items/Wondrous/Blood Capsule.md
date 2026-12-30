@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Blood Capsule
 
 Wondrous Item, Common

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Amulet of Appearance
 
 Wondrous Item, Rare (Requires Attunement)

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Spellshard
 
 Wondrous Item, Common

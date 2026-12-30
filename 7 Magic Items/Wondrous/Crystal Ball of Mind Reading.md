@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Crystal Ball of Mind Reading
 
 Wondrous Item, Legendary (Requires Attunement), 3 lb.

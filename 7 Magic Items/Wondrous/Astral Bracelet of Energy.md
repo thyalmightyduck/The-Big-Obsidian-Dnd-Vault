@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Astral Bracelet of Energy
 
 Wondrous Item, Very Rare (Requires Attunement By a Sorcerer or Wizard)

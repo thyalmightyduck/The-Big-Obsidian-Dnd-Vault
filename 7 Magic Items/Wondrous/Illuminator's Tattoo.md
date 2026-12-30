@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Illuminator's Tattoo
 
 Wondrous Item (Tattoo), Common (Requires Attunement)

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Elemental Gem, Yellow Diamond
 
 Wondrous Item, Uncommon

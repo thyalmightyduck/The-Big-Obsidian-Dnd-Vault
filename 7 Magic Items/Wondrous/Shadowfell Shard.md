@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Shadowfell Shard
 
 Wondrous Item, Spellcasting Focus, Rare (Requires Attunement By a Sorcerer), 1 lb.

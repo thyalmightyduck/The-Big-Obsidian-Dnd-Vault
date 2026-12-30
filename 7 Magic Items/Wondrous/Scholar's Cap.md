@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Scholar's Cap
 
 Wondrous Item, Generic Variant

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Bauble of True Blood
 
 Wondrous Item, Very Rare (Requires Attunement)

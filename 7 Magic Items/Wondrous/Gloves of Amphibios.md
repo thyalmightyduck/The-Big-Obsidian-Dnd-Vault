@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Gloves of Amphibios
 
 Wondrous Item, Uncommon (Requires Attunement), Major Tier

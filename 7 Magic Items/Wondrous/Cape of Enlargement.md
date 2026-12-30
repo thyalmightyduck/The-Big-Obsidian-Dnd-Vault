@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Cape of Enlargement
 
 Wondrous Item, Very Rare (Requires Attunement)

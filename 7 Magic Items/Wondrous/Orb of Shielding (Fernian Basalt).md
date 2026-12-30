@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Orb of Shielding (Fernian Basalt)
 
 Wondrous Item, Generic Variant, Common (Requires Attunement)

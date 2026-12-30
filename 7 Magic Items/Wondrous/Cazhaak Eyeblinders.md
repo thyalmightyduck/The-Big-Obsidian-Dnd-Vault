@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Cazhaak Eyeblinders
 
 Wondrous Item, Uncommon

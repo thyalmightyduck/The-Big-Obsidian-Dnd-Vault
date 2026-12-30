@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Cuff of Captions
 
 Wondrous Item, Uncommon (Requires Attunement), Minor Tier

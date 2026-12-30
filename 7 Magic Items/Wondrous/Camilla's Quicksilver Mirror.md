@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Camilla's Quicksilver Mirror
 
 Wondrous Item, Very Rare (Requires Attunement), Major Tier

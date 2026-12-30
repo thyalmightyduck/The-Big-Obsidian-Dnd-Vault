@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Mantle of the Lightbender
 
 Wondrous Item, Uncommon (Requires Attunement)

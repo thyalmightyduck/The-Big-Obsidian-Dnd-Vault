@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Helm of Telepathy
 
 Wondrous Item, Uncommon (Requires Attunement)

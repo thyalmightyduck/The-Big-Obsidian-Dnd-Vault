@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Pole of Collapsing
 
 Wondrous Item, Common

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Cap of Bravery
 
 Wondrous Item, Uncommon

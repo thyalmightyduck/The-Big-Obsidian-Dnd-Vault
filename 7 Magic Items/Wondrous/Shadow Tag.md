@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Shadow Tag
 
 Wondrous Item, Rare, Minor Tier

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Hasty Sugarbomb
 
 Wondrous Item, Uncommon

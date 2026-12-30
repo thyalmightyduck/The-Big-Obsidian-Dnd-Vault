@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Spellbolt (Cantrip)
 
 Wondrous Item, Common

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Wayfarer's Boots
 
 Wondrous Item, Rare (Requires Attunement)

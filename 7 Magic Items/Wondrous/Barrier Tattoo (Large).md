@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Barrier Tattoo (Large)
 
 Wondrous Item (Tattoo), Very Rare (Requires Attunement)

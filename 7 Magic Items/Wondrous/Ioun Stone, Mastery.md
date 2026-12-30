@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Ioun Stone, Mastery
 
 Wondrous Item, Legendary (Requires Attunement)

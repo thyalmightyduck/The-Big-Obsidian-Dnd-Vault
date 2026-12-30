@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Visionary's Cloak
 
 Wondrous Item, Very Rare (Requires Attunement)

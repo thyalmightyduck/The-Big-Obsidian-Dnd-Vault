@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Cube of Teleportation
 
 Wondrous Item, Rare, Minor Tier

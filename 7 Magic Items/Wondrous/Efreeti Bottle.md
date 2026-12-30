@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Efreeti Bottle
 
 Wondrous Item, Very Rare

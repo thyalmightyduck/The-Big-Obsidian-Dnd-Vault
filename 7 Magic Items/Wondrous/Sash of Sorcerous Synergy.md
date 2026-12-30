@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Sash of Sorcerous Synergy
 
 Wondrous Item, Rare (Requires Attunement By a Sorcerer), Major Tier

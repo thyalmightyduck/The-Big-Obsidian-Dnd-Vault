@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Bracers of Defense
 
 Wondrous Item, Rare (Requires Attunement)

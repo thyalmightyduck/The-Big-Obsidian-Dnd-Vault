@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Verminshroud
 
 Wondrous Item, Legendary (Requires Attunement)

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Workshop Wrecker
 
 Wondrous Item, Very Rare

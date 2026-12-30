@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Wreath of the Prism (Exalted)
 
 Wondrous Item, Legendary (Requires Attunement)

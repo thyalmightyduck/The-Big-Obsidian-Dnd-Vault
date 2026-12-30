@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Belt of the Raid Leader
 
 Wondrous Item, Rare (Requires Attunement By an Orc)

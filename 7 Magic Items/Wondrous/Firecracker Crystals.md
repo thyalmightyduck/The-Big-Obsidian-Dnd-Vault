@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Firecracker Crystals
 
 Wondrous Item, Common

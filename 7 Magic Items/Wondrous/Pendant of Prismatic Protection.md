@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Pendant of Prismatic Protection
 
 Wondrous Item, Uncommon

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Forecaster's Cloak
 
 Wondrous Item, Common, Minor Tier

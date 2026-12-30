@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Orb of Remembrance
 
 Wondrous Item, Common, Minor Tier, ½ lb.

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Goblin Chisel
 
 Wondrous Item, Uncommon

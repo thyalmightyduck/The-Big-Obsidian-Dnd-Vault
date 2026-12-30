@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### +2 Wraps of Unarmed Power
 
 Wondrous Item, Rare

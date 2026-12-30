@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Medal of Wit
 
 Wondrous Item, Common

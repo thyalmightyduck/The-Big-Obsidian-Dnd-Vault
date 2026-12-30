@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Pennant of the Vind Rune
 
 Wondrous Item, Very Rare (Requires Attunement)

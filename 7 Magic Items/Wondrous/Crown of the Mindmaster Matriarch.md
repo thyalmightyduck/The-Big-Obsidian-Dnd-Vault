@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Crown of the Mindmaster Matriarch
 
 Wondrous Item, Rare (Requires Attunement By a Wizard), Major Tier

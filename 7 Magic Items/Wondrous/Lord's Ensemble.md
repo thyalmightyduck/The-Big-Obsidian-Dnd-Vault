@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Lord's Ensemble
 
 Wondrous Item, Very Rare (Requires Attunement By a Creature with a Humanoid Build)

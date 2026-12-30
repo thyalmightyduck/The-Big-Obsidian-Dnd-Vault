@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Dust of Disappearance
 
 Wondrous Item, Uncommon

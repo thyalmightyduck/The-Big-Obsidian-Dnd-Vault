@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Fireweaver Gloves
 
 Wondrous Item, Uncommon (Requires Attunement)

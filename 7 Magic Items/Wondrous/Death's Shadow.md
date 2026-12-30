@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Death's Shadow
 
 Wondrous Item, Legendary (Requires Attunement), Major Tier

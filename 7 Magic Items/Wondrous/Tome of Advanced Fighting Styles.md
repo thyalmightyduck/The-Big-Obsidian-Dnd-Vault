@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Tome of Advanced Fighting Styles
 
 Wondrous Item, Very Rare, Major Tier

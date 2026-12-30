@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Bowl of Commanding Water Elementals
 
 Wondrous Item, Rare

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Hideaway Vase
 
 Wondrous Item, Uncommon, Minor Tier

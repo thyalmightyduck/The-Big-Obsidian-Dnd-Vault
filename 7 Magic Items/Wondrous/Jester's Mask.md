@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Jester's Mask
 
 Wondrous Item, Legendary (Requires Attunement By a Bard, Sorcerer, or Warlock)

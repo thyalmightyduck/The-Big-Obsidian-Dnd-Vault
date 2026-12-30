@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Mask of the Pact Bearer
 
 Wondrous Item, Uncommon (Requires Attunement By a Warlock)

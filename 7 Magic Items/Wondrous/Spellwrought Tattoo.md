@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Spellwrought Tattoo
 
 Wondrous Item (Tattoo)

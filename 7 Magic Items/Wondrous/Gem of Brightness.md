@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Gem of Brightness
 
 Wondrous Item, Uncommon

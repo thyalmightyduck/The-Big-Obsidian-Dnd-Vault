@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Mask of Lethica Nightborne (Rare)
 
 Wondrous Item, Rare (Requires Attunement)

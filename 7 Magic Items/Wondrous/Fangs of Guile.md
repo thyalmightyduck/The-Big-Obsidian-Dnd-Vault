@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Fangs of Guile
 
 Wondrous Item, Rare (Requires Attunement)

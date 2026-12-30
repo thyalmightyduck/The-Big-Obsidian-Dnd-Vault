@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Titanstone Knuckles (Awakened)
 
 Wondrous Item, Legendary (Requires Attunement)

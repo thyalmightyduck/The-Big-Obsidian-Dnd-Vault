@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Hat of Vermin
 
 Wondrous Item, Common

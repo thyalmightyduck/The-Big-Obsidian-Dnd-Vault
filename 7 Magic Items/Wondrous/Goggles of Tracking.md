@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Goggles of Tracking
 
 Wondrous Item, Uncommon

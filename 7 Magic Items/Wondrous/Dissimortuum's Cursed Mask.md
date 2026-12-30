@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Dissimortuum's Cursed Mask
 
 Wondrous Item, Rare

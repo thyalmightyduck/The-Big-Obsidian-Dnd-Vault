@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Ottaveggr Talharpa
 
 Wondrous Item, Common

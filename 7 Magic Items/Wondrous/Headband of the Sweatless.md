@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Headband of the Sweatless
 
 Wondrous Item, Common, Minor Tier

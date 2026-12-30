@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Wakened Scaled Ornament
 
 Wondrous Item, Very Rare (Requires Attunement)

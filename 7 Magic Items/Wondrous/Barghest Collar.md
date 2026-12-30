@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Barghest Collar
 
 Wondrous Item, Rare (Requires Attunement By a Worg)

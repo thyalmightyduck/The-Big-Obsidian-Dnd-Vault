@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Leonora's Throne of Indolence
 
 Wondrous Item, Very Rare (Requires Attunement), 100 lb.

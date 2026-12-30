@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Hecate's Lantern
 
 Wondrous Item, Legendary (Requires Attunement By a Cleric or Wizard)

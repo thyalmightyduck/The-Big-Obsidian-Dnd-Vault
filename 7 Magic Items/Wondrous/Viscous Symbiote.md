@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Viscous Symbiote
 
 Wondrous Item (Requires Attunement)

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Visage of Delight and Disaster
 
 Wondrous Item, Legendary (Requires Attunement By a Creature with a Charisma of 17+)

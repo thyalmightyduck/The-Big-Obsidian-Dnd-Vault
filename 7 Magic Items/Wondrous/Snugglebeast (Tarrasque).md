@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Snugglebeast (Tarrasque)
 
 Wondrous Item, Very Rare

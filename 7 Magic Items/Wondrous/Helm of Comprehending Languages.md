@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Helm of Comprehending Languages
 
 Wondrous Item, Uncommon

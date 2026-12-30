@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Oozemat Coat
 
 Wondrous Item, Rare (Requires Attunement)

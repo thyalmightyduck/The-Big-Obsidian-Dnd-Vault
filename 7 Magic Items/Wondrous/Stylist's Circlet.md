@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Stylist's Circlet
 
 Wondrous Item, Common, Minor Tier

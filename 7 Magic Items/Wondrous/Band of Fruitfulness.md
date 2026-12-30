@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Band of Fruitfulness
 
 Wondrous Item, Rare (Requires Attunement By a Bard, Cleric, or Druid)

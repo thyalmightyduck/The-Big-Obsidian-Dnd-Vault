@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Grill of Barbecuing
 
 Wondrous Item, Uncommon

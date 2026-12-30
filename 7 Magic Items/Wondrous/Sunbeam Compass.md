@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Sunbeam Compass
 
 Wondrous Item, Other

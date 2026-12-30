@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Daern's Instant Fortress
 
 Wondrous Item, Rare (Requires Attunement)

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Instrument of the Bards, Anstruth Harp
 
 Wondrous Item, Very Rare (Requires Attunement By a Bard)

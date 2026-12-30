@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Shadowsmoke Dragon Pipe
 
 Wondrous Item, Rare

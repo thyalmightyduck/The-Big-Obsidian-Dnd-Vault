@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Medal of Muscle
 
 Wondrous Item, Common

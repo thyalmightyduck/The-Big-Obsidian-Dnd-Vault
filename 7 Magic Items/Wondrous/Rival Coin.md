@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Rival Coin
 
 Wondrous Item, Common

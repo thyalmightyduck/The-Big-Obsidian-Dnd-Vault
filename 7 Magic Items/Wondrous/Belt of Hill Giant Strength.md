@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Belt of Hill Giant Strength
 
 Wondrous Item, Rare (Requires Attunement)

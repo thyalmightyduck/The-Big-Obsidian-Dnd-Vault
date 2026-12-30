@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Hel's Coin
 
 Wondrous Item, Common

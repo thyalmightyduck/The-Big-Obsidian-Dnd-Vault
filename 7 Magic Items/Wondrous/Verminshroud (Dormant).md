@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Verminshroud (Dormant)
 
 Wondrous Item, Legendary (Requires Attunement)

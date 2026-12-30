@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Crown of Westemär
 
 Wondrous Item, Legendary (Requires Attunement)

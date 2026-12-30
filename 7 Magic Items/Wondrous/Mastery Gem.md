@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Mastery Gem
 
 Wondrous Item, Legendary

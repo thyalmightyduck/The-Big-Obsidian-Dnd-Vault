@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Ioun Stone, Supreme Intellect
 
 Wondrous Item, Rare (Requires Attunement)

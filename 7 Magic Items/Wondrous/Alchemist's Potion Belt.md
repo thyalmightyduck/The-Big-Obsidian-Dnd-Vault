@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Alchemist's Potion Belt
 
 Wondrous Item, Uncommon, Minor Tier

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Galea of the Soulfire Phoenix
 
 Wondrous Item, Artifact (Requires Attunement)

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Mask of Monstrous Forms
 
 Wondrous Item, Rare (Requires Attunement By a Druid)

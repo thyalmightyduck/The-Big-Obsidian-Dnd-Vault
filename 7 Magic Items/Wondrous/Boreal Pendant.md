@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Boreal Pendant
 
 Wondrous Item, Rare (Requires Attunement)

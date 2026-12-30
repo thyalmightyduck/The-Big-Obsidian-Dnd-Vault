@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Sustaining Belt
 
 Wondrous Item, Common

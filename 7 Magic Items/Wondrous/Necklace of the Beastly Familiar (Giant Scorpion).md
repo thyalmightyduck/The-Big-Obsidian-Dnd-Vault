@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Necklace of the Beastly Familiar (Giant Scorpion)
 
 Wondrous Item, Rare (Requires Attunement By a Spellcaster)

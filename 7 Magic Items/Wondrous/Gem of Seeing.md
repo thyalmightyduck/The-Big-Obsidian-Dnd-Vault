@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Gem of Seeing
 
 Wondrous Item, Rare (Requires Attunement)

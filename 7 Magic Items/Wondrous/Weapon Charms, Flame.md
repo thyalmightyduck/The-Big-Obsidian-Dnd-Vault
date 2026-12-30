@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Weapon Charms, Flame
 
 Wondrous Item, Uncommon (Requires Attunement)

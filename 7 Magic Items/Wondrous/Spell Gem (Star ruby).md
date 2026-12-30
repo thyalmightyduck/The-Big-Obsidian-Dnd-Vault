@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Spell Gem (Star ruby)
 
 Wondrous Item, Legendary (Attunement Optional)

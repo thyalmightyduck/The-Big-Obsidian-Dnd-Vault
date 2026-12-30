@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Circlet of the Huntsman's Third Eye
 
 Wondrous Item, Very Rare (Requires Attunement)

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Talarith
 
 Wondrous Item, Legendary (Requires Attunement By a Reigar Who Created It)

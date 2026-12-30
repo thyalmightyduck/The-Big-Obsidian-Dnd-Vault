@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Cloche of Surprise Treats
 
 Wondrous Item, Very Rare, Major Tier

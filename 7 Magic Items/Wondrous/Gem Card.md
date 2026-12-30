@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Gem Card
 
 Wondrous Item, Legendary

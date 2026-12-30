@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Fists of the Guiding Star
 
 Wondrous Item, Uncommon (Requires Attunement By a Monk), Major Tier

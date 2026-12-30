@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Seidr Rune Necklace
 
 Wondrous Item, Rare (Requires Attunement)

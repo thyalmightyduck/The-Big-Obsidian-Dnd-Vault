@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Heliana's Guide to Monster Hunting (very rare)
 
 Wondrous Item, Weapon, Very Rare, Simple Weapon

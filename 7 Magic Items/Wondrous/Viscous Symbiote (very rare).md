@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Viscous Symbiote (very rare)
 
 Wondrous Item, Very Rare (Requires Attunement)

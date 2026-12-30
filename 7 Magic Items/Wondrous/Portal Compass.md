@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Portal Compass
 
 Wondrous Item, Uncommon

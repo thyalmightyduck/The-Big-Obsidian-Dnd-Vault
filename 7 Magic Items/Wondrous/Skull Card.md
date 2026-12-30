@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Skull Card
 
 Wondrous Item, Legendary

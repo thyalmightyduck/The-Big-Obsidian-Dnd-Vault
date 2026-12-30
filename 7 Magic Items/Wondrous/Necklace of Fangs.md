@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Necklace of Fangs
 
 Wondrous Item, Rare (Requires Attunement By a Spellcaster)

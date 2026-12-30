@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Fool Card
 
 Wondrous Item, Legendary

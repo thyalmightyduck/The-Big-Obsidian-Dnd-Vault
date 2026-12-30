@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Second Chance
 
 Wondrous Item, Uncommon

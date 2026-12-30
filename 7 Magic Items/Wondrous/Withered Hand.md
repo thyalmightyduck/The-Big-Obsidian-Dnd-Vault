@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Withered Hand
 
 Wondrous Item, Rare (Requires Attunement)

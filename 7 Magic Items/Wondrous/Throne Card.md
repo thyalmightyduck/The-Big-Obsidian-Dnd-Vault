@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Throne Card
 
 Wondrous Item, Legendary

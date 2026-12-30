@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Cottage Chest
 
 Wondrous Item, Rare, Minor Tier

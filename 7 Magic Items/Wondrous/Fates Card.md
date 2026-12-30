@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Fates Card
 
 Wondrous Item, Legendary

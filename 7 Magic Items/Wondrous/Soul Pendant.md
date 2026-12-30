@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Soul Pendant
 
 Wondrous Item, Rare (Requires Attunement), Major Tier

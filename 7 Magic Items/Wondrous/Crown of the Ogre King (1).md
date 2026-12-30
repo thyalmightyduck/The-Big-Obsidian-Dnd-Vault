@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Crown of the Ogre King
 
 Wondrous Item, Very Rare (Requires Attunement)

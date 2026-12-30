@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Ear Cuff of the Climber
 
 Wondrous Item, Uncommon, Minor Tier

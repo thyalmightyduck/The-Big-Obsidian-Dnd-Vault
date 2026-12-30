@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### The Thorn of Kren
 
 Wondrous Item, Artifact (Requires Attunement)

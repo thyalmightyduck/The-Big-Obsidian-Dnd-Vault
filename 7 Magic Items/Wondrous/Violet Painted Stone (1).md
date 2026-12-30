@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Violet Painted Stone
 
 Wondrous Item, Uncommon

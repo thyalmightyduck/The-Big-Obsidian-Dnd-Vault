@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Abjurer's Bangle (Very Rare)
 
 Wondrous Item, Very Rare, Minor Tier

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Astral Luggage (very rare)
 
 Wondrous Item, Very Rare (Attunement Optional)

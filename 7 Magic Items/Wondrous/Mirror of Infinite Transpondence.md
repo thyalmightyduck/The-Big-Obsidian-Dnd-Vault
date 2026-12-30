@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Mirror of Infinite Transpondence
 
 Wondrous Item, Very Rare

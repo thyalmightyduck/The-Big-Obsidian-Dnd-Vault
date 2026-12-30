@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Deck of Oracles
 
 Wondrous Item, Rare (Requires Attunement)

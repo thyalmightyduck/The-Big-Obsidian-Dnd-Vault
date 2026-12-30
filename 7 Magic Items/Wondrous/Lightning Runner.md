@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Lightning Runner
 
 Wondrous Item, Uncommon

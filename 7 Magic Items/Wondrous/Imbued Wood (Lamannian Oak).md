@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Imbued Wood (Lamannian Oak)
 
 Wondrous Item, Generic Variant, Common (Requires Attunement)

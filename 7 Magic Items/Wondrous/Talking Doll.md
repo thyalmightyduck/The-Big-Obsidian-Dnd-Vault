@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Talking Doll
 
 Wondrous Item, Common (Requires Attunement)

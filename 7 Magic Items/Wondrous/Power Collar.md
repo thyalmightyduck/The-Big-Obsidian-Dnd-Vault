@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Power Collar
 
 Wondrous Item, Rare, Major Tier

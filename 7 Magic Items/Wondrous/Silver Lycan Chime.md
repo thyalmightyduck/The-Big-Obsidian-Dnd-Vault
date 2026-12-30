@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Silver Lycan Chime
 
 Wondrous Item, Uncommon

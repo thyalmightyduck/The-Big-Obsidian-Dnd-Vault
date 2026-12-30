@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Mantle of Security
 
 Wondrous Item, Rare (Requires Attunement), Major Tier

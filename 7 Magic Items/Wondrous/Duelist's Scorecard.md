@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Duelist's Scorecard
 
 Wondrous Item, Common

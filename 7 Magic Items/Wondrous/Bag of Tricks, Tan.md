@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Bag of Tricks, Tan
 
 Wondrous Item, Uncommon

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Pyxis of Pandemonium
 
 Wondrous Item, Legendary

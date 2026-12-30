@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Goggles of Snowsight
 
 Wondrous Item, Uncommon

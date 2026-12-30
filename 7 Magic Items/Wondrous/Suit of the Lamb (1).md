@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Suit of the Lamb
 
 Wondrous Item, Rare

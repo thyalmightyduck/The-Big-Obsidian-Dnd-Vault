@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Sentira Shard (Fear)
 
 Wondrous Item, Uncommon

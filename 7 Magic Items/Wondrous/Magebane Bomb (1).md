@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Magebane Bomb
 
 Wondrous Item, Rare

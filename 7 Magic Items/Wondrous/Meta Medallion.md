@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Meta Medallion
 
 Wondrous Item, Rare (Requires Attunement By a Sorcerer), Major Tier

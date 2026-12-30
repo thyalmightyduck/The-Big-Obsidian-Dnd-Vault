@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Masks of the Sacred Beasts (Hawk)
 
 Wondrous Item, Rare (Requires Attunement), Major Tier

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Throwing Scarab
 
 Wondrous Item, Uncommon (Requires Attunement)

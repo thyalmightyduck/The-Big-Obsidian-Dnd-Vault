@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Distorted Hourglass
 
 Wondrous Item, Very Rare

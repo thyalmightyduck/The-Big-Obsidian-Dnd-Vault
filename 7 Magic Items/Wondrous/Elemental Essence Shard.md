@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Elemental Essence Shard
 
 Wondrous Item, Rare (Requires Attunement By a Sorcerer), 1 lb.

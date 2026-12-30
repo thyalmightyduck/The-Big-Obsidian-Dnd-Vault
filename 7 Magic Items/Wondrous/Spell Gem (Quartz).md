@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Spell Gem (Quartz)
 
 Wondrous Item, Rare (Attunement Optional)

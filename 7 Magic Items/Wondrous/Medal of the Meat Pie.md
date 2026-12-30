@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Medal of the Meat Pie
 
 Wondrous Item, Common

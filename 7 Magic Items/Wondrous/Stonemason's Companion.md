@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Stonemason's Companion
 
 Wondrous Item, Artisan's Tools (*Mason's Tools*), Uncommon, Major Tier

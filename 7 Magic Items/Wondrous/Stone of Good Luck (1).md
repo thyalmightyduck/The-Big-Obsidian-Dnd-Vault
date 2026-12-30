@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Stone of Good Luck
 
 Wondrous Item, Uncommon (Requires Attunement)

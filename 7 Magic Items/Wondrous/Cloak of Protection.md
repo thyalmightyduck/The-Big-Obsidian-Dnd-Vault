@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Cloak of Protection
 
 Wondrous Item, Uncommon (Requires Attunement)

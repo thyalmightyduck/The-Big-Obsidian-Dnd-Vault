@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Astral Bracelet
 
 Wondrous Item, Generic Variant, Very Rare

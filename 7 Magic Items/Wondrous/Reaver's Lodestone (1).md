@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Reaver's Lodestone
 
 Wondrous Item, Uncommon

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Scissors of Shadow Snipping
 
 Wondrous Item, Rare (Requires Attunement By a Fey or a Spellcaster)

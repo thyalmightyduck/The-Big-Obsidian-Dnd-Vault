@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Smash Potatoes
 
 Wondrous Item, Common

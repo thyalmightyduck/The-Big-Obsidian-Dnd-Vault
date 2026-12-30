@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Celestial Circlet
 
 Wondrous Item, Very Rare (Requires Attunement By a Cleric of Good Alignment)

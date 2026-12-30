@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Dress of Many Pockets
 
 Wondrous Item, Common, Minor Tier

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Mask of the Beast
 
 Wondrous Item, Uncommon, 1 lb.

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Chime of Exile
 
 Wondrous Item, Very Rare

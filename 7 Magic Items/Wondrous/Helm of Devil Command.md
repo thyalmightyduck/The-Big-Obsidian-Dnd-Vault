@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Helm of Devil Command
 
 Wondrous Item, Very Rare (Requires Attunement By a Creature That Can Speak Infernal)

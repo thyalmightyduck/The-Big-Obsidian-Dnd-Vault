@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Conspirator's Coat
 
 Wondrous Item, Rare (Requires Attunement), Major Tier

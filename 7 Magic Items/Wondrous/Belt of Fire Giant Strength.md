@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Belt of Fire Giant Strength
 
 Wondrous Item, Very Rare (Requires Attunement)

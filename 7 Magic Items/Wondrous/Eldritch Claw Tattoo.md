@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Eldritch Claw Tattoo
 
 Wondrous Item (Tattoo), Uncommon (Requires Attunement)

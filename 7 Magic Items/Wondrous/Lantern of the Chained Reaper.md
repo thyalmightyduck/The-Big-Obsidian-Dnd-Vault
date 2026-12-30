@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Lantern of the Chained Reaper
 
 Wondrous Item, Generic Variant (Requires Attunement)

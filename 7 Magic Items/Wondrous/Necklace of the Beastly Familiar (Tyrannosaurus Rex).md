@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Necklace of the Beastly Familiar (Tyrannosaurus Rex)
 
 Wondrous Item, Legendary (Requires Attunement By a Spellcaster)

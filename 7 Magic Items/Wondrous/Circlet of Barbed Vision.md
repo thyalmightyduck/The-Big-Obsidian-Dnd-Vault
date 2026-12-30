@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Circlet of Barbed Vision
 
 Wondrous Item, Legendary (Requires Attunement By a Creature of Non-Good Alignment)

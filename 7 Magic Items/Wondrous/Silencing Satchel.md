@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Silencing Satchel
 
 Wondrous Item, Uncommon

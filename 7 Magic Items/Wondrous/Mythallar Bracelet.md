@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Mythallar Bracelet
 
 Wondrous Item, Common

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Frefil's Jolly Oozebean Sugarbombs
 
 Wondrous Item, Uncommon

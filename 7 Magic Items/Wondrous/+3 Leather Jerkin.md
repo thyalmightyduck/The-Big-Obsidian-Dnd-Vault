@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### +3 Leather Jerkin
 
 Wondrous Item, Legendary

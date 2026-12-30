@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Helm of the Broken Dragon
 
 Wondrous Item, Very Rare (Requires Attunement By a Non-Lawful Dragonborn), Major Tier

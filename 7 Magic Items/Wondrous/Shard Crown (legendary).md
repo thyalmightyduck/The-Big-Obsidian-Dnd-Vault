@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Shard Crown (legendary)
 
 Wondrous Item, Legendary (Requires Attunement)

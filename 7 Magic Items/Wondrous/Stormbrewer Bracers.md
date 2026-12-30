@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Stormbrewer Bracers
 
 Wondrous Item, Rare (Requires Attunement), Major Tier

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Greaves of Dendallen
 
 Wondrous Item, Rare (Requires Attunement)

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Dark Mantle
 
 Wondrous Item, Uncommon (Requires Attunement), Major Tier

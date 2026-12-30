@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Kraken Band
 
 Wondrous Item, Very Rare (Requires Attunement), Major Tier

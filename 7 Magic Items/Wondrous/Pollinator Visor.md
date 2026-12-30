@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Pollinator Visor
 
 Wondrous Item, Uncommon (Requires Attunement By a Druid or Ranger), Major Tier

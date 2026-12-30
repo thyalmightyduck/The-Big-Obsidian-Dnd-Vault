@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Periapt of Reflection
 
 Wondrous Item, Rare (Requires Attunement)

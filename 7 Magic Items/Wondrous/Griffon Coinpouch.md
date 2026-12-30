@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Griffon Coinpouch
 
 Wondrous Item, Common, Minor Tier, 1 lb.

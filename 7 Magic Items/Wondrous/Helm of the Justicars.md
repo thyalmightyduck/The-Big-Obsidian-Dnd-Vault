@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Helm of the Justicars
 
 Wondrous Item, Legendary (Requires Attunement), Major Tier

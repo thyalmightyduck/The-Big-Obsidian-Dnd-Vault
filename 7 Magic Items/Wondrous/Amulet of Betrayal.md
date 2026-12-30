@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Amulet of Betrayal
 
 Wondrous Item, Very Rare (Requires Attunement)

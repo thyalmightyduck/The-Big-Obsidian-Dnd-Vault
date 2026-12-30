@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Smokepowder
 
 Wondrous Item, Uncommon

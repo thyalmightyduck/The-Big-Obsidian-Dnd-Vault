@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Talisman of Tormach
 
 Wondrous Item, Rare (Requires Attunement)

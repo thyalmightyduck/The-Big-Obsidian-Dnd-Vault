@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Uncommon Glamerweave
 
 Wondrous Item, Uncommon

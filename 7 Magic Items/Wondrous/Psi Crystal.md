@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Psi Crystal
 
 Wondrous Item, Uncommon (Requires Attunement By a Creature with an Intelligence Score of 3 or Higher)

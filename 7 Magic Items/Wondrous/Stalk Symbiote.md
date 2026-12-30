@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Stalk Symbiote
 
 Wondrous Item, Rare (Requires Attunement)

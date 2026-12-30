@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Ear Horn of Hearing
 
 Wondrous Item, Common

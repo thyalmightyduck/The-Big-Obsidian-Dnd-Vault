@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Coin of War and Fear
 
 Wondrous Item, Rare (Requires Attunement)

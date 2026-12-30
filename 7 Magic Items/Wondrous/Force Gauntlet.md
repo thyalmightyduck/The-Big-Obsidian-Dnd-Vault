@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Force Gauntlet
 
 Wondrous Item, Rare (Requires Attunement)

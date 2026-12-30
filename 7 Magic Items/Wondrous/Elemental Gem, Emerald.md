@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Elemental Gem, Emerald
 
 Wondrous Item, Uncommon

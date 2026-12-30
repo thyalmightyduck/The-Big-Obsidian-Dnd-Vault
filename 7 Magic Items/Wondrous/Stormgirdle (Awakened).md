@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Stormgirdle (Awakened)
 
 Wondrous Item, Legendary (Requires Attunement)

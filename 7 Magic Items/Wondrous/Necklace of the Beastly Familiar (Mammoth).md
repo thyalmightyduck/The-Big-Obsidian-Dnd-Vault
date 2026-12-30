@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Necklace of the Beastly Familiar (Mammoth)
 
 Wondrous Item, Very Rare (Requires Attunement By a Spellcaster)

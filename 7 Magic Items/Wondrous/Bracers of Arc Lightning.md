@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Bracers of Arc Lightning
 
 Wondrous Item, Rare (Requires Attunement)

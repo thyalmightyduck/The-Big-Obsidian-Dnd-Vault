@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Tectonic Gauntlets
 
 Wondrous Item, Artifact (Requires Attunement)

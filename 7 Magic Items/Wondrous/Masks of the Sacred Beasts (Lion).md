@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Masks of the Sacred Beasts (Lion)
 
 Wondrous Item, Uncommon (Requires Attunement), Major Tier

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Circlet of Wisdom
 
 Wondrous Item

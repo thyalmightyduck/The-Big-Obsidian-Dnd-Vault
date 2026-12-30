@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Thief's Thimble
 
 Wondrous Item, Uncommon (Requires Attunement)

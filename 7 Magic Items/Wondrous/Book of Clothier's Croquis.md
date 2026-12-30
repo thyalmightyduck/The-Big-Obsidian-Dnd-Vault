@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Book of Clothier's Croquis
 
 Wondrous Item, Uncommon, Minor Tier

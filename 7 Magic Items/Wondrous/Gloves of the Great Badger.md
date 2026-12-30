@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Gloves of the Great Badger
 
 Wondrous Item, Uncommon (Requires Attunement), Major Tier

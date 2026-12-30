@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Chronal Sphere
 
 Wondrous Item, Very Rare, Minor Tier

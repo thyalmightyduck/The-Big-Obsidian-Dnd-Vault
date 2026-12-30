@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Spellwrought Tattoo (5th Level)
 
 Wondrous Item (Tattoo), Rare

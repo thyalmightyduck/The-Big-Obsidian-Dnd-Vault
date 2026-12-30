@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Bead of Refreshment
 
 Wondrous Item, Common

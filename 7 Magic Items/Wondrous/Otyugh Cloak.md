@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Otyugh Cloak
 
 Wondrous Item, Uncommon (Requires Attunement)

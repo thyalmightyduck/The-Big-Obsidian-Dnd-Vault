@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Shard Crown (very rare)
 
 Wondrous Item, Very Rare (Requires Attunement)

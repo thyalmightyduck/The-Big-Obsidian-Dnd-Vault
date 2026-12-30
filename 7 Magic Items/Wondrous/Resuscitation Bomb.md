@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Resuscitation Bomb
 
 Wondrous Item, Explosive, Rare

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Beggar's Wisdom
 
 Wondrous Item, Common

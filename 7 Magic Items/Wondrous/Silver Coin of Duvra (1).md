@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Silver Coin of Duvra
 
 Wondrous Item, Common (Requires Attunement), Minor Tier

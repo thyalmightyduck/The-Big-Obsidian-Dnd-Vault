@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Mighty Servant of Leuk-o
 
 Wondrous Item, Artifact (Requires Attunement)

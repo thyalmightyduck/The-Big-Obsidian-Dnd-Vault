@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Incendiary Coal
 
 Wondrous Item, Rare

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Bands of the Found and Lost
 
 Wondrous Item, Common

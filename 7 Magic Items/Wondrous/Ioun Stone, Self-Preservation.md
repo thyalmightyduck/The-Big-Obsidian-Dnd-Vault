@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Ioun Stone, Self-Preservation
 
 Wondrous Item, Rare (Requires Attunement)

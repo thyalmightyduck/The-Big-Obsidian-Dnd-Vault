@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Amulet of the Inferno
 
 Wondrous Item, Artifact (Requires Attunement)

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Orb of Skoraeus
 
 Wondrous Item, Legendary (Requires Attunement By a Spellcaster), 8 lb.

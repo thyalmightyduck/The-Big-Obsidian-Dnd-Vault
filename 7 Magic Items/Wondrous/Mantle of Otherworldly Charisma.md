@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Mantle of Otherworldly Charisma
 
 Wondrous Item, Rare (Requires Attunement)

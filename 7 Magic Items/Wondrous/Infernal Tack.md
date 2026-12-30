@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Infernal Tack
 
 Wondrous Item, Legendary (Requires Attunement By a Creature of Evil Alignment.)

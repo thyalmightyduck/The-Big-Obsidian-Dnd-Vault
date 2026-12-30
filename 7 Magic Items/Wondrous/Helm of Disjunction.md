@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Helm of Disjunction
 
 Wondrous Item, Legendary (Requires Attunement By a Sorcerer)

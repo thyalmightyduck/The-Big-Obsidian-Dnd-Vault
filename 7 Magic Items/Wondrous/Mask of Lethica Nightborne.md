@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Mask of Lethica Nightborne
 
 Wondrous Item, Generic Variant (Requires Attunement)

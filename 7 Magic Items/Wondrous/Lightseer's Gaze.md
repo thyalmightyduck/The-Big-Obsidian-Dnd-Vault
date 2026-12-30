@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Lightseer's Gaze
 
 Wondrous Item, Legendary (Requires Attunement By a Monk), Major Tier

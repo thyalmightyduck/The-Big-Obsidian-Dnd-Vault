@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Spell Gem (Amber)
 
 Wondrous Item, Very Rare (Attunement Optional)

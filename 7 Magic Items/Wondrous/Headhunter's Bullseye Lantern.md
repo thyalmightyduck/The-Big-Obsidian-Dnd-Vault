@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Headhunter's Bullseye Lantern
 
 Wondrous Item, Uncommon, Major Tier

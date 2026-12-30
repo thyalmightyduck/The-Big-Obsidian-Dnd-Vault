@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Mabaran Ebony Staff
 
 Wondrous Item, Staff, Weapon (*Staff*), Spellcasting Focus, Common (Requires Attunement), Simple Weapon, Melee Weapon, 4 lb.

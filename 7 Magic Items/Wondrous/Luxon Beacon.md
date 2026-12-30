@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Luxon Beacon
 
 Wondrous Item, Legendary

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Forgekeeper's Spark
 
 Wondrous Item, Uncommon, Minor Tier

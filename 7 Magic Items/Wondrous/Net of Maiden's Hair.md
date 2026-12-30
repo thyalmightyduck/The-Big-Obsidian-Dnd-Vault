@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Net of Maiden's Hair
 
 Wondrous Item, Rare (Requires Attunement)

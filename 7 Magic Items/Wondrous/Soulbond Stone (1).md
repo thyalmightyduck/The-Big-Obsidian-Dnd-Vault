@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Soulbond Stone
 
 Wondrous Item, Rare

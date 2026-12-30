@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Phantom Walkers
 
 Wondrous Item, Uncommon, Minor Tier

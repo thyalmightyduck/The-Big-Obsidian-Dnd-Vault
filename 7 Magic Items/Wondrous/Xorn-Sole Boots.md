@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Xorn-Sole Boots
 
 Wondrous Item, Rare (Requires Attunement), Major Tier

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Talon Gloves
 
 Wondrous Item, Rare (Requires Attunement)

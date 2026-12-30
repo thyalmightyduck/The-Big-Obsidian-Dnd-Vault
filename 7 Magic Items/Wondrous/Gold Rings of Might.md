@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Gold Rings of Might
 
 Wondrous Item, Very Rare (Requires Attunement)

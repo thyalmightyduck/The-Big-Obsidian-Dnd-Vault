@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Mourningsteel Ghost Candle
 
 Wondrous Item, Uncommon (Requires Attunement), Major Tier

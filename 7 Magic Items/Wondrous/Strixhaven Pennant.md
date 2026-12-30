@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Strixhaven Pennant
 
 Wondrous Item, Common

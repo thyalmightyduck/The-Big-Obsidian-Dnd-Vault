@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Wyrm's Breath Grenade (Copper)
 
 Wondrous Item, Rare

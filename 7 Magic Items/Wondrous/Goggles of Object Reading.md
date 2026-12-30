@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Goggles of Object Reading
 
 Wondrous Item, Uncommon (Requires Attunement)

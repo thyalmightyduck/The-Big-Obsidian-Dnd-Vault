@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Goo Luck Dice
 
 Wondrous Item, Common

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Skinchanger Arm Ring
 
 Wondrous Item (Requires Attunement By a 5th-Level or Higher Character)

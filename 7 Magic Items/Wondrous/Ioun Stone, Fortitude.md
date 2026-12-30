@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Ioun Stone, Fortitude
 
 Wondrous Item, Very Rare (Requires Attunement)

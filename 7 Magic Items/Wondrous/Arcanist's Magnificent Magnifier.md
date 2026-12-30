@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Arcanist's Magnificent Magnifier
 
 Wondrous Item, Uncommon, Minor Tier

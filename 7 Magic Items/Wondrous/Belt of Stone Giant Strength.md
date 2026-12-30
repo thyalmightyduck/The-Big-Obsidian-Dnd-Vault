@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Belt of Stone Giant Strength
 
 Wondrous Item, Very Rare (Requires Attunement)

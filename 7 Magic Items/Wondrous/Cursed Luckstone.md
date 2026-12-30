@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Cursed Luckstone
 
 Wondrous Item, Uncommon (Requires Attunement)

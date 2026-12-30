@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Arcanist Gauntlets
 
 Wondrous Item, Rare (Requires Attunement By a Spellcaster), Major Tier

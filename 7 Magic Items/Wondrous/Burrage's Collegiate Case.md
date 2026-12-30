@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Burrage's Collegiate Case
 
 Wondrous Item, Uncommon, Minor Tier

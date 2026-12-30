@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Tempest Griffon Bracers
 
 Wondrous Item, Rare (Requires Attunement), Major Tier

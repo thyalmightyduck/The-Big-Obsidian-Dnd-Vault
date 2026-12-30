@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Bloodmire Soulflame Lantern
 
 Wondrous Item, Legendary (Requires Attunement), Major Tier

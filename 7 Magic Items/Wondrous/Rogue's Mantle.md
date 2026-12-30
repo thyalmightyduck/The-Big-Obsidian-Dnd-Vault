@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Rogue's Mantle
 
 Wondrous Item, Rare (Requires Attunement)

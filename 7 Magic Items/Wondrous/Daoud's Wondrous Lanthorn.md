@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Daoud's Wondrous Lanthorn
 
 Wondrous Item, Artifact (Requires Attunement)

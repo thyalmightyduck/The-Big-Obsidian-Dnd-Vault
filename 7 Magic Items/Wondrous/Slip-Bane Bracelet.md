@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Slip-Bane Bracelet
 
 Wondrous Item, Common

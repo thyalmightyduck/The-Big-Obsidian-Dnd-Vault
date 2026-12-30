@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Wraps of Dyamak (Awakened)
 
 Wondrous Item, Legendary (Requires Attunement By a Monk)

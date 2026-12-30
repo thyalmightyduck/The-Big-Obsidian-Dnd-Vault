@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Bigby's Beneficent Bracelet
 
 Wondrous Item, Artifact (Requires Attunement)

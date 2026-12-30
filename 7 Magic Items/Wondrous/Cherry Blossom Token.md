@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Cherry Blossom Token
 
 Wondrous Item, Rare

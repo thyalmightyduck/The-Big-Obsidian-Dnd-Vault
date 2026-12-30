@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Soul Lamp
 
 Wondrous Item, Rare (Requires Attunement)

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Cauldron of the Vermintoll Coven (Rare)
 
 Wondrous Item, Rare (Requires Attunement), 1 lb.

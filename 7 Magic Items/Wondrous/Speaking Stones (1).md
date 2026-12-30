@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Speaking Stones
 
 Wondrous Item, Rare

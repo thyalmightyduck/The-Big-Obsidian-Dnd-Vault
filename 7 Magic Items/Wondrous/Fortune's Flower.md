@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Fortune's Flower
 
 Wondrous Item, Common, Minor Tier

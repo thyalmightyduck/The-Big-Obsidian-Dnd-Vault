@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Amulet of Proof against Detection and Location
 
 Wondrous Item, Uncommon (Requires Attunement), 1 lb.

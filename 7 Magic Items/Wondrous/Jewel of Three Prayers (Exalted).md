@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Jewel of Three Prayers (Exalted)
 
 Wondrous Item, Legendary (Requires Attunement)

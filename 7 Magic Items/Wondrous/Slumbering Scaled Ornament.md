@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Slumbering Scaled Ornament
 
 Wondrous Item, Uncommon (Requires Attunement)

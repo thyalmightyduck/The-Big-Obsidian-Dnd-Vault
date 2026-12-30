@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Wyrmreaver Gauntlets
 
 Wondrous Item, Very Rare (Requires Attunement)

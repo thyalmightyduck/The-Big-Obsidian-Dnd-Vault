@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Fool's Lamp
 
 Wondrous Item, Very Rare, Major Tier

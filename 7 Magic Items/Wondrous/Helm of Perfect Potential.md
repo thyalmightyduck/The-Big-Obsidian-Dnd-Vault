@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Helm of Perfect Potential
 
 Wondrous Item, Artifact (Requires Attunement)

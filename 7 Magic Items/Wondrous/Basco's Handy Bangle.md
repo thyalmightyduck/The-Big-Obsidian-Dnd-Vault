@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Basco's Handy Bangle
 
 Wondrous Item, Rare

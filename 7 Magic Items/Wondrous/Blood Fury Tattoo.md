@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Blood Fury Tattoo
 
 Wondrous Item (Tattoo), Legendary (Requires Attunement)

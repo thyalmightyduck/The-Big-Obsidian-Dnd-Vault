@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Shroud of Ending
 
 Wondrous Item, Artifact (Requires Attunement)

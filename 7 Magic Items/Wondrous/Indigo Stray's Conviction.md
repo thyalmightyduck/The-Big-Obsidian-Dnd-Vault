@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Indigo Stray's Conviction
 
 Wondrous Item, Legendary (Requires Attunement), Major Tier

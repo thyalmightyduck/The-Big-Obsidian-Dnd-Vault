@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Shard Solitaire (Rainbow Pearl)
 
 Wondrous Item, Legendary (Requires Attunement)

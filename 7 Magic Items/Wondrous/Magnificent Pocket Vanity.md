@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Magnificent Pocket Vanity
 
 Wondrous Item, Common, Minor Tier

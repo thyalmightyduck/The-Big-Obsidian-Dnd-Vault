@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Doubloon Diver's Goggles
 
 Wondrous Item, Uncommon, Minor Tier

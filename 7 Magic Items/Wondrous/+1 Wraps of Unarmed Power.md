@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### +1 Wraps of Unarmed Power
 
 Wondrous Item, Uncommon

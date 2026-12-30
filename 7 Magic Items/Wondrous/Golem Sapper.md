@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Golem Sapper
 
 Wondrous Item, Rare, Major Tier

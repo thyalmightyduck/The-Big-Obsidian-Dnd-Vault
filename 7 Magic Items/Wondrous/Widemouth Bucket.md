@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Widemouth Bucket
 
 Wondrous Item, Common, Minor Tier, 3 lb.

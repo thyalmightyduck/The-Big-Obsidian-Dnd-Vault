@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Seven Cryptical Books of Hsan
 
 Wondrous Item (Requires Attunement By a DC 20 Intelligence (<span class="ve-help ve-help--hover" onmouseover="Renderer.hover.pHandleLinkMouseOver(event, this)" onmouseleave="Renderer.hover.handleLinkMouseLeave(event, this)" onmousemove="Renderer.hover.handleLinkMouseMove(event, this)" onclick="Renderer.hover.handleLinkClick(event, this, {isForceOpenPermanent: true})" onwheel="Renderer.hover.handleLinkWheel(event, this)" ondragstart="Renderer.hover.handleLinkDragStart(event, this)" data-vet-page="skill" data-vet-source="Xphb" data-vet-hash="religion_xphb" data-vet-is-faux-page="true" ontouchstart="Renderer.hover.handleTouchStart(event, this)" >Religion</span> Check))

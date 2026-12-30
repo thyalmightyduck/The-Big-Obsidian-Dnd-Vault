@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Banjo of Ol' Jericho Sticks
 
 Wondrous Item, Generic Variant (Requires Attunement)

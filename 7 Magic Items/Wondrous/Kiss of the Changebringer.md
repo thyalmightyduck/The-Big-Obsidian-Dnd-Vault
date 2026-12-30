@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Kiss of the Changebringer
 
 Wondrous Item, Legendary (Requires Attunement)

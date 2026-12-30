@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Deck of Wonder
 
 Wondrous Item, Uncommon

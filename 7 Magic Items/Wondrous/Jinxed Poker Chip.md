@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Jinxed Poker Chip
 
 Wondrous Item, Rare (Requires Attunement)

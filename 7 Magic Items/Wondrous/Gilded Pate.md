@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Gilded Pate
 
 Wondrous Item, Rare (Requires Attunement By a Spellcaster)

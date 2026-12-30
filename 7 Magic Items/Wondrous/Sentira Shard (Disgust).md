@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Sentira Shard (Disgust)
 
 Wondrous Item, Uncommon

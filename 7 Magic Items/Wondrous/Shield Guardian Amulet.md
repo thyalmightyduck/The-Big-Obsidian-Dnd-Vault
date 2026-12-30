@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Shield Guardian Amulet
 
 Wondrous Item, Rare (Requires Attunement By a Humanoid)

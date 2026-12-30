@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Shard Solitaire (Black Sapphire)
 
 Wondrous Item, Legendary (Requires Attunement)

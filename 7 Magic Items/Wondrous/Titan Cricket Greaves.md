@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Titan Cricket Greaves
 
 Wondrous Item, Uncommon (Requires Attunement), Minor Tier

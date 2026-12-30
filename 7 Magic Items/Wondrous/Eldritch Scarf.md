@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Eldritch Scarf
 
 Wondrous Item, Rare, 1 lb.

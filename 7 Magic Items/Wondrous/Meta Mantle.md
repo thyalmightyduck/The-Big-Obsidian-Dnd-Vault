@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Meta Mantle
 
 Wondrous Item, Legendary (Requires Attunement By a Sorcerer), Major Tier

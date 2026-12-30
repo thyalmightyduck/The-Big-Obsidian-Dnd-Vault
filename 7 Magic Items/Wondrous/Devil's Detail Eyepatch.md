@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Devil's Detail Eyepatch
 
 Wondrous Item, Uncommon

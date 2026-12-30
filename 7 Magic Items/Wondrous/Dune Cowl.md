@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Dune Cowl
 
 Wondrous Item, Rare, Major Tier

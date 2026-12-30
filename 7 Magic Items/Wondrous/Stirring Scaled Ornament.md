@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Stirring Scaled Ornament
 
 Wondrous Item, Rare (Requires Attunement)

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Dead Ringer
 
 Wondrous Item, Rare

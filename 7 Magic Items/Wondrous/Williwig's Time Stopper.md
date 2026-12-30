@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Williwig's Time Stopper
 
 Wondrous Item, Common, Minor Tier

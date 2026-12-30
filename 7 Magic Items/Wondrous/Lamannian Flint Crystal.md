@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Lamannian Flint Crystal
 
 Wondrous Item, Spellcasting Focus (*Crystal*), Common (Requires Attunement), 1 lb.

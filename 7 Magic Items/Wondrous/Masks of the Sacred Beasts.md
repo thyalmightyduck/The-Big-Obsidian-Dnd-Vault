@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Masks of the Sacred Beasts
 
 Wondrous Item (Requires Attunement), Major Tier

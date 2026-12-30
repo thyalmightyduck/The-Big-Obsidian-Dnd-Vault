@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Spell Form of Erasure
 
 Wondrous Item, Rare

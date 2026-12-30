@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Cloak of Therianthropy
 
 Wondrous Item, Rare (Requires Attunement)

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Arcanist's Bestiary
 
 Wondrous Item, Rare (Requires Attunement)

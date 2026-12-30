@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Boog's Ball
 
 Wondrous Item, Rare (Requires Attunement)

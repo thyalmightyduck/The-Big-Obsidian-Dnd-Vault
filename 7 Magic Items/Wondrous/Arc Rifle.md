@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Arc Rifle
 
 Wondrous Item, Very Rare

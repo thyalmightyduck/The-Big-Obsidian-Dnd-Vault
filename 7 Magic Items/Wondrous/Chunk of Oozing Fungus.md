@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Chunk of Oozing Fungus
 
 Wondrous Item, Rare (Requires Attunement)

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Cleaning Cube
 
 Wondrous Item, Common, Minor Tier

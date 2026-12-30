@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Bracers of Asmodeus
 
 Wondrous Item, Rare (Requires Attunement)

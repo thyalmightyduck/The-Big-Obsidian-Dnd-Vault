@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Necklace of the Beastly Familiar
 
 Wondrous Item (Requires Attunement By a Spellcaster)

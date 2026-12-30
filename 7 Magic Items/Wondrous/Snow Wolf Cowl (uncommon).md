@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Snow Wolf Cowl (uncommon)
 
 Wondrous Item, Uncommon (Requires Attunement)

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Slate Painted Stone
 
 Wondrous Item, Uncommon

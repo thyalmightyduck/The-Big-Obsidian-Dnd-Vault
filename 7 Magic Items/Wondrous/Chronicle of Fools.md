@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Chronicle of Fools
 
 Wondrous Item, Rare (Requires Attunement)

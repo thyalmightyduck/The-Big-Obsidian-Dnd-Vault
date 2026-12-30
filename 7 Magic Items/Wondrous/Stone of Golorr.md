@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Stone of Golorr
 
 Wondrous Item, Artifact (Requires Attunement)

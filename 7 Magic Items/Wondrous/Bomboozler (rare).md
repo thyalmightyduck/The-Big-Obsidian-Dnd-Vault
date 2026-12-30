@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Bomboozler (rare)
 
 Wondrous Item, Rare

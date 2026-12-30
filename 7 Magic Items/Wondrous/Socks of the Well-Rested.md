@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Socks of the Well-Rested
 
 Wondrous Item, Uncommon

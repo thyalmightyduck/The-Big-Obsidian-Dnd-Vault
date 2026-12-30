@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Life Turner
 
 Wondrous Item, Legendary, Minor Tier

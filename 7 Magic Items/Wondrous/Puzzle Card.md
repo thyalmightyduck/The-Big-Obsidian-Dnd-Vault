@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Puzzle Card
 
 Wondrous Item, Legendary

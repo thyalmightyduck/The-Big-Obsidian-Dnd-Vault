@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Illusionist's Bracers
 
 Wondrous Item, Very Rare (Requires Attunement By a Spellcaster)

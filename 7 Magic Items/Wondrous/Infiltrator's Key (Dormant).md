@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Infiltrator's Key (Dormant)
 
 Wondrous Item, Legendary (Requires Attunement)

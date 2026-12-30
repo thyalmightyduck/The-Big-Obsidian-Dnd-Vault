@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Faeflame Torch
 
 Wondrous Item, Rare, Major Tier

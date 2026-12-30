@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Cloak of Invisibility
 
 Wondrous Item, Legendary (Requires Attunement)

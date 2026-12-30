@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Scholar's Cap +2
 
 Wondrous Item, Rare (Requires Attunement)

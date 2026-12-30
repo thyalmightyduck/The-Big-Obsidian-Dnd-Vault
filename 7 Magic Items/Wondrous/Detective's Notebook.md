@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Detective's Notebook
 
 Wondrous Item, Uncommon (Requires Attunement), Minor Tier

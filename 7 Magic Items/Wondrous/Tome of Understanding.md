@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Tome of Understanding
 
 Wondrous Item, Very Rare, 5 lb.

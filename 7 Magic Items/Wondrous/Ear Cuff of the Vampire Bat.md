@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Ear Cuff of the Vampire Bat
 
 Wondrous Item, Uncommon (Requires Attunement)

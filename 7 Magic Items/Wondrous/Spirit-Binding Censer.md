@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Spirit-Binding Censer
 
 Wondrous Item, Artifact (Requires Attunement)

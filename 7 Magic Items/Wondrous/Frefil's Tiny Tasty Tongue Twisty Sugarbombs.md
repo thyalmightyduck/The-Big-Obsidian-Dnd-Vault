@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Frefil's Tiny Tasty Tongue Twisty Sugarbombs
 
 Wondrous Item, Uncommon

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Bracelet of Rock Magic
 
 Wondrous Item, Very Rare (Requires Attunement), 1 lb.

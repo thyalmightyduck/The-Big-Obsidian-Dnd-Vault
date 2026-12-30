@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Stormrider Boots
 
 Wondrous Item, Rare

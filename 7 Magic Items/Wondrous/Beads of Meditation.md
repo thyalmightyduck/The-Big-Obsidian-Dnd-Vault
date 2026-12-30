@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Beads of Meditation
 
 Wondrous Item, Rare (Requires Attunement), Major Tier

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Bellows of Strangulation
 
 Wondrous Item, Rare

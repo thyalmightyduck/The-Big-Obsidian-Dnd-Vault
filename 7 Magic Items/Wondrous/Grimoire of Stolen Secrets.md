@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Grimoire of Stolen Secrets
 
 Wondrous Item, Rare (Requires Attunement By a Spellcaster)

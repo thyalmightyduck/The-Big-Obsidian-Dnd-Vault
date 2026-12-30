@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Snugglebeast (Dragon)
 
 Wondrous Item, Rare

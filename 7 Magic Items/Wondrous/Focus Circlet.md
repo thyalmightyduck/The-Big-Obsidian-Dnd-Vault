@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Focus Circlet
 
 Wondrous Item, Uncommon (Requires Attunement By a Spellcaster), Major Tier

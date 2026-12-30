@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Chip of Creation
 
 Wondrous Item, Artifact (Requires Attunement)

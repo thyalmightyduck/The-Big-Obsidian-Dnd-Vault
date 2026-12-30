@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Dodecahedron of Doom
 
 Wondrous Item, Rare

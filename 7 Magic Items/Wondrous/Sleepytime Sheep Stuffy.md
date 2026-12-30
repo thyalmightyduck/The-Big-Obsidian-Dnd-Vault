@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Sleepytime Sheep Stuffy
 
 Wondrous Item, Common, Minor Tier

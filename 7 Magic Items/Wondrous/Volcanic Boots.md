@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Volcanic Boots
 
 Wondrous Item, Rare (Requires Attunement)

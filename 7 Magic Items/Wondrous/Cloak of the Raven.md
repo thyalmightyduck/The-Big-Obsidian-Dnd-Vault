@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Cloak of the Raven
 
 Wondrous Item, Uncommon

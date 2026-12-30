@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Mindguard Crown
 
 Wondrous Item, Very Rare (Requires Attunement)

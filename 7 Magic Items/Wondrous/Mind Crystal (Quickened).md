@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Mind Crystal (Quickened)
 
 Wondrous Item, Rare

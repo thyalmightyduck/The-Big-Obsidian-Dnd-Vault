@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Lantern of Tracking (Fiends)
 
 Wondrous Item, Common

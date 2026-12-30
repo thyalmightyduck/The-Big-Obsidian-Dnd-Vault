@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Ascendant Scaled Ornament
 
 Wondrous Item, Legendary (Requires Attunement)

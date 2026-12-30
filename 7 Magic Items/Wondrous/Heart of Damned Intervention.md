@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Heart of Damned Intervention
 
 Wondrous Item, Legendary (Requires Attunement By a Cleric or Paladin), Major Tier

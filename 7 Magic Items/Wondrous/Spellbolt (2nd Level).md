@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Spellbolt (2nd Level)
 
 Wondrous Item, Uncommon

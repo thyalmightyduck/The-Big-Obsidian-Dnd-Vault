@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Fabulist Gem
 
 Wondrous Item, Uncommon (Requires Attunement)

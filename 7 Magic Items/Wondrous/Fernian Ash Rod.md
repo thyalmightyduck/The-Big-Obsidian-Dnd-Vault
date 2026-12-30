@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Fernian Ash Rod
 
 Wondrous Item, Spellcasting Focus (*Rod*), Common (Requires Attunement), 2 lb.

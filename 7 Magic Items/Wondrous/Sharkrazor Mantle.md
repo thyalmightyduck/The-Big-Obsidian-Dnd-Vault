@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Sharkrazor Mantle
 
 Wondrous Item, Rare (Requires Attunement)

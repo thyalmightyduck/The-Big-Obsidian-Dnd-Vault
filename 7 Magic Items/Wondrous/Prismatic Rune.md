@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Prismatic Rune
 
 Wondrous Item, Rare (Requires Attunement By a Spellcaster)

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Bonfire Charm
 
 Wondrous Item, Common, Minor Tier

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Idol of the Beast of Blight (Legendary)
 
 Wondrous Item, Legendary (Requires Attunement)

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Candleflame Helm
 
 Wondrous Item, Common, Minor Tier

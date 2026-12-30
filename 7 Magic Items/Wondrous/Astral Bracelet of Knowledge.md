@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Astral Bracelet of Knowledge
 
 Wondrous Item, Very Rare (Requires Attunement By a Bard, Cleric, Druid, Ranger, or Wizard)

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### The Griffon's Saddlebag
 
 Wondrous Item, Artifact, 3 lb.

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Horn of Battle's Call
 
 Wondrous Item, Rare

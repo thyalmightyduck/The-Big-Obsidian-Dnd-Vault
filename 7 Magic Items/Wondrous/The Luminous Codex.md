@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### The Luminous Codex
 
 Wondrous Item, Legendary (Requires Attunement By a Wizard)

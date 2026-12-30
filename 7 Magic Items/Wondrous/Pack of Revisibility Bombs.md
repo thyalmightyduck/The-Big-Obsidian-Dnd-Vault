@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Pack of Revisibility Bombs
 
 Wondrous Item, Rare, Minor Tier

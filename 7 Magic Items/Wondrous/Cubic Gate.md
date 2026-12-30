@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Cubic Gate
 
 Wondrous Item, Legendary

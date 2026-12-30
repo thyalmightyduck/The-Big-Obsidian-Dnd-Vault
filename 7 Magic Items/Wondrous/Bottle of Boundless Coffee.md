@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Bottle of Boundless Coffee
 
 Wondrous Item, Common

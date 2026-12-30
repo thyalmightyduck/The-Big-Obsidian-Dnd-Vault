@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Statuette of Augury
 
 Wondrous Item

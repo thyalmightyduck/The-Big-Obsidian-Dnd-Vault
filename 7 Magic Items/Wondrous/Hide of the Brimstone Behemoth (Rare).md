@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Hide of the Brimstone Behemoth (Rare)
 
 Wondrous Item, Rare (Requires Attunement)

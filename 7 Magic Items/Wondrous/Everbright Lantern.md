@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Everbright Lantern
 
 Wondrous Item, Common

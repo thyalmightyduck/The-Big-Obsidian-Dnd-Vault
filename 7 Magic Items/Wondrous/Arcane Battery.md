@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Arcane Battery
 
 Wondrous Item, Uncommon

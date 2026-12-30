@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Iron Traitor's Arm Ring
 
 Wondrous Item, Very Rare

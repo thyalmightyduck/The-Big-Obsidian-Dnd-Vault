@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Funeral Mask
 
 Wondrous Item, Very Rare (Requires Attunement)

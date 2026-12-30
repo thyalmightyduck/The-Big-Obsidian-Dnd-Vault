@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Orb of Sorcery
 
 Wondrous Item, Uncommon (Requires Attunement By a Sorcerer)

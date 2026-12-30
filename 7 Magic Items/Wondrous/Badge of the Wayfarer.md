@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Badge of the Wayfarer
 
 Wondrous Item, Rare, Minor Tier

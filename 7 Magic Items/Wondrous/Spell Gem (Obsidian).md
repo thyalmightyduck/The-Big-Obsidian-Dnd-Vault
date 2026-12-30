@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Spell Gem (Obsidian)
 
 Wondrous Item, Uncommon (Attunement Optional)

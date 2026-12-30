@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Sealskin Cloak
 
 Wondrous Item, Uncommon (Requires Attunement)

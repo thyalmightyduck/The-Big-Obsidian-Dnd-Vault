@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Glacierpress Boots
 
 Wondrous Item, Very Rare

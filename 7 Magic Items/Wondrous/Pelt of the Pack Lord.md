@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Pelt of the Pack Lord
 
 Wondrous Item, Rare (Requires Attunement)

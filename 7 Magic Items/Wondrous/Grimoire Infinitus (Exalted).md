@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Grimoire Infinitus (Exalted)
 
 Wondrous Item, Legendary (Requires Attunement By a Wizard), 3 lb.

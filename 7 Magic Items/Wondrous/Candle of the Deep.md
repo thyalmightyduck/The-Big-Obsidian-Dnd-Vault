@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Candle of the Deep
 
 Wondrous Item, Common

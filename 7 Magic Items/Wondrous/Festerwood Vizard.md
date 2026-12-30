@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Festerwood Vizard
 
 Wondrous Item, Rare (Requires Attunement)

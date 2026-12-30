@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Crystal Ball (Legendary Version)
 
 Wondrous Item, Legendary (Requires Attunement), Major Tier, 3 lb.

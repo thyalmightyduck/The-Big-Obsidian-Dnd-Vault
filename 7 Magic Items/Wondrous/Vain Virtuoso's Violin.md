@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Vain Virtuoso's Violin
 
 Wondrous Item, Uncommon (Requires Attunement By a Bard), Major Tier

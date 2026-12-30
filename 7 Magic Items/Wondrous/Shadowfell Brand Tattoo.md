@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Shadowfell Brand Tattoo
 
 Wondrous Item (Tattoo), Rare (Requires Attunement)

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Kindle Egg Sugarbomb
 
 Wondrous Item, Uncommon

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### +2 Dragonhide Belt
 
 Wondrous Item, Rare (Requires Attunement By a Monk)

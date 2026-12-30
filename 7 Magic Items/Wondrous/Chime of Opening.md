@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Chime of Opening
 
 Wondrous Item, Rare, 1 lb.

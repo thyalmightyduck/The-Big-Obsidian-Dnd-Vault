@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Shadow Ward
 
 Wondrous Item, Very Rare (Requires Attunement)

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Spellwrought Tattoo (1st Level)
 
 Wondrous Item (Tattoo), Common

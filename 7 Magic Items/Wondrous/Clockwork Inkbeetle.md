@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Clockwork Inkbeetle
 
 Wondrous Item, Uncommon

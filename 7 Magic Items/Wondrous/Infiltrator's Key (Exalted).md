@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Infiltrator's Key (Exalted)
 
 Wondrous Item, Legendary (Requires Attunement)

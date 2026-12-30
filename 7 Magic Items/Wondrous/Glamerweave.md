@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Glamerweave
 
 Wondrous Item

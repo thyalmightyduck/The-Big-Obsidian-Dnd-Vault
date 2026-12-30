@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Dragonband
 
 Wondrous Item, Rare, Minor Tier

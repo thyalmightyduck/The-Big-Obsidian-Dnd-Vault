@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Swashbuckler's Boots
 
 Wondrous Item, Uncommon

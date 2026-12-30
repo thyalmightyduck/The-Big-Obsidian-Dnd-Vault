@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Mageplate Cap
 
 Wondrous Item, Rare (Requires Attunement By a Sorcerer or Wizard)

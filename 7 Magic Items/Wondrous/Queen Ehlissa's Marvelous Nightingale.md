@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Queen Ehlissa's Marvelous Nightingale
 
 Wondrous Item, Artifact (Requires Attunement)

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Mind Crystal (Careful)
 
 Wondrous Item, Uncommon

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Mourningsteel Demi-Gauntlets
 
 Wondrous Item, Very Rare (Requires Attunement), Major Tier

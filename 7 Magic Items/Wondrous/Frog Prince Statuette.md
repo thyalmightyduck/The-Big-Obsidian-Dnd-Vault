@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Frog Prince Statuette
 
 Wondrous Item, Rare

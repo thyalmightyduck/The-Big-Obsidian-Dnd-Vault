@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Deathly Diadem
 
 Wondrous Item, Very Rare (Requires Attunement), Major Tier

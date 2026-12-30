@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Medal of the Wetlands
 
 Wondrous Item, Common

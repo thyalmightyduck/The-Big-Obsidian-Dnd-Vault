@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Thomas's Dimensional Trousers
 
 Wondrous Item, Uncommon, Minor Tier

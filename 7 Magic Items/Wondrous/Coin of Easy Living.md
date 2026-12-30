@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Coin of Easy Living
 
 Wondrous Item, Common

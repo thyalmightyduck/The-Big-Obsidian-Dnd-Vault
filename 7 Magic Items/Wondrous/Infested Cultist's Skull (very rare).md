@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Infested Cultist's Skull (very rare)
 
 Wondrous Item, Very Rare

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Belt of Storm Giant Strength
 
 Wondrous Item, Legendary (Requires Attunement)

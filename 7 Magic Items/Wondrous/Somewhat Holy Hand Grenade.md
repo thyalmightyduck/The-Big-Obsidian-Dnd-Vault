@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Somewhat Holy Hand Grenade
 
 Wondrous Item, Very Rare

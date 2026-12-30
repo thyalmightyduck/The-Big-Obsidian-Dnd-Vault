@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Astral Luggage (uncommon)
 
 Wondrous Item, Uncommon (Attunement Optional)

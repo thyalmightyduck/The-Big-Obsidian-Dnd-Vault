@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Far Gear
 
 Wondrous Item, Very Rare (Requires Attunement)

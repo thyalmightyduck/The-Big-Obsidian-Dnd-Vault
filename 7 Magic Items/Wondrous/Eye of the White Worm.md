@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Eye of the White Worm
 
 Wondrous Item, Generic Variant (Requires Attunement)

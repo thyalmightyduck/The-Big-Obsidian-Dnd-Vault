@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Shard Solitaire
 
 Wondrous Item, Legendary (Requires Attunement)

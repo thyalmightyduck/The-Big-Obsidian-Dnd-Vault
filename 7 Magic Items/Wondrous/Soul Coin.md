@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Soul Coin
 
 Wondrous Item, Uncommon, ⅓ lb.

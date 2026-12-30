@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Crown of Lies
 
 Wondrous Item, Artifact (Requires Attunement)

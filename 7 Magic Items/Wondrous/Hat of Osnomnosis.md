@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Hat of Osnomnosis
 
 Wondrous Item, Common (Requires Attunement By a Wizard), Minor Tier

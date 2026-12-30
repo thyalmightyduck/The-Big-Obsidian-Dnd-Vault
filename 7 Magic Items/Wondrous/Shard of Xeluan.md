@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Shard of Xeluan
 
 Wondrous Item, Rare (Requires Attunement)

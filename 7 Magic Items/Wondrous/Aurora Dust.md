@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Aurora Dust
 
 Wondrous Item, Common, Minor Tier

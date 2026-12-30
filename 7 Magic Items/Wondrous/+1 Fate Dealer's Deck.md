@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### +1 Fate Dealer's Deck
 
 Wondrous Item, Rare (Requires Attunement By a Cleric or Paladin)

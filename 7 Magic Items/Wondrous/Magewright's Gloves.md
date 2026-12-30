@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Magewright's Gloves
 
 Wondrous Item, Uncommon (Requires Attunement)

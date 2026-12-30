@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Manual of Flesh Golems
 
 Wondrous Item, Very Rare, 5 lb.

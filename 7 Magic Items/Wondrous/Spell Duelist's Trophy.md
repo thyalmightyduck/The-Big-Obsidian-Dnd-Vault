@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Spell Duelist's Trophy
 
 Wondrous Item, Rare (Requires Attunement By a Spellcaster)

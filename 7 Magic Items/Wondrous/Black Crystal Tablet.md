@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Black Crystal Tablet
 
 Wondrous Item, Legendary (Requires Attunement By a Creature That Has Proficiency in the <span class="ve-help ve-help--hover" onmouseover="Renderer.hover.pHandleLinkMouseOver(event, this)" onmouseleave="Renderer.hover.handleLinkMouseLeave(event, this)" onmousemove="Renderer.hover.handleLinkMouseMove(event, this)" onclick="Renderer.hover.handleLinkClick(event, this, {isForceOpenPermanent: true})" onwheel="Renderer.hover.handleLinkWheel(event, this)" ondragstart="Renderer.hover.handleLinkDragStart(event, this)" data-vet-page="skill" data-vet-source="PHB" data-vet-hash="arcana_phb" data-vet-is-faux-page="true" data-vet-is-allow-redirect="true" ontouchstart="Renderer.hover.handleTouchStart(event, this)" >Arcana</span> Skill)

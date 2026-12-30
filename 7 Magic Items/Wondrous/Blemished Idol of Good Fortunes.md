@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Blemished Idol of Good Fortunes
 
 Wondrous Item, Uncommon (Requires Attunement)

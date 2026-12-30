@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Visage of the Old Ways (Very Rare)
 
 Wondrous Item, Very Rare (Requires Attunement)

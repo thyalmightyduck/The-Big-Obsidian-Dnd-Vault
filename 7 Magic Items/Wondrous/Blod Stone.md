@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Blod Stone
 
 Wondrous Item, Rare (Requires Attunement)

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Hoarder's Haul
 
 Wondrous Item, Vehicle (Land), Major Tier

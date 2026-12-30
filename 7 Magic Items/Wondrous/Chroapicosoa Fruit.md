@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Chroapicosoa Fruit
 
 Wondrous Item, Common

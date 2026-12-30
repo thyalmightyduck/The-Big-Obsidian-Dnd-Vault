@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Griffon Key Loop
 
 Wondrous Item, Common, Minor Tier

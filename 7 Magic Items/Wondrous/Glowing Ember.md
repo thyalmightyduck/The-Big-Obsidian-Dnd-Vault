@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Glowing Ember
 
 Wondrous Item, Uncommon, 1 lb.

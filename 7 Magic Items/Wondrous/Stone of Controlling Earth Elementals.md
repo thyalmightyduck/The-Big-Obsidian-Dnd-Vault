@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Stone of Controlling Earth Elementals
 
 Wondrous Item, Rare

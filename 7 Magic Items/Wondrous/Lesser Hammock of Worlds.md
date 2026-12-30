@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Lesser Hammock of Worlds
 
 Wondrous Item, Legendary

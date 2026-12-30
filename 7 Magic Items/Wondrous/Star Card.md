@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Star Card
 
 Wondrous Item, Legendary

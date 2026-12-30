@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Card Sharp's Deck
 
 Wondrous Item, Uncommon

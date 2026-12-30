@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Orator's Quill
 
 Wondrous Item, Common

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Guardian Emblem
 
 Wondrous Item, Uncommon (Requires Attunement By a Cleric or Paladin)

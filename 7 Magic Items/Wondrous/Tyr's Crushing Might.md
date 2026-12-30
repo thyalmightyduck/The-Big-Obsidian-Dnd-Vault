@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Tyr's Crushing Might
 
 Wondrous Item, Rare

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### War Horn of Valor
 
 Wondrous Item, Instrument (*Horn*), Rare

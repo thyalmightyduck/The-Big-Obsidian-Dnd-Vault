@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Pomade of Ten Thousand Styles
 
 Wondrous Item, Common

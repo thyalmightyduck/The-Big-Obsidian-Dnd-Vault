@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Crown of Infinite Midnight
 
 Wondrous Item, Very Rare (Requires Attunement)

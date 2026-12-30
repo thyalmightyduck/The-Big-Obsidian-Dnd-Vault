@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Whispering Cloak
 
 Wondrous Item, Rare (Requires Attunement)

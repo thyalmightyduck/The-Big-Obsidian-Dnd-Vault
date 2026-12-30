@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Collar of the Undead
 
 Wondrous Item, Very Rare

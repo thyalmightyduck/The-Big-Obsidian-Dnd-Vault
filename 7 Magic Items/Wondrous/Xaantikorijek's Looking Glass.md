@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Xaantikorijek's Looking Glass
 
 Wondrous Item, Very Rare (Requires Attunement)

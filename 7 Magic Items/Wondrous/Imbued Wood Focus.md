@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Imbued Wood Focus
 
 Wondrous Item, Spellcasting Focus, Common (Requires Attunement)

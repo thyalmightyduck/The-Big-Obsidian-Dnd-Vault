@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Mimicloak
 
 Wondrous Item, Uncommon, Major Tier

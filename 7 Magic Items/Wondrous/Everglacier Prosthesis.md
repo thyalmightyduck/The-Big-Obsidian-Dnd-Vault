@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Everglacier Prosthesis
 
 Wondrous Item, Rare (Requires Attunement By a Creature Missing a Hand, Arm, or Leg), Major Tier

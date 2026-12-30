@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Mask of Lethica Nightborne (Legendary)
 
 Wondrous Item, Legendary (Requires Attunement)

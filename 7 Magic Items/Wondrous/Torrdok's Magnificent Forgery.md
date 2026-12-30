@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Torrdok's Magnificent Forgery
 
 Wondrous Item, Rare, Minor Tier

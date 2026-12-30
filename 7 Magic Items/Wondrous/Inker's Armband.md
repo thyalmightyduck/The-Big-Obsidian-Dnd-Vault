@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Inker's Armband
 
 Wondrous Item, Common, Minor Tier

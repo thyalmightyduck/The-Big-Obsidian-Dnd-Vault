@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Griffon Component Pack
 
 Wondrous Item, Uncommon, Minor Tier

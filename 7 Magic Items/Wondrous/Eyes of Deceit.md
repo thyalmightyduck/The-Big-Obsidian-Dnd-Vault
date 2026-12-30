@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Eyes of Deceit
 
 Wondrous Item, Uncommon

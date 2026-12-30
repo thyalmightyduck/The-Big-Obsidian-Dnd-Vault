@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Elemental Gem, Blue Sapphire
 
 Wondrous Item, Uncommon

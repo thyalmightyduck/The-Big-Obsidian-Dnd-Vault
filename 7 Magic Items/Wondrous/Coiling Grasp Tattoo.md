@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Coiling Grasp Tattoo
 
 Wondrous Item (Tattoo), Uncommon (Requires Attunement)

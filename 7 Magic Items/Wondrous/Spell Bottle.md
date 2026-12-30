@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Spell Bottle
 
 Wondrous Item, Legendary (Requires Attunement)

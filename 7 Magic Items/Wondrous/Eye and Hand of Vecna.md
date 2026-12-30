@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Eye and Hand of Vecna
 
 Wondrous Item, Artifact (Requires Attunement)

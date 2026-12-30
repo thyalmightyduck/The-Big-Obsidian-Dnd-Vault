@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Eyes of the Beheld
 
 Wondrous Item, Uncommon, Minor Tier

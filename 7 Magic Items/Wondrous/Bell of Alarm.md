@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Bell of Alarm
 
 Wondrous Item, Common, Minor Tier

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Sphere of Annihilation
 
 Wondrous Item, Legendary

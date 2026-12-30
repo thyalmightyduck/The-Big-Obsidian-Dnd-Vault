@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Banner of the Krig Rune
 
 Wondrous Item, Rare (Requires Attunement)

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Amulet of Curse Suppression
 
 Wondrous Item, Very Rare (Requires Attunement)

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Mug of Friendship
 
 Wondrous Item, Common

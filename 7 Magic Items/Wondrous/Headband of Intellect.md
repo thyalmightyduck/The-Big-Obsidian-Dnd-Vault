@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Headband of Intellect
 
 Wondrous Item, Uncommon (Requires Attunement)

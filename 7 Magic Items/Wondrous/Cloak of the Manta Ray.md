@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Cloak of the Manta Ray
 
 Wondrous Item, Uncommon (Requires Attunement)

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Book of Ebon Tides
 
 Wondrous Item, Very Rare (Requires Attunement By a Wizard)

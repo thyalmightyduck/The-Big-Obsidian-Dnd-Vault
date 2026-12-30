@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Deck of Wild Cards
 
 Wondrous Item, Very Rare

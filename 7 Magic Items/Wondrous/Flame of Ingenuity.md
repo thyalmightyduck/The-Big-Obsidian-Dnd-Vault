@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Flame of Ingenuity
 
 Wondrous Item, Very Rare (Requires Attunement By a Bard, Sorcerer, or Wizard)

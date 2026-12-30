@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Libram of Souls and Flesh
 
 Wondrous Item, Spellcasting Focus, Rare (Requires Attunement By a Wizard), 3 lb.

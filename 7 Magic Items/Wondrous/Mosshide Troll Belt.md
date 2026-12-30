@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Mosshide Troll Belt
 
 Wondrous Item, Rare (Requires Attunement), Major Tier

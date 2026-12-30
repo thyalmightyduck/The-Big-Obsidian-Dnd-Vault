@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Protective Verses
 
 Wondrous Item, Spellcasting Focus, Rare (Requires Attunement By a Wizard), 3 lb.

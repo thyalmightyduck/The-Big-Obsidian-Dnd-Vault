@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Starfall Spotter
 
 Wondrous Item, Very Rare (Requires Attunement By a Spellcaster)

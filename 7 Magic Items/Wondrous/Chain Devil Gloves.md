@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Chain Devil Gloves
 
 Wondrous Item, Rare (Requires Attunement), Major Tier

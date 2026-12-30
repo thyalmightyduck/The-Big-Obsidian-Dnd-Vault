@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Spellwrought Tattoo (4th Level)
 
 Wondrous Item (Tattoo), Rare

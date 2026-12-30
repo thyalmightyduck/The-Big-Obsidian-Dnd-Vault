@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Flamefriend Lantern
 
 Wondrous Item, Rare (Requires Attunement)

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Bomboozler
 
 Wondrous Item

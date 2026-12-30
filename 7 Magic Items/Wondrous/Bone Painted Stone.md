@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Bone Painted Stone
 
 Wondrous Item, Uncommon

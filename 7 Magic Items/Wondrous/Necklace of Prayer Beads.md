@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Necklace of Prayer Beads
 
 Wondrous Item, Rare (Requires Attunement By a Cleric, Druid, or Paladin), 1 lb.

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Steps of the Trickster
 
 Wondrous Item, Common

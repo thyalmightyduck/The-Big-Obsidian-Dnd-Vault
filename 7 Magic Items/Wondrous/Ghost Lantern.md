@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Ghost Lantern
 
 Wondrous Item, Rare (Requires Attunement), 1 lb.

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Slime-in-a-Skull (Wyrmskull Ooze)
 
 Wondrous Item, Very Rare (Requires Attunement)

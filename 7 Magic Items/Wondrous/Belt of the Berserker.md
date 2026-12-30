@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Belt of the Berserker
 
 Wondrous Item, Rare (Requires Attunement By a Barbarian with the Reckless Attack Class Feature)

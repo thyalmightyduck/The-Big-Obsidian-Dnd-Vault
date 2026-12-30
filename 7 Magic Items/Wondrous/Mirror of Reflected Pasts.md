@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Mirror of Reflected Pasts
 
 Wondrous Item, Very Rare (Requires Attunement), 25 lb.

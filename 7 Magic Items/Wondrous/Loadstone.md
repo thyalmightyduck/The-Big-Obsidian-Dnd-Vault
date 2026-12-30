@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Loadstone
 
 Wondrous Item, Rare, 1 lb.

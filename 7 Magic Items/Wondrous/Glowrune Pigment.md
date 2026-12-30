@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Glowrune Pigment
 
 Wondrous Item, Rare

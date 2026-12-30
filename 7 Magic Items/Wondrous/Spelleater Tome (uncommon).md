@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Spelleater Tome (uncommon)
 
 Wondrous Item, Spellcasting Focus, Uncommon (Requires Attunement)

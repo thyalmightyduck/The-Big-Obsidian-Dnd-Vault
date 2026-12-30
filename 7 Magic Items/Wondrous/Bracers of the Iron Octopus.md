@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Bracers of the Iron Octopus
 
 Wondrous Item, Rare (Requires Attunement), Major Tier

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Necklace of the Beastly Familiar (Hippopotamus)
 
 Wondrous Item, Rare (Requires Attunement By a Spellcaster)

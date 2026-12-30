@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Hook of Fisher's Delight
 
 Wondrous Item, Rare

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Weird Tank
 
 Wondrous Item, Rare (Requires Attunement)

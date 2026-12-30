@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Masks of the Sacred Beasts (Crocodile)
 
 Wondrous Item, Common (Requires Attunement), Major Tier

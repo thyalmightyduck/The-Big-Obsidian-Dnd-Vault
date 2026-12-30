@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Galvanic Steelsnare
 
 Wondrous Item, Rare

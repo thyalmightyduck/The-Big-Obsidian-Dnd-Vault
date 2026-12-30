@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Badge of the Watch
 
 Wondrous Item, Rare (Requires Attunement)

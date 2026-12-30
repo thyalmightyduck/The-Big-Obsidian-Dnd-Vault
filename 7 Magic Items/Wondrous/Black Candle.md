@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Black Candle
 
 Wondrous Item, Very Rare (Requires Attunement)

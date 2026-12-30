@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Figurine of Wondrous Power, Ivory Goats
 
 Wondrous Item, Rare

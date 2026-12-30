@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Crown of the Barrow King (Legendary)
 
 Wondrous Item, Legendary (Requires Attunement)

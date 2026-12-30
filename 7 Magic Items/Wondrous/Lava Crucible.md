@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Lava Crucible
 
 Wondrous Item, Legendary (Requires Attunement)

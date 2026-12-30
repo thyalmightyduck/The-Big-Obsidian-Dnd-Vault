@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Vyra's Broken Path
 
 Wondrous Item, Very Rare (Requires Attunement By an Elf or Half-Elf), Major Tier

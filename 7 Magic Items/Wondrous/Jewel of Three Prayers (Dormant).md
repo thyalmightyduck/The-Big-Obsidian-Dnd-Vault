@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Jewel of Three Prayers (Dormant)
 
 Wondrous Item, Legendary (Requires Attunement)

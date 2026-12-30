@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Refined Delerium Dust
 
 Wondrous Item, Rare

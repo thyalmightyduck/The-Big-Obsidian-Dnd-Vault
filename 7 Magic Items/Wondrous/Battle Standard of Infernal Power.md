@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Battle Standard of Infernal Power
 
 Wondrous Item, Very Rare (Requires Attunement)

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Force Absorbing Tattoo
 
 Wondrous Item (Tattoo), Very Rare (Requires Attunement)

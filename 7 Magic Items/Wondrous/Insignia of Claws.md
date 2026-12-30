@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Insignia of Claws
 
 Wondrous Item, Uncommon

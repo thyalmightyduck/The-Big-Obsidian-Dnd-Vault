@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Bell of the Dusk Mother (Legendary)
 
 Wondrous Item, Legendary (Requires Attunement)

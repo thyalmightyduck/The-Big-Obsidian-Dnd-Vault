@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Spell Gem (Topaz)
 
 Wondrous Item, Very Rare (Attunement Optional)

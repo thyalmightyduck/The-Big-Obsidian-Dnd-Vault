@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Residuum Enchanting Slate
 
 Wondrous Item, Tool, 20,000 GP

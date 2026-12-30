@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Guardian's Reliquary
 
 Wondrous Item, Legendary (Requires Attunement By a Creature Missing an Arm), Major Tier

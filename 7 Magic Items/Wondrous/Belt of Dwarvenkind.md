@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Belt of Dwarvenkind
 
 Wondrous Item, Rare (Requires Attunement)

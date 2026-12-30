@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Foxfire Charm
 
 Wondrous Item, Common, Minor Tier

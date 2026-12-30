@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Gauntlets of Eldritch Ferocity
 
 Wondrous Item, Rare (Requires Attunement By a Warlock), Major Tier

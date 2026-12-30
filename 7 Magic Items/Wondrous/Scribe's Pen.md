@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Scribe's Pen
 
 Wondrous Item, Common (Requires Attunement By a Creature with the Mark of Scribing)

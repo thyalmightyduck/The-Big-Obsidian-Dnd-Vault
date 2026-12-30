@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Bridle of Capturing
 
 Wondrous Item, Rare

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Belt of Giant Strength
 
 Wondrous Item (Requires Attunement)

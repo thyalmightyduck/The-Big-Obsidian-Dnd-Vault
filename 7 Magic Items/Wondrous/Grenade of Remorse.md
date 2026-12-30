@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Grenade of Remorse
 
 Wondrous Item, Rare

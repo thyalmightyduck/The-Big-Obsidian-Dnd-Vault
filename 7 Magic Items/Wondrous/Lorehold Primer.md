@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Lorehold Primer
 
 Wondrous Item, Uncommon (Requires Attunement By a Spellcaster)

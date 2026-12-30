@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Mage's Manacle
 
 Wondrous Item, Rare

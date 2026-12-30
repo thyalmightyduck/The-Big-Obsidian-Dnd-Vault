@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Mind Crystal (Empowered)
 
 Wondrous Item, Uncommon

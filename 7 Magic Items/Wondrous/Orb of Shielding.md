@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Orb of Shielding
 
 Wondrous Item, Spellcasting Focus, Common (Requires Attunement), 3 lb.

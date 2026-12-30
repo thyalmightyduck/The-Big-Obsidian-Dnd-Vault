@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Traitor's Gauntlet
 
 Wondrous Item, Rare (Requires Attunement), Major Tier

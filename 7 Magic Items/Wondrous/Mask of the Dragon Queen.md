@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Mask of the Dragon Queen
 
 Wondrous Item, Artifact (Requires Attunement)

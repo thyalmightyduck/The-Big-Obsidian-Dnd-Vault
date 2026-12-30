@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Sensory Stone
 
 Wondrous Item, Uncommon

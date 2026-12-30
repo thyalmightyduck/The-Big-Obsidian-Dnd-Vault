@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Candle of Anti-Light
 
 Wondrous Item, Uncommon

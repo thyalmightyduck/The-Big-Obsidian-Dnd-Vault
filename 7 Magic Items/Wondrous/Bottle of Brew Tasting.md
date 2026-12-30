@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Bottle of Brew Tasting
 
 Wondrous Item, Rare

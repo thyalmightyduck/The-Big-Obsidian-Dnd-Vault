@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Underworld Asphodel Regalia
 
 Wondrous Item, Legendary (Requires Attunement By a Cleric or Wizard), Major Tier

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Pathfinder's Boots
 
 Wondrous Item, Very Rare (Requires Attunement)

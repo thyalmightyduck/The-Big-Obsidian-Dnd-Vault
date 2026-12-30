@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Lupine Mask
 
 Wondrous Item, Uncommon, Major Tier

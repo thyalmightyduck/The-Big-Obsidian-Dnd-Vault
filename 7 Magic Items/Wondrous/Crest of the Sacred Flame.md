@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Crest of the Sacred Flame
 
 Wondrous Item, Rare (Requires Attunement By a Paladin)

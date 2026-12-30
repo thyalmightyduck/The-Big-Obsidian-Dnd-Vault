@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Pack of LeviBubble Sugarbombs
 
 Wondrous Item, Uncommon

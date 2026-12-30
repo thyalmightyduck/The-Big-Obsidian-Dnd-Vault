@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Helm of Awareness
 
 Wondrous Item, Uncommon

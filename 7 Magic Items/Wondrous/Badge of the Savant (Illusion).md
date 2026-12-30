@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Badge of the Savant (Illusion)
 
 Wondrous Item, Uncommon, Major Tier

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Thespian's Playbill
 
 Wondrous Item, Uncommon (Requires Attunement)

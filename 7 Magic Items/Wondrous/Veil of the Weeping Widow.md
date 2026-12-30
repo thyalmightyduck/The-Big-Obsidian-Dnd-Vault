@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Veil of the Weeping Widow
 
 Wondrous Item, Generic Variant (Requires Attunement)

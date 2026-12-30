@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Quickstone Whisperer
 
 Wondrous Item, Symbiont, Uncommon (Requires Attunement)

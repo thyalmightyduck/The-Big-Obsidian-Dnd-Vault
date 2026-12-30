@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Cloak of Displacement
 
 Wondrous Item, Rare (Requires Attunement)

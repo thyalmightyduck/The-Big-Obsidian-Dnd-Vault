@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Seeker's Compass
 
 Wondrous Item, Uncommon, Minor Tier

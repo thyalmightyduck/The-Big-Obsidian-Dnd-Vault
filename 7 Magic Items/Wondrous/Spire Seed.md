@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Spire Seed
 
 Wondrous Item, Legendary (Requires Attunement)

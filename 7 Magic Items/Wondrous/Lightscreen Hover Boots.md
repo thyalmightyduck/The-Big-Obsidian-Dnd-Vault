@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Lightscreen Hover Boots
 
 Wondrous Item, Rare (Requires Attunement), Major Tier

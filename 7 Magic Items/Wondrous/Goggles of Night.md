@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Goggles of Night
 
 Wondrous Item, Uncommon

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Dictation Quill
 
 Wondrous Item, Common

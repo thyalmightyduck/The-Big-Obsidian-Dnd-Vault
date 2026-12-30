@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Bag of Beans
 
 Wondrous Item, Rare

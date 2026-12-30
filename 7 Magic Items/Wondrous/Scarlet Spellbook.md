@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Scarlet Spellbook
 
 Wondrous Item, Rare (Requires Attunement By a Wizard)

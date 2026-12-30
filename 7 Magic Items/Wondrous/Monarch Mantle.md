@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Monarch Mantle
 
 Wondrous Item, Rare (Requires Attunement), Major Tier

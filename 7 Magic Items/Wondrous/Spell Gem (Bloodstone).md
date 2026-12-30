@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Spell Gem (Bloodstone)
 
 Wondrous Item, Rare (Attunement Optional)

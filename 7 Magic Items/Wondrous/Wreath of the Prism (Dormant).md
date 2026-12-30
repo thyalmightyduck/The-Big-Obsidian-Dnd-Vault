@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Wreath of the Prism (Dormant)
 
 Wondrous Item, Legendary (Requires Attunement)

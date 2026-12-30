@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Mind Crystal (Subtle)
 
 Wondrous Item, Common

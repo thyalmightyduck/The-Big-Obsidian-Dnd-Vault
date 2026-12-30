@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Amulet of the Spirit Naga
 
 Wondrous Item, Very Rare (Requires Attunement), Major Tier

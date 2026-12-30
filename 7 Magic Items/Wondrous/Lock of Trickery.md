@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Lock of Trickery
 
 Wondrous Item, Common

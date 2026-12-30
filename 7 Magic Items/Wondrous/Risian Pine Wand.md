@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Risian Pine Wand
 
 Wondrous Item, Spellcasting Focus (*Wand*), Common (Requires Attunement), 1 lb.

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Companion's Band
 
 Wondrous Item, Common (Requires Attunement)

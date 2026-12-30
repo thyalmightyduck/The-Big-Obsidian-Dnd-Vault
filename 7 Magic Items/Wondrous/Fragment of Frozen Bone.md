@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Fragment of Frozen Bone
 
 Wondrous Item, Very Rare

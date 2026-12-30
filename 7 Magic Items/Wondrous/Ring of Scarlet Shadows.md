@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Ring of Scarlet Shadows
 
 Wondrous Item, Very Rare (Requires Attunement)

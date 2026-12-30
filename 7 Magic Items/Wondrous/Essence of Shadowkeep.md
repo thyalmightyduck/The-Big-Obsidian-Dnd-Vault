@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Essence of Shadowkeep
 
 Wondrous Item, Very Rare (Requires Attunement By an Illrigger, Paladin, or Warlock of Evil Alignment)

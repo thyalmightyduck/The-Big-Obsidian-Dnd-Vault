@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### +1 Spiked Collar
 
 Wondrous Item, Uncommon

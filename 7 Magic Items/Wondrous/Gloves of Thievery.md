@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Gloves of Thievery
 
 Wondrous Item, Uncommon

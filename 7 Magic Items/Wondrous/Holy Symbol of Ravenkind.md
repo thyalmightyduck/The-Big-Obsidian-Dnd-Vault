@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Holy Symbol of Ravenkind
 
 Wondrous Item, Legendary (Requires Attunement By a Cleric or Paladin of Good Alignment)

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Delver's Claws
 
 Wondrous Item, Rare (Requires Attunement)

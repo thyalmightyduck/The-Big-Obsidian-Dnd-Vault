@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Delerium Crystal Focus
 
 Wondrous Item, Rare (Requires Attunement By a Spellcaster)

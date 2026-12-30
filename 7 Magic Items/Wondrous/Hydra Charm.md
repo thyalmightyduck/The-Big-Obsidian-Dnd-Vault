@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Hydra Charm
 
 Wondrous Item, Very Rare (Requires Attunement), Major Tier

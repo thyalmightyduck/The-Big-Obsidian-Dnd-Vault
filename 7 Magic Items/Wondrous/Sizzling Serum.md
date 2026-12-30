@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Sizzling Serum
 
 Wondrous Item, Rare

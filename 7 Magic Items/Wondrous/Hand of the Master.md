@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Hand of the Master
 
 Wondrous Item, Uncommon (Requires Attunement)

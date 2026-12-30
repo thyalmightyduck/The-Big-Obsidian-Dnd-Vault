@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Fire Dervish Cloak
 
 Wondrous Item, Rare (Requires Attunement)

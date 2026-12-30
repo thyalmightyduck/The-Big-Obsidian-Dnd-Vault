@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Lantern of the Chained Reaper (Very Rare)
 
 Wondrous Item, Very Rare (Requires Attunement)

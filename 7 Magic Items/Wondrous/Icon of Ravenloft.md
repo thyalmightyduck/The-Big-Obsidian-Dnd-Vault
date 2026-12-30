@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Icon of Ravenloft
 
 Wondrous Item, Legendary (Requires Attunement By a Creature of Good Alignment), 10 lb.

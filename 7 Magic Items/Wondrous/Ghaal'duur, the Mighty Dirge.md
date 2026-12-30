@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Ghaal'duur, the Mighty Dirge
 
 Wondrous Item, Artifact (Requires Attunement By a Bard)

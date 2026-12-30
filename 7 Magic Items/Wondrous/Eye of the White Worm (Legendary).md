@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Eye of the White Worm (Legendary)
 
 Wondrous Item, Legendary (Requires Attunement)

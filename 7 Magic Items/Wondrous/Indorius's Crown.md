@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Indorius's Crown
 
 Wondrous Item, Artifact (Requires Attunement)

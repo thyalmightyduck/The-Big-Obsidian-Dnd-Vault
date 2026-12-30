@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Book of Instant Copying
 
 Wondrous Item, Common, Minor Tier

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Floral Dragon Grooming Rake
 
 Wondrous Item, Common

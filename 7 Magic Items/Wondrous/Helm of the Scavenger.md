@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Helm of the Scavenger
 
 Wondrous Item, Legendary (Requires Attunement By a Spellcaster)

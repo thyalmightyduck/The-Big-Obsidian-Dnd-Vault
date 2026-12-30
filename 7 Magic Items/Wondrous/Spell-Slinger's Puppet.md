@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Spell-Slinger's Puppet
 
 Wondrous Item, Uncommon (Requires Attunement)

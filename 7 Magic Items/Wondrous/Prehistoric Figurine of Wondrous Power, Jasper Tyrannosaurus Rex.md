@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Prehistoric Figurine of Wondrous Power, Jasper Tyrannosaurus Rex
 
 Wondrous Item, Legendary

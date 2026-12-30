@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Poltergeist Candle Holder
 
 Wondrous Item, Common, Minor Tier

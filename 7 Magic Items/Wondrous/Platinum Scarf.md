@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Platinum Scarf
 
 Wondrous Item, Legendary (Requires Attunement)

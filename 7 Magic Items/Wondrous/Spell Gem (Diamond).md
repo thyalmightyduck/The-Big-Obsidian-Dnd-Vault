@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Spell Gem (Diamond)
 
 Wondrous Item, Legendary (Attunement Optional)

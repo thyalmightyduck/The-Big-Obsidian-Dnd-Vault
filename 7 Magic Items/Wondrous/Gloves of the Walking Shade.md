@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Gloves of the Walking Shade
 
 Wondrous Item, Very Rare (Requires Attunement)

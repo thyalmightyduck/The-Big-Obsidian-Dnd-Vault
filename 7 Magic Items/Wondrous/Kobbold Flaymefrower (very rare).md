@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Kobbold Flaymefrower (very rare)
 
 Wondrous Item, Very Rare (Requires Attunement)

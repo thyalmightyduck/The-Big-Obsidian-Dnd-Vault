@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Ioun Stone, Leadership
 
 Wondrous Item, Very Rare (Requires Attunement)

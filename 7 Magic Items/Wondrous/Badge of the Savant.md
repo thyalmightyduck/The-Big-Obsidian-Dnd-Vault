@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Badge of the Savant
 
 Wondrous Item, Generic Variant, Uncommon, Major Tier

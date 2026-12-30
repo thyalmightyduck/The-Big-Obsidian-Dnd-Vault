@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Bell of the Dusk Mother (Very Rare)
 
 Wondrous Item, Very Rare (Requires Attunement)

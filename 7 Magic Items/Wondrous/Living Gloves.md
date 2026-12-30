@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Living Gloves
 
 Wondrous Item, Uncommon (Requires Attunement)

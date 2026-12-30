@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Earthboard
 
 Wondrous Item, Rare (Requires Attunement), 40 lb.

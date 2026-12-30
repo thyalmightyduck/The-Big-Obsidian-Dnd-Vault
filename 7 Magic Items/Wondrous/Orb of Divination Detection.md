@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Orb of Divination Detection
 
 Wondrous Item, Uncommon (Requires Attunement)

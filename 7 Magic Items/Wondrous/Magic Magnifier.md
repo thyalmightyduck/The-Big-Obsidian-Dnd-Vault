@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Magic Magnifier
 
 Wondrous Item, Rare

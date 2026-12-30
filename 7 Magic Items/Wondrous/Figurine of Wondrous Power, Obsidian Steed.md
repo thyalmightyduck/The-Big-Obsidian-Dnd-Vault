@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Figurine of Wondrous Power, Obsidian Steed
 
 Wondrous Item, Very Rare

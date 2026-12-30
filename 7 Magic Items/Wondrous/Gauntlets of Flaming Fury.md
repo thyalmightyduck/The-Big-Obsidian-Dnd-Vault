@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Gauntlets of Flaming Fury
 
 Wondrous Item, Rare (Requires Attunement)

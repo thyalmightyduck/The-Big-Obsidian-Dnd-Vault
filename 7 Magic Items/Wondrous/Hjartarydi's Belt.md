@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Hjartarydi's Belt
 
 Wondrous Item, Uncommon

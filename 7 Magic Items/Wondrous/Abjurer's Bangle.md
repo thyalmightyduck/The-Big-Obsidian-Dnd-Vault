@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Abjurer's Bangle
 
 Wondrous Item, Generic Variant, Minor Tier

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Blood Amulet
 
 Wondrous Item, Rare (Requires Attunement)

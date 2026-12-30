@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Medallion of Thoughts
 
 Wondrous Item, Uncommon (Requires Attunement), 1 lb.

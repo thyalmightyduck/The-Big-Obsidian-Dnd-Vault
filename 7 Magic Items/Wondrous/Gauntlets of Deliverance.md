@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Gauntlets of Deliverance
 
 Wondrous Item, Uncommon (Requires Attunement By a Paladin), Major Tier

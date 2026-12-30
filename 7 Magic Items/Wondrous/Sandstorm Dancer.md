@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Sandstorm Dancer
 
 Wondrous Item, Rare (Requires Attunement)

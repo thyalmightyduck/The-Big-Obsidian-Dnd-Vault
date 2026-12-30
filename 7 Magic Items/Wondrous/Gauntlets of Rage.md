@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Gauntlets of Rage
 
 Wondrous Item, Rare (Requires Attunement By a Bard, Sorcerer, Warlock, or Wizard)

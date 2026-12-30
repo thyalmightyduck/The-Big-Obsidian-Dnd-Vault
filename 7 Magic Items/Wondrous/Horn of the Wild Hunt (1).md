@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Horn of the Wild Hunt
 
 Wondrous Item, Very Rare (Requires Attunement), Major Tier

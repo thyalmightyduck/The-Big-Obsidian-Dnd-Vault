@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Skylit Greaves
 
 Wondrous Item, Legendary (Requires Attunement), Major Tier

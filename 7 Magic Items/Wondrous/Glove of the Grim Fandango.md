@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Glove of the Grim Fandango
 
 Wondrous Item, Rare (Requires Attunement By a Bard)

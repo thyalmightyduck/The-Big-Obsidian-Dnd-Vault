@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Scaled Ornament
 
 Wondrous Item (Requires Attunement)

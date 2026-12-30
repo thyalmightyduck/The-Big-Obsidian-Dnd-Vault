@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Set of Secret Scribe Candles
 
 Wondrous Item, Rare

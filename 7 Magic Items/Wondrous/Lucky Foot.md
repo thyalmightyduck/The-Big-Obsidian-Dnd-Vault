@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Lucky Foot
 
 Wondrous Item, Common

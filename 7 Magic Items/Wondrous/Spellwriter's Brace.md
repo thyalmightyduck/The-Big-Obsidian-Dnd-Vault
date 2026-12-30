@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Spellwriter's Brace
 
 Wondrous Item, Rare (Requires Attunement By a Wizard), Major Tier

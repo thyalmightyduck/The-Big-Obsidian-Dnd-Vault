@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Masquerade Tattoo
 
 Wondrous Item (Tattoo), Common (Requires Attunement)

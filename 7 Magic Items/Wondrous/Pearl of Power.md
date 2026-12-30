@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Pearl of Power
 
 Wondrous Item, Uncommon (Requires Attunement By a Spellcaster)

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Mask of the Maestro
 
 Wondrous Item, Uncommon

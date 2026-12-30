@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Infernal Puzzle Box
 
 Wondrous Item, Uncommon, 3 lb.

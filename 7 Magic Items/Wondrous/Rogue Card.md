@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Rogue Card
 
 Wondrous Item, Legendary

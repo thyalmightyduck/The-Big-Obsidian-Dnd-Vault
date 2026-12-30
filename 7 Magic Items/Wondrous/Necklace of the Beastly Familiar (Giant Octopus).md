@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Necklace of the Beastly Familiar (Giant Octopus)
 
 Wondrous Item, Uncommon (Requires Attunement By a Spellcaster)

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Faerie Crown
 
 Wondrous Item, Very Rare (Requires Attunement)

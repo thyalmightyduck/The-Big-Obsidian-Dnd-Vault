@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Leatherbeard
 
 Wondrous Item, Common, Minor Tier

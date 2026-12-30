@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Luba's Tarokka of Souls
 
 Wondrous Item, Artifact (Requires Attunement)

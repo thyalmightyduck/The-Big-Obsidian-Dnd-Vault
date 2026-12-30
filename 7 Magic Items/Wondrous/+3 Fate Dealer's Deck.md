@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### +3 Fate Dealer's Deck
 
 Wondrous Item, Legendary (Requires Attunement By a Cleric or Paladin)

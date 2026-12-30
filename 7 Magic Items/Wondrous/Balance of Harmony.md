@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Balance of Harmony
 
 Wondrous Item, Uncommon, 1 lb.

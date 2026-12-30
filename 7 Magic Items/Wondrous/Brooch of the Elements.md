@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Brooch of the Elements
 
 Wondrous Item, Rare (Requires Attunement)

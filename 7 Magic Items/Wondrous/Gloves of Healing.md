@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Gloves of Healing
 
 Wondrous Item, Rare, Major Tier

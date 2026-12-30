@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Eyes of the Eagle
 
 Wondrous Item, Uncommon

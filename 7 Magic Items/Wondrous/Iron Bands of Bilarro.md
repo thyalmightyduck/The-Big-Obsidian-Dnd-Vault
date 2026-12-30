@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Iron Bands of Bilarro
 
 Wondrous Item, Rare, 1 lb.

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Seafarer's Jacket
 
 Wondrous Item, Uncommon (Requires Attunement)

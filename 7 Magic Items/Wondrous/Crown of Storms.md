@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Crown of Storms
 
 Wondrous Item, Legendary (Requires Attunement), Major Tier

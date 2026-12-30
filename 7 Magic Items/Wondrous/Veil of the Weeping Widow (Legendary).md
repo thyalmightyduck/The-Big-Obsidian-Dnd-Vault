@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Veil of the Weeping Widow (Legendary)
 
 Wondrous Item, Legendary (Requires Attunement)

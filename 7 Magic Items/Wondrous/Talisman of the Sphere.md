@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Talisman of the Sphere
 
 Wondrous Item, Legendary (Requires Attunement), 1 lb.

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Heavenly Chalice
 
 Wondrous Item, Rare, Major Tier

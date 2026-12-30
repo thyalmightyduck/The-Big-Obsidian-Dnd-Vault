@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Bartender's Armistice
 
 Wondrous Item, Rare, Minor Tier

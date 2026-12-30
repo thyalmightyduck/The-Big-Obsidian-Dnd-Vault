@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Idol of the Beast of Blight (Rare)
 
 Wondrous Item, Rare (Requires Attunement)

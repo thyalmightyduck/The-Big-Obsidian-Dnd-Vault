@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Common Glamerweave
 
 Wondrous Item, Common

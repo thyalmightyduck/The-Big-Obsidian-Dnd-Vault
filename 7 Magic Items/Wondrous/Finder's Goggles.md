@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Finder's Goggles
 
 Wondrous Item, Uncommon (Requires Attunement By a Creature with the Mark of Finding)

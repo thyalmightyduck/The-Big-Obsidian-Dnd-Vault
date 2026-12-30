@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Collar of the Cat
 
 Wondrous Item, Common (Requires Attunement)

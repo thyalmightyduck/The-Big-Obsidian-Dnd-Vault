@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Slippers of Spider Climbing
 
 Wondrous Item, Uncommon (Requires Attunement)

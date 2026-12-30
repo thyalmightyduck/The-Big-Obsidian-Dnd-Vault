@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Helm of Brilliance
 
 Wondrous Item, Very Rare (Requires Attunement)

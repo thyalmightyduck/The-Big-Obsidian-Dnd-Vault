@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Circlet of Valor
 
 Wondrous Item, Rare (Requires Attunement By a Spellcaster)

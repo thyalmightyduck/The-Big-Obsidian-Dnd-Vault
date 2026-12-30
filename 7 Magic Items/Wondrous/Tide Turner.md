@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Tide Turner
 
 Wondrous Item, Common, Minor Tier

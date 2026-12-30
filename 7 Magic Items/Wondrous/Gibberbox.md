@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Gibberbox
 
 Wondrous Item, Rare, 7 lb.

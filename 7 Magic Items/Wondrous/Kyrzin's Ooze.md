@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Kyrzin's Ooze
 
 Wondrous Item, Very Rare (Requires Attunement)

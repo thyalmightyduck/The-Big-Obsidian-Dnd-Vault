@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Storm Seer Lamp
 
 Wondrous Item, Common, Minor Tier

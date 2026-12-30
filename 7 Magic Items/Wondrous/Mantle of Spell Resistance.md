@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Mantle of Spell Resistance
 
 Wondrous Item, Rare (Requires Attunement)

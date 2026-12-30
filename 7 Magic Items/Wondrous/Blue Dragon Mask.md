@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Blue Dragon Mask
 
 Wondrous Item, Legendary (Requires Attunement)

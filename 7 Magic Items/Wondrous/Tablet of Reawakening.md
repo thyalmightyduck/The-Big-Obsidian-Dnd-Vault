@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Tablet of Reawakening
 
 Wondrous Item, Legendary

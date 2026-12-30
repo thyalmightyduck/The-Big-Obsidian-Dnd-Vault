@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Bracers of the Spellbreaker
 
 Wondrous Item, Very Rare (Requires Attunement By a Spellcaster)

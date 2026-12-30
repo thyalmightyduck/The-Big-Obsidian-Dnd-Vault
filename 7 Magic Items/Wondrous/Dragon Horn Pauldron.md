@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Dragon Horn Pauldron
 
 Wondrous Item, Very Rare (Requires Attunement), Major Tier

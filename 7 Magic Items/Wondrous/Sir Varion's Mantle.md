@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Sir Varion's Mantle
 
 Wondrous Item, Uncommon (Requires Attunement), Minor Tier

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Eyes of Minute Seeing
 
 Wondrous Item, Uncommon

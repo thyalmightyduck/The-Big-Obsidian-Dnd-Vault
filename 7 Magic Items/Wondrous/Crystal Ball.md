@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Crystal Ball
 
 Wondrous Item, Very Rare (Requires Attunement), 3 lb.

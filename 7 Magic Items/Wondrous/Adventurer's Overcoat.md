@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Adventurer's Overcoat
 
 Wondrous Item, Rare (Requires Attunement), Major Tier

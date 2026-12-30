@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Kharash's Promise
 
 Wondrous Item, Artifact (Requires Attunement)

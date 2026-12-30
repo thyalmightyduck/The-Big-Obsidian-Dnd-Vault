@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Banjo of Ol' Jericho Sticks (Rare)
 
 Wondrous Item, Rare (Requires Attunement)

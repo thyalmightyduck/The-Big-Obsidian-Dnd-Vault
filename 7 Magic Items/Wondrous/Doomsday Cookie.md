@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Doomsday Cookie
 
 Wondrous Item, Uncommon

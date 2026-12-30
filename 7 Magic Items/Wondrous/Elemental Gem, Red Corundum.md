@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Elemental Gem, Red Corundum
 
 Wondrous Item, Uncommon

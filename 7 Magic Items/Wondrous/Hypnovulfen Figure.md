@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Hypnovulfen Figure
 
 Wondrous Item, Rare (Requires Attunement)

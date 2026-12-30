@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Amulet of the Drunkard
 
 Wondrous Item, Uncommon

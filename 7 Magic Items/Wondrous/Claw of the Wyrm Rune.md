@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Claw of the Wyrm Rune
 
 Wondrous Item, Rare (Requires Attunement)

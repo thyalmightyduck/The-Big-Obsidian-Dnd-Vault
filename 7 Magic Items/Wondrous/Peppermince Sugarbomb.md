@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Peppermince Sugarbomb
 
 Wondrous Item, Uncommon

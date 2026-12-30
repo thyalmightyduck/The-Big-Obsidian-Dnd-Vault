@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Medal of the Conch
 
 Wondrous Item, Common

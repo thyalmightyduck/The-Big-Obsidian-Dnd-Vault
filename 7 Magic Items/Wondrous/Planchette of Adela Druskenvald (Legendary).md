@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Planchette of Adela Druskenvald (Legendary)
 
 Wondrous Item, Legendary (Requires Attunement)

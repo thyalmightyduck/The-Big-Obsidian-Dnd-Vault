@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Murgaxor's Orb
 
 Wondrous Item, Legendary (Requires Attunement)

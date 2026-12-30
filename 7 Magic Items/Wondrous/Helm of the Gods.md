@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Helm of the Gods
 
 Wondrous Item, Rare (Requires Attunement)

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Infernal Amulet
 
 Wondrous Item, Rare (Requires Attunement)

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Candle of Invocation
 
 Wondrous Item, Very Rare (Requires Attunement)

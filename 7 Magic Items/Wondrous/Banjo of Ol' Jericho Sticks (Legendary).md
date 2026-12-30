@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Banjo of Ol' Jericho Sticks (Legendary)
 
 Wondrous Item, Legendary (Requires Attunement)

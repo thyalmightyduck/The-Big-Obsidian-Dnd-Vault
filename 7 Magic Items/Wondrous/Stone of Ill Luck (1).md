@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Stone of Ill Luck
 
 Wondrous Item, Uncommon (Requires Attunement), 1 lb.

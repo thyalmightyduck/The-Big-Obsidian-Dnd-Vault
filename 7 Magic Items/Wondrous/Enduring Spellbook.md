@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Enduring Spellbook
 
 Wondrous Item, Common

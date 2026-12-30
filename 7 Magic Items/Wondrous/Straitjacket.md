@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Straitjacket
 
 Wondrous Item, Rare (Requires Attunement)

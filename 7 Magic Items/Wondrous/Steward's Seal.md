@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Steward's Seal
 
 Wondrous Item, Rare (Requires Attunement)

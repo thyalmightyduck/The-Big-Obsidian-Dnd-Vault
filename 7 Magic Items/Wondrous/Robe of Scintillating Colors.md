@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Robe of Scintillating Colors
 
 Wondrous Item, Very Rare (Requires Attunement)

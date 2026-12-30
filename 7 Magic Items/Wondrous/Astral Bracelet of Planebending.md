@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Astral Bracelet of Planebending
 
 Wondrous Item, Very Rare (Requires Attunement By a Sorcerer, Warlock, or Wizard)

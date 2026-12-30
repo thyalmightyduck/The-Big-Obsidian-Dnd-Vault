@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Figurine of Wondrous Power (Jeweled Panther)
 
 Wondrous Item, Rare

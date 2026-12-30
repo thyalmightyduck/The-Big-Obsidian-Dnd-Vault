@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Planchette of Adela Druskenvald (Very Rare)
 
 Wondrous Item, Very Rare (Requires Attunement)

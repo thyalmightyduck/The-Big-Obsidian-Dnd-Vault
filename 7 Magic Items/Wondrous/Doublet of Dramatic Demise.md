@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Doublet of Dramatic Demise
 
 Wondrous Item, Common

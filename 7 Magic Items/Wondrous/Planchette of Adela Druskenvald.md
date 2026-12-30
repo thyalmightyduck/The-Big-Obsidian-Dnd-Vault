@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Planchette of Adela Druskenvald
 
 Wondrous Item, Generic Variant (Requires Attunement)

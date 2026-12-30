@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Trickster's Boots
 
 Wondrous Item, Common

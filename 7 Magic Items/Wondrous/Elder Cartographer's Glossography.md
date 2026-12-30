@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Elder Cartographer's Glossography
 
 Wondrous Item, Uncommon

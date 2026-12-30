@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Luna Moth Cape
 
 Wondrous Item, Uncommon (Requires Attunement), Minor Tier

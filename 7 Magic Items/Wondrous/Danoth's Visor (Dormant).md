@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Danoth's Visor (Dormant)
 
 Wondrous Item, Legendary (Requires Attunement)

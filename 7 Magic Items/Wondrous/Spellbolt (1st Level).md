@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Spellbolt (1st Level)
 
 Wondrous Item, Common

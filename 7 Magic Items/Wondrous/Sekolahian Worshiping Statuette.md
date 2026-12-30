@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Sekolahian Worshiping Statuette
 
 Wondrous Item, Common

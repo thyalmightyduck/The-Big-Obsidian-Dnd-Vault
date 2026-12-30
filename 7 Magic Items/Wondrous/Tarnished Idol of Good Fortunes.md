@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Tarnished Idol of Good Fortunes
 
 Wondrous Item, Rare (Requires Attunement)

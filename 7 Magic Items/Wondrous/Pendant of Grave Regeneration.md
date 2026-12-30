@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Pendant of Grave Regeneration
 
 Wondrous Item, Very Rare (Requires Attunement)

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Sarkaas' Gladrags
 
 Wondrous Item, Common

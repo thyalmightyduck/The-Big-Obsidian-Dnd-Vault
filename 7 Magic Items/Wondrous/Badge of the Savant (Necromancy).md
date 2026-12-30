@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Badge of the Savant (Necromancy)
 
 Wondrous Item, Uncommon, Major Tier

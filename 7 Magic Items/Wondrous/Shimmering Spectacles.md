@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Shimmering Spectacles
 
 Wondrous Item, Common, Minor Tier

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Demonomicon of Iggwilv
 
 Wondrous Item, Artifact (Requires Attunement)

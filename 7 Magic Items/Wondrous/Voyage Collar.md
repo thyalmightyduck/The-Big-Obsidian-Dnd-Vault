@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Voyage Collar
 
 Wondrous Item, Rare, Major Tier

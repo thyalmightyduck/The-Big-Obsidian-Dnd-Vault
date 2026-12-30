@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Mirror of Life Trapping
 
 Wondrous Item, Very Rare, 50 lb.

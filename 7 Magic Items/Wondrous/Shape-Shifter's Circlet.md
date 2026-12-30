@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Shape-Shifter's Circlet
 
 Wondrous Item, Common

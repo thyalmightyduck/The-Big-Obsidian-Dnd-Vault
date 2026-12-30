@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Eye of the White Worm (Very Rare)
 
 Wondrous Item, Very Rare (Requires Attunement)

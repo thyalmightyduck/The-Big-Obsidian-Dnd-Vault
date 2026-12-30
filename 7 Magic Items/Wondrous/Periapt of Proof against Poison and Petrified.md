@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Periapt of Proof against Poison and Petrified
 
 Wondrous Item, Rare, Major Tier, 1 lb.

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Boots of Shadow Walking
 
 Wondrous Item, Uncommon

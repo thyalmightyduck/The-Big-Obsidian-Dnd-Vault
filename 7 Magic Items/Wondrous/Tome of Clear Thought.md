@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Tome of Clear Thought
 
 Wondrous Item, Very Rare, 5 lb.

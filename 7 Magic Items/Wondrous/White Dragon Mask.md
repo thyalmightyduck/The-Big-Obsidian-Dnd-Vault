@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### White Dragon Mask
 
 Wondrous Item, Legendary (Requires Attunement)

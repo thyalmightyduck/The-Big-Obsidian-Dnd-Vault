@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Lady Phantasma's Material Anchor
 
 Wondrous Item, Very Rare, Minor Tier

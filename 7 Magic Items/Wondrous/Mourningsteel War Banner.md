@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Mourningsteel War Banner
 
 Wondrous Item, Rare (Requires Attunement), Major Tier, 7 lb.

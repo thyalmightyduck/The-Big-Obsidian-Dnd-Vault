@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### +3 Spiked Collar
 
 Wondrous Item, Very Rare

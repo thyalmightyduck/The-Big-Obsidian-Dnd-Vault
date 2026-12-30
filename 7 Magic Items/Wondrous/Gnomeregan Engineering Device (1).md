@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Gnomeregan Engineering Device
 
 Wondrous Item, Rare

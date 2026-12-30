@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Eye of the Bookwurm
 
 Wondrous Item, Uncommon

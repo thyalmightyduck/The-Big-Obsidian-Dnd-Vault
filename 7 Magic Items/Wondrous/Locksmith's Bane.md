@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Locksmith's Bane
 
 Wondrous Item, Uncommon

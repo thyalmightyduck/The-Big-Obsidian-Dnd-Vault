@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Minotaur's Map
 
 Wondrous Item, Common

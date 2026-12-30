@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Astral Bracelet of Omniscience
 
 Wondrous Item, Very Rare (Requires Attunement By a Wizard)

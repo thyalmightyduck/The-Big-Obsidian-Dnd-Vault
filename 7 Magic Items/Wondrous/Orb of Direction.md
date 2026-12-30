@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Orb of Direction
 
 Wondrous Item, Common, 3 lb.

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Gi of Shifting Seasons
 
 Wondrous Item, Rare (Requires Attunement By a Monk), Major Tier

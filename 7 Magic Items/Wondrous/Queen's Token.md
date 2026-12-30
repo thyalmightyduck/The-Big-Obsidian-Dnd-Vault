@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Queen's Token
 
 Wondrous Item, Legendary

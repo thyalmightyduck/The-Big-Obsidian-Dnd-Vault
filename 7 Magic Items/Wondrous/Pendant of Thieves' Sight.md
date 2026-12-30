@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Pendant of Thieves' Sight
 
 Wondrous Item, Uncommon

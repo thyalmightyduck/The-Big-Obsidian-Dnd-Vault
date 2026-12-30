@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Appraiser's Eye
 
 Wondrous Item, Rare (Requires Attunement By a Creature Missing an Eye), Major Tier

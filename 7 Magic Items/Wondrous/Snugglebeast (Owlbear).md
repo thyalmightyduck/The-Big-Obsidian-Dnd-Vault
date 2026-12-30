@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Snugglebeast (Owlbear)
 
 Wondrous Item, Common

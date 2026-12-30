@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Amethyst Die
 
 Wondrous Item, Rare (Requires Attunement)

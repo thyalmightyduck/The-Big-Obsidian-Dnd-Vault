@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Circlet of the Sharpened Mind
 
 Wondrous Item, Very Rare (Requires Attunement By a Creature with an Intelligence Score of 17 or Higher), Major Tier

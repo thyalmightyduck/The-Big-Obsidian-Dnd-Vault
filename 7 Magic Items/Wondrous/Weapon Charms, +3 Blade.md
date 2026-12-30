@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Weapon Charms, +3 Blade
 
 Wondrous Item, Very Rare (Requires Attunement)

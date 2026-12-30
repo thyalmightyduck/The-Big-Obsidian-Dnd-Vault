@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Masks of the Sacred Beasts (Mule)
 
 Wondrous Item, Very Rare (Requires Attunement), Major Tier

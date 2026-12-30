@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Slumbering Dragon-Touched Focus
 
 Wondrous Item, Spellcasting Focus, Uncommon (Requires Attunement By a Spellcaster)

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Tome of Leadership and Influence
 
 Wondrous Item, Very Rare, 5 lb.

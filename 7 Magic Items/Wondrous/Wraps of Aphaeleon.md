@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Wraps of Aphaeleon
 
 Wondrous Item, Rare (Requires Attunement By a Monk)

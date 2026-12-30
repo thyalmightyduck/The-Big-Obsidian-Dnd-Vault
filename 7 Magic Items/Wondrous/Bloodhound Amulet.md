@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Bloodhound Amulet
 
 Wondrous Item, Uncommon, Minor Tier

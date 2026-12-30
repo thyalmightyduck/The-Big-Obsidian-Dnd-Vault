@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Egg of Rebirth
 
 Wondrous Item, Legendary (Requires Attunement)

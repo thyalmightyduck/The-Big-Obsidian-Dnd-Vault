@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Bonfire Seed
 
 Wondrous Item, Common

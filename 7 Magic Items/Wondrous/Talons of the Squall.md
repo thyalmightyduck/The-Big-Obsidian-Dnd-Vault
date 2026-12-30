@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Talons of the Squall
 
 Wondrous Item, Uncommon (Requires Attunement)

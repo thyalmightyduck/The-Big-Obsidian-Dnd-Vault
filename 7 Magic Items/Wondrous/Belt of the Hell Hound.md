@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Belt of the Hell Hound
 
 Wondrous Item, Rare (Requires Attunement), Major Tier

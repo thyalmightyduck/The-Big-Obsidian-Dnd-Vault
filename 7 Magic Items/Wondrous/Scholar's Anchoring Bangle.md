@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Scholar's Anchoring Bangle
 
 Wondrous Item, Rare (Requires Attunement)

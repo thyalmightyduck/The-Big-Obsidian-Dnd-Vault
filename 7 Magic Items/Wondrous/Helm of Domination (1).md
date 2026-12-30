@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Helm of Domination
 
 Wondrous Item, Artifact (Requires Attunement)

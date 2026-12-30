@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Wisp Cloak
 
 Wondrous Item, Uncommon (Requires Attunement), Major Tier

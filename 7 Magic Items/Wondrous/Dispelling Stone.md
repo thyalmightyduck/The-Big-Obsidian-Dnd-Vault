@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Dispelling Stone
 
 Wondrous Item, Very Rare

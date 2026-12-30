@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Idol of Good Fortunes
 
 Wondrous Item (Requires Attunement)

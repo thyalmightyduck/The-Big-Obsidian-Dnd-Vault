@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Vanisher Hat
 
 Wondrous Item, Uncommon (Requires Attunement)

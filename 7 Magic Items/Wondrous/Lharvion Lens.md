@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Lharvion Lens
 
 Wondrous Item, Very Rare

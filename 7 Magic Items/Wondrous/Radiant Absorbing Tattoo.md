@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Radiant Absorbing Tattoo
 
 Wondrous Item (Tattoo), Very Rare (Requires Attunement)

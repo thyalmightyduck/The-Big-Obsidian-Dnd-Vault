@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Crimson Mist
 
 Wondrous Item, Uncommon

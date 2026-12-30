@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Bead of Force
 
 Wondrous Item, Rare, ½ lb.

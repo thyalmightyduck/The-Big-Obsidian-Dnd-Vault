@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Kagonesti Forest Shroud
 
 Wondrous Item, Rare (Requires Attunement)

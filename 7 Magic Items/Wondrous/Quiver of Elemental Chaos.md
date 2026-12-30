@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Quiver of Elemental Chaos
 
 Wondrous Item, Legendary (Requires Attunement), Major Tier

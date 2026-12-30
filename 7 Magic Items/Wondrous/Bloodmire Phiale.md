@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Bloodmire Phiale
 
 Wondrous Item, Uncommon, Minor Tier

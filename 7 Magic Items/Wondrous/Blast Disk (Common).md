@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Blast Disk (Common)
 
 Wondrous Item, Common

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Catnip Amulet
 
 Wondrous Item, Common

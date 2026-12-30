@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Ioun Stone, Language Knowledge
 
 Wondrous Item, Rare (Requires Attunement)

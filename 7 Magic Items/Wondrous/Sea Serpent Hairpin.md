@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Sea Serpent Hairpin
 
 Wondrous Item, Uncommon

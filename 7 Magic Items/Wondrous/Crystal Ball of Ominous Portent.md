@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Crystal Ball of Ominous Portent
 
 Wondrous Item, Legendary (Requires Attunement)

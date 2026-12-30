@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Charm of Plant Command
 
 Wondrous Item, Rare (Requires Attunement)

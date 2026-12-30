@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Cloak of Many Fashions
 
 Wondrous Item, Common

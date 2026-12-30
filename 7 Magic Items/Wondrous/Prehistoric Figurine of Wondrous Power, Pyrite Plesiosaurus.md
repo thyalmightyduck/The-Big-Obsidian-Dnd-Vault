@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Prehistoric Figurine of Wondrous Power, Pyrite Plesiosaurus
 
 Wondrous Item, Uncommon

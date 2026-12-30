@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Weapon Charms, Hook
 
 Wondrous Item, Common (Requires Attunement)

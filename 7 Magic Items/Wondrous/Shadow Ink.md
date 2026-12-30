@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Shadow Ink
 
 Wondrous Item, Uncommon

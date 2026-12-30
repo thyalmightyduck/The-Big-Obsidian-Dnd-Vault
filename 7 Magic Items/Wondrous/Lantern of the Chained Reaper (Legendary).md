@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Lantern of the Chained Reaper (Legendary)
 
 Wondrous Item, Legendary (Requires Attunement)

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### The Griffon's Saddlebag
 
 Wondrous Item, Artifact, Major Tier, 3 lb.

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Cape of the Mountebank
 
 Wondrous Item, Rare

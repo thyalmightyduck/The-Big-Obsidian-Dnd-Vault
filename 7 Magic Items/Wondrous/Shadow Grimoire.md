@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Shadow Grimoire
 
 Wondrous Item (Requires Attunement)

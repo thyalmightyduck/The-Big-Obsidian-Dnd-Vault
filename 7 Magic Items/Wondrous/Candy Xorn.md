@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Candy Xorn
 
 Wondrous Item, Common, Minor Tier

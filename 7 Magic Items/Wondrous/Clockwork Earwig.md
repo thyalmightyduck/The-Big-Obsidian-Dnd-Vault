@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Clockwork Earwig
 
 Wondrous Item, Uncommon, Major Tier

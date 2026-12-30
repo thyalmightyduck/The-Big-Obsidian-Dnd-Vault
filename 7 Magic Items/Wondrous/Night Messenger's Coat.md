@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Night Messenger's Coat
 
 Wondrous Item, Uncommon

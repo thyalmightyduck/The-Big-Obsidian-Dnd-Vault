@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Thought Talker Orbs
 
 Wondrous Item, Rare

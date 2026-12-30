@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Robe of Thayan Arcana
 
 Wondrous Item, Very Rare (Requires Attunement By a Sorcerer, Warlock, or Wizard)

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Witherbloom Primer
 
 Wondrous Item, Uncommon (Requires Attunement By a Spellcaster)

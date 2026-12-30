@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### The Closing Argument
 
 Wondrous Item, Very Rare

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Badge of the Savant (Evocation)
 
 Wondrous Item, Uncommon, Major Tier

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Dominic's Field Guide to Language
 
 Wondrous Item, Uncommon, Minor Tier

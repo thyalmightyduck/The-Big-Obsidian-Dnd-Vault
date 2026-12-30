@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Gambler's Coin
 
 Wondrous Item, Rare (Requires Attunement)

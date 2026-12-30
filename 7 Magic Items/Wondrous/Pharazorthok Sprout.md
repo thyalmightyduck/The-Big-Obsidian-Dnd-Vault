@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Pharazorthok Sprout
 
 Wondrous Item, Very Rare

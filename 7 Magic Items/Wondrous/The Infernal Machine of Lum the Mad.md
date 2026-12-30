@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### The Infernal Machine of Lum the Mad
 
 Wondrous Item, Artifact (Requires Attunement)

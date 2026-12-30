@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Ball of Wild Earth
 
 Wondrous Item, Common, Minor Tier

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Necronomicon Ex Corvis
 
 Wondrous Item, Artifact (Requires Attunement By a Wizard)

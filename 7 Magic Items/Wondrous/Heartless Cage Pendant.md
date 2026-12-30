@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Heartless Cage Pendant
 
 Wondrous Item, Very Rare (Requires Attunement), Major Tier

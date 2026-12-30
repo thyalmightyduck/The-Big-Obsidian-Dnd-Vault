@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Blizzard Sphere
 
 Wondrous Item, Rare

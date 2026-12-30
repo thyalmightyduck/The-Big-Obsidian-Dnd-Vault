@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Dress of Defense
 
 Wondrous Item, Rare (Requires Attunement), Major Tier

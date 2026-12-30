@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Shared Burden
 
 Wondrous Item, Rare (Requires Attunement By a Warlock)

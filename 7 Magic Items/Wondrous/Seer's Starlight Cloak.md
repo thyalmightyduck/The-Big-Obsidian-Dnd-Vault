@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Seer's Starlight Cloak
 
 Wondrous Item, Uncommon (Requires Attunement By a Cleric, Druid, or Wizard), Minor Tier

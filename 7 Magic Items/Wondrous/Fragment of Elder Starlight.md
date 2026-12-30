@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Fragment of Elder Starlight
 
 Wondrous Item, Very Rare, 3 lb.

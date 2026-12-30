@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Hoarder's Haul (Very Rare)
 
 Wondrous Item, Vehicle (Land), Very Rare, Major Tier

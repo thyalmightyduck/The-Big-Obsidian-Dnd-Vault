@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Weapon Charms, Lance
 
 Wondrous Item, Uncommon (Requires Attunement)

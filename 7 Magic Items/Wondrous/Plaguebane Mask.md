@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Plaguebane Mask
 
 Wondrous Item, Rare

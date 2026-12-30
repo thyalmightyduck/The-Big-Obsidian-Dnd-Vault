@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Earrings of Eclipse
 
 Wondrous Item, Uncommon

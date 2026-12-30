@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Masks of the Sacred Beasts (Jackal)
 
 Wondrous Item, Legendary (Requires Attunement), Major Tier

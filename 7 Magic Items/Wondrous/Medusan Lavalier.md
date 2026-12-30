@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Medusan Lavalier
 
 Wondrous Item, Rare, Minor Tier

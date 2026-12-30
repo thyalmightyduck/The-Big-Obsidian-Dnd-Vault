@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Cloak of the Listener
 
 Wondrous Item, Rare

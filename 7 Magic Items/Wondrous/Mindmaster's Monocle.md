@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Mindmaster's Monocle
 
 Wondrous Item, Very Rare (Requires Attunement By a Wizard), Major Tier

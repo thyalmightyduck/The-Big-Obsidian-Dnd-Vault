@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Shroud of Kairious
 
 Wondrous Item, Very Rare

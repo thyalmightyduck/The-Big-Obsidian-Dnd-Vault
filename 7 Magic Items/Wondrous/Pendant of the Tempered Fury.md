@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Pendant of the Tempered Fury
 
 Wondrous Item, Very Rare (Requires Attunement)

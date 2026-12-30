@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Bandolier of the Elements
 
 Wondrous Item, Rare (Requires Attunement), Major Tier

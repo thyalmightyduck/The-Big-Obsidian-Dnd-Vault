@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Cloak of Splendor
 
 Wondrous Item, Uncommon (Requires Attunement)

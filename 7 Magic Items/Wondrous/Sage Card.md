@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Sage Card
 
 Wondrous Item, Legendary

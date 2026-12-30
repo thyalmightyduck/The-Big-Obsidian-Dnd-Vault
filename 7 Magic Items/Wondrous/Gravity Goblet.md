@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Gravity Goblet
 
 Wondrous Item, Common

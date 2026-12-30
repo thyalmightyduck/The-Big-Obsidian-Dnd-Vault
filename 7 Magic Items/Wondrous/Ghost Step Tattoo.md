@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Ghost Step Tattoo
 
 Wondrous Item (Tattoo), Very Rare (Requires Attunement)

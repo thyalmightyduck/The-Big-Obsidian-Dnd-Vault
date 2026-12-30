@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Cloak of Passage
 
 Wondrous Item, Uncommon

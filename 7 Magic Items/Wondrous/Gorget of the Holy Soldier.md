@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Gorget of the Holy Soldier
 
 Wondrous Item, Legendary (Requires Attunement By a Creature of Good Alignment), Major Tier

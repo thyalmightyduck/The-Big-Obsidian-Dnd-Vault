@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Insatiable Tome
 
 Wondrous Item, Rare, Minor Tier, 12 lb.

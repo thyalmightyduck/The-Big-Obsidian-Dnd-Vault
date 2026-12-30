@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Instrument of the Bards, Canaith Mandolin
 
 Wondrous Item, Rare (Requires Attunement By a Bard)

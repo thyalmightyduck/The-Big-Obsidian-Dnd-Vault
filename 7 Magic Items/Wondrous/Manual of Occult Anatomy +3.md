@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Manual of Occult Anatomy +3
 
 Wondrous Item, Legendary (Requires Attunement By an Apothecary or Warlock)

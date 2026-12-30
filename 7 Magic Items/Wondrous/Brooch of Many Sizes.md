@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Brooch of Many Sizes
 
 Wondrous Item, Rare

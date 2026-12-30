@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Veil of the Weeping Widow (Very Rare)
 
 Wondrous Item, Very Rare (Requires Attunement)

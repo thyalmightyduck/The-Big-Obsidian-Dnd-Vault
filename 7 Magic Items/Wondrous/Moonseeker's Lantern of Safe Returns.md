@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Moonseeker's Lantern of Safe Returns
 
 Wondrous Item, Rare (Requires Attunement)

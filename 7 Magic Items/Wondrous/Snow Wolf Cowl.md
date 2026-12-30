@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Snow Wolf Cowl
 
 Wondrous Item (Requires Attunement)

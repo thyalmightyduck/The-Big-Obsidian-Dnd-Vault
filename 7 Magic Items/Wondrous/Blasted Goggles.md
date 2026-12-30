@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Blasted Goggles
 
 Wondrous Item, Uncommon (Requires Attunement)

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Hat of the Sanguine Coven
 
 Wondrous Item, Uncommon (Requires Attunement By a Sorcerer, Warlock, or Wizard), Major Tier

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Wayfinder Sphere
 
 Wondrous Item, Rare, Minor Tier, 5 lb.

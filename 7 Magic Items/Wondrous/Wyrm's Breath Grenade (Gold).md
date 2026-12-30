@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Wyrm's Breath Grenade (Gold)
 
 Wondrous Item, Very Rare

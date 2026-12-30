@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Telltale Heart
 
 Wondrous Item, Uncommon (Requires Attunement)

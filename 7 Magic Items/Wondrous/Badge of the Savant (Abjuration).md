@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Badge of the Savant (Abjuration)
 
 Wondrous Item, Uncommon, Major Tier

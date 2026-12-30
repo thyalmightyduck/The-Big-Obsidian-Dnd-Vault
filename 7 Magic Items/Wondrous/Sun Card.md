@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Sun Card
 
 Wondrous Item, Legendary

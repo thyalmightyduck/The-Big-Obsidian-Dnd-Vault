@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Stone of Creation
 
 Wondrous Item, Artifact (Requires Attunement)

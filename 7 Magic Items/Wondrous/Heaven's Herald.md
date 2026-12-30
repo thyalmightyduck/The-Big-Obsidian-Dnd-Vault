@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Heaven's Herald
 
 Wondrous Item, Very Rare

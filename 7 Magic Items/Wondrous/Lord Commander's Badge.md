@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Lord Commander's Badge
 
 Wondrous Item, Rare (Requires Attunement)

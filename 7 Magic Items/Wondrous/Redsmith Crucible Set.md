@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Redsmith Crucible Set
 
 Wondrous Item, Common, Minor Tier

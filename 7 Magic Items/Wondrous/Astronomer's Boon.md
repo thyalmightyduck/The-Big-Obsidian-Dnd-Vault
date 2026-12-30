@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Astronomer's Boon
 
 Wondrous Item, Uncommon, Major Tier

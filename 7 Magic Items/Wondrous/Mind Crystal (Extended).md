@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Mind Crystal (Extended)
 
 Wondrous Item, Uncommon

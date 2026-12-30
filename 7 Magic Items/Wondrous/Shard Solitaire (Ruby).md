@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Shard Solitaire (Ruby)
 
 Wondrous Item, Legendary (Requires Attunement)

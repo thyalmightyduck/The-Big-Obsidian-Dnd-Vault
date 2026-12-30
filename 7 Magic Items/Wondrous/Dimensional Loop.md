@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Dimensional Loop
 
 Wondrous Item, Very Rare (Requires Attunement)

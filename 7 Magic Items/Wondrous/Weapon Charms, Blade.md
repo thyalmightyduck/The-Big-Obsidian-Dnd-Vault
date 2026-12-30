@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Weapon Charms, Blade
 
 Wondrous Item (Requires Attunement)

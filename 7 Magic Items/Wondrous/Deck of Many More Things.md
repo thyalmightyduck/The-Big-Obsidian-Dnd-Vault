@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Deck of Many More Things
 
 Wondrous Item, Legendary

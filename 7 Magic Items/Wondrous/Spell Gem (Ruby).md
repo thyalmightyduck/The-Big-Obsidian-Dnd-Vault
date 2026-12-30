@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Spell Gem (Ruby)
 
 Wondrous Item, Legendary (Attunement Optional)

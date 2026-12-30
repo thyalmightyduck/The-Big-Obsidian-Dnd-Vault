@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Book of Exalted Deeds
 
 Wondrous Item, Artifact (Requires Attunement), 5 lb.

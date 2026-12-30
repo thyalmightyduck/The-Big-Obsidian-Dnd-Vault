@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Elocutionist's Lexicon
 
 Wondrous Item, Common

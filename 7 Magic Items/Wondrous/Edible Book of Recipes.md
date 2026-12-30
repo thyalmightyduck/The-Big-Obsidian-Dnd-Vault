@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Edible Book of Recipes
 
 Wondrous Item, Very Rare

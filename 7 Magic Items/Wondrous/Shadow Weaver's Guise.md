@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Shadow Weaver's Guise
 
 Wondrous Item, Uncommon (Requires Attunement By a Spellcaster), Major Tier

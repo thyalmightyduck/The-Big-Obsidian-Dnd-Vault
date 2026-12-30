@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Wind-Up Merchant
 
 Wondrous Item, Rare, Major Tier, 1 lb.

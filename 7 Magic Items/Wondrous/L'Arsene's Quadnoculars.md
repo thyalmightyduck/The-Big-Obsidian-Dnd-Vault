@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### L'Arsene's Quadnoculars
 
 Wondrous Item, Rare

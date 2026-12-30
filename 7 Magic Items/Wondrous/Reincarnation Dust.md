@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Reincarnation Dust
 
 Wondrous Item, Very Rare

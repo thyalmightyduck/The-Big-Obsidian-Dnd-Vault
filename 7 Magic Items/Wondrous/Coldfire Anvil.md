@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Coldfire Anvil
 
 Wondrous Item, Rare, Major Tier, 50 lb.

@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Ioun Stone, Insight
 
 Wondrous Item, Very Rare (Requires Attunement)

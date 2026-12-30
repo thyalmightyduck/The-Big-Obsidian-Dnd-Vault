@@ -1,3 +1,6 @@
+---
+Progress: In Progress
+---
 #### Astral Bracelet of Hells
 
 Wondrous Item, Very Rare (Requires Attunement By a Cleric, Warlock, or Wizard)
