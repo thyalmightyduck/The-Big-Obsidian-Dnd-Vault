@@ -1,15 +1,25 @@
 ---
 tags:
-  - 
-Progress: In Progress
+  - Items
+  - Vehicle
+  - TDCSR
+Progress:
+  - Game Ready
 Rarity: Mundane
-ItemType:
-Price:
-ItemDesc:
-ItemWeight:
-Source:
+ItemType: Vehicle
+Price: 100,000 GP
+ItemDesc: |-
+  Speed: 10 mph
+  Carrying Capacity: 10 tons cargo, 30 passengers
+  Personal Travel Cost: 2 gp per mile per passenger
+  Shipping Cost: 1 gp per 100 pounds per mile
+  Crew 6-10
+ItemWeight: "~"
+Source: Tal'Dorei Campaign Setting Reborn (TDCSR)
 picture:
 Store:
+aliases:
+  - Skyship
 ---
 #### Skyship
 
