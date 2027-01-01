@@ -6,7 +6,7 @@ tags:
   - Attunement
   - Homebrew
   - SlashingDamage
-  - Range
+  - RangeProperty
 Rarity: Rare
 Progress: In Progress
 ItemType:

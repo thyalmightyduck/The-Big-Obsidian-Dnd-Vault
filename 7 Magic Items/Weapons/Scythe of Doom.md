@@ -4,7 +4,7 @@ tags:
   - Weapon
   - VeryRare
   - Reach
-  - TwoHanded
+  - TwoHandedProperty
   - MasteryVex
   - Attunement
   - Homebrew

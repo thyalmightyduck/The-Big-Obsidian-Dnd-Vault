@@ -1,7 +1,7 @@
 ---
 tags:
   - Weapon
-  - Advanced
+  - AdvancedWeapon
   - Melee
   - ArmorPiercing
   - Finesse

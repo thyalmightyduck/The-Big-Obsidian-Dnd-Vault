@@ -7,7 +7,7 @@ tags:
   - SimpleWeapon
   - MeleeWeapon
   - Bludgeoning
-  - TwoHanded
+  - TwoHandedProperty
   - MasteryPush
   - TCM24
 picture: Shovel of Yorgrim BGR PNG.png
