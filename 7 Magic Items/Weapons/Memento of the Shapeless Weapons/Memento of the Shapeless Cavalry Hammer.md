@@ -6,7 +6,7 @@ tags:
   - AdvancedWeapon
   - MasterySlow
   - ArmorPiercing
-  - Momentum
+  - MomentumProperty
 picture: Memento of the Shapeless BGR PNG.png
 Rarity: Legendary
 Progress: In Progress
