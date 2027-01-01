@@ -5,7 +5,7 @@ tags:
   - VeryRare
   - Reach
   - TwoHanded
-  - Vex
+  - MasteryVex
   - Attunement
   - Homebrew
 Rarity: Very Rare

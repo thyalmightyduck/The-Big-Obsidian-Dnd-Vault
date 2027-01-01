@@ -1,6 +1,9 @@
 ---
 tags:
-  - 
+  - Items
+  - Weapon
+  - AdvancedWeapon
+  - MeleeWeapon
 Progress: In Progress
 ItemType:
 WeaponDamage:
