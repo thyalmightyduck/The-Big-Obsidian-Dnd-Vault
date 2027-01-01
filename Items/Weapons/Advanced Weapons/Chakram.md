@@ -1,7 +1,17 @@
 ---
 tags:
-  - 
-Progress: In Progress
+  - Items
+  - Weapon
+  - AdvancedWeapon
+  - MeleeWeapon
+  - SlashingDamage
+  - FinesseWeapon
+  - LightProperty
+  - ThrownProperty
+  - MasteryReturning
+  - GHPG24
+Progress:
+  - Game Ready
 ItemType:
 WeaponDamage:
 Weapon Property:
