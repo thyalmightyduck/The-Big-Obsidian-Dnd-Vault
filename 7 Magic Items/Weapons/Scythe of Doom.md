@@ -3,7 +3,7 @@ tags:
   - MagicItem
   - Weapon
   - VeryRare
-  - Reach
+  - ReachProperty
   - TwoHandedProperty
   - MasteryVex
   - Attunement

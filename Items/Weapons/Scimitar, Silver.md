@@ -6,7 +6,7 @@ tags:
   - MartialWeapon
   - MeleeWeapon
   - SlashingDamage
-  - Finesse
+  - FinesseProperty
   - Light
   - MaseryNick
   - VtMBB

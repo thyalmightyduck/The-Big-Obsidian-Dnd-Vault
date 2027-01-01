@@ -6,7 +6,7 @@ tags:
   - Attunement
   - SimpleWeapon
   - MeleeWeapon
-  - Bludgeoning
+  - BludgeoningDamage
   - TwoHandedProperty
   - MasteryPush
   - TCM24

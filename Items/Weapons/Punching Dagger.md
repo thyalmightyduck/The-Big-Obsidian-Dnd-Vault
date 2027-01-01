@@ -2,9 +2,9 @@
 tags:
   - Weapon
   - AdvancedWeapon
-  - Melee
+  - MeleeWeapon
   - ArmorPiercing
-  - Finesse
+  - FinesseProperty
   - Light
   - MasteryDefending
 Progress: In Progress

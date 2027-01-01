@@ -7,7 +7,7 @@ tags:
   - MartialWeapon
   - MeleeWeapon
   - MajorTier
-  - Finesse
+  - FinesseProperty
   - PiercingDamage
 Progress: In Progress
 Rarity:

@@ -7,7 +7,7 @@ tags:
   - MartialWeapon
   - MeleeWeapon
   - SlashingDamage
-  - FinesseWeapon
+  - FinesseProperty
   - LightProperty
 Progress: Game Ready
 Rarity: Legendary

@@ -6,7 +6,7 @@ tags:
   - SimpleWeapon
   - MeleeWeapon
   - PiercingDamage
-  - FinesseWeapon
+  - FinesseProperty
   - LightProperty
   - ThrownProperty
   - MasteryNick

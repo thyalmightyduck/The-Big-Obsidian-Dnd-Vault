@@ -5,7 +5,7 @@ tags:
   - AdvancedWeapon
   - MeleeWeapon
   - SlashingDamage
-  - FinesseWeapon
+  - FinesseProperty
   - LightProperty
   - ThrownProperty
   - MasteryReturning
