@@ -22,6 +22,7 @@ SpellBackgrounds:
 SpellFeats:
 SpellOptionsFeatures:
 SpellConditionsInflicted:
+MaterialComponents:
 ---
 #### Guards and Wards
 *Level 6 Abjuration*

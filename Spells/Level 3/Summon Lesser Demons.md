@@ -25,6 +25,7 @@ SpellBackgrounds:
 SpellFeats:
 SpellOptionsFeatures:
 SpellConditionsInflicted:
+MaterialComponents:
 ---
 #### Summon Lesser Demons
 *Level 3 Conjuration*

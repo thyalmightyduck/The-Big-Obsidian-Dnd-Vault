@@ -22,6 +22,7 @@ SpellBackgrounds:
 SpellFeats:
 SpellOptionsFeatures:
 SpellConditionsInflicted:
+MaterialComponents:
 ---
 #### Magnetobolt
 *Evocation Cantrip*

@@ -22,6 +22,7 @@ SpellBackgrounds:
 SpellFeats:
 SpellOptionsFeatures:
 SpellConditionsInflicted:
+MaterialComponents:
 ---
 #### Prismatic Spray
 *Level 7 Evocation*

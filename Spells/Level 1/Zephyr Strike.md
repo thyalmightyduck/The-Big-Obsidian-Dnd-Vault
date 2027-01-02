@@ -22,6 +22,7 @@ SpellBackgrounds:
 SpellFeats:
 SpellOptionsFeatures:
 SpellConditionsInflicted:
+MaterialComponents:
 ---
 #### Zephyr Strike
 *Level 1 Transmutation*

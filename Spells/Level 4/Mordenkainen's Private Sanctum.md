@@ -22,6 +22,7 @@ SpellBackgrounds:
 SpellFeats:
 SpellOptionsFeatures:
 SpellConditionsInflicted:
+MaterialComponents:
 ---
 #### Mordenkainen's Private Sanctum
 *Level 4 Abjuration*

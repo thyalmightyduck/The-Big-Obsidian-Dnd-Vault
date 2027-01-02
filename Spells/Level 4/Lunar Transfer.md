@@ -25,6 +25,7 @@ SpellBackgrounds:
 SpellFeats:
 SpellOptionsFeatures:
 SpellConditionsInflicted:
+MaterialComponents:
 ---
 #### Lunar Transfer
 *Level 4 Conjuration*

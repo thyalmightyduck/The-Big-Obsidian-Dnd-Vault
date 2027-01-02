@@ -26,6 +26,7 @@ SpellBackgrounds:
 SpellFeats:
 SpellOptionsFeatures:
 SpellConditionsInflicted:
+MaterialComponents:
 ---
 #### Syluné's Viper
 *Level 3 Conjuration*

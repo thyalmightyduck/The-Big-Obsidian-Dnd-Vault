@@ -26,6 +26,7 @@ SpellBackgrounds:
 SpellFeats:
 SpellOptionsFeatures:
 SpellConditionsInflicted:
+MaterialComponents:
 ---
 #### Extract Iron
 *Level 3 Transmutation (sangromancy)*

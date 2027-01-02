@@ -24,6 +24,7 @@ SpellBackgrounds:
 SpellFeats:
 SpellOptionsFeatures:
 SpellConditionsInflicted:
+MaterialComponents:
 ---
 ### Player’s Handbook 2024 (PHB24)
 #### Mass Healing Word

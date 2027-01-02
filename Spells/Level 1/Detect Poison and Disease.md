@@ -26,6 +26,7 @@ SpellBackgrounds:
 SpellFeats:
 SpellOptionsFeatures:
 SpellConditionsInflicted:
+MaterialComponents:
 ---
 ### Player’s Handbook 2024 (PHB24)
 #### Detect Poison and Disease

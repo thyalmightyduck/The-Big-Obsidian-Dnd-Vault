@@ -46,7 +46,7 @@
           "id": "tok_1796590345463_r42je0w2b",
           "instanceNumber": 1,
           "layer": 87,
-          "statblockPath": "Playgound/The Cart.md",
+          "statblockPath": "2 Characters/Executive Outcomes/Executive Outcomes Party.md",
           "difficulty": "CR LVL 7",
           "hp": {
             "current": 30,
@@ -74,7 +74,7 @@
           "id": "tok_1797028907221_yftnjcv5l",
           "instanceNumber": 1,
           "layer": 81,
-          "statblockPath": "Playgound/Wormomancer.md",
+          "statblockPath": "2 Characters/Executive Outcomes/Wormomancer.md",
           "difficulty": "CR Wizard/Fighter Lvl 9",
           "rotation": 300,
           "hp": {
@@ -103,7 +103,7 @@
           "id": "tok_1797110978444_bb2hcu40k",
           "instanceNumber": 1,
           "layer": 70,
-          "statblockPath": "Playgound/Morwunax Kromphujarod.md",
+          "statblockPath": "2 Characters/Executive Outcomes/Morwunax Kromphujarod.md",
           "difficulty": "CR Level 8",
           "rotation": 120,
           "hp": {
@@ -85279,7 +85279,7 @@
         "player": "Player",
         "source": {
           "type": "statblock",
-          "statblockPath": "Playgound/Wormomancer.md",
+          "statblockPath": "2 Characters/Executive Outcomes/Wormomancer.md",
           "tokenName": "Wormomancer",
           "abilityName": "Saving Throws"
         }

@@ -22,6 +22,7 @@ SpellBackgrounds:
 SpellFeats:
 SpellOptionsFeatures:
 SpellConditionsInflicted:
+MaterialComponents:
 ---
 # Sebastian Crowe’s Guide to Drakkenheim:
 _Level 5 Enchantment (contaminated)_

@@ -12,6 +12,11 @@
     "Requires Attunement": "checkbox",
     "Progress": "multitext",
     "Concentration": "checkbox",
-    "Ritual": "checkbox"
+    "Ritual": "checkbox",
+    "SpellSubclasses": "multitext",
+    "SpellClasses": "multitext",
+    "SpellSpecies": "multitext",
+    "SpellFeats": "multitext",
+    "SpellOptionsFeatures": "multitext"
   }
 }

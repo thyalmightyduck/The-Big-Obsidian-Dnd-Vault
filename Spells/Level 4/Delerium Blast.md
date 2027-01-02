@@ -23,6 +23,7 @@ SpellBackgrounds:
 SpellFeats:
 SpellOptionsFeatures:
 SpellConditionsInflicted:
+MaterialComponents:
 ---
 #### Delerium Blast
 *Level 4 Evocation (contaminated)*

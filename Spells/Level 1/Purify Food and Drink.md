@@ -26,6 +26,7 @@ SpellBackgrounds:
 SpellFeats:
 SpellOptionsFeatures:
 SpellConditionsInflicted:
+MaterialComponents:
 ---
 #### Purify Food and Drink
 _Level 1 Transmutation_

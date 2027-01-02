@@ -24,6 +24,7 @@ SpellBackgrounds:
 SpellFeats:
 SpellOptionsFeatures:
 SpellConditionsInflicted:
+MaterialComponents:
 ---
 ### Book of Ebon Tides (BoET)
 #### Lost

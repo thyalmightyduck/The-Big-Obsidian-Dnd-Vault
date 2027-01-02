@@ -5,5 +5,5 @@ views:
       and:
         - file.folder.startsWith("Spells")
     groupBy:
-      property: spell_level
+      property: SpellLevel
       direction: ASC

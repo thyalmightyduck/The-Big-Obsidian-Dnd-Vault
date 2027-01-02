@@ -31,6 +31,7 @@ SpellBackgrounds:
 SpellFeats:
 SpellOptionsFeatures:
 SpellConditionsInflicted:
+MaterialComponents:
 ---
 ### Xanathar’s Guide to Everything (XGE)
 #### Find Greater Steed

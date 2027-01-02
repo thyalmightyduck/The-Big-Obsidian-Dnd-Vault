@@ -26,6 +26,7 @@ SpellBackgrounds:
 SpellFeats:
 SpellOptionsFeatures:
 SpellConditionsInflicted:
+MaterialComponents:
 ---
 ## Grim Hallow: Lairs of Etharis (GHLoE)
 #### Wrack

@@ -24,6 +24,7 @@ SpellBackgrounds:
 SpellFeats:
 SpellOptionsFeatures:
 SpellConditionsInflicted:
+MaterialComponents:
 ---
 #### Borrowed Knowledge
 *Level 2 Divination*

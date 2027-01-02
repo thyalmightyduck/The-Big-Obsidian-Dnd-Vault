@@ -176,7 +176,7 @@
           "assetId": "token-1792266772407-vopjx6",
           "size": 1,
           "showRing": true,
-          "statblockPath": "Playgound/Wormomancer.md",
+          "statblockPath": "2 Characters/Executive Outcomes/Wormomancer.md",
           "difficulty": "CR Wizard/Fighter Lvl 9",
           "vision": {
             "enabled": true
@@ -204,7 +204,7 @@
           "assetId": "token-1792266772407-2ld5mc",
           "size": 1,
           "showRing": true,
-          "statblockPath": "Playgound/Morwunax Kromphujarod.md",
+          "statblockPath": "2 Characters/Executive Outcomes/Morwunax Kromphujarod.md",
           "difficulty": "CR Level 8",
           "vision": {
             "enabled": true
@@ -418,7 +418,7 @@
           "initiativeModifier": 0,
           "imagePath": "atlas-vtt/assets/Morwunax_Kromphujarod_1792266771707_wlmgz4.webp",
           "isNPC": true,
-          "statblockPath": "Playgound/Morwunax Kromphujarod.md",
+          "statblockPath": "2 Characters/Executive Outcomes/Morwunax Kromphujarod.md",
           "id": "init_1798434498331_icxbiwup9",
           "order": 6,
           "isActive": false,
@@ -435,7 +435,7 @@
           "initiativeModifier": 0,
           "imagePath": "atlas-vtt/assets/Wormomancer_1792266772116_spy44u.webp",
           "isNPC": true,
-          "statblockPath": "Playgound/Wormomancer.md",
+          "statblockPath": "2 Characters/Executive Outcomes/Wormomancer.md",
           "id": "init_1798434478815_jy2nlvjtr",
           "order": 7,
           "isActive": true,
