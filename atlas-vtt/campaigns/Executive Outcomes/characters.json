@@ -44,15 +44,15 @@
     },
     "token-1792266772407-2ld5mc": {
       "resources": {
-        "hp": {
-          "current": 27,
-          "max": 64,
-          "reading": "drains:hp"
-        },
         "ac": {
           "current": 16,
           "max": 16,
           "reading": "untracked"
+        },
+        "hp": {
+          "current": 27,
+          "max": 68,
+          "reading": "drains:hp"
         }
       },
       "readings": {

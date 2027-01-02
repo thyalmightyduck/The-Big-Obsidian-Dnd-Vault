@@ -26,164 +26,6 @@
       },
       "equipped": []
     },
-    "token-1792266772407-2ld5mc": {
-      "items": [
-        {
-          "id": "78ea57dfeb98bfb79060252d",
-          "name": "Studded Leather Armor",
-          "type": "Light Armor",
-          "rarity": "Mundane",
-          "tone": "common",
-          "price": "45 GP",
-          "description": null,
-          "properties": [
-            {
-              "label": "Progress",
-              "value": "Game Ready"
-            },
-            {
-              "label": "ItemDesc",
-              "value": "AC 12 + Dex"
-            },
-            {
-              "label": "ItemWeight",
-              "value": "13 lb."
-            }
-          ],
-          "at": 1797119353939
-        },
-        {
-          "id": "8670347ea34ac8e383b42a15",
-          "name": "+1 Longbow",
-          "type": "Weapon",
-          "rarity": "Uncommon",
-          "tone": "uncommon",
-          "price": "400 GP",
-          "description": null,
-          "properties": [
-            {
-              "label": "Progress",
-              "value": "Game Ready"
-            },
-            {
-              "label": "WeaponDamage",
-              "value": "1d8+1 Piercing"
-            },
-            {
-              "label": "ItemDesc",
-              "value": "You have a +1 bonus to attack and damage rolls made with this magic weapon."
-            },
-            {
-              "label": "ItemWeight",
-              "value": "2 lb."
-            }
-          ],
-          "at": 1797120017375
-        },
-        {
-          "id": "09465f892ae844fd6cd1ab44",
-          "name": "Quiver",
-          "type": "Adventuring Gear",
-          "rarity": "Mundane",
-          "tone": "common",
-          "price": "1 GP",
-          "description": null,
-          "properties": [
-            {
-              "label": "Progress",
-              "value": "Game Ready"
-            },
-            {
-              "label": "ItemDesc",
-              "value": "A Quiver holds up to 20 Arrows."
-            },
-            {
-              "label": "ItemWeight",
-              "value": "1 lb."
-            }
-          ],
-          "at": 1797120299045
-        },
-        {
-          "id": "a5e3931fb75f0729039ffefb",
-          "name": "Druidic Focus",
-          "type": "Adventuring Gear",
-          "rarity": "Mundane",
-          "tone": "common",
-          "price": null,
-          "description": null,
-          "properties": [
-            {
-              "label": "Progress",
-              "value": "Game Ready"
-            },
-            {
-              "label": "ItemDesc",
-              "value": "A Druidic Focus takes a specific form and is carved, tied with ribbon, or painted to channel primal magic. A Druid or Ranger can use such an object as a Spellcasting Focus. Multiple variations of this"
-            }
-          ],
-          "at": 1797120522033
-        },
-        {
-          "id": "9b557f19ffe070bcffa64a61",
-          "name": "Scimitar",
-          "type": "Weapon",
-          "rarity": "Mundane",
-          "tone": "common",
-          "price": "25 GP",
-          "description": null,
-          "properties": [
-            {
-              "label": "Progress",
-              "value": "Game Ready"
-            },
-            {
-              "label": "WeaponDamage",
-              "value": "1d6 Slashing"
-            },
-            {
-              "label": "ItemWeight",
-              "value": "3 lb."
-            }
-          ],
-          "at": 1797120885603
-        }
-      ],
-      "notes": [],
-      "pins": [],
-      "purse": [
-        {
-          "name": "GP",
-          "amount": 0
-        },
-        {
-          "name": "SP",
-          "amount": 0
-        },
-        {
-          "name": "CP",
-          "amount": 0
-        }
-      ],
-      "slots": {
-        "hidden": [],
-        "own": []
-      },
-      "equipped": [
-        {
-          "slot": "armour",
-          "item": "78ea57dfeb98bfb79060252d"
-        },
-        {
-          "slot": "ammunition",
-          "item": "09465f892ae844fd6cd1ab44"
-        },
-        {
-          "slot": "main-hand",
-          "item": "8670347ea34ac8e383b42a15"
-        }
-      ]
-    },
     "player:qnmlxcfilivljxmft4xq": {
       "items": [],
       "notes": [
@@ -3227,6 +3069,235 @@
         "own": []
       },
       "equipped": []
+    },
+    "token-1792266772407-2ld5mc": {
+      "items": [
+        {
+          "id": "78ea57dfeb98bfb79060252d",
+          "name": "Studded Leather Armor",
+          "type": "Light Armor",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "45 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "Progress",
+              "value": "Game Ready"
+            },
+            {
+              "label": "ItemDesc",
+              "value": "AC 12 + Dex"
+            },
+            {
+              "label": "ItemWeight",
+              "value": "13 lb."
+            }
+          ],
+          "at": 1797119353939
+        },
+        {
+          "id": "8670347ea34ac8e383b42a15",
+          "name": "+1 Longbow",
+          "type": "Weapon",
+          "rarity": "Uncommon",
+          "tone": "uncommon",
+          "price": "400 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "Progress",
+              "value": "Game Ready"
+            },
+            {
+              "label": "WeaponDamage",
+              "value": "1d8+1 Piercing"
+            },
+            {
+              "label": "ItemDesc",
+              "value": "You have a +1 bonus to attack and damage rolls made with this magic weapon."
+            },
+            {
+              "label": "ItemWeight",
+              "value": "2 lb."
+            }
+          ],
+          "at": 1797120017375
+        },
+        {
+          "id": "09465f892ae844fd6cd1ab44",
+          "name": "Quiver",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "1 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "Progress",
+              "value": "Game Ready"
+            },
+            {
+              "label": "ItemDesc",
+              "value": "A Quiver holds up to 20 Arrows."
+            },
+            {
+              "label": "ItemWeight",
+              "value": "1 lb."
+            }
+          ],
+          "at": 1797120299045
+        },
+        {
+          "id": "a5e3931fb75f0729039ffefb",
+          "name": "Druidic Focus",
+          "type": "Adventuring Gear",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": null,
+          "description": null,
+          "properties": [
+            {
+              "label": "Progress",
+              "value": "Game Ready"
+            },
+            {
+              "label": "ItemDesc",
+              "value": "A Druidic Focus takes a specific form and is carved, tied with ribbon, or painted to channel primal magic. A Druid or Ranger can use such an object as a Spellcasting Focus. Multiple variations of this"
+            }
+          ],
+          "at": 1797120522033
+        },
+        {
+          "id": "9b557f19ffe070bcffa64a61",
+          "name": "Scimitar",
+          "type": "Weapon",
+          "rarity": "Mundane",
+          "tone": "common",
+          "price": "25 GP",
+          "description": null,
+          "properties": [
+            {
+              "label": "Progress",
+              "value": "Game Ready"
+            },
+            {
+              "label": "WeaponDamage",
+              "value": "1d6 Slashing"
+            },
+            {
+              "label": "ItemWeight",
+              "value": "3 lb."
+            }
+          ],
+          "at": 1797120885603
+        },
+        {
+          "id": "005bfcd8dc2c24eb40da7a8b",
+          "name": "Shortsword",
+          "type": "Weapon",
+          "price": "10 GP",
+          "description": "Martial Weapon, Melee Weapon\n2 lb.\n1d6 Piercing\nFinesse, Light\nMastery: Vex\n\nFinesse. When making an attack with a Finesse weapon, use your choice of your Strength or Dexterity modifier for the attack and damage rolls. You must use the same modifier for both rolls.\n\nLight. When you take the Attack action on your turn and attack with a Light weapon, you can make one extra attack as a Bonus Action later on the same turn. That extra attack must be made with a different Light weapon, and you don't add your ability modifier to the extra attack's damage unless that modifier is negative. For example, you can attack with a Shortsword in one hand and a Dagger in the other using the Attack action and a Bonus Action, but you don't add your Strength or Dexterity modifier to the damage roll of the Bonus Action unless that modifier is negative.\n\nMastery: Vex. If you hit a creature with this weapon and deal damage to the creature, you have Advantage on your next attack roll against that creature before the end of your next turn.",
+          "rarity": null,
+          "tone": null,
+          "properties": [],
+          "at": 1798868826394
+        },
+        {
+          "id": "76d171e704d676fa7e0dbf24",
+          "name": "Diamond",
+          "type": "Adventuring Gear",
+          "price": "300 GP",
+          "description": null,
+          "rarity": null,
+          "tone": null,
+          "properties": [],
+          "at": 1798868826502
+        },
+        {
+          "id": "76d171e704d676fa7e0dbf25",
+          "name": "Diamond",
+          "type": "Adventuring Gear",
+          "price": "300 GP",
+          "description": null,
+          "rarity": null,
+          "tone": null,
+          "properties": [],
+          "at": 1798868826502
+        },
+        {
+          "id": "95b418c401710a2a056001d9",
+          "name": "Gilded Flower",
+          "type": "Adventuring Gear",
+          "price": "350 GP",
+          "description": null,
+          "rarity": null,
+          "tone": null,
+          "properties": [],
+          "at": 1798868826573
+        }
+      ],
+      "notes": [],
+      "pins": [],
+      "purse": [
+        {
+          "name": "GP",
+          "amount": 2111
+        },
+        {
+          "name": "SP",
+          "amount": 100
+        },
+        {
+          "name": "CP",
+          "amount": 89
+        }
+      ],
+      "slots": {
+        "hidden": [],
+        "own": []
+      },
+      "equipped": [
+        {
+          "slot": "armour",
+          "item": "78ea57dfeb98bfb79060252d"
+        },
+        {
+          "slot": "ammunition",
+          "item": "09465f892ae844fd6cd1ab44"
+        },
+        {
+          "slot": "main-hand",
+          "item": "8670347ea34ac8e383b42a15"
+        }
+      ]
+    }
+  },
+  "beside": {
+    "player:kfgsha3tamuhbo6o7j6q": {
+      "taken": [
+        [
+          "4d7e0d80",
+          30,
+          "taken"
+        ]
+      ]
+    },
+    "token-1792266772407-2ld5mc": {
+      "items": {
+        "005bfcd8dc2c24eb40da7a8b": {
+          "by": "kfgsha3tamuhbo6o7j6q"
+        },
+        "76d171e704d676fa7e0dbf24": {
+          "by": "kfgsha3tamuhbo6o7j6q"
+        },
+        "76d171e704d676fa7e0dbf25": {
+          "by": "kfgsha3tamuhbo6o7j6q"
+        },
+        "95b418c401710a2a056001d9": {
+          "by": "kfgsha3tamuhbo6o7j6q"
+        }
+      }
     }
   }
 }
