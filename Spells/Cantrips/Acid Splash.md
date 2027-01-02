@@ -5,6 +5,10 @@ tags:
   - evocation
   - cantrip
 Progress: In Progress
+SpellLevel:
+SchoolOfMagic:
+CastingTime:
+range:
 ---
 #### Acid Splash
 _Evocation Cantrip_

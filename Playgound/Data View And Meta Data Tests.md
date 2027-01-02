@@ -1,12 +1,12 @@
 ---
-school:
+SchoolOfMagic:
 spell_select_cantrips:
 species_select:
 class_selector:
-spell_level: Level 3
-casting_time: 8 Hours
+SpellLevel: Level 3
+CastingTime: 8 Hours
 range: 15 ft.
-componenets:
+SpellComponents:
   - "-"
 exampleProperty: []
 CharacterName: Name

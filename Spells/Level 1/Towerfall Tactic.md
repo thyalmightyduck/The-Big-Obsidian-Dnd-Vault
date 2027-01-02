@@ -3,13 +3,13 @@ tags:
   - TMC24
   - Level1
   - abjuration
-school: Abjuration
-casting_time: Reaction
+SchoolOfMagic: Abjuration
+CastingTime: Reaction
 range: Self
-componenets:
+SpellComponents:
   - Semantic
   - Material
-duration: Instantaneous
+SpellDuration: Instantaneous
 Progress: In Progress
 ---
 # The Magus Class 2024 (TMC24)

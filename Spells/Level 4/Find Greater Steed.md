@@ -7,14 +7,14 @@ tags:
   - Semantic
   - XGE
   - Paladin
-spell_level: Level 2
-school: Conjuration
-casting_time: 10 Minutes
+SpellLevel: Level 2
+SchoolOfMagic: Conjuration
+CastingTime: 10 Minutes
 range: 30 ft.
-componenets:
+SpellComponents:
   - Vocal
   - Semantic
-duration: Instantaneous
+SpellDuration: Instantaneous
 picture: Find Greater Steed PNG.png
 Progress: In Progress
 ---

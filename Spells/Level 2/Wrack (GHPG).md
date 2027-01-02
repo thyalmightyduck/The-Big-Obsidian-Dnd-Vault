@@ -5,11 +5,11 @@ tags:
   - GHPG24
   - Necromancy
   - concentration
-school: Necromancy
-spell_level: Level 2
-casting_time: Action
+SchoolOfMagic: Necromancy
+SpellLevel: Level 2
+CastingTime: Action
 range: 30 ft.
-componenets: Vocal, Semantic, Material
+SpellComponents: Vocal, Semantic, Material
 aliases:
   - Wrack
 Progress: In Progress
