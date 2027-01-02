@@ -401,8 +401,11 @@
         "imagePath": "Pictures/Characters/Wormomancer-removebg-preview.png"
       }
     ],
-    "diceSetId": "builtin:d20"
+    "diceSetId": "builtin:d20",
+    "abilityBases": [
+      "Playgound/Spells Base.base"
+    ]
   },
   "createdAt": 1790659852594,
-  "modifiedAt": 1798576082457
+  "modifiedAt": 1798850362017
 }

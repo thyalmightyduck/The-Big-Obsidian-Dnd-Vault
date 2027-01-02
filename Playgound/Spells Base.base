@@ -1,0 +1,9 @@
+views:
+  - type: table
+    name: View
+    filters:
+      and:
+        - file.folder.startsWith("Spells")
+    groupBy:
+      property: spell_level
+      direction: ASC
