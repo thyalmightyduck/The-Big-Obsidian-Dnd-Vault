@@ -9,7 +9,7 @@ tags:
   - AmmunitionProperty
   - RangeProperty
   - BlackpowderProperty
-  - CumbersommProperty
+  - CumbersomeProperty
   - LoadingProperty
   - TwoHandedProperty
   - MasteryScatter

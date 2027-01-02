@@ -1,9 +1,21 @@
 ---
 tags:
-  - 
-Progress: In Progress
-ItemType:
-WeaponDamage:
+  - Items
+  - Weapon
+  - AdvancedWeapon
+  - RangedWeapon
+  - FireDamage
+  - AmmunitionProperty
+  - RangeProperty
+  - CumbersomeProperty
+  - LoadingProperty
+  - MagazineProperty
+  - TwoHandedProperty
+  - MasterySap
+Progress:
+  - Game Ready
+ItemType: Weapon
+WeaponDamage: 2d6  Fire
 Weapon Property:
 WeaponMastery:
 WeaponType:

@@ -6,7 +6,7 @@ tags:
   - RangedWeapon
   - AmmunitionProperty
   - RangeProperty
-  - CumbersommProperty
+  - CumbersomeProperty
   - LoadingProperty
   - MagazineProperty
   - TwoHandedProperty
