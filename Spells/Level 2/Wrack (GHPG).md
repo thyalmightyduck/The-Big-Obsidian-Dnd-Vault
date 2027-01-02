@@ -13,6 +13,21 @@ SpellComponents: Vocal, Semantic, Material
 aliases:
   - Wrack
 Progress: In Progress
+Source:
+SpellSubSchol:
+SpellDuration:
+SpellDamage:
+SpellSaveDC:
+SpellDescription:
+Concentration: false
+Ritual: false
+SpellClasses:
+SpellSubclasses:
+SpellSpecies:
+SpellBackgrounds:
+SpellFeats:
+SpellOptionsFeatures:
+SpellConditionsInflicted:
 ---
 #### Wrack
 *Level 2 Necromancy*

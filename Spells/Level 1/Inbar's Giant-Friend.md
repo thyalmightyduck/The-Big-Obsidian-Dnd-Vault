@@ -2,6 +2,26 @@
 tags:
   - Spells
 Progress: In Progress
+Source:
+SpellLevel:
+SchoolOfMagic:
+SpellSubSchol:
+SpellCastingTime:
+SpellRange:
+SpellComponents:
+SpellDuration:
+SpellDamage:
+SpellSaveDC:
+SpellDescription:
+Concentration: false
+Ritual: false
+SpellClasses:
+SpellSubclasses:
+SpellSpecies:
+SpellBackgrounds:
+SpellFeats:
+SpellOptionsFeatures:
+SpellConditionsInflicted:
 ---
 #### Inbar's Giant-Friend
 *Level 1 Illusion*

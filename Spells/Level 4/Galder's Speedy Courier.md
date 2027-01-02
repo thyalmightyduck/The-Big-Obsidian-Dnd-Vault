@@ -1,5 +1,27 @@
 ---
 Progress: In Progress
+tags:
+  - Spells
+Source:
+SpellLevel:
+SchoolOfMagic:
+SpellSubSchol:
+SpellCastingTime:
+SpellRange:
+SpellComponents:
+SpellDuration:
+SpellDamage:
+SpellSaveDC:
+SpellDescription:
+Concentration: false
+Ritual: false
+SpellClasses:
+SpellSubclasses:
+SpellSpecies:
+SpellBackgrounds:
+SpellFeats:
+SpellOptionsFeatures:
+SpellConditionsInflicted:
 ---
 #### Galder's Speedy Courier
 *Level 4 Conjuration*

@@ -6,6 +6,26 @@ tags:
   - concentration
   - GHLoE
 Progress: In Progress
+Source:
+SpellLevel:
+SchoolOfMagic:
+SpellSubSchol:
+SpellCastingTime:
+SpellRange:
+SpellComponents:
+SpellDuration:
+SpellDamage:
+SpellSaveDC:
+SpellDescription:
+Concentration: false
+Ritual: false
+SpellClasses:
+SpellSubclasses:
+SpellSpecies:
+SpellBackgrounds:
+SpellFeats:
+SpellOptionsFeatures:
+SpellConditionsInflicted:
 ---
 ## Grim Hallow: Lairs of Etharis (GHLoE)
 #### Wrack

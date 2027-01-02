@@ -2,6 +2,26 @@
 tags:
   - Spells
 Progress: In Progress
+Source:
+SpellLevel:
+SchoolOfMagic:
+SpellSubSchol:
+SpellCastingTime:
+SpellRange:
+SpellComponents:
+SpellDuration:
+SpellDamage:
+SpellSaveDC:
+SpellDescription:
+Concentration: false
+Ritual: false
+SpellClasses:
+SpellSubclasses:
+SpellSpecies:
+SpellBackgrounds:
+SpellFeats:
+SpellOptionsFeatures:
+SpellConditionsInflicted:
 ---
 #### Planar Ally
 *Level 6 Conjuration*

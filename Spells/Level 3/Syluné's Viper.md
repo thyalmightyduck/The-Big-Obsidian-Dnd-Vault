@@ -6,6 +6,26 @@ aliases:
   - Sylunes Viper
   - Sylune's Viper
 Progress: In Progress
+Source:
+SpellLevel:
+SchoolOfMagic:
+SpellSubSchol:
+SpellCastingTime:
+SpellRange:
+SpellComponents:
+SpellDuration:
+SpellDamage:
+SpellSaveDC:
+SpellDescription:
+Concentration: false
+Ritual: false
+SpellClasses:
+SpellSubclasses:
+SpellSpecies:
+SpellBackgrounds:
+SpellFeats:
+SpellOptionsFeatures:
+SpellConditionsInflicted:
 ---
 #### Syluné's Viper
 *Level 3 Conjuration*

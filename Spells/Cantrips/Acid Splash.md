@@ -16,8 +16,8 @@ SpellDuration:
 SpellDamage:
 SpellSaveDC:
 SpellDescription:
-Concentration:
-Ritual:
+Concentration: false
+Ritual: false
 SpellClasses:
 SpellSubclasses:
 SpellSpecies:

@@ -17,6 +17,20 @@ SpellComponents:
 SpellDuration: Instantaneous
 picture: Find Greater Steed PNG.png
 Progress: In Progress
+Source:
+SpellSubSchol:
+SpellDamage:
+SpellSaveDC:
+SpellDescription:
+Concentration: false
+Ritual: false
+SpellClasses:
+SpellSubclasses:
+SpellSpecies:
+SpellBackgrounds:
+SpellFeats:
+SpellOptionsFeatures:
+SpellConditionsInflicted:
 ---
 ### Xanathar’s Guide to Everything (XGE)
 #### Find Greater Steed

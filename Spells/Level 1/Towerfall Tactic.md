@@ -11,6 +11,21 @@ SpellComponents:
   - Material
 SpellDuration: Instantaneous
 Progress: In Progress
+Source:
+SpellLevel:
+SpellSubSchol:
+SpellDamage:
+SpellSaveDC:
+SpellDescription:
+Concentration: false
+Ritual: false
+SpellClasses:
+SpellSubclasses:
+SpellSpecies:
+SpellBackgrounds:
+SpellFeats:
+SpellOptionsFeatures:
+SpellConditionsInflicted:
 ---
 # The Magus Class 2024 (TMC24)
 #### Towerfall Tactic
