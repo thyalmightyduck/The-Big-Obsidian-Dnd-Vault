@@ -8,6 +8,7 @@ tags:
 school: Evocation
 spell_level: Cantrip
 Progress: In Progress
+casting_time: Action
 ---
 #### Acid Burn
 School: ```INPUT[inlineSelect(option(Abjuration), option(Biomancy), option(Conjuration), option(Divination), option(Enchantment), option(Evocation), option(Illusion), option(Necromancy), option(Psionic), option(Transmutation), option(example)):school]``` Level: ```INPUT[inlineSelect(option(Cantrip), option(Level 1), option(Level 2), option(Level 3), option(Level 4), option(Level 5), option(Level 6), option(Level 7), option(Level 8), option(Level 9)):spell_level]```
