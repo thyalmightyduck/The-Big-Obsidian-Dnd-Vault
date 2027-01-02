@@ -166,7 +166,7 @@ actions:
     desc: You can cast the misty step spell once using this trait. You regain the ability to do so when you finish a short or long rest.
 ---
 Spells to add
-- [ ] [[Control Flames]]
+- [x] [[Control Flames]]
 - [ ] [[Fire Bolt]]
 - [ ] [[Mending]]
 - [ ] [[Minor Illusion]]
