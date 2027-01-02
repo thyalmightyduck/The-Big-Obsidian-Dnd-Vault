@@ -1,6 +1,6 @@
 ---
 tags:
-  - spells
+  - Spells
 Progress: In Progress
 ---
 #### Elminster's Effulgent Spheres

@@ -1,6 +1,6 @@
 ---
 tags:
-  - spells
+  - Spells
 Progress: In Progress
 ---
 #### Eyes of the Raven

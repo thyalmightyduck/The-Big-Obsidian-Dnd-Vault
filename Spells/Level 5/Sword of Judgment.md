@@ -1,6 +1,6 @@
 ---
 tags:
-  - spells
+  - Spells
 Progress: In Progress
 ---
 #### Sword of Judgment

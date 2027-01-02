@@ -10,6 +10,8 @@
     "Store": "multitext",
     "ItemDesc": "text",
     "Requires Attunement": "checkbox",
-    "Progress": "multitext"
+    "Progress": "multitext",
+    "Concentration": "checkbox",
+    "Ritual": "checkbox"
   }
 }

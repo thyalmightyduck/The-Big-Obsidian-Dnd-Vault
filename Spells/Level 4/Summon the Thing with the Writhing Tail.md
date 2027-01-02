@@ -1,6 +1,6 @@
 ---
 tags:
-  - spells
+  - Spells
 Progress: In Progress
 ---
 #### Summon the Thing with the Writhing Tail

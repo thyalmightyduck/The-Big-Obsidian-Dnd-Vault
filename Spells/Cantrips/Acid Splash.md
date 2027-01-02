@@ -1,14 +1,23 @@
 ---
 tags:
-  - spells
+  - Spells
   - PHB24
-  - evocation
-  - cantrip
+  - Evocation
+  - Cantrips
+Source:
 Progress: In Progress
 SpellLevel:
 SchoolOfMagic:
-CastingTime:
-range:
+SpellCastingTime:
+SpellRange:
+SpellComponents:
+SpellDuration:
+SpellDamage:
+SpellSaveDC:
+SpellDescription:
+Concentration:
+Ritual:
+SpellClasses:
 ---
 #### Acid Splash
 _Evocation Cantrip_

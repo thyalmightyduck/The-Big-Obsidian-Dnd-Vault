@@ -1,6 +1,6 @@
 ---
 tags:
-  - spells
+  - Spells
   - Level2
   - SCC
 Progress: In Progress

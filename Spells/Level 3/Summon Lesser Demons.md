@@ -1,7 +1,7 @@
 ---
 tags:
   - Spell
-  - conjuration
+  - Conjuration
   - Level3
   - concentration
 Progress: In Progress

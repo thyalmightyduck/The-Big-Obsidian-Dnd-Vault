@@ -1,6 +1,6 @@
 ---
 tags:
-  - spells
+  - Spells
 aliases:
   - Shield
 Progress: In Progress

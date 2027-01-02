@@ -1,7 +1,7 @@
 ---
 tags:
-  - spells
-  - abjuration
+  - Spells
+  - Abjuration
   - PHB24
 Progress: In Progress
 ---

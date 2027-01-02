@@ -1,6 +1,6 @@
 ---
 tags:
-  - spells
+  - Spells
 aliases:
   - Dragons Breath
 Progress: In Progress

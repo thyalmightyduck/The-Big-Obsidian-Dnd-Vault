@@ -4,8 +4,8 @@ spell_select_cantrips:
 species_select:
 class_selector:
 SpellLevel: Level 3
-CastingTime: 8 Hours
-range: 15 ft.
+SpellCastingTime: 8 Hours
+SpellRange: 15 ft.
 SpellComponents:
   - "-"
 exampleProperty: []

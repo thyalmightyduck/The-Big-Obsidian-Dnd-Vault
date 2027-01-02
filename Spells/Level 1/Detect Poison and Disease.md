@@ -1,7 +1,7 @@
 ---
 tags:
-  - spells
-  - divination
+  - Spells
+  - Divination
   - PHB24
   - Ritual
   - concentration

@@ -1,6 +1,6 @@
 ---
 tags:
-  - spells
+  - Spells
   - Level1
   - Transmutation
   - PHB24

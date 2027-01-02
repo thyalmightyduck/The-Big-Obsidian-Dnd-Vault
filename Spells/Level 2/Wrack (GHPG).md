@@ -1,14 +1,14 @@
 ---
 tags:
-  - spells
+  - Spells
   - Level2
   - GHPG24
   - Necromancy
   - concentration
 SchoolOfMagic: Necromancy
 SpellLevel: Level 2
-CastingTime: Action
-range: 30 ft.
+SpellCastingTime: Action
+SpellRange: 30 ft.
 SpellComponents: Vocal, Semantic, Material
 aliases:
   - Wrack

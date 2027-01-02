@@ -1,8 +1,8 @@
 ---
 tags:
-  - spells
+  - Spells
   - Level4
-  - conjuration
+  - Conjuration
   - BoET
 Progress: In Progress
 ---

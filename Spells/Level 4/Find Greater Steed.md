@@ -1,16 +1,16 @@
 ---
 tags:
-  - spells
+  - Spells
   - Level4
-  - conjuration
+  - Conjuration
   - Vocal
   - Semantic
   - XGE
   - Paladin
 SpellLevel: Level 2
 SchoolOfMagic: Conjuration
-CastingTime: 10 Minutes
-range: 30 ft.
+SpellCastingTime: 10 Minutes
+SpellRange: 30 ft.
 SpellComponents:
   - Vocal
   - Semantic

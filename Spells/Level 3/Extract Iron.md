@@ -1,6 +1,6 @@
 ---
 tags:
-  - spells
+  - Spells
   - Level3
   - Transmutation
   - Sangromancy

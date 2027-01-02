@@ -1,8 +1,8 @@
 ---
 tags:
-  - spells
+  - Spells
   - Level7
-  - evocation
+  - Evocation
   - PHB24
 Progress: In Progress
 ---

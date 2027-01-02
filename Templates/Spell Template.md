@@ -1,6 +1,6 @@
 ---
 tags:
-  - spells
+  - Spells
 SchoolOfMagic: Evocation
 SpellLevel: Cantrip
 ---

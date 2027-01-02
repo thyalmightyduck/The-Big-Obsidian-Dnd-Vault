@@ -2,10 +2,10 @@
 tags:
   - TMC24
   - Level1
-  - abjuration
+  - Abjuration
 SchoolOfMagic: Abjuration
-CastingTime: Reaction
-range: Self
+SpellCastingTime: Reaction
+SpellRange: Self
 SpellComponents:
   - Semantic
   - Material

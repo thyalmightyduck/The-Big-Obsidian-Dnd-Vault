@@ -1,8 +1,8 @@
 ---
 tags:
-  - spells
+  - Spells
   - BoET
-  - enchantment
+  - Enchantment
 Progress: In Progress
 ---
 ### Book of Ebon Tides (BoET)
