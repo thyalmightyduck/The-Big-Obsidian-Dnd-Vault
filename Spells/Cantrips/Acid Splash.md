@@ -8,6 +8,7 @@ Source:
 Progress: In Progress
 SpellLevel:
 SchoolOfMagic:
+SpellSubSchol:
 SpellCastingTime:
 SpellRange:
 SpellComponents:
@@ -18,6 +19,12 @@ SpellDescription:
 Concentration:
 Ritual:
 SpellClasses:
+SpellSubclasses:
+SpellSpecies:
+SpellBackgrounds:
+SpellFeats:
+SpellOptionsFeatures:
+SpellConditionsInflicted:
 ---
 #### Acid Splash
 _Evocation Cantrip_
