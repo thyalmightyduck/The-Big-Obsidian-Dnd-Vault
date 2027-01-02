@@ -39,10 +39,31 @@ SpellSubclasses:
   - "[[Nature Domain Cleric]]"
   - "[[Strength Domain Cleric]]"
   - "[[Classes/Wizard/Wizard Subclasses/Transmuter Wizard|Transmuter Wizard]]"
+  - "[[Warrior of the Mystic Arts Monk]]"
 SpellSpecies:
+  - "[[Elf (LFL)]]"
+  - "[[Elf (WoW)]]"
+  - "[[Elf (PHB24)]]"
+  - "[[Elf (High)]]"
+  - "[[Elf (Kaladesh; Vahadar)]]"
+  - "[[Half-Elf (Moon Or Sun Elf Descent)]]"
+  - "[[Khoravar]]"
+  - "[[Kobold]]"
+  - "[[Merfolk (Ixalan Blue)]]"
+  - "[[Merfolk (Ixalan Green)]]"
+  - "[[Merfolk (Zendikar Emeria Creed)]]"
+  - "[[Merfolk (Zendikar Ula Creed)]]"
 SpellFeats:
+  - "[[Aberrant Dragonmark]]"
+  - "[[Arcane Warrior]]"
+  - "[[Cold Caster]]"
+  - "[[Druidic Warrior]]"
+  - "[[Initiate of High Sorcery]]"
+  - "[[Magic Initiate]]"
+  - "[[Wood Elf Magic]]"
 SpellOptionsFeatures:
-SpellConditionsInflicted:
+  - "[[Druidic Warrior]]"
+  - "[[Pact of the Tome]]"
 ---
 _Transmutation Cantrip_
 

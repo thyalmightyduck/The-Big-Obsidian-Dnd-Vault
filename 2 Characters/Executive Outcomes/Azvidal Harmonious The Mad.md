@@ -59,12 +59,6 @@ spellcasting:
       - You cause simple shapes—such as the vague form of a creature, an inanimate object, or a location—to appear within the flames and animate as you like. The shapes last for 1 hour.
 
       If you cast this spell multiple times, you can have up to three non-instantaneous effects [[created]] by it active at a time, and you can dismiss such an effect as an [[action]].
-
-      **Subclasses:** [[Arcana Domain Cleric]], [[Arcane Trickster Rogue]], [[Circle of the Land Druid]], [[College of Lore Bard]], [[College of the Moon Bard]], [[Eldritch Knight Fighter]], [[Nature Domain Cleric]], [[Strength Domain Cleric]]
-      **Optional/Variant Classes:** [[Druid]], [[Sorcerer]], [[Wizard]]
-      **Species:** [[Elf (LFL)]], [[Elf (PHB24)]], [[Elf (WoW)]], [[Elf (High)]], [[Elf (Kaladesh Vahadar)]], [[Half-Elf (Moon Or Sun Elf Descent)]], [[Khoravar]], [[Kobold]], [[Merfolk (Ixalan Blue)]], [[Merfolk (Ixalan Green)]], [[Merfolk (Zendikar Emeria Creed)]], [[Merfolk (Zendikar Ula Creed)]]
-      **Feats:** [[Aberrant Dragonmark]], [[Aberrant Dragonmark]], [[Cold Caster]], [[Druidic Warrior]], [[Initiate of High Sorcery]], [[Magic Initiate]], [[Magic Initiate]], [[Wood Elf Magic]]
-      **Other Options/Features:** [[Druidic Warrior]], [[Pact of the Tome]], [[Pact of the Tome]]
 tab_2_2: []
 tab_3: []
 traits:
