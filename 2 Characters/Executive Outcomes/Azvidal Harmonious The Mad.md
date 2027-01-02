@@ -43,61 +43,6 @@ spellcasting_6:
   - []
 spellcasting:
   - name: Control Flames
-    effects: Control
-    range: 60 ft.
-    casting_time: Action
-    componenets: Semantic
-    duration: Instantaneous
-    school: Transmutation
-    desc: |-
-      You choose nonmagical flame that you can see within range and that fits within a 5-foot cube. You affect it in one of the following ways:
-
-      You instantaneously expand the flame 5 feet in one direction, provided that wood or other fuel is present in the new location.
-      You instantaneously extinguish the flames within the cube.
-      You double or halve the area of bright light and dim light cast by the flame, change its color, or both. The change lasts for 1 hour.
-      You cause simple shapes—such as the vague form of a creature, an inanimate object, or a location—to appear within the flames and animate as you like. The shapes last for 1 hour.
-      If you cast this spell multiple times, you can have up to three of its non-instantaneous effects active at a time, and you can dismiss such an effect as an action.
-  - name: Fire Bolt
-    spell_atk_bonus: "+7"
-    damage: 2d10 Fire
-    range: 120 ft.
-    casting_time: Action
-    componenets: Vocal, Semantic
-    duration: Instantaneous
-    school: Evocation
-    desc: |-
-      You hurl a mote of fire at a creature or an object within range. Make a ranged spell attack against the target. On a hit, the target takes 1d10 Fire damage. A flammable object hit by this spell starts burning if it isn’t being worn or carried.
-
-      Cantrip Upgrade. The damage increases by 1d10 when you reach levels 5 (2d10), 11 (3d10), and 17 (4d10).
-  - name: Mending
-    effects: Utility
-    range: Touch
-    casting_time: 1 Minute
-    componenets: Vocal, Semantic, Material
-    material_com: two lodestones
-    duration: Instantaneous
-    school: Transmutation
-    desc: |-
-      This spell repairs a single break or tear in an object you touch, such as a broken chain link, two halves of a broken key, a torn cloak, or a leaking wineskin. As long as the break or tear is no larger than 1 foot in any dimension, you mend it, leaving no trace of the former damage.
-
-      This spell can physically repair a magic item, but it can’t restore magic to such an object.
-  - name: Minor Illusion
-    effects: Control
-    range: 30 ft. 5 ft. Cube
-    casting_time: Action
-    componenets: Semantic, Material
-    material_com: a bit of fleece
-    duration: 1 Minute
-    school: Illusion
-    desc: |-
-      You create a sound or an image of an object within range that lasts for the duration. See the descriptions below for the effects of each. The illusion ends if you cast this spell again.
-
-      If a creature takes a Study action to examine the sound or image, the creature can determine that it is an illusion with a successful Intelligence (Investigation) check against your spell save DC. If a creature discerns the illusion for what it is, the illusion becomes faint to the creature.
-
-      Sound. If you create a sound, its volume can range from a whisper to a scream. It can be your voice, someone else’s voice, a lion’s roar, a beating of drums, or any other sound you choose. The sound continues unabated throughout the duration, or you can make discrete sounds at different times before the spell ends.
-
-      Image. If you create an image of an object—such as a chair, muddy footprints, or a small chest—it must be no larger than a 5-foot Cube. The image can’t create sound, light, smell, or any other sensory effect. Physical interaction with the image reveals it to be an illusion, since things can pass through it.
-  - name: Control Flames
     desc: |-
       _Transmutation Cantrip_
 
@@ -120,135 +65,8 @@ spellcasting:
       **Species:** [[Elf (LFL)]], [[Elf (PHB24)]], [[Elf (WoW)]], [[Elf (High)]], [[Elf (Kaladesh Vahadar)]], [[Half-Elf (Moon Or Sun Elf Descent)]], [[Khoravar]], [[Kobold]], [[Merfolk (Ixalan Blue)]], [[Merfolk (Ixalan Green)]], [[Merfolk (Zendikar Emeria Creed)]], [[Merfolk (Zendikar Ula Creed)]]
       **Feats:** [[Aberrant Dragonmark]], [[Aberrant Dragonmark]], [[Cold Caster]], [[Druidic Warrior]], [[Initiate of High Sorcery]], [[Magic Initiate]], [[Magic Initiate]], [[Wood Elf Magic]]
       **Other Options/Features:** [[Druidic Warrior]], [[Pact of the Tome]], [[Pact of the Tome]]
-tab_2_2:
-  - name: Comprehend Languages
-    effects: Social
-    range: Self
-    casting_time: Action
-    componenets: Vocal, Semantic, Material
-    material_com: a pinch of soot and salt
-    duration: 1 hour
-    school: Divination
-    desc: For the duration, you understand the literal meaning of any language that you hear or see signed. You also understand any written language that you see, but you must be touching the surface on which the words are written. It takes about 1 minute to read one page of text. This spell doesn’t decode symbols or secret messages.
-  - name: Feather Fall
-    effects: Utility
-    range: 60 ft.
-    casting_time: 1 reaction, which you take when you or a creature you can see within 60 feet of you falls
-    componenets: Vocal, Material
-    material_com: a small feather or piece of down
-    duration: 1 Minute
-    school: Transmutation
-    desc: Choose up to five falling creatures within range. A falling creature’s rate of descent slows to 60 feet per round until the spell ends. If a creature lands before the spell ends, the creature takes no damage from the fall, and the spell ends for that creature.
-  - name: Ice Knife
-    spell_atk_bonus: "+7"
-    damage: 1d10
-    range: 60 ft. 5 ft. Sphere
-    casting_time: Action
-    componenets: Semantic, Material
-    material_com: a drop of water or a piece of ice
-    duration: Instantaneous
-    school: Conjuration
-    desc: |-
-      You create a shard of ice and fling it at one creature within range. Make a ranged spell attack against the target. On a hit, the target takes 1d10 Piercing damage. Hit or miss, the shard then explodes. The target and each creature within 5 feet of it must succeed on a Dexterity saving throw or take 2d6 Cold damage.
-
-      Using a Higher-Level Spell Slot. The Cold damage increases by 1d6 for each spell slot level above 1.
-  - name: Identify
-    effects: Detection
-    range: Touch
-    casting_time: 11 Minutes
-    ritual: "Yes"
-    componenets: Vocal, Semantic, Material
-    material_com: a pearl worth 100+ GP
-    duration: Instantaneous
-    school: Divination
-    desc: |-
-      You touch an object throughout the spell’s casting. If the object is a magic item or some other magical object, you learn its properties and how to use them, whether it requires Attunement, and how many charges it has, if any. You learn whether any ongoing spells are affecting the item and what they are. If the item was created by a spell, you learn that spell’s name.
-
-      If you instead touch a creature throughout the casting, you learn which ongoing spells, if any, are currently affecting it.
-  - name: Magic Missile
-    damage: 1d4+1 Force
-    range: 120 ft.
-    casting_time: Actoin
-    componenets: Vocal, Semantic
-    duration: Instantaneous
-    school: Evocation
-    desc: |-
-      You create three glowing darts of magical force. Each dart strikes a creature of your choice that you can see within range. A dart deals 1d4 + 1 Force damage to its target. The darts all strike simultaneously, and you can direct them to hit one creature or several.
-
-      Using a Higher-Level Spell Slot. The spell creates one more dart for each spell slot level above 1.
-tab_3:
-  - name: Aganazzar's Scorcher
-    spell_save_dc: Dex 15
-    damage: 3d8 Fire
-    range: 30 ft. 30 ft. line
-    casting_time: Action
-    componenets: Vocal, Semantic, Material
-    material_com: a red dragon's scale
-    duration: Instantaneous
-    school: Evocation
-    desc: |-
-      A line of roaring flame 30 feet long and 5 feet wide emanates from you in a direction you choose. Each creature in the line must make a Dexterity saving throw. A creature takes 3d8 fire damage on a failed save, or half as much damage on a successful one.
-
-      At Higher Levels. When you cast this spell using a spell slot of 3rd level or higher, the damage increases by 1d8 for each slot level above 2nd.
-  - name: Arcane Lock
-    effects: Utilty
-    range: Touch
-    casting_time: Action
-    componenets: Vocal, Semantic, Material
-    material_com: gold dust worth 25+ GP, which the spell consumes
-    duration: Until Dispelled
-    school: Abjuration
-    desc: You touch a closed door, window, gate, container, or hatch and magically lock it for the duration. This lock can’t be unlocked by any nonmagical means. You and any creatures you designate when you cast the spell can open and close the object despite the lock. You can also set a password that, when spoken within 5 feet of the object, unlocks it for 1 minute.
-  - name: Misty Step
-    effects: Teleportation
-    range: Self
-    casting_time: Bonus Action
-    componenets: Vocal
-    duration: Instantaneous
-    school: Conjuration
-    desc: Briefly surrounded by silvery mist, you teleport up to 30 feet to an unoccupied space that you can see.
-  - name: Scorching Ray
-    spell_atk_bonus: "+7"
-    damage: 2d6 Fire
-    range: 120 ft.
-    casting_time: Action
-    componenets: Vocal, Semantic
-    duration: Instantaneous
-    school: Evocation
-    desc: |-
-      You hurl three fiery rays. You can hurl them at one target within range or at several. Make a ranged spell attack for each ray. On a hit, the target takes 2d6 Fire damage.
-
-      Using a Higher-Level Spell Slot. You create one additional ray for each spell slot level above 2.
-  - name: Snilloc's Snowball Swarm
-    spell_save_dc: Dex 15
-    damage: 3d6 Cold
-    range: 90 ft. 5 ft. Sphere
-    casting_time: Action
-    componenets: Vocal, Semantic, Material
-    material_com: piece of ice or a small white rock chip
-    duration: Instantaneous
-    school: Evocation
-    desc: |-
-      A flurry of magic snowballs erupts from a point you choose within range. Each creature in a 5-foot-radius sphere centered on that point must make a Dexterity saving throw. A creature takes 3d6 cold damage on a failed save, or half as much damage on a successful one.
-
-      At Higher Levels. When you cast this spell using a spell slot of 3rd level or higher, the damage increases by 1d6 for each slot level above 2nd.
-  - name: Warding Wind
-    effects: Deafened
-    range: Self 10 ft. Sphere
-    casting_time: Action
-    componenets: Vocal
-    duration: Concentration, up to 10 minutes
-    school: Evocation
-    desc: |-
-      A strong wind (20 miles per hour) blows around you in a 10-foot radius and moves with you, remaining centered on you. The wind lasts for the spell’s duration.
-
-      The wind has the following effects:
-
-      It deafens you and other creatures in its area.
-      It extinguishes unprotected flames in its area that are torch-sized or smaller.
-      It hedges out vapor, gas, and fog that can be dispersed by strong wind.
-      The area is difficult terrain for creatures other than you.
-      The attack rolls of ranged weapon attacks have disadvantage if the attacks pass in or out of the wind.
+tab_2_2: []
+tab_3: []
 traits:
   - name: Great Weapon Fighting
     desc: When you roll damage for an attack you make with a Melee weapon that you are holding with two hands, you can treat any 1 or 2 on a damage die as a 3. The weapon must have the Two-Handed or Versatile property to gain this benefit.
@@ -353,3 +171,19 @@ actions:
   - name: Fey Step
     desc: You can cast the misty step spell once using this trait. You regain the ability to do so when you finish a short or long rest.
 ---
+Spells to add
+- [ ] [[Control Flames]]
+- [ ] [[Fire Bolt]]
+- [ ] [[Mending]]
+- [ ] [[Minor Illusion]]
+- [ ] [[Comprehend Languages]]
+- [ ] [[Feather Fall]]
+- [ ] [[Ice Knife]]
+- [ ] [[Identify]]
+- [ ] [[Magic Missile]]
+- [ ] [[Aganazzar's Scorcher]]
+- [ ] [[Arcane Lock]]
+- [ ] [[Misty Step]]
+- [ ] [[Scorching Ray]]
+- [ ] [[Snilloc's Snowball Swarm]]
+- [ ] [[Warding Wind]]
