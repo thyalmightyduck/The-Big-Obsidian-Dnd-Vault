@@ -1,1 +1,1029 @@
-{"state":{"schema":"atlas-vtt","version":4,"mapPath":"atlas-vtt/collections/Default/scenes/Medieval City Streets Day Exteriors 44x32.atlasmap","background":"atlas-vtt/assets/Medieval_City_Streets_Day_Exteriors_44x32_1797805417617_y6gahv.jpg","grid":{"enabled":true,"visible":true,"snapToGrid":true,"type":"square","size":111.30655141245273,"offsetX":90.75827153090995,"offsetY":79.1833203441463,"opacity":0.5,"lineType":"solid","lineWidth":1,"unitType":"custom","unitDistance":5,"measurementType":"units"},"objects":{"tokens":{"tok_1798394651075_zaxufft9j":{"x":2929.0753325484548,"y":2027.0479700620692,"imagePath":"atlas-vtt/assets/Flamewrath_1798394630663_704w86.png","kind":"character","name":"Flamewrath","assetId":"token-1798394630895-8lrpbg","size":1,"showRing":false,"statblockPath":"5 Monster Stat Blocks/Humanoid/Flamewrath.md","difficulty":"CR 6","vision":{"enabled":false,"range":5},"id":"tok_1798394651075_zaxufft9j","instanceNumber":1,"layer":24,"hp":{"current":105,"max":105},"statblockResources":{"ac":{"current":12,"max":12}}},"tok_1798394651075_hbk7fuepg":{"x":3374.3015381982655,"y":1693.1283158247109,"imagePath":"atlas-vtt/assets/Flamewrath_1798394630663_704w86.png","kind":"character","name":"Flamewrath","assetId":"token-1798394630895-8lrpbg","size":1,"showRing":false,"statblockPath":"5 Monster Stat Blocks/Humanoid/Flamewrath.md","difficulty":"CR 6","vision":{"enabled":false,"range":5},"id":"tok_1798394651075_hbk7fuepg","instanceNumber":2,"layer":29,"conditions":["dnd5e-unconscious"],"hp":{"current":59,"max":105},"statblockResources":{"ac":{"current":12,"max":12}}},"tok_1798394651075_zvbandlpb":{"x":2595.1556783110964,"y":2360.967624299428,"imagePath":"atlas-vtt/assets/Flamewrath_1798394630663_704w86.png","kind":"character","name":"Flamewrath","assetId":"token-1798394630895-8lrpbg","size":1,"showRing":false,"statblockPath":"5 Monster Stat Blocks/Humanoid/Flamewrath.md","difficulty":"CR 6","vision":{"enabled":false,"range":5},"id":"tok_1798394651075_zvbandlpb","instanceNumber":3,"layer":25,"hp":{"current":0,"max":105},"statblockResources":{"ac":{"current":12,"max":12}}},"tok_1798394651075_otdqq02wr":{"x":3819.5277438480766,"y":2583.5807271243325,"imagePath":"atlas-vtt/assets/Flamewrath_1798394630663_704w86.png","kind":"character","name":"Flamewrath","assetId":"token-1798394630895-8lrpbg","size":1,"showRing":false,"statblockPath":"5 Monster Stat Blocks/Humanoid/Flamewrath.md","difficulty":"CR 6","vision":{"enabled":false,"range":5},"id":"tok_1798394651075_otdqq02wr","instanceNumber":4,"layer":28,"hp":{"current":105,"max":105},"statblockResources":{"ac":{"current":12,"max":12}}},"tok_1798434089931_enlw7b22f":{"x":1593.396715599022,"y":2249.661072886975,"imagePath":"atlas-vtt/assets/Azvidal_Harmonious_The_Mad_1797807226057_sga3ux.webp","kind":"character","name":"Azvidal Harmonious The Mad","assetId":"token-1797807226419-6ojvog","showRing":true,"statblockPath":"Playgound/Azvidal Harmonious The Mad.md","difficulty":"CR Lvl 9","vision":{"enabled":true},"id":"tok_1798434089931_enlw7b22f","instanceNumber":1,"layer":23,"hp":{"current":57,"max":57},"statblockResources":{"ac":{"current":14,"max":14}}},"tok_1798434112548_klqon5naz":{"x":2706.462229723549,"y":2360.967624299428,"imagePath":"atlas-vtt/assets/Wormomancer_1792266772116_spy44u.webp","kind":"character","name":"Wormomancer","assetId":"token-1792266772407-vopjx6","size":1,"showRing":true,"statblockPath":"Playgound/Wormomancer.md","difficulty":"CR Wizard/Fighter Lvl 9","vision":{"enabled":true},"id":"tok_1798434112548_klqon5naz","instanceNumber":1,"layer":21,"hp":{"current":61,"max":96},"statblockResources":{"ac":{"current":20,"max":20}}},"tok_1798434112549_vqn2jh320":{"x":3930.8342952605294,"y":2027.0479700620692,"imagePath":"atlas-vtt/assets/Morwunax_Kromphujarod_1792266771707_wlmgz4.webp","kind":"character","name":"Morwunax Kromphujarod","assetId":"token-1792266772407-2ld5mc","size":1,"showRing":true,"statblockPath":"Playgound/Morwunax Kromphujarod.md","difficulty":"CR Level 8","vision":{"enabled":true},"id":"tok_1798434112549_vqn2jh320","instanceNumber":1,"layer":30,"hp":{"current":27,"max":64},"statblockResources":{"ac":{"current":16,"max":16}}},"tok_1798434112550_7icznd713":{"x":1816.0098184239273,"y":2360.967624299428,"imagePath":"atlas-vtt/assets/Ibrahim_Canoo_BGR_PNG_1797024019253_3lj8zf.webp","kind":"character","name":"Ibrahim Canoo","assetId":"token-1797024019286-0ul25e","showRing":true,"statblockPath":"Playgound/Ibrahim Canoo.md","difficulty":"CR 9","vision":{"enabled":true},"id":"tok_1798434112550_7icznd713","instanceNumber":1,"layer":26,"hp":{"current":76,"max":76},"statblockResources":{"ac":{"current":19,"max":19}}}},"fog":{},"pins":{},"texts":{},"drawings":{},"walls":{},"lights":{},"audios":{},"measures":{"measure_1798439641534_v0hvewvmf":{"id":"measure_1798439641534_v0hvewvmf","kind":"measure","shape":"circle","points":[{"x":3096,"y":1748.8},{"x":3521.004629052722,"y":1881.4553409444409}],"walls":false,"by":"t62agbxzn5vw46ss3mcq","effect":"mist","color":"#08b94e"}}},"camera":{"x":0,"y":0,"scale":1},"widgetValues":{},"widgetSettings":{"widgets":{},"globalVisible":true,"position":"top","scale":1},"dmNotePath":"Classes/Wizard/Wizard.md","tokenSettings":{"showNameplates":false,"hiddenResources":["stress"],"showInstanceBadges":true,"tokenRingSize":1,"showHPBars":true,"showStressBars":false},"initiative":{"entries":[{"tokenId":"tok_1798434089931_enlw7b22f","name":"Azvidal Harmonious The Mad","initiative":23,"initiativeModifier":0,"imagePath":"atlas-vtt/assets/Azvidal_Harmonious_The_Mad_1797807226057_sga3ux.webp","isNPC":true,"statblockPath":"Playgound/Azvidal Harmonious The Mad.md","id":"init_1798434508483_dssr9qiwh","order":0,"isActive":false,"hp":{"current":57,"max":57},"isDefeated":false},{"tokenId":"tok_1798394651075_zaxufft9j","name":"Flamewrath","initiative":22,"initiativeModifier":0,"imagePath":"atlas-vtt/assets/Flamewrath_1798394630663_704w86.png","isNPC":true,"statblockPath":"5 Monster Stat Blocks/Humanoid/Flamewrath.md","id":"init_1798394651077_aid5vel05","order":1,"isActive":false,"rolledModifier":2,"hp":{"current":105,"max":105},"isDefeated":false},{"tokenId":"tok_1798434112550_7icznd713","name":"Ibrahim Canoo","initiative":21,"initiativeModifier":0,"imagePath":"atlas-vtt/assets/Ibrahim_Canoo_BGR_PNG_1797024019253_3lj8zf.webp","isNPC":true,"statblockPath":"Playgound/Ibrahim Canoo.md","id":"init_1798434511971_0s7pmcb6s","order":2,"isActive":false,"hp":{"current":76,"max":76},"isDefeated":false},{"tokenId":"tok_1798394651075_zvbandlpb","name":"Flamewrath","initiative":18,"initiativeModifier":0,"imagePath":"atlas-vtt/assets/Flamewrath_1798394630663_704w86.png","isNPC":true,"statblockPath":"5 Monster Stat Blocks/Humanoid/Flamewrath.md","id":"init_1798394651077_8nu1eizaj","order":3,"isActive":false,"rolledModifier":2,"hp":{"current":0,"max":105},"isDefeated":true},{"tokenId":"tok_1798394651075_hbk7fuepg","name":"Flamewrath","initiative":16,"initiativeModifier":0,"imagePath":"atlas-vtt/assets/Flamewrath_1798394630663_704w86.png","isNPC":true,"statblockPath":"5 Monster Stat Blocks/Humanoid/Flamewrath.md","id":"init_1798394651077_lkfmtaqeo","order":4,"isActive":false,"rolledModifier":2,"hp":{"current":59,"max":105},"isDefeated":false},{"tokenId":"tok_1798394651075_otdqq02wr","name":"Flamewrath","initiative":14,"initiativeModifier":0,"imagePath":"atlas-vtt/assets/Flamewrath_1798394630663_704w86.png","isNPC":true,"statblockPath":"5 Monster Stat Blocks/Humanoid/Flamewrath.md","id":"init_1798394651078_m09gx1d0j","order":5,"isActive":false,"rolledModifier":2,"hp":{"current":105,"max":105},"isDefeated":false},{"tokenId":"tok_1798434112549_vqn2jh320","name":"Morwunax Kromphujarod","initiative":13,"initiativeModifier":0,"imagePath":"atlas-vtt/assets/Morwunax_Kromphujarod_1792266771707_wlmgz4.webp","isNPC":true,"statblockPath":"Playgound/Morwunax Kromphujarod.md","id":"init_1798434498331_icxbiwup9","order":6,"isActive":false,"hp":{"current":27,"max":64},"isDefeated":false},{"tokenId":"tok_1798434112548_klqon5naz","name":"Wormomancer","initiative":13,"initiativeModifier":0,"imagePath":"atlas-vtt/assets/Wormomancer_1792266772116_spy44u.webp","isNPC":true,"statblockPath":"Playgound/Wormomancer.md","id":"init_1798434478815_jy2nlvjtr","order":7,"isActive":true,"hp":{"current":61,"max":96},"isDefeated":false}],"currentIndex":7,"round":2,"isActive":true},"initiativeTrackerOpen":true,"diceLog":[{"id":"roll_1798575586903_gemopv6t9","timestamp":1798575586903,"formula":"1d20+6","rolls":[{"die":"d20","value":8,"max":20}],"modifiers":6,"total":14,"crit":null,"player":"Player"},{"id":"roll_1798575544917_85kimp1z4","timestamp":1798575544917,"formula":"1d10","rolls":[{"die":"d10","value":4,"max":10}],"modifiers":0,"total":4,"crit":null,"player":"Player","source":{"type":"statblock"}},{"id":"roll_1798439604657_hjmlesnly","timestamp":1798439604657,"formula":"1D20+4+4+2+3","rolls":[{"die":"d20","value":1,"max":20}],"modifiers":13,"total":14,"crit":"low","player":"Player","source":{"type":"toolbar","tokenId":"tok_1798434112549_vqn2jh320","tokenName":"Morwunax Kromphujarod","abilityName":"+3 Longbow Attack"}},{"id":"roll_1798439598046_6ug5fhiiz","timestamp":1798439598046,"formula":"1D4","rolls":[{"die":"d4","value":4,"max":4}],"modifiers":0,"total":4,"crit":null,"player":"Player","source":{"type":"toolbar","tokenId":"tok_1798434112549_vqn2jh320","tokenName":"Morwunax Kromphujarod","abilityName":"+3 Longbow Attack"}},{"id":"roll_1798439593515_15uwe9p2w","timestamp":1798439593515,"formula":"1D6","rolls":[{"die":"d6","value":4,"max":6}],"modifiers":0,"total":4,"crit":null,"player":"Player","source":{"type":"toolbar","tokenId":"tok_1798434112549_vqn2jh320","tokenName":"Morwunax Kromphujarod","abilityName":"+3 Longbow Attack"}},{"id":"roll_1798439585850_jatkhxbgi","timestamp":1798439585850,"formula":"1D8+3+4","rolls":[{"die":"d8","value":7,"max":8}],"modifiers":7,"total":14,"crit":null,"player":"Player","source":{"type":"toolbar","tokenId":"tok_1798434112549_vqn2jh320","tokenName":"Morwunax Kromphujarod","abilityName":"+3 Longbow Attack"}},{"id":"roll_1798439575857_7zobynpba","timestamp":1798439575857,"formula":"1D20+4+4+2+3","rolls":[{"die":"d20","value":16,"max":20}],"modifiers":13,"total":29,"crit":null,"player":"Player","source":{"type":"toolbar","tokenId":"tok_1798434112549_vqn2jh320","tokenName":"Morwunax Kromphujarod","abilityName":"+3 Longbow Attack"}},{"id":"roll_1798439514481_w5v5kb8ny","timestamp":1798439514481,"formula":"1d20+3[Cha]","rolls":[{"die":"d20","value":4,"max":20}],"modifiers":3,"namedModifiers":[{"label":"Cha","value":3}],"total":7,"crit":null,"player":"Player","source":{"type":"statblock","tokenId":"tok_1798394651075_otdqq02wr","statblockPath":"5 Monster Stat Blocks/Humanoid/Flamewrath.md","tokenName":"Flamewrath","tokenImagePath":"atlas-vtt/assets/Flamewrath_1798394630663_704w86.png","abilityName":"Cha"}},{"id":"roll_1798439509334_yi8sb2g5c","timestamp":1798439509334,"formula":"1d20+3[Cha]","rolls":[{"die":"d20","value":11,"max":20}],"modifiers":3,"namedModifiers":[{"label":"Cha","value":3}],"total":14,"crit":null,"player":"Player","source":{"type":"statblock","tokenId":"tok_1798394651075_otdqq02wr","statblockPath":"5 Monster Stat Blocks/Humanoid/Flamewrath.md","tokenName":"Flamewrath","tokenImagePath":"atlas-vtt/assets/Flamewrath_1798394630663_704w86.png","abilityName":"Cha"}},{"id":"roll_1798439504352_6hy1gfs9p","timestamp":1798439504352,"formula":"1d20+3[Cha]","rolls":[{"die":"d20","value":4,"max":20}],"modifiers":3,"namedModifiers":[{"label":"Cha","value":3}],"total":7,"crit":null,"player":"Player","source":{"type":"statblock","tokenId":"tok_1798394651075_otdqq02wr","statblockPath":"5 Monster Stat Blocks/Humanoid/Flamewrath.md","tokenName":"Flamewrath","tokenImagePath":"atlas-vtt/assets/Flamewrath_1798394630663_704w86.png","abilityName":"Cha"}},{"id":"roll_1798439475201_rdeyp4t3m","timestamp":1798439475201,"formula":"1d20+3[Cha]","rolls":[{"die":"d20","value":4,"max":20}],"modifiers":3,"namedModifiers":[{"label":"Cha","value":3}],"total":7,"crit":null,"player":"Player","source":{"type":"statblock","tokenId":"tok_1798394651075_zaxufft9j","statblockPath":"5 Monster Stat Blocks/Humanoid/Flamewrath.md","tokenName":"Flamewrath","tokenImagePath":"atlas-vtt/assets/Flamewrath_1798394630663_704w86.png","abilityName":"Cha"}},{"id":"roll_1798439466401_k8k38onek","timestamp":1798439466401,"formula":"2d6","rolls":[{"die":"d6","value":1,"max":6},{"die":"d6","value":5,"max":6}],"modifiers":0,"total":6,"crit":null,"player":"Player","source":{"type":"statblock"}},{"id":"roll_1798439445266_l2jqqp7jn","timestamp":1798439445266,"formula":"1d20+3[Cha]","rolls":[{"die":"d20","value":13,"max":20}],"modifiers":3,"namedModifiers":[{"label":"Cha","value":3}],"total":16,"crit":null,"player":"Player","source":{"type":"statblock","tokenId":"tok_1798394651075_zaxufft9j","statblockPath":"5 Monster Stat Blocks/Humanoid/Flamewrath.md","tokenName":"Flamewrath","tokenImagePath":"atlas-vtt/assets/Flamewrath_1798394630663_704w86.png","abilityName":"Cha"}},{"id":"roll_1798439372610_37ygg5k44","timestamp":1798439372610,"formula":"1d20+3[Cha]","rolls":[{"die":"d20","value":19,"max":20}],"modifiers":3,"namedModifiers":[{"label":"Cha","value":3}],"total":22,"crit":null,"player":"Player","source":{"type":"statblock","tokenId":"tok_1798394651075_zaxufft9j","statblockPath":"5 Monster Stat Blocks/Humanoid/Flamewrath.md","tokenName":"Flamewrath","tokenImagePath":"atlas-vtt/assets/Flamewrath_1798394630663_704w86.png","abilityName":"Cha"}},{"id":"roll_1798439126376_fjpfm5hqw","timestamp":1798439126376,"formula":"2d8","rolls":[{"die":"d8","value":5,"max":8},{"die":"d8","value":5,"max":8}],"modifiers":0,"total":10,"crit":null,"player":"Player","source":{"type":"statblock"}},{"id":"roll_1798438850304_5qg98m9nw","timestamp":1798438850304,"formula":"2d8","rolls":[{"die":"d8","value":7,"max":8},{"die":"d8","value":6,"max":8}],"modifiers":0,"total":13,"crit":null,"player":"Player","source":{"type":"statblock"}},{"id":"roll_1798438797812_96fydjux5","timestamp":1798438797812,"formula":"1d20+2[Dex]","rolls":[{"die":"d20","value":5,"max":20}],"modifiers":2,"namedModifiers":[{"label":"Dex","value":2}],"total":7,"crit":null,"player":"Player","source":{"type":"statblock","tokenId":"tok_1798394651075_zvbandlpb","statblockPath":"5 Monster Stat Blocks/Humanoid/Flamewrath.md","tokenName":"Flamewrath","tokenImagePath":"atlas-vtt/assets/Flamewrath_1798394630663_704w86.png","abilityName":"Dex"}},{"id":"roll_1798438747265_3pro1hdjv","timestamp":1798438747265,"formula":"8d6","rolls":[{"die":"d6","value":3,"max":6},{"die":"d6","value":6,"max":6},{"die":"d6","value":3,"max":6},{"die":"d6","value":3,"max":6},{"die":"d6","value":5,"max":6},{"die":"d6","value":1,"max":6},{"die":"d6","value":5,"max":6},{"die":"d6","value":1,"max":6}],"modifiers":0,"total":27,"crit":null,"player":"Player","source":{"type":"statblock"}},{"id":"roll_1798438730000_qldenynkw","timestamp":1798438730000,"formula":"1d20+2[Dex Save]","rolls":[{"die":"d20","value":10,"max":20}],"modifiers":2,"namedModifiers":[{"label":"Dex Save","value":2}],"total":12,"crit":null,"player":"Player","source":{"type":"toolbar","tokenId":"tok_1798434112548_klqon5naz","tokenName":"Wormomancer","abilityName":"Dex Save"}},{"id":"roll_1798438281997_nllndv4pe","timestamp":1798438281997,"formula":"3d10 + 6","rolls":[{"die":"d10","value":5,"max":10},{"die":"d10","value":8,"max":10},{"die":"d10","value":4,"max":10}],"modifiers":6,"total":23,"crit":null,"player":"Player","source":{"type":"toolbar","tokenId":"tok_1798434112548_klqon5naz","tokenName":"Wormomancer"}}],"pinnedNotePreviews":{},"lootRoller":{"open":false,"disabledViews":[],"excludedRarities":[],"count":1,"pane":"results","selected":"Playgound/Blacksmith Inventory.base","lastRoll":{"id":"ae7a2844-1c84-436b-8a10-05f7cc45be98","rolledAt":1798395964448,"mapName":"Medieval City Streets Day Exteriors 44x32","draws":[{"name":"Pol Bello","source":["Random NPC test","View"],"properties":[],"id":"64be6d8f-6173-4267-a923-4edd5c48b9d8","notePath":"Random NPCs/Pol Bello.md"}]}},"lighting":{"enabled":false,"ambient":0.1},"exploredMask":null},"version":4}
+{
+  "state": {
+    "schema": "atlas-vtt",
+    "version": 4,
+    "mapPath": "atlas-vtt/collections/Default/scenes/Medieval City Streets Day Exteriors 44x32.atlasmap",
+    "background": "atlas-vtt/assets/Medieval_City_Streets_Day_Exteriors_44x32_1797805417617_y6gahv.jpg",
+    "grid": {
+      "enabled": true,
+      "visible": true,
+      "snapToGrid": true,
+      "type": "square",
+      "size": 111.30655141245273,
+      "offsetX": 90.75827153090995,
+      "offsetY": 79.1833203441463,
+      "opacity": 0.5,
+      "lineType": "solid",
+      "lineWidth": 1,
+      "unitType": "custom",
+      "unitDistance": 5,
+      "measurementType": "units"
+    },
+    "objects": {
+      "tokens": {
+        "tok_1798394651075_zaxufft9j": {
+          "x": 2929.0753325484548,
+          "y": 2027.0479700620692,
+          "imagePath": "atlas-vtt/assets/Flamewrath_1798394630663_704w86.png",
+          "kind": "character",
+          "name": "Flamewrath",
+          "assetId": "token-1798394630895-8lrpbg",
+          "size": 1,
+          "showRing": false,
+          "statblockPath": "5 Monster Stat Blocks/Humanoid/Flamewrath.md",
+          "difficulty": "CR 6",
+          "vision": {
+            "enabled": false,
+            "range": 5
+          },
+          "id": "tok_1798394651075_zaxufft9j",
+          "instanceNumber": 1,
+          "layer": 24,
+          "hp": {
+            "current": 105,
+            "max": 105
+          },
+          "statblockResources": {
+            "ac": {
+              "current": 12,
+              "max": 12
+            }
+          }
+        },
+        "tok_1798394651075_hbk7fuepg": {
+          "x": 3374.3015381982655,
+          "y": 1693.1283158247109,
+          "imagePath": "atlas-vtt/assets/Flamewrath_1798394630663_704w86.png",
+          "kind": "character",
+          "name": "Flamewrath",
+          "assetId": "token-1798394630895-8lrpbg",
+          "size": 1,
+          "showRing": false,
+          "statblockPath": "5 Monster Stat Blocks/Humanoid/Flamewrath.md",
+          "difficulty": "CR 6",
+          "vision": {
+            "enabled": false,
+            "range": 5
+          },
+          "id": "tok_1798394651075_hbk7fuepg",
+          "instanceNumber": 2,
+          "layer": 29,
+          "conditions": [
+            "dnd5e-unconscious"
+          ],
+          "hp": {
+            "current": 59,
+            "max": 105
+          },
+          "statblockResources": {
+            "ac": {
+              "current": 12,
+              "max": 12
+            }
+          }
+        },
+        "tok_1798394651075_zvbandlpb": {
+          "x": 2595.1556783110964,
+          "y": 2360.967624299428,
+          "imagePath": "atlas-vtt/assets/Flamewrath_1798394630663_704w86.png",
+          "kind": "character",
+          "name": "Flamewrath",
+          "assetId": "token-1798394630895-8lrpbg",
+          "size": 1,
+          "showRing": false,
+          "statblockPath": "5 Monster Stat Blocks/Humanoid/Flamewrath.md",
+          "difficulty": "CR 6",
+          "vision": {
+            "enabled": false,
+            "range": 5
+          },
+          "id": "tok_1798394651075_zvbandlpb",
+          "instanceNumber": 3,
+          "layer": 25,
+          "hp": {
+            "current": 0,
+            "max": 105
+          },
+          "statblockResources": {
+            "ac": {
+              "current": 12,
+              "max": 12
+            }
+          }
+        },
+        "tok_1798394651075_otdqq02wr": {
+          "x": 3819.5277438480766,
+          "y": 2583.5807271243325,
+          "imagePath": "atlas-vtt/assets/Flamewrath_1798394630663_704w86.png",
+          "kind": "character",
+          "name": "Flamewrath",
+          "assetId": "token-1798394630895-8lrpbg",
+          "size": 1,
+          "showRing": false,
+          "statblockPath": "5 Monster Stat Blocks/Humanoid/Flamewrath.md",
+          "difficulty": "CR 6",
+          "vision": {
+            "enabled": false,
+            "range": 5
+          },
+          "id": "tok_1798394651075_otdqq02wr",
+          "instanceNumber": 4,
+          "layer": 28,
+          "hp": {
+            "current": 105,
+            "max": 105
+          },
+          "statblockResources": {
+            "ac": {
+              "current": 12,
+              "max": 12
+            }
+          }
+        },
+        "tok_1798434089931_enlw7b22f": {
+          "x": 1593.396715599022,
+          "y": 2249.661072886975,
+          "imagePath": "atlas-vtt/assets/Azvidal_Harmonious_The_Mad_1797807226057_sga3ux.webp",
+          "kind": "character",
+          "name": "Azvidal Harmonious The Mad",
+          "assetId": "token-1797807226419-6ojvog",
+          "showRing": true,
+          "statblockPath": "2 Characters/Executive Outcomes/Azvidal Harmonious The Mad.md",
+          "difficulty": "CR Lvl 9",
+          "vision": {
+            "enabled": true
+          },
+          "id": "tok_1798434089931_enlw7b22f",
+          "instanceNumber": 1,
+          "layer": 23,
+          "hp": {
+            "current": 57,
+            "max": 57
+          },
+          "statblockResources": {
+            "ac": {
+              "current": 14,
+              "max": 14
+            }
+          }
+        },
+        "tok_1798434112548_klqon5naz": {
+          "x": 2706.462229723549,
+          "y": 2360.967624299428,
+          "imagePath": "atlas-vtt/assets/Wormomancer_1792266772116_spy44u.webp",
+          "kind": "character",
+          "name": "Wormomancer",
+          "assetId": "token-1792266772407-vopjx6",
+          "size": 1,
+          "showRing": true,
+          "statblockPath": "Playgound/Wormomancer.md",
+          "difficulty": "CR Wizard/Fighter Lvl 9",
+          "vision": {
+            "enabled": true
+          },
+          "id": "tok_1798434112548_klqon5naz",
+          "instanceNumber": 1,
+          "layer": 21,
+          "hp": {
+            "current": 61,
+            "max": 96
+          },
+          "statblockResources": {
+            "ac": {
+              "current": 20,
+              "max": 20
+            }
+          }
+        },
+        "tok_1798434112549_vqn2jh320": {
+          "x": 3930.8342952605294,
+          "y": 2027.0479700620692,
+          "imagePath": "atlas-vtt/assets/Morwunax_Kromphujarod_1792266771707_wlmgz4.webp",
+          "kind": "character",
+          "name": "Morwunax Kromphujarod",
+          "assetId": "token-1792266772407-2ld5mc",
+          "size": 1,
+          "showRing": true,
+          "statblockPath": "Playgound/Morwunax Kromphujarod.md",
+          "difficulty": "CR Level 8",
+          "vision": {
+            "enabled": true
+          },
+          "id": "tok_1798434112549_vqn2jh320",
+          "instanceNumber": 1,
+          "layer": 30,
+          "hp": {
+            "current": 27,
+            "max": 64
+          },
+          "statblockResources": {
+            "ac": {
+              "current": 16,
+              "max": 16
+            }
+          }
+        },
+        "tok_1798434112550_7icznd713": {
+          "x": 1816.0098184239273,
+          "y": 2360.967624299428,
+          "imagePath": "atlas-vtt/assets/Ibrahim_Canoo_BGR_PNG_1797024019253_3lj8zf.webp",
+          "kind": "character",
+          "name": "Ibrahim Canoo",
+          "assetId": "token-1797024019286-0ul25e",
+          "showRing": true,
+          "statblockPath": "2 Characters/Executive Outcomes/Ibrahim Canoo.md",
+          "difficulty": "CR 9",
+          "vision": {
+            "enabled": true
+          },
+          "id": "tok_1798434112550_7icznd713",
+          "instanceNumber": 1,
+          "layer": 26,
+          "hp": {
+            "current": 76,
+            "max": 76
+          },
+          "statblockResources": {
+            "ac": {
+              "current": 19,
+              "max": 19
+            }
+          }
+        }
+      },
+      "fog": {},
+      "pins": {},
+      "texts": {},
+      "drawings": {},
+      "walls": {},
+      "lights": {},
+      "audios": {},
+      "measures": {
+        "measure_1798439641534_v0hvewvmf": {
+          "id": "measure_1798439641534_v0hvewvmf",
+          "kind": "measure",
+          "shape": "circle",
+          "points": [
+            {
+              "x": 3096,
+              "y": 1748.8
+            },
+            {
+              "x": 3521.004629052722,
+              "y": 1881.4553409444409
+            }
+          ],
+          "walls": false,
+          "by": "t62agbxzn5vw46ss3mcq",
+          "effect": "mist",
+          "color": "#08b94e"
+        }
+      }
+    },
+    "camera": {
+      "x": 0,
+      "y": 0,
+      "scale": 1
+    },
+    "widgetValues": {},
+    "widgetSettings": {
+      "widgets": {},
+      "globalVisible": true,
+      "position": "top",
+      "scale": 1
+    },
+    "dmNotePath": "Classes/Wizard/Wizard.md",
+    "tokenSettings": {
+      "showNameplates": false,
+      "hiddenResources": [
+        "stress"
+      ],
+      "showInstanceBadges": true,
+      "tokenRingSize": 1,
+      "showHPBars": true,
+      "showStressBars": false
+    },
+    "initiative": {
+      "entries": [
+        {
+          "tokenId": "tok_1798434089931_enlw7b22f",
+          "name": "Azvidal Harmonious The Mad",
+          "initiative": 23,
+          "initiativeModifier": 0,
+          "imagePath": "atlas-vtt/assets/Azvidal_Harmonious_The_Mad_1797807226057_sga3ux.webp",
+          "isNPC": true,
+          "statblockPath": "2 Characters/Executive Outcomes/Azvidal Harmonious The Mad.md",
+          "id": "init_1798434508483_dssr9qiwh",
+          "order": 0,
+          "isActive": false,
+          "hp": {
+            "current": 57,
+            "max": 57
+          },
+          "isDefeated": false
+        },
+        {
+          "tokenId": "tok_1798394651075_zaxufft9j",
+          "name": "Flamewrath",
+          "initiative": 22,
+          "initiativeModifier": 0,
+          "imagePath": "atlas-vtt/assets/Flamewrath_1798394630663_704w86.png",
+          "isNPC": true,
+          "statblockPath": "5 Monster Stat Blocks/Humanoid/Flamewrath.md",
+          "id": "init_1798394651077_aid5vel05",
+          "order": 1,
+          "isActive": false,
+          "rolledModifier": 2,
+          "hp": {
+            "current": 105,
+            "max": 105
+          },
+          "isDefeated": false
+        },
+        {
+          "tokenId": "tok_1798434112550_7icznd713",
+          "name": "Ibrahim Canoo",
+          "initiative": 21,
+          "initiativeModifier": 0,
+          "imagePath": "atlas-vtt/assets/Ibrahim_Canoo_BGR_PNG_1797024019253_3lj8zf.webp",
+          "isNPC": true,
+          "statblockPath": "2 Characters/Executive Outcomes/Ibrahim Canoo.md",
+          "id": "init_1798434511971_0s7pmcb6s",
+          "order": 2,
+          "isActive": false,
+          "hp": {
+            "current": 76,
+            "max": 76
+          },
+          "isDefeated": false
+        },
+        {
+          "tokenId": "tok_1798394651075_zvbandlpb",
+          "name": "Flamewrath",
+          "initiative": 18,
+          "initiativeModifier": 0,
+          "imagePath": "atlas-vtt/assets/Flamewrath_1798394630663_704w86.png",
+          "isNPC": true,
+          "statblockPath": "5 Monster Stat Blocks/Humanoid/Flamewrath.md",
+          "id": "init_1798394651077_8nu1eizaj",
+          "order": 3,
+          "isActive": false,
+          "rolledModifier": 2,
+          "hp": {
+            "current": 0,
+            "max": 105
+          },
+          "isDefeated": true
+        },
+        {
+          "tokenId": "tok_1798394651075_hbk7fuepg",
+          "name": "Flamewrath",
+          "initiative": 16,
+          "initiativeModifier": 0,
+          "imagePath": "atlas-vtt/assets/Flamewrath_1798394630663_704w86.png",
+          "isNPC": true,
+          "statblockPath": "5 Monster Stat Blocks/Humanoid/Flamewrath.md",
+          "id": "init_1798394651077_lkfmtaqeo",
+          "order": 4,
+          "isActive": false,
+          "rolledModifier": 2,
+          "hp": {
+            "current": 59,
+            "max": 105
+          },
+          "isDefeated": false
+        },
+        {
+          "tokenId": "tok_1798394651075_otdqq02wr",
+          "name": "Flamewrath",
+          "initiative": 14,
+          "initiativeModifier": 0,
+          "imagePath": "atlas-vtt/assets/Flamewrath_1798394630663_704w86.png",
+          "isNPC": true,
+          "statblockPath": "5 Monster Stat Blocks/Humanoid/Flamewrath.md",
+          "id": "init_1798394651078_m09gx1d0j",
+          "order": 5,
+          "isActive": false,
+          "rolledModifier": 2,
+          "hp": {
+            "current": 105,
+            "max": 105
+          },
+          "isDefeated": false
+        },
+        {
+          "tokenId": "tok_1798434112549_vqn2jh320",
+          "name": "Morwunax Kromphujarod",
+          "initiative": 13,
+          "initiativeModifier": 0,
+          "imagePath": "atlas-vtt/assets/Morwunax_Kromphujarod_1792266771707_wlmgz4.webp",
+          "isNPC": true,
+          "statblockPath": "Playgound/Morwunax Kromphujarod.md",
+          "id": "init_1798434498331_icxbiwup9",
+          "order": 6,
+          "isActive": false,
+          "hp": {
+            "current": 27,
+            "max": 64
+          },
+          "isDefeated": false
+        },
+        {
+          "tokenId": "tok_1798434112548_klqon5naz",
+          "name": "Wormomancer",
+          "initiative": 13,
+          "initiativeModifier": 0,
+          "imagePath": "atlas-vtt/assets/Wormomancer_1792266772116_spy44u.webp",
+          "isNPC": true,
+          "statblockPath": "Playgound/Wormomancer.md",
+          "id": "init_1798434478815_jy2nlvjtr",
+          "order": 7,
+          "isActive": true,
+          "hp": {
+            "current": 61,
+            "max": 96
+          },
+          "isDefeated": false
+        }
+      ],
+      "currentIndex": 7,
+      "round": 2,
+      "isActive": true
+    },
+    "initiativeTrackerOpen": true,
+    "diceLog": [
+      {
+        "id": "roll_1798575586903_gemopv6t9",
+        "timestamp": 1798575586903,
+        "formula": "1d20+6",
+        "rolls": [
+          {
+            "die": "d20",
+            "value": 8,
+            "max": 20
+          }
+        ],
+        "modifiers": 6,
+        "total": 14,
+        "crit": null,
+        "player": "Player"
+      },
+      {
+        "id": "roll_1798575544917_85kimp1z4",
+        "timestamp": 1798575544917,
+        "formula": "1d10",
+        "rolls": [
+          {
+            "die": "d10",
+            "value": 4,
+            "max": 10
+          }
+        ],
+        "modifiers": 0,
+        "total": 4,
+        "crit": null,
+        "player": "Player",
+        "source": {
+          "type": "statblock"
+        }
+      },
+      {
+        "id": "roll_1798439604657_hjmlesnly",
+        "timestamp": 1798439604657,
+        "formula": "1D20+4+4+2+3",
+        "rolls": [
+          {
+            "die": "d20",
+            "value": 1,
+            "max": 20
+          }
+        ],
+        "modifiers": 13,
+        "total": 14,
+        "crit": "low",
+        "player": "Player",
+        "source": {
+          "type": "toolbar",
+          "tokenId": "tok_1798434112549_vqn2jh320",
+          "tokenName": "Morwunax Kromphujarod",
+          "abilityName": "+3 Longbow Attack"
+        }
+      },
+      {
+        "id": "roll_1798439598046_6ug5fhiiz",
+        "timestamp": 1798439598046,
+        "formula": "1D4",
+        "rolls": [
+          {
+            "die": "d4",
+            "value": 4,
+            "max": 4
+          }
+        ],
+        "modifiers": 0,
+        "total": 4,
+        "crit": null,
+        "player": "Player",
+        "source": {
+          "type": "toolbar",
+          "tokenId": "tok_1798434112549_vqn2jh320",
+          "tokenName": "Morwunax Kromphujarod",
+          "abilityName": "+3 Longbow Attack"
+        }
+      },
+      {
+        "id": "roll_1798439593515_15uwe9p2w",
+        "timestamp": 1798439593515,
+        "formula": "1D6",
+        "rolls": [
+          {
+            "die": "d6",
+            "value": 4,
+            "max": 6
+          }
+        ],
+        "modifiers": 0,
+        "total": 4,
+        "crit": null,
+        "player": "Player",
+        "source": {
+          "type": "toolbar",
+          "tokenId": "tok_1798434112549_vqn2jh320",
+          "tokenName": "Morwunax Kromphujarod",
+          "abilityName": "+3 Longbow Attack"
+        }
+      },
+      {
+        "id": "roll_1798439585850_jatkhxbgi",
+        "timestamp": 1798439585850,
+        "formula": "1D8+3+4",
+        "rolls": [
+          {
+            "die": "d8",
+            "value": 7,
+            "max": 8
+          }
+        ],
+        "modifiers": 7,
+        "total": 14,
+        "crit": null,
+        "player": "Player",
+        "source": {
+          "type": "toolbar",
+          "tokenId": "tok_1798434112549_vqn2jh320",
+          "tokenName": "Morwunax Kromphujarod",
+          "abilityName": "+3 Longbow Attack"
+        }
+      },
+      {
+        "id": "roll_1798439575857_7zobynpba",
+        "timestamp": 1798439575857,
+        "formula": "1D20+4+4+2+3",
+        "rolls": [
+          {
+            "die": "d20",
+            "value": 16,
+            "max": 20
+          }
+        ],
+        "modifiers": 13,
+        "total": 29,
+        "crit": null,
+        "player": "Player",
+        "source": {
+          "type": "toolbar",
+          "tokenId": "tok_1798434112549_vqn2jh320",
+          "tokenName": "Morwunax Kromphujarod",
+          "abilityName": "+3 Longbow Attack"
+        }
+      },
+      {
+        "id": "roll_1798439514481_w5v5kb8ny",
+        "timestamp": 1798439514481,
+        "formula": "1d20+3[Cha]",
+        "rolls": [
+          {
+            "die": "d20",
+            "value": 4,
+            "max": 20
+          }
+        ],
+        "modifiers": 3,
+        "namedModifiers": [
+          {
+            "label": "Cha",
+            "value": 3
+          }
+        ],
+        "total": 7,
+        "crit": null,
+        "player": "Player",
+        "source": {
+          "type": "statblock",
+          "tokenId": "tok_1798394651075_otdqq02wr",
+          "statblockPath": "5 Monster Stat Blocks/Humanoid/Flamewrath.md",
+          "tokenName": "Flamewrath",
+          "tokenImagePath": "atlas-vtt/assets/Flamewrath_1798394630663_704w86.png",
+          "abilityName": "Cha"
+        }
+      },
+      {
+        "id": "roll_1798439509334_yi8sb2g5c",
+        "timestamp": 1798439509334,
+        "formula": "1d20+3[Cha]",
+        "rolls": [
+          {
+            "die": "d20",
+            "value": 11,
+            "max": 20
+          }
+        ],
+        "modifiers": 3,
+        "namedModifiers": [
+          {
+            "label": "Cha",
+            "value": 3
+          }
+        ],
+        "total": 14,
+        "crit": null,
+        "player": "Player",
+        "source": {
+          "type": "statblock",
+          "tokenId": "tok_1798394651075_otdqq02wr",
+          "statblockPath": "5 Monster Stat Blocks/Humanoid/Flamewrath.md",
+          "tokenName": "Flamewrath",
+          "tokenImagePath": "atlas-vtt/assets/Flamewrath_1798394630663_704w86.png",
+          "abilityName": "Cha"
+        }
+      },
+      {
+        "id": "roll_1798439504352_6hy1gfs9p",
+        "timestamp": 1798439504352,
+        "formula": "1d20+3[Cha]",
+        "rolls": [
+          {
+            "die": "d20",
+            "value": 4,
+            "max": 20
+          }
+        ],
+        "modifiers": 3,
+        "namedModifiers": [
+          {
+            "label": "Cha",
+            "value": 3
+          }
+        ],
+        "total": 7,
+        "crit": null,
+        "player": "Player",
+        "source": {
+          "type": "statblock",
+          "tokenId": "tok_1798394651075_otdqq02wr",
+          "statblockPath": "5 Monster Stat Blocks/Humanoid/Flamewrath.md",
+          "tokenName": "Flamewrath",
+          "tokenImagePath": "atlas-vtt/assets/Flamewrath_1798394630663_704w86.png",
+          "abilityName": "Cha"
+        }
+      },
+      {
+        "id": "roll_1798439475201_rdeyp4t3m",
+        "timestamp": 1798439475201,
+        "formula": "1d20+3[Cha]",
+        "rolls": [
+          {
+            "die": "d20",
+            "value": 4,
+            "max": 20
+          }
+        ],
+        "modifiers": 3,
+        "namedModifiers": [
+          {
+            "label": "Cha",
+            "value": 3
+          }
+        ],
+        "total": 7,
+        "crit": null,
+        "player": "Player",
+        "source": {
+          "type": "statblock",
+          "tokenId": "tok_1798394651075_zaxufft9j",
+          "statblockPath": "5 Monster Stat Blocks/Humanoid/Flamewrath.md",
+          "tokenName": "Flamewrath",
+          "tokenImagePath": "atlas-vtt/assets/Flamewrath_1798394630663_704w86.png",
+          "abilityName": "Cha"
+        }
+      },
+      {
+        "id": "roll_1798439466401_k8k38onek",
+        "timestamp": 1798439466401,
+        "formula": "2d6",
+        "rolls": [
+          {
+            "die": "d6",
+            "value": 1,
+            "max": 6
+          },
+          {
+            "die": "d6",
+            "value": 5,
+            "max": 6
+          }
+        ],
+        "modifiers": 0,
+        "total": 6,
+        "crit": null,
+        "player": "Player",
+        "source": {
+          "type": "statblock"
+        }
+      },
+      {
+        "id": "roll_1798439445266_l2jqqp7jn",
+        "timestamp": 1798439445266,
+        "formula": "1d20+3[Cha]",
+        "rolls": [
+          {
+            "die": "d20",
+            "value": 13,
+            "max": 20
+          }
+        ],
+        "modifiers": 3,
+        "namedModifiers": [
+          {
+            "label": "Cha",
+            "value": 3
+          }
+        ],
+        "total": 16,
+        "crit": null,
+        "player": "Player",
+        "source": {
+          "type": "statblock",
+          "tokenId": "tok_1798394651075_zaxufft9j",
+          "statblockPath": "5 Monster Stat Blocks/Humanoid/Flamewrath.md",
+          "tokenName": "Flamewrath",
+          "tokenImagePath": "atlas-vtt/assets/Flamewrath_1798394630663_704w86.png",
+          "abilityName": "Cha"
+        }
+      },
+      {
+        "id": "roll_1798439372610_37ygg5k44",
+        "timestamp": 1798439372610,
+        "formula": "1d20+3[Cha]",
+        "rolls": [
+          {
+            "die": "d20",
+            "value": 19,
+            "max": 20
+          }
+        ],
+        "modifiers": 3,
+        "namedModifiers": [
+          {
+            "label": "Cha",
+            "value": 3
+          }
+        ],
+        "total": 22,
+        "crit": null,
+        "player": "Player",
+        "source": {
+          "type": "statblock",
+          "tokenId": "tok_1798394651075_zaxufft9j",
+          "statblockPath": "5 Monster Stat Blocks/Humanoid/Flamewrath.md",
+          "tokenName": "Flamewrath",
+          "tokenImagePath": "atlas-vtt/assets/Flamewrath_1798394630663_704w86.png",
+          "abilityName": "Cha"
+        }
+      },
+      {
+        "id": "roll_1798439126376_fjpfm5hqw",
+        "timestamp": 1798439126376,
+        "formula": "2d8",
+        "rolls": [
+          {
+            "die": "d8",
+            "value": 5,
+            "max": 8
+          },
+          {
+            "die": "d8",
+            "value": 5,
+            "max": 8
+          }
+        ],
+        "modifiers": 0,
+        "total": 10,
+        "crit": null,
+        "player": "Player",
+        "source": {
+          "type": "statblock"
+        }
+      },
+      {
+        "id": "roll_1798438850304_5qg98m9nw",
+        "timestamp": 1798438850304,
+        "formula": "2d8",
+        "rolls": [
+          {
+            "die": "d8",
+            "value": 7,
+            "max": 8
+          },
+          {
+            "die": "d8",
+            "value": 6,
+            "max": 8
+          }
+        ],
+        "modifiers": 0,
+        "total": 13,
+        "crit": null,
+        "player": "Player",
+        "source": {
+          "type": "statblock"
+        }
+      },
+      {
+        "id": "roll_1798438797812_96fydjux5",
+        "timestamp": 1798438797812,
+        "formula": "1d20+2[Dex]",
+        "rolls": [
+          {
+            "die": "d20",
+            "value": 5,
+            "max": 20
+          }
+        ],
+        "modifiers": 2,
+        "namedModifiers": [
+          {
+            "label": "Dex",
+            "value": 2
+          }
+        ],
+        "total": 7,
+        "crit": null,
+        "player": "Player",
+        "source": {
+          "type": "statblock",
+          "tokenId": "tok_1798394651075_zvbandlpb",
+          "statblockPath": "5 Monster Stat Blocks/Humanoid/Flamewrath.md",
+          "tokenName": "Flamewrath",
+          "tokenImagePath": "atlas-vtt/assets/Flamewrath_1798394630663_704w86.png",
+          "abilityName": "Dex"
+        }
+      },
+      {
+        "id": "roll_1798438747265_3pro1hdjv",
+        "timestamp": 1798438747265,
+        "formula": "8d6",
+        "rolls": [
+          {
+            "die": "d6",
+            "value": 3,
+            "max": 6
+          },
+          {
+            "die": "d6",
+            "value": 6,
+            "max": 6
+          },
+          {
+            "die": "d6",
+            "value": 3,
+            "max": 6
+          },
+          {
+            "die": "d6",
+            "value": 3,
+            "max": 6
+          },
+          {
+            "die": "d6",
+            "value": 5,
+            "max": 6
+          },
+          {
+            "die": "d6",
+            "value": 1,
+            "max": 6
+          },
+          {
+            "die": "d6",
+            "value": 5,
+            "max": 6
+          },
+          {
+            "die": "d6",
+            "value": 1,
+            "max": 6
+          }
+        ],
+        "modifiers": 0,
+        "total": 27,
+        "crit": null,
+        "player": "Player",
+        "source": {
+          "type": "statblock"
+        }
+      },
+      {
+        "id": "roll_1798438730000_qldenynkw",
+        "timestamp": 1798438730000,
+        "formula": "1d20+2[Dex Save]",
+        "rolls": [
+          {
+            "die": "d20",
+            "value": 10,
+            "max": 20
+          }
+        ],
+        "modifiers": 2,
+        "namedModifiers": [
+          {
+            "label": "Dex Save",
+            "value": 2
+          }
+        ],
+        "total": 12,
+        "crit": null,
+        "player": "Player",
+        "source": {
+          "type": "toolbar",
+          "tokenId": "tok_1798434112548_klqon5naz",
+          "tokenName": "Wormomancer",
+          "abilityName": "Dex Save"
+        }
+      },
+      {
+        "id": "roll_1798438281997_nllndv4pe",
+        "timestamp": 1798438281997,
+        "formula": "3d10 + 6",
+        "rolls": [
+          {
+            "die": "d10",
+            "value": 5,
+            "max": 10
+          },
+          {
+            "die": "d10",
+            "value": 8,
+            "max": 10
+          },
+          {
+            "die": "d10",
+            "value": 4,
+            "max": 10
+          }
+        ],
+        "modifiers": 6,
+        "total": 23,
+        "crit": null,
+        "player": "Player",
+        "source": {
+          "type": "toolbar",
+          "tokenId": "tok_1798434112548_klqon5naz",
+          "tokenName": "Wormomancer"
+        }
+      }
+    ],
+    "pinnedNotePreviews": {},
+    "lootRoller": {
+      "open": false,
+      "disabledViews": [],
+      "excludedRarities": [],
+      "count": 1,
+      "pane": "results",
+      "selected": "Playgound/Blacksmith Inventory.base",
+      "lastRoll": {
+        "id": "ae7a2844-1c84-436b-8a10-05f7cc45be98",
+        "rolledAt": 1798395964448,
+        "mapName": "Medieval City Streets Day Exteriors 44x32",
+        "draws": [
+          {
+            "name": "Pol Bello",
+            "source": [
+              "Random NPC test",
+              "View"
+            ],
+            "properties": [],
+            "id": "64be6d8f-6173-4267-a923-4edd5c48b9d8",
+            "notePath": "Random NPCs/Pol Bello.md"
+          }
+        ]
+      }
+    },
+    "lighting": {
+      "enabled": false,
+      "ambient": 0.1
+    },
+    "exploredMask": null
+  },
+  "version": 4
+}
